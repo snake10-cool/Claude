@@ -44,7 +44,7 @@ Beim ersten Start am PC zeigt Windows eventuell "Der Computer wurde durch Window
 - Fänge sind **standardmäßig öffentlich**, lassen sich aber pro Fang auf privat stellen.
 - **Community**: Feed mit den neuesten Fängen, "Petri Heil!"-Knopf, **Rangliste** (meiste Fänge, meiste Petri Heil, größter Fisch) und **Rekorde** pro Fischart.
 - **Wünsche**: Nutzer schicken Wünsche für die App und sehen, ob sie geplant oder erledigt sind und was geantwortet wurde.
-- **Administrator** `snakejoni10@yahoo.com`: sieht alle Wünsche, Preisvorschläge und Meldungen, gibt Preise frei, kann antworten, den Status setzen und unpassende Fänge entfernen. Das klappt erst, wenn die **E-Mail-Adresse bestätigt** ist, also nach Registrierung mit dieser Adresse den Link in der Bestätigungs-Mail anklicken.
+- **Administrator** (Admin-Adresse steht in `apps/austro_angler/lib/services/konto.dart`): sieht alle Wünsche, Preisvorschläge und Meldungen, gibt Preise frei, kann antworten, den Status setzen und unpassende Fänge entfernen. Das klappt erst, wenn die **E-Mail-Adresse bestätigt** ist, also nach Registrierung mit dieser Adresse den Link in der Bestätigungs-Mail anklicken.
 - **Melden**: falsche Gewässer-Infos, neue Gewässer und unpassende Fänge. Die Meldungen landen in Firestore unter `meldungen`.
 - **Konto löschen** mit allen Daten (Pflicht für den Play Store).
 
@@ -61,7 +61,7 @@ Vereins-Rangliste · Fang-Geschichten · Schonzeit-Countdown.
 
 ## 🔥 Firebase
 
-Projekt: **austro-angler-202495bd** (Konto u3206495666@gmail.com), Konsole: https://console.firebase.google.com/project/austro-angler-202495bd
+Projekt: **austro-angler-202495bd**, Konsole: https://console.firebase.google.com/project/austro-angler-202495bd
 
 Schon eingerichtet:
 - Firestore-Datenbank (europe-west3, Frankfurt)
