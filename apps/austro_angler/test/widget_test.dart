@@ -28,6 +28,7 @@ import 'package:austro_angler/screens/karriere_screen.dart';
 import 'package:austro_angler/screens/petri_screen.dart';
 import 'package:austro_angler/screens/live_angeln_screen.dart';
 import 'package:austro_angler/screens/fangbuch_screen.dart';
+import 'package:austro_angler/screens/inhalte_admin_screen.dart';
 import 'package:austro_angler/services/alle_gewaesser.dart';
 import 'package:austro_angler/services/konto.dart';
 import 'package:austro_angler/services/speicher.dart';
@@ -309,6 +310,31 @@ void main() {
       ),
     ]);
     expect(faq[faqStandard.keys.first]![1].frage, 'Ersatz?');
+  });
+
+  testWidgets('Admin: Inhalte-Editor öffnet alle Seiten', (tester) async {
+    tester.view.physicalSize = const Size(1080, 2400);
+    tester.view.devicePixelRatio = 3;
+    addTearDown(tester.view.reset);
+    await tester.pumpWidget(const MaterialApp(home: InhalteAdminScreen()));
+    for (final titel in [
+      'Bildschirmtexte',
+      'Fischinfos',
+      'Köder-Tipps nach Jahreszeit',
+      'FAQ',
+      'Prüfungsfragen',
+    ]) {
+      await tester.tap(find.text(titel));
+      await tester.pumpAndSettle();
+      // Ersten Eintrag öffnen: das Formular muss erscheinen.
+      await tester.tap(find.byType(ListTile).first);
+      await tester.pumpAndSettle();
+      expect(find.text('Speichern'), findsOneWidget, reason: titel);
+      await tester.pageBack();
+      await tester.pumpAndSettle();
+      await tester.pageBack();
+      await tester.pumpAndSettle();
+    }
   });
 
   test('Beißindex', () {

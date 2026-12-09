@@ -120,11 +120,11 @@ class Fisch {
     this.geschuetzt = false,
     this.eingeschleppt = false,
     this.ausgestorben = false,
-  })  : _name = name,
-        _familie = familie,
-        _merkmale = merkmale,
-        _lebensraum = lebensraum,
-        _koeder = koeder;
+  })  : _name = name, // ignore: prefer_initializing_formals
+        _familie = familie, // ignore: prefer_initializing_formals
+        _merkmale = merkmale, // ignore: prefer_initializing_formals
+        _lebensraum = lebensraum, // ignore: prefer_initializing_formals
+        _koeder = koeder; // ignore: prefer_initializing_formals
 
   final String id;
   final String _name;

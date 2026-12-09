@@ -401,7 +401,7 @@ Map<String, Object> _faqMap(FernFaq e) => {
       if (e.thema.isNotEmpty) 'thema': e.thema,
       if (e.frage.isNotEmpty) 'frage': e.frage,
       if (e.antwort.isNotEmpty) 'antwort': e.antwort,
-      if (e.ersetzt case final x?) 'ersetzt': x,
+      'ersetzt': ?e.ersetzt,
       if (e.aus) 'aus': true,
     };
 
@@ -558,7 +558,7 @@ Map<String, Object> _quizMap(FernFrage e) => e.aus
         'text': e.frage!.text,
         'antworten': e.frage!.antworten,
         if (e.frage!.erklaerung.isNotEmpty) 'erklaerung': e.frage!.erklaerung,
-        if (e.ersetzt case final x?) 'ersetzt': x,
+        'ersetzt': ?e.ersetzt,
       };
 
 List<_Feld> _quizFelder(Frage? f, {String thema = 'Fischkunde'}) => [

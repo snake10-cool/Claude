@@ -352,7 +352,6 @@ class FernKonfig extends ChangeNotifier {
                 'art': warnung ? 'warnung' : 'info',
               },
       }, SetOptions(merge: true));
-}
 
   /// Setzt einen Wert im Dokument; `null` löscht ihn (Standard gilt wieder).
   Future<void> wertSetzen(String feld, Object? wert) => _doc.set(
