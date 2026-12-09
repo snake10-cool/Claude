@@ -6,6 +6,7 @@ import '../data/fragen.dart';
 import '../main.dart';
 import 'pruefungsmodus_screen.dart';
 import 'widgets.dart';
+import '../services/fern_konfig.dart';
 
 const _fragenProRunde = 10;
 
@@ -26,7 +27,7 @@ class _PruefungScreenState extends State<PruefungScreen> {
 
   void _start() {
     setState(() {
-      _runde = (List.of(pruefungsfragen)..shuffle(_zufall))
+      _runde = (aktuelleFragen()..shuffle(_zufall))
           .take(_fragenProRunde)
           .toList();
       _nummer = 0;
@@ -82,7 +83,7 @@ class _PruefungScreenState extends State<PruefungScreen> {
         const Icon(Icons.school, size: 72),
         const SizedBox(height: 16),
         Text(
-          '${pruefungsfragen.length} Übungsfragen zu Fischkunde, Gewässern, '
+          '${aktuelleFragen().length} Übungsfragen zu Fischkunde, Gewässern, '
           'Geräten, Tierschutz und Recht.',
           textAlign: TextAlign.center,
         ),

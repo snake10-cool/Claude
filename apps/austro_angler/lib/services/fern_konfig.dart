@@ -4,6 +4,10 @@ import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:flutter/foundation.dart';
 import 'package:latlong2/latlong.dart';
 
+import '../data/faq.dart';
+import '../data/fragen.dart';
+import '../data/koeder.dart';
+import '../data/texte.dart';
 import '../models/bundesland.dart';
 import '../models/fisch.dart';
 import 'alle_gewaesser.dart';
@@ -36,13 +40,34 @@ const fernFunktionen = <String, String>{
 typedef FernBanner = ({String id, String text, bool warnung});
 typedef GewaesserKorrektur = ({LatLng? position, String? hinweis});
 
+/// FAQ-Eintrag aus der Ferne. [ersetzt] = Frage eines eingebauten Eintrags,
+/// der ersetzt (oder mit [aus] ausgeblendet) wird; sonst kommt er dazu.
+typedef FernFaq = ({
+  String thema,
+  String frage,
+  String antwort,
+  String? ersetzt,
+  bool aus,
+});
+
+/// Quizfrage aus der Ferne. [ersetzt] = Text einer eingebauten Frage.
+/// Die erste Antwort ist die richtige (wie bei den eingebauten Fragen).
+typedef FernFrage = ({Frage? frage, String? ersetzt, bool aus});
+
 /// Inhalt von `konfig/app` in Firestore, z. B.
 /// ```
 /// { aus: ['darf_ich'],
 ///   banner: {id: '2026-10-14', text: 'Wetter gestört', art: 'warnung'},
 ///   gewaesser: {'inn-braunau': {lat: 48.26, lon: 13.04, hinweis: '…'}},
 ///   schonzeiten: {'hecht': {'Oberösterreich': {von: '1.2.', bis: '31.3.',
-///                                              mass: 50, ganzjaehrig: false}}} }
+///                                              mass: 50, ganzjaehrig: false}}},
+///   texte: {'premium.hinweis': '…'},
+///   fische: {'hecht': {merkmale: '…', koeder: '…'}},
+///   faq: [{thema: '🎣 Allgemein', frage: '…', antwort: '…',
+///          ersetzt: 'alte Frage (optional)', aus: false}],
+///   quiz: [{thema: 'Fischkunde', text: '…', antworten: ['richtig', '…'],
+///           erklaerung: '…', ersetzt: 'alter Fragetext (optional)'}],
+///   koeder: {'hecht': ['Frühling', 'Sommer', 'Herbst', 'Winter']} }
 /// ```
 class FernDaten {
   FernDaten({
@@ -51,6 +76,11 @@ class FernDaten {
     this.banner,
     this.gewaesser = const {},
     this.schonzeiten = const {},
+    this.texte = const {},
+    this.fische = const {},
+    this.faq = const [],
+    this.quiz = const [],
+    this.koeder = const {},
   });
 
   final Set<String> aus;
@@ -60,6 +90,17 @@ class FernDaten {
   final FernBanner? banner;
   final Map<String, GewaesserKorrektur> gewaesser;
   final Map<String, Map<Bundesland, Regel>> schonzeiten;
+
+  /// Überschriebene Bildschirmtexte (Schlüssel siehe [fernTexteStandard]).
+  final Map<String, String> texte;
+
+  /// Text-Korrekturen je Fisch-ID (Felder siehe [fischTextFelder]).
+  final Map<String, Map<String, String>> fische;
+  final List<FernFaq> faq;
+  final List<FernFrage> quiz;
+
+  /// Köder-Tipps je Fisch-ID: genau 4 Texte (Frühling … Winter).
+  final Map<String, List<String>> koeder;
 
   /// Liest das Dokument. Unbrauchbare Einträge werden übersprungen, damit ein
   /// Tippfehler in der Konsole nie die App stört.
@@ -119,11 +160,112 @@ class FernDaten {
       }
     }
     return FernDaten(
-        aus: aus,
-        ein: ein,
-        banner: banner,
-        gewaesser: gewaesser,
-        schonzeiten: schonzeiten);
+      aus: aus,
+      ein: ein,
+      banner: banner,
+      gewaesser: gewaesser,
+      schonzeiten: schonzeiten,
+      texte: _texte(d['texte']),
+      fische: _fische(d['fische']),
+      faq: _faq(d['faq']),
+      quiz: _quiz(d['quiz']),
+      koeder: _koeder(d['koeder']),
+    );
+  }
+
+  /// Nicht-leerer, getrimmter Text – sonst null.
+  static String? _str(Object? v) {
+    if (v is! String) return null;
+    final t = v.trim();
+    return t.isEmpty ? null : t;
+  }
+
+  static Map<String, String> _texte(Object? t) => {
+        if (t is Map)
+          for (final e in t.entries)
+            // Leerer Text ist erlaubt (z. B. Hinweis ausblenden).
+            if (e.key is String && e.value is String)
+              e.key as String: (e.value as String).trim(),
+      };
+
+  static Map<String, Map<String, String>> _fische(Object? f) {
+    final ergebnis = <String, Map<String, String>>{};
+    if (f is! Map) return ergebnis;
+    for (final e in f.entries) {
+      if (e.key is! String || e.value is! Map) continue;
+      final felder = <String, String>{
+        for (final x in (e.value as Map).entries)
+          if (fischTextFelder.containsKey(x.key) && _str(x.value) != null)
+            x.key as String: _str(x.value)!,
+      };
+      if (felder.isNotEmpty) ergebnis[e.key as String] = felder;
+    }
+    return ergebnis;
+  }
+
+  static List<FernFaq> _faq(Object? f) => [
+        if (f is List)
+          for (final e in f)
+            if (e is Map) ?_faqEintrag(e),
+      ];
+
+  static FernFaq? _faqEintrag(Map e) {
+    final aus = e['aus'] == true;
+    final ersetzt = _str(e['ersetzt']);
+    final thema = _str(e['thema']) ?? '';
+    final frage = _str(e['frage']) ?? '';
+    final antwort = _str(e['antwort']) ?? '';
+    // Ausblenden braucht nur die alte Frage, alles andere Frage + Antwort.
+    if (aus ? ersetzt == null : frage.isEmpty || antwort.isEmpty) return null;
+    return (
+      thema: thema,
+      frage: frage,
+      antwort: antwort,
+      ersetzt: ersetzt,
+      aus: aus,
+    );
+  }
+
+  static List<FernFrage> _quiz(Object? q) => [
+        if (q is List)
+          for (final e in q)
+            if (e is Map) ?_quizEintrag(e),
+      ];
+
+  static FernFrage? _quizEintrag(Map e) {
+    final aus = e['aus'] == true;
+    final ersetzt = _str(e['ersetzt']);
+    if (aus) return ersetzt == null ? null : (frage: null, ersetzt: ersetzt, aus: true);
+    final text = _str(e['text']);
+    final antworten = <String>[
+      for (final a in (e['antworten'] is List ? e['antworten'] as List : const []))
+        ?_str(a),
+    ];
+    // Wie die eingebauten Fragen: genau 4 verschiedene Antworten.
+    if (text == null || antworten.length != 4 || antworten.toSet().length != 4) {
+      return null;
+    }
+    return (
+      frage: Frage(_str(e['thema']) ?? 'Allgemein', text, antworten,
+          _str(e['erklaerung']) ?? ''),
+      ersetzt: ersetzt,
+      aus: false,
+    );
+  }
+
+  static Map<String, List<String>> _koeder(Object? k) {
+    final ergebnis = <String, List<String>>{};
+    if (k is! Map) return ergebnis;
+    for (final e in k.entries) {
+      final v = e.value;
+      if (e.key is! String || v is! List) continue;
+      final tipps = [for (final t in v) _str(t)];
+      // Genau 4 Jahreszeiten, keine leer – sonst lieber der Standard.
+      if (tipps.length == 4 && !tipps.contains(null)) {
+        ergebnis[e.key as String] = tipps.cast<String>();
+      }
+    }
+    return ergebnis;
   }
 
   static Regel? _regel(Map r) {
@@ -173,6 +315,9 @@ class FernKonfig extends ChangeNotifier {
     regelKorrekturen
       ..clear()
       ..addAll(neu.schonzeiten);
+    fischKorrekturen
+      ..clear()
+      ..addAll(neu.fische);
     alleGewaesser.korrekturenSetzen(neu.gewaesser);
     notifyListeners();
   }
@@ -209,7 +354,96 @@ class FernKonfig extends ChangeNotifier {
       }, SetOptions(merge: true));
 }
 
+  /// Setzt einen Wert im Dokument; `null` löscht ihn (Standard gilt wieder).
+  Future<void> wertSetzen(String feld, Object? wert) => _doc.set(
+        {feld: wert ?? FieldValue.delete()},
+        SetOptions(merge: true),
+      );
+
+  /// Setzt einen Eintrag in einer Map, z. B. `texte.premium.hinweis`.
+  /// `null` löscht ihn. Schlüssel mit Punkten gehen über [FieldPath].
+  Future<void> eintragSetzen(
+      String feld, String schluessel, Object? wert) async {
+    try {
+      await _doc.update({
+        FieldPath([feld, schluessel]): wert ?? FieldValue.delete(),
+      });
+    } on FirebaseException catch (e) {
+      // Dokument gibt es noch nicht: neu anlegen.
+      if (e.code != 'not-found' || wert == null) rethrow;
+      await _doc.set({
+        feld: {schluessel: wert},
+      }, SetOptions(merge: true));
+    }
+  }
+}
+
 final fernKonfig = FernKonfig.instanz;
+
+/// Bildschirmtext: Fern-Wert, sonst Standard aus [fernTexteStandard].
+String fernText(String schluessel) =>
+    fernKonfig.daten.texte[schluessel] ??
+    fernTexteStandard[schluessel]?.text ??
+    '';
+
+/// FAQ mit Fern-Korrekturen: Ersetzen, Ausblenden, Ergänzen.
+Map<String, List<FaqEintrag>> aktuelleFaq([List<FernFaq>? korrekturen]) {
+  final k = korrekturen ?? fernKonfig.daten.faq;
+  final ersetzen = {
+    for (final e in k)
+      if (e.ersetzt != null) e.ersetzt!: e,
+  };
+  final ergebnis = <String, List<FaqEintrag>>{};
+  for (final t in faqStandard.entries) {
+    for (final f in t.value) {
+      final x = ersetzen.remove(f.frage);
+      if (x == null) {
+        (ergebnis[t.key] ??= []).add(f);
+      } else if (!x.aus) {
+        final thema = x.thema.isEmpty ? t.key : x.thema;
+        (ergebnis[thema] ??= []).add(FaqEintrag(x.frage, x.antwort));
+      }
+    }
+  }
+  // Neue Einträge (und Ersetzungen, deren alte Frage es nicht mehr gibt).
+  for (final e in k) {
+    if (e.aus || (e.ersetzt != null && !ersetzen.containsKey(e.ersetzt))) {
+      continue;
+    }
+    (ergebnis[e.thema.isEmpty ? '🆕 Neu' : e.thema] ??= [])
+        .add(FaqEintrag(e.frage, e.antwort));
+  }
+  return ergebnis;
+}
+
+/// Prüfungsfragen mit Fern-Korrekturen: Ersetzen, Ausblenden, Ergänzen.
+List<Frage> aktuelleFragen([List<FernFrage>? korrekturen]) {
+  final k = korrekturen ?? fernKonfig.daten.quiz;
+  final ersetzen = {
+    for (final e in k)
+      if (e.ersetzt != null) e.ersetzt!: e,
+  };
+  final ergebnis = <Frage>[];
+  for (final f in pruefungsfragen) {
+    final x = ersetzen.remove(f.text);
+    if (x == null) {
+      ergebnis.add(f);
+    } else if (!x.aus) {
+      ergebnis.add(x.frage!);
+    }
+  }
+  for (final e in k) {
+    if (e.aus || (e.ersetzt != null && !ersetzen.containsKey(e.ersetzt))) {
+      continue;
+    }
+    ergebnis.add(e.frage!);
+  }
+  return ergebnis;
+}
+
+/// Köder-Tipps (Frühling … Winter) eines Fisches, Fern-Wert geht vor.
+List<String>? koederTippsFuer(String fischId) =>
+    fernKonfig.daten.koeder[fischId] ?? koederTipps[fischId];
 
 /// Kurzform für Widgets: ob eine Funktion gerade an ist.
 bool funktionAn(String funktion) => fernKonfig.an(funktion);

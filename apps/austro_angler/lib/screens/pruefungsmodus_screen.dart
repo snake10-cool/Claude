@@ -7,6 +7,7 @@ import '../main.dart';
 
 import '../data/fragen.dart';
 import 'widgets.dart';
+import '../services/fern_konfig.dart';
 
 const _anzahl = 25;
 const _zeit = Duration(minutes: 15);
@@ -22,7 +23,7 @@ class PruefungsModusScreen extends StatefulWidget {
 class _PruefungsModusScreenState extends State<PruefungsModusScreen> {
   final _zufall = Random();
   late final List<Frage> _fragen =
-      (List.of(pruefungsfragen)..shuffle(_zufall)).take(_anzahl).toList();
+      (aktuelleFragen()..shuffle(_zufall)).take(_anzahl).toList();
   late final List<List<String>> _antworten = [
     for (final f in _fragen) List.of(f.antworten)..shuffle(_zufall),
   ];

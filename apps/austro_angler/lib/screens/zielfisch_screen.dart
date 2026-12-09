@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:latlong2/latlong.dart';
 
+import '../data/koeder.dart';
 import '../data/bilder.dart';
 import '../data/fische.dart';
-import '../data/koeder.dart';
 import '../main.dart';
 import '../models/fisch.dart';
 import '../models/gewaesser.dart';
@@ -295,7 +295,7 @@ class _Koeder extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final jz = jahreszeit(DateTime.now());
-    final tipp = koederTipps[f.id]?[jz];
+    final tipp = koederTippsFuer(f.id)?[jz];
     return Card(
       child: ListTile(
         leading: const Text('🪝', style: TextStyle(fontSize: 26)),

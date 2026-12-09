@@ -42,14 +42,14 @@ class NeuScreen extends StatelessWidget {
           FutureBuilder<String>(
             future: _version,
             builder: (context, snap) => Text(
-              'Update 1.3${(snap.data ?? '').isEmpty ? '' : ' · Version ${snap.data}'}',
+              '${fernText('neu.label')}${(snap.data ?? '').isEmpty ? '' : ' · Version ${snap.data}'}',
               style: text.labelLarge,
             ),
           ),
           const SizedBox(height: 8),
           const _Held13(),
           const SizedBox(height: 16),
-          Text('Neu in 1.3', style: text.titleLarge),
+          Text(fernText('neu.titel'), style: text.titleLarge),
           const SizedBox(height: 8),
           if (funktionAn('ki')) ...[
             _Punkt('🎣', 'Petri-KI – dein KI-Angelguide',

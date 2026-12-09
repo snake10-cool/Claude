@@ -102,6 +102,8 @@ class _HeuteScreenState extends State<HeuteScreen> {
               ],
             ),
             const SizedBox(height: 12),
+            if (fernText('heute.hinweis') case final h when h.isNotEmpty)
+              HinweisKarte(h, icon: Icons.campaign_outlined),
             if (funktionAn('darf_ich')) const DarfIchFeld(),
             const SizedBox(height: 4),
             const _Schnellzugriff(),

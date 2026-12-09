@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
 import 'package:url_launcher/url_launcher.dart';
 
+import '../data/koeder.dart';
 import '../data/bilder.dart';
 import '../data/fische.dart';
 import '../data/gewaesser.dart';
-import '../data/koeder.dart';
 import '../models/bundesland.dart';
 import '../services/alle_gewaesser.dart';
 import '../services/fang_dienst.dart';
@@ -16,6 +16,7 @@ import 'bestimmung_screen.dart';
 import 'gewaesser_screen.dart';
 import 'glossar_screen.dart';
 import 'widgets.dart';
+import '../services/fern_konfig.dart';
 
 /// Teilt den Merkmal-Text in einzelne Punkte (an Kommas und Satzenden).
 List<String> merkmalPunkte(String text) {
@@ -262,7 +263,7 @@ class FischDetail extends StatelessWidget {
           const SizedBox(height: 12),
           _Abschnitt('Lebensraum', fisch.lebensraum),
           _Abschnitt('Köder', fisch.koeder),
-          if (koederTipps[fisch.id] case final tipps?) ...[
+          if (koederTippsFuer(fisch.id) case final tipps?) ...[
             Text('Köder-Ratgeber nach Jahreszeit', style: text.titleMedium),
             const SizedBox(height: 4),
             for (var i = 0; i < 4; i++)

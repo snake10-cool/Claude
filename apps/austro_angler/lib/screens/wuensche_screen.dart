@@ -6,6 +6,7 @@ import '../services/fang_dienst.dart';
 import '../services/konto.dart';
 import 'widgets.dart';
 import '../services/fern_konfig.dart';
+import 'inhalte_admin_screen.dart';
 
 const _status = {
   'neu': ('🆕', 'Neu'),
@@ -23,13 +24,10 @@ class WuenscheScreen extends StatelessWidget {
     if (konto == null) {
       return Scaffold(
         appBar: AppBar(title: const Text('Wünsche')),
-        body: const Padding(
-          padding: EdgeInsets.all(16),
-          child: HinweisKarte(
-            'Hier kannst du bald Wünsche für die App abschicken – sobald die '
-            'Online-Funktionen aktiv sind.',
-            icon: Icons.lightbulb_outline,
-          ),
+        body: Padding(
+          padding: const EdgeInsets.all(16),
+          child: HinweisKarte(fernText('wuensche.hinweis'),
+              icon: Icons.lightbulb_outline),
         ),
       );
     }
@@ -643,6 +641,17 @@ class _SteuerungState extends State<_Steuerung> {
                       ),
                   ],
                 ),
+              ),
+            ),
+            Card(
+              child: ListTile(
+                leading: const Icon(Icons.edit_note),
+                title: const Text('Inhalte bearbeiten'),
+                subtitle: const Text('Texte, Fischinfos, Köder, FAQ, '
+                    'Prüfungsfragen'),
+                trailing: const Icon(Icons.chevron_right),
+                onTap: () => Navigator.of(context).push(MaterialPageRoute<void>(
+                    builder: (_) => const InhalteAdminScreen())),
               ),
             ),
             Card(

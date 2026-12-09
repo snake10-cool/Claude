@@ -94,27 +94,63 @@ class Regel {
 /// behoben werden kann.
 final Map<String, Map<Bundesland, Regel>> regelKorrekturen = {};
 
+/// Text-Korrekturen aus der Ferne (Fern-Konfig): Fisch-ID → Feld → Text.
+/// Erlaubte Felder siehe [fischTextFelder].
+final Map<String, Map<String, String>> fischKorrekturen = {};
+
+/// Felder eines Fisches, die aus der Ferne korrigiert werden dürfen.
+const fischTextFelder = <String, String>{
+  'name': 'Name',
+  'familie': 'Familie',
+  'merkmale': 'Merkmale',
+  'lebensraum': 'Lebensraum',
+  'koeder': 'Köder',
+};
+
 class Fisch {
   const Fisch({
     required this.id,
-    required this.name,
-    required this.familie,
-    required this.merkmale,
-    required this.lebensraum,
-    required this.koeder,
+    required String name,
+    required String familie,
+    required String merkmale,
+    required String lebensraum,
+    required String koeder,
     required this.regeln,
     this.raubfisch = false,
     this.geschuetzt = false,
     this.eingeschleppt = false,
     this.ausgestorben = false,
-  });
+  })  : _name = name,
+        _familie = familie,
+        _merkmale = merkmale,
+        _lebensraum = lebensraum,
+        _koeder = koeder;
 
   final String id;
-  final String name;
-  final String familie;
-  final String merkmale;
-  final String lebensraum;
-  final String koeder;
+  final String _name;
+  final String _familie;
+  final String _merkmale;
+  final String _lebensraum;
+  final String _koeder;
+
+  String _text(String feld, String standard) =>
+      fischKorrekturen[id]?[feld] ?? standard;
+
+  String get name => _text('name', _name);
+  String get familie => _text('familie', _familie);
+  String get merkmale => _text('merkmale', _merkmale);
+  String get lebensraum => _text('lebensraum', _lebensraum);
+  String get koeder => _text('koeder', _koeder);
+
+  /// Eingebauter Text eines Feldes (ohne Fern-Korrektur) – für den Admin.
+  String standardText(String feld) => switch (feld) {
+        'name' => _name,
+        'familie' => _familie,
+        'merkmale' => _merkmale,
+        'lebensraum' => _lebensraum,
+        _ => _koeder,
+      };
+
   final bool raubfisch;
 
   /// FFH-Art, darf nicht entnommen werden.

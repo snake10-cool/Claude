@@ -1,0 +1,128 @@
+/// Eine Frage mit Antwort im FAQ.
+class FaqEintrag {
+  const FaqEintrag(this.frage, this.antwort);
+
+  final String frage;
+  final String antwort;
+}
+
+/// Eingebaute FAQ (Thema → Einträge). Aus der Ferne ergänzbar, siehe
+/// `aktuelleFaq()` in services/fern_konfig.dart.
+const faqStandard = <String, List<FaqEintrag>>{
+  '🎣 Allgemein': [
+    FaqEintrag('Was ist Austro Angler?',
+        'Eine Angel-App für ganz Österreich mit Schwerpunkt Bezirk Braunau und '
+            'Umgebung (Innviertel und Salzburger Flachgau). Sie zeigt dir, wo '
+            'du fischen darfst, was die Karten kosten, welche Schonzeiten und '
+            'Brittelmaße gelten, und du kannst deine Fänge eintragen und mit '
+            'Freunden teilen.'),
+    FaqEintrag('Sind wirklich alle Gewässer drin?',
+        'Alle Bäche, Flüsse, Kanäle, Seen und Teiche, die in OpenStreetMap '
+            'einen Namen haben – über 22.000 in ganz Österreich. Mit Bezirk '
+            'und Ort kannst du filtern. Rund um Braunau gibt es zusätzlich '
+            'geprüfte Gewässer (✅) mit Lizenzinfos und Preisen. Bei allen '
+            'anderen fehlen Lizenz und Preis noch: Hilf mit und ergänze sie!'),
+    FaqEintrag('Fragt die App nach meinem Standort?',
+        'Nein, nie. Deinen Heimatort wählst du selbst (Mehr → Einstellungen). '
+            'Danach kannst du Gewässer und Angelgeschäfte nach Entfernung '
+            'sortieren, und das Widget zeigt Wetter und Beißzeit dort.'),
+    FaqEintrag('Warum fehlt bei einem Gewässer der Preis?',
+        'Für so viele Gewässer gibt es keine öffentliche Preisliste. Die '
+            'Lizenz vergibt meist ein Verein, die Gemeinde oder ein '
+            'Grundbesitzer. Wenn du den Preis kennst, tipp beim Gewässer auf '
+            '"Preis ergänzen" – nach der Prüfung sehen ihn alle.'),
+    FaqEintrag('Stimmen alle Angaben?',
+        'Wir recherchieren sorgfältig, aber alle Angaben sind ohne Gewähr. Es '
+            'gelten immer die Landesgesetze und die Lizenzbedingungen des '
+            'Reviers – dort stehen oft strengere Regeln. Findest du einen '
+            'Fehler, melde ihn bitte direkt beim Gewässer.'),
+    FaqEintrag('Was brauche ich zum Fischen?',
+        'Immer zwei Dinge: eine amtliche Fischerkarte (oder Gastfischerkarte) '
+            'und eine Lizenz/Tageskarte für das Gewässer. Details stehen unter '
+            '"Gewässer" → "Was brauche ich zum Fischen?".'),
+  ],
+  '👤 Konto & Datenschutz': [
+    FaqEintrag('Warum muss ich mich anmelden?',
+        'Damit deine Fänge sicher in der Cloud liegen, du sie auf jedem Gerät '
+            'hast und die Community (Feed, Freunde, Kommentare) funktioniert. '
+            'Dein @Name ist öffentlich, deine E-Mail-Adresse nicht.'),
+    FaqEintrag('Wer sieht meine Fänge?',
+        'Fänge sind standardmäßig öffentlich: @Name, Fischart, Größe, Gewässer, '
+            'Datum und Foto. Pro Fang kannst du "Öffentlich teilen" '
+            'ausschalten – dann siehst nur du ihn.'),
+    FaqEintrag('Wer sieht meine Fangorte?',
+        'Niemand außer dir. Fangorte werden privat in deinem Konto '
+            'gespeichert. '
+            'Die App verfolgt deinen Standort nie – du wählst Orte selbst aus.'),
+    FaqEintrag('Wie lösche ich mein Konto?',
+        'Unter "Mehr" → Konto → "Konto und alle Daten löschen". Dann werden '
+            'alle Fänge, Fotos, Kommentare-Benachrichtigungen, Fangorte und '
+            'dein @Name endgültig gelöscht.'),
+    FaqEintrag('Wo werden die Daten gespeichert?',
+        'Bei Google Firebase in einem Rechenzentrum in Frankfurt. Wetterdaten '
+            'kommen von Open-Meteo, Karten von OpenStreetMap.'),
+  ],
+  '🎯 Funktionen': [
+    FaqEintrag('Wie funktioniert die Beißzeit-Prognose?',
+        'Eine Faustregel aus alter Angler-Erfahrung: leicht fallender '
+            'Luftdruck, Neu- oder Vollmond, Bewölkung und leichter Wind gelten '
+            'als gut, stark steigender Druck oder Sturm als schlecht. Es ist '
+            'keine Garantie – aber ein guter Grund, ans Wasser zu gehen 😉'),
+    FaqEintrag('Woher kommt die Wasserführung?',
+        'Aus Modelldaten (Open-Meteo/GloFAS). Bei großen Flüssen wie dem Inn '
+            'ist das recht gut, bei kleinen Bächen nur ungefähr. Für genaue '
+            'Pegelstände gibt es den Link zu eHYD, dem offiziellen Pegelportal.'),
+    FaqEintrag('Warum wird beim Fang das Wetter gespeichert?',
+        'Damit du später in der Statistik siehst, bei welchem Wetter es bei '
+            'dir am besten beißt. Das Wetter wird automatisch zu Datum, '
+            'Uhrzeit und Ort deines Fangs geholt.'),
+    FaqEintrag('Was macht der Schonzeit-Wecker?',
+        'Im Fischlexikon kannst du bei einem Fisch den Wecker einschalten. Am '
+            'Morgen nach dem Ende der Schonzeit bekommst du eine Erinnerung. '
+            'Das funktioniert am Handy, nicht am PC.'),
+    FaqEintrag('Was ist die Monats-Challenge?',
+        'Jeden Monat gibt es einen Challenge-Fisch (einer, der gerade nicht '
+            'geschont ist). Wer den längsten öffentlich teilt, gewinnt 1 Monat '
+            'Premium. Länge eintragen nicht vergessen!'),
+    FaqEintrag('Warum bekomme ich keine Push-Benachrichtigungen?',
+        'Echte Push-Nachrichten brauchen einen eigenen Server, den es noch '
+            'nicht gibt. Bis dahin findest du Petri Heil und Kommentare zu '
+            'deinen Fängen unter Feed → 🔔 Neuigkeiten.'),
+    FaqEintrag('Wofür ist der PDF-Export?',
+        'Viele Reviere wollen am Saisonende eine Fangstatistik. Unter '
+            'Fangbuch → Statistik kannst du dein Fangbuch eines Jahres als PDF '
+            'erstellen, drucken oder verschicken.'),
+  ],
+  '⭐ Premium': [
+    FaqEintrag('Was ist gratis?',
+        'Alles, was du zum legalen Fischen brauchst, und die ganze Community: '
+            'Gewässer, Preise, Wetter, Fischlexikon, Schonzeiten, '
+            'Fangbuch, Feed, Freunde, Kommentare, Angeltage, Challenge, '
+            'Knoten, Checkliste, Prüfungstrainer.'),
+    FaqEintrag('Was bringt Premium?',
+        'Beißzeit für die nächsten Tage, Statistik-Seite mit Wetter-Auswertung, '
+            'Wasserführungs-Verlauf, Schonzeit-Wecker ohne Limit, PDF-Export, '
+            'unbegrenzte Fotos, Prüfungsmodus und besondere Abzeichen. '
+            'Premium-Funktionen sind mit ⭐ markiert.'),
+    FaqEintrag('Was kostet Premium?',
+        '3,99 € im Monat oder 29,99 € im Jahr – vorher 7 Tage gratis testen. '
+            'Das Abo kommt mit dem Start im Google Play Store. Bis dahin sind '
+            'alle ⭐-Funktionen für alle freigeschaltet.'),
+    FaqEintrag('Warum gibt es überhaupt ein Abo?',
+        'Damit die App weiterentwickelt werden kann: neue Gewässer, aktuelle '
+            'Preise, neue Funktionen. Mit dem Abo unterstützt du das – die '
+            'wichtigen Funktionen bleiben trotzdem für alle gratis.'),
+  ],
+  '🤝 Mitmachen': [
+    FaqEintrag('Wie kann ich Preise ergänzen?',
+        'Beim Gewässer auf "Preis ergänzen" tippen. Ein Admin prüft den '
+            'Vorschlag, danach sehen ihn alle sofort.'),
+    FaqEintrag('Wie schicke ich einen Wunsch?',
+        'Im Tab "Wünsche". Du siehst dort, ob dein Wunsch geplant oder '
+            'erledigt ist, und die Antwort des Teams.'),
+    FaqEintrag('Was mache ich bei unpassenden Inhalten?',
+        'Beim Fang auf die Fahne 🚩 tippen und melden. Bitte nur eigene Fotos '
+            'posten, freundlich bleiben und keine geschonten oder untermaßigen '
+            'Fische entnehmen.'),
+  ],
+};

@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import '../main.dart';
 import '../services/abo.dart';
 import 'widgets.dart';
+import '../services/fern_konfig.dart';
 
 /// Ob ⭐-Funktionen gerade frei sind (vor dem Start für alle).
 bool hatPremium(BuildContext context) =>
@@ -89,12 +90,8 @@ class _PremiumScreenState extends State<PremiumScreen> {
               ),
             const SizedBox(height: 12),
             if (!premiumPflicht)
-              const HinweisKarte(
-                'Bis zum Start im Google Play Store sind alle ⭐-Funktionen '
-                'für alle gratis. Danach: 3,99 € im Monat oder 29,99 € im '
-                'Jahr, vorher 7 Tage gratis testen.',
-                icon: Icons.celebration_outlined,
-              ),
+              HinweisKarte(fernText('premium.hinweis'),
+                  icon: Icons.celebration_outlined),
             if (aboDienst.aktiv || (konto?.istPremium ?? false))
               const HinweisKarte('Du hast Premium. Danke! 💚',
                   icon: Icons.verified)

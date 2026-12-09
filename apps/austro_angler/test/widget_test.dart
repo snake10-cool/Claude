@@ -9,6 +9,9 @@ import 'package:austro_angler/services/wetter.dart';
 import 'package:austro_angler/services/fern_konfig.dart';
 import 'package:austro_angler/services/wettfischen.dart';
 import 'package:austro_angler/data/fragen.dart';
+import 'package:austro_angler/data/faq.dart';
+import 'package:austro_angler/data/koeder.dart';
+import 'package:austro_angler/data/texte.dart';
 import 'package:austro_angler/data/gewaesser.dart';
 import 'package:austro_angler/main.dart';
 import 'package:austro_angler/models/bundesland.dart';
@@ -220,6 +223,92 @@ void main() {
     fernKonfig.uebernehmen(FernDaten.aus(null));
     expect(funktionAn('darf_ich'), isTrue);
     expect(hecht.regel(Bundesland.ooe).mindestmassCm, isNot(55));
+  });
+
+  test('Fern-Konfig: Texte, Fische, FAQ, Quiz, Köder', () {
+    final ersteFaq = faqStandard.values.first.first;
+    final ersteFrage = pruefungsfragen.first;
+    final d = FernDaten.aus({
+      'texte': {'premium.hinweis': ' Neuer Preis ', 'kaputt': 42},
+      'fische': {
+        'hecht': {'merkmale': 'Neu', 'gibtsnicht': 'x', 'koeder': ''},
+        'zander': 'kein Map',
+      },
+      'faq': [
+        {'thema': '🆕 Test', 'frage': 'Neu?', 'antwort': 'Ja'},
+        {'ersetzt': ersteFaq.frage, 'aus': true},
+        {'frage': 'ohne Antwort'},
+        'kein Map',
+      ],
+      'quiz': [
+        {
+          'text': 'Gute Frage?',
+          'antworten': ['a', 'b', 'c', 'd'],
+        },
+        {'text': 'doppelt', 'antworten': ['a', 'a', 'b', 'c']},
+        {'text': 'zu wenig', 'antworten': ['a', 'b']},
+        {'ersetzt': ersteFrage.text, 'aus': true},
+      ],
+      'koeder': {
+        'hecht': ['1', '2', '3', '4'],
+        'zander': ['nur', 'drei', 'Tipps'],
+        'wels': ['1', '', '3', '4'],
+      },
+    });
+    expect(d.texte, {'premium.hinweis': 'Neuer Preis'});
+    expect(d.fische, {
+      'hecht': {'merkmale': 'Neu'},
+    });
+    expect(d.faq, hasLength(2));
+    expect(d.quiz, hasLength(2));
+    expect(d.koeder.keys, ['hecht']);
+
+    fernKonfig.uebernehmen(d);
+    addTearDown(() => fernKonfig.uebernehmen(FernDaten()));
+    final hecht = fische.firstWhere((f) => f.id == 'hecht');
+    expect(hecht.merkmale, 'Neu');
+    expect(hecht.standardText('merkmale'), isNot('Neu'));
+    expect(fernText('premium.hinweis'), 'Neuer Preis');
+    expect(fernText('neu.titel'), fernTexteStandard['neu.titel']!.text);
+    expect(koederTippsFuer('hecht'), ['1', '2', '3', '4']);
+    expect(koederTippsFuer('zander'), koederTipps['zander']);
+
+    final faq = aktuelleFaq();
+    expect(faq['🆕 Test']!.single.frage, 'Neu?');
+    expect(faq.values.expand((l) => l).map((f) => f.frage),
+        isNot(contains(ersteFaq.frage)));
+
+    final fragen = aktuelleFragen();
+    expect(fragen.length, pruefungsfragen.length); // -1 ausgeblendet, +1 neu
+    expect(fragen.map((f) => f.text), contains('Gute Frage?'));
+    expect(fragen.map((f) => f.text), isNot(contains(ersteFrage.text)));
+
+    fernKonfig.uebernehmen(FernDaten());
+    expect(hecht.merkmale, hecht.standardText('merkmale'));
+    expect(aktuelleFragen(), hasLength(pruefungsfragen.length));
+  });
+
+  test('Fern-Konfig: Ersetzen behält die Stelle', () {
+    final alt = pruefungsfragen[3];
+    final fragen = aktuelleFragen([
+      (
+        frage: const Frage('Test', 'Ersatz?', ['a', 'b', 'c', 'd'], ''),
+        ersetzt: alt.text,
+        aus: false,
+      ),
+    ]);
+    expect(fragen[3].text, 'Ersatz?');
+    final faqAlt = faqStandard.values.first[1];
+    final faq = aktuelleFaq([
+      (
+        thema: '',
+        frage: 'Ersatz?',
+        antwort: 'Ja',
+        ersetzt: faqAlt.frage,
+        aus: false,
+      ),
+    ]);
+    expect(faq[faqStandard.keys.first]![1].frage, 'Ersatz?');
   });
 
   test('Beißindex', () {
