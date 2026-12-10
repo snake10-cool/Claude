@@ -5,6 +5,7 @@ import 'hu.dart';
 import 'cs.dart';
 import 'sk.dart';
 import 'pl.dart';
+import 'ro.dart';
 
 /// Alle Übersetzungen außer Englisch, nach Sprachcode.
 const uebersetzungen = <String, Map<String, String>>{
@@ -15,4 +16,5 @@ const uebersetzungen = <String, Map<String, String>>{
   'cs': csTexte,
   'sk': skTexte,
   'pl': plTexte,
+  'ro': roTexte,
 };
