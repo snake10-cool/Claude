@@ -87,7 +87,7 @@ class _ChecklisteScreenState extends State<ChecklisteScreen> {
     final fertig = _punkte.where(_erledigt.contains).length;
     return Scaffold(
       appBar: AppBar(
-        title: Text('Checkliste ($fertig/${_punkte.length})'),
+        title: Text(trx('Checkliste ({}/{})', [fertig, _punkte.length])),
         actions: [
           IconButton(
             tooltip: tr('Alle Häkchen entfernen'),

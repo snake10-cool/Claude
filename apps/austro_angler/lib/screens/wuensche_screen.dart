@@ -226,7 +226,7 @@ class _WunschListeState extends State<_WunschListe>
                           Expanded(
                             child: Text(
                               [
-                                _status[w.status]?.$2 ?? w.status,
+                                tr(_status[w.status]?.$2 ?? w.status),
                                 if (widget.admin) at(w.nutzerName),
                                 datumText(w.erstellt),
                               ].join(' · '),
@@ -247,7 +247,7 @@ class _WunschListeState extends State<_WunschListe>
                                 for (final e in _status.entries)
                                   PopupMenuItem(
                                     value: e.key,
-                                    child: Text('${e.value.$1} ${e.value.$2}'),
+                                    child: Text('${e.value.$1} ${tr(e.value.$2)}'),
                                   ),
                                 const PopupMenuDivider(),
                                 const PopupMenuItem(
@@ -270,7 +270,7 @@ class _WunschListeState extends State<_WunschListe>
                       T(w.text),
                       if (w.antwort != null && w.antwort!.isNotEmpty) ...[
                         const SizedBox(height: 8),
-                        Text('💬 Antwort: ${w.antwort}',
+                        Text(trx('💬 Antwort: {}', [w.antwort!]),
                             style: const TextStyle(fontStyle: FontStyle.italic)),
                       ],
                     ],

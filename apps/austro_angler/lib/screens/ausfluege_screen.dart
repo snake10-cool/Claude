@@ -60,7 +60,7 @@ class _AusfluegeScreenState extends State<AusfluegeScreen> {
                 ListTile(
                   contentPadding: EdgeInsets.zero,
                   leading: const Icon(Icons.play_arrow),
-                  title: Text('Von ${datumText(start)} ${uhrText(start)}'),
+                  title: Text(trx('Von {} {}', [datumText(start), uhrText(start)])),
                   onTap: () async {
                     final z = await _zeitWaehlen(context, start);
                     if (z == null) return;
@@ -76,7 +76,7 @@ class _AusfluegeScreenState extends State<AusfluegeScreen> {
                 ListTile(
                   contentPadding: EdgeInsets.zero,
                   leading: const Icon(Icons.stop),
-                  title: Text('Bis ${datumText(ende)} ${uhrText(ende)}'),
+                  title: Text(trx('Bis {} {}', [datumText(ende), uhrText(ende)])),
                   onTap: () async {
                     final z = await _zeitWaehlen(context, ende);
                     if (z != null) {

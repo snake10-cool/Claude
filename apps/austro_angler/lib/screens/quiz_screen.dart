@@ -107,7 +107,7 @@ class _FischQuizScreenState extends State<FischQuizScreen> {
     }
     final richtig = _reihe[_runde];
     return Scaffold(
-      appBar: AppBar(title: Text('Fisch-Quiz · ${_runde + 1}/$_runden')),
+      appBar: AppBar(title: Text(trx('Fisch-Quiz · {}/{}', [_runde + 1, _runden]))),
       body: ListView(
         padding: const EdgeInsets.all(16),
         children: [

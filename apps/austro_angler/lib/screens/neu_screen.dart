@@ -43,7 +43,7 @@ class NeuScreen extends StatelessWidget {
           FutureBuilder<String>(
             future: _version,
             builder: (context, snap) => Text(
-              '${fernText('neu.label')}${(snap.data ?? '').isEmpty ? '' : ' · Version ${snap.data}'}',
+              '${tr(fernText('neu.label'))}${(snap.data ?? '').isEmpty ? '' : ' · ${trx('Version {}', [snap.data!])}'}',
               style: text.labelLarge,
             ),
           ),

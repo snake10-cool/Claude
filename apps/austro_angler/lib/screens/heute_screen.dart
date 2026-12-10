@@ -92,9 +92,9 @@ class _HeuteScreenState extends State<HeuteScreen> {
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
                       Text(
-                          '${_gruss(jetzt)}${name == null || name.isEmpty ? '' : ', $name'}!',
+                          '${tr(_gruss(jetzt))}${name == null || name.isEmpty ? '' : ', $name'}!',
                           style: Theme.of(context).textTheme.headlineSmall),
-                      Text('${wt[jetzt.weekday - 1]}, ${jetzt.day}.${jetzt.month}.'
+                      Text('${tr(wt[jetzt.weekday - 1])}, ${jetzt.day}.${jetzt.month}.'
                           '${speicher.heimatName.isEmpty ? '' : ' · ${speicher.heimatName}'}'),
                     ],
                   ),
@@ -281,7 +281,7 @@ class _WetterKarteState extends State<_WetterKarte> {
                         children: [
                           Text('${w.temperatur.round()} °C · $text',
                               style: Theme.of(context).textTheme.titleMedium),
-                          Text('Wind ${w.wind.round()} km/h · '
+                          Text('${trx('Wind {} km/h', [w.wind.round()])} · '
                               '${w.luftdruck.round()} hPa · '
                               '🌅 ${uhr(w.sonnenaufgang)} – '
                               '${uhr(w.sonnenuntergang)}'),
