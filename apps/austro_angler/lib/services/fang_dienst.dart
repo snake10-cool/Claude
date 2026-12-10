@@ -7,6 +7,7 @@ import 'package:latlong2/latlong.dart';
 
 import '../models/fang.dart';
 import 'wettfischen.dart';
+import 'punkte.dart';
 import '../i18n/sprache.dart';
 
 /// Ein Wunsch oder eine Meldung.
@@ -145,6 +146,11 @@ class RangEintrag {
         arten = (roh['arten'] as num?)?.toInt() ?? 0,
         groesster = (roh['groesster'] as num?)?.toDouble() ?? 0,
         petri = (roh['petri'] as num?)?.toInt() ?? 0,
+        punkte = (roh['punkte'] as num?)?.toInt() ?? 0,
+        groesste = {
+          for (final e in ((roh['groesste'] as Map?) ?? const {}).entries)
+            if (e.value is num) e.key as String: (e.value as num).toDouble(),
+        },
         challengeLaenge =
             ((roh['challenge'] as Map?)?['laenge'] as num?)?.toDouble(),
         challengeFisch = (roh['challenge'] as Map?)?['fisch'] as String?,
@@ -162,6 +168,12 @@ class RangEintrag {
   final int arten;
   final double groesster;
   final int petri;
+
+  /// Punkte (im Hintergrund berechnet, siehe `punkte.dart`).
+  final int punkte;
+
+  /// Größter gültiger Fang pro Fischart in cm.
+  final Map<String, double> groesste;
   final double? challengeLaenge;
   final String? challengeFisch;
   final String challengeGewaesser;
@@ -787,10 +799,12 @@ class FangDienst {
     var groesster = 0.0;
     var petri = 0;
     Fang? bester;
+    final groesste = groessteProArt(f);
     for (final x in f) {
-      if ((x.laengeCm ?? 0) > groesster) groesster = x.laengeCm!;
+      if ((groesste[x.fischId] ?? 0) > groesster) groesster = groesste[x.fischId]!;
       petri += x.petriHeil.length;
       if (x.fischId == challengeFisch &&
+          fangPruefen(x).zaehlt &&
           x.laengeCm != null &&
           (bester == null || x.laengeCm! > bester.laengeCm!)) {
         bester = x;
@@ -803,6 +817,8 @@ class FangDienst {
       'arten': f.map((x) => x.fischId).toSet().length,
       'groesster': groesster,
       'petri': petri,
+      'punkte': punkteSumme(f),
+      'groesste': groesste,
       'challenge': bester == null
           ? null
           : {

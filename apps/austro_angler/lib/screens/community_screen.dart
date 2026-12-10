@@ -483,7 +483,7 @@ class _Aktionen extends StatelessWidget {
   }
 }
 
-enum _Wertung { faenge, petriHeil, groesster }
+enum _Wertung { punkte, faenge, petriHeil, groesster }
 
 class _Platz {
   _Platz(this.name);
@@ -491,6 +491,7 @@ class _Platz {
   final String name;
   int faenge = 0;
   int petriHeil = 0;
+  int punkte = 0;
   double groesster = 0;
   final mitglieder = <String>{};
 }
@@ -503,7 +504,8 @@ class _Rangliste extends StatefulWidget {
 }
 
 class _RanglisteState extends State<_Rangliste> {
-  _Wertung _wertung = _Wertung.faenge;
+  _Wertung _wertung = _Wertung.punkte;
+  String _art = 'hecht';
   bool _vereine = false;
   bool _gesamt = false;
   final _cache = <String, Future<Map<String, RangEintrag>>>{};
@@ -515,9 +517,10 @@ class _RanglisteState extends State<_Rangliste> {
   String get _feld => _vereine
       ? 'faenge'
       : switch (_wertung) {
+          _Wertung.punkte => 'punkte',
           _Wertung.faenge => 'faenge',
           _Wertung.petriHeil => 'petri',
-          _Wertung.groesster => 'groesster',
+          _Wertung.groesster => 'groesste.$_art',
         };
 
   Future<Map<String, RangEintrag>> _laden({bool neu = false}) {
@@ -557,15 +560,19 @@ class _RanglisteState extends State<_Rangliste> {
           for (final e in snap.data!.values) {
             if (e.faenge == 0 || (konto?.istBlockiert(e.uid) ?? false)) continue;
             if (_vereine && e.verein.isEmpty) continue;
+            final cm = e.groesste[_art] ?? 0;
+            if (_wertung == _Wertung.groesster && cm == 0) continue;
             final p = _vereine
                 ? plaetze.putIfAbsent(e.verein.toLowerCase(), () => _Platz(e.verein))
                 : plaetze.putIfAbsent(e.uid, () => _Platz(at(e.name)));
             p.mitglieder.add(e.uid);
             p.faenge += e.faenge;
             p.petriHeil += e.petri;
-            if (e.groesster > p.groesster) p.groesster = e.groesster;
+            p.punkte += e.punkte;
+            if (cm > p.groesster) p.groesster = cm;
           }
           num wert(_Platz p) => switch (_wertung) {
+                _Wertung.punkte => p.punkte,
                 _Wertung.faenge => p.faenge,
                 _Wertung.petriHeil => p.petriHeil,
                 _Wertung.groesster => p.groesster,
@@ -613,15 +620,38 @@ class _RanglisteState extends State<_Rangliste> {
               SegmentedButton<_Wertung>(
                 showSelectedIcon: false,
                 segments: const [
+                  ButtonSegment(value: _Wertung.punkte, label: T('Punkte')),
                   ButtonSegment(value: _Wertung.faenge, label: T('Fänge')),
                   ButtonSegment(
                       value: _Wertung.petriHeil, label: T('Petri Heil')),
-                  ButtonSegment(
-                      value: _Wertung.groesster, label: T('Größter')),
+                  ButtonSegment(value: _Wertung.groesster, label: T('cm')),
                 ],
                 selected: {_wertung},
                 onSelectionChanged: (s) => setState(() => _wertung = s.first),
               ),
+              if (_wertung == _Wertung.groesster) ...[
+                const SizedBox(height: 8),
+                DropdownButtonFormField<String>(
+                  initialValue: _art,
+                  isExpanded: true,
+                  decoration: InputDecoration(labelText: tr('Fischart')),
+                  items: [
+                    for (final f in fische)
+                      if (!f.geschuetzt && !f.ausgestorben)
+                        DropdownMenuItem(value: f.id, child: Text(f.name)),
+                  ],
+                  onChanged: (v) => setState(() => _art = v ?? _art),
+                ),
+              ],
+              if (_wertung == _Wertung.punkte) ...[
+                const SizedBox(height: 6),
+                T(
+                  'Punkte zählen fair über alle Länder: Länge im Vergleich '
+                  'zur Art, Seltenheit, Monat und Foto. Zurückgesetzt gibt Bonus.',
+                  style: text.bodySmall,
+                  textAlign: TextAlign.center,
+                ),
+              ],
               const SizedBox(height: 12),
               if (top.isEmpty)
                 Padding(
@@ -661,6 +691,7 @@ class _RanglisteState extends State<_Rangliste> {
                     subtitle: Text(trx('{} Fänge · {} × Petri Heil{}', [top[i].value.faenge, top[i].value.petriHeil, _vereine ? trx(' · {} Angler', [top[i].value.mitglieder.length]) : ''])),
                     trailing: Text(
                       tr(switch (_wertung) {
+                        _Wertung.punkte => '${top[i].value.punkte}',
                         _Wertung.faenge => '${top[i].value.faenge}',
                         _Wertung.petriHeil => '${top[i].value.petriHeil}',
                         _Wertung.groesster =>
