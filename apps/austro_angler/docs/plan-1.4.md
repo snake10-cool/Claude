@@ -29,6 +29,23 @@ Reihenfolge: **erst 6 neue Sprachen** (pt, da, sv, uk, bg, sr → 20 Sprachen),
 - Monats-Challenge: **Top 3** gewinnen, die Preise legt der Admin jeden Monat neu fest (Text und Bild pro Platz).
   Beitrag im Feed (und Push), wenn der Monat startet und wer gewonnen hat.
 
+## Monatsgewinne (Top 50)
+| Platz | Gewinn |
+|---|---|
+| 1–3 | Hauptpreis (Admin legt fest), 3/2/1 Monate Premium, Pokal Gold/Silber/Bronze dauerhaft im Profil, Beitrag „Sieger des Monats“ |
+| 4–5 | 1 Monat Premium, goldener Profilrahmen (1 Monat), eigenes Abzeichen |
+| 6–10 | 2 Wochen Premium, silberner Profilrahmen, Abzeichen „Top 10“ |
+| 11–50 | 1 Woche Premium, Abzeichen „Top 50“, Bonus-XP, Verlosung eines Sachpreises |
+
+- Top-10-Extras: Profilrahmen, Titel beim Namen (z. B. „Hecht-König März“),
+  eigenes goldenes App-Symbol, bester Fang im Rampenlicht oben im Feed.
+- Gegen Schummeln: Foto-Pflicht für die Wertung, Admin prüft die Top 10 vor der Vergabe, Melden-Knopf.
+- Benachrichtigung: in der App (Konfetti) **und** per E-Mail. E-Mail braucht eine
+  Cloud Function mit Mail-Dienst; vor dem Deploy fragen.
+- Sachpreise: Adresse wird in der App abgefragt. Danach den Datensicherheits-Fragebogen
+  anpassen (Adresse, optional). Dazu kommen Teilnahmebedingungen und der Hinweis
+  „Google ist kein Sponsor“.
+
 ## Weitere Neuerungen 1.4
 - **Urlaubsmodus:** Reiseziel wählen und sehen, welche Lizenz du brauchst, welche Schonzeiten gelten und welche Gewässer in der Nähe sind.
 - **Köder-Tipps:** pro Fisch und Jahreszeit, plus Erfahrungen der Community.
