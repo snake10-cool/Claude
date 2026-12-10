@@ -22,7 +22,13 @@ enum Sprache {
   fr('Français', Locale('fr')),
   es('Español', Locale('es')),
   nl('Nederlands', Locale('nl')),
-  tr('Türkçe', Locale('tr'));
+  tr('Türkçe', Locale('tr')),
+  pt('Português', Locale('pt')),
+  da('Dansk', Locale('da')),
+  sv('Svenska', Locale('sv')),
+  uk('Українська', Locale('uk')),
+  bg('Български', Locale('bg')),
+  sr('Srpski', Locale('sr'));
 
   const Sprache(this.titel, this.locale);
   final String titel;

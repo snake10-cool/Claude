@@ -255,7 +255,9 @@ const _sprachNamen = {
   'en': 'Englisch', 'it': 'Italienisch', 'sl': 'Slowenisch', 'hr': 'Kroatisch',
   'hu': 'Ungarisch', 'cs': 'Tschechisch', 'sk': 'Slowakisch', 'pl': 'Polnisch',
   'ro': 'Rumänisch', 'fr': 'Französisch', 'es': 'Spanisch',
-  'nl': 'Niederländisch', 'tr': 'Türkisch', //
+  'nl': 'Niederländisch', 'tr': 'Türkisch', 'pt': 'Portugiesisch', //
+  'da': 'Dänisch', 'sv': 'Schwedisch', 'uk': 'Ukrainisch', //
+  'bg': 'Bulgarisch', 'sr': 'Serbisch', //
 };
 
 /// Sagt Petri, in welcher Sprache die App gerade läuft.

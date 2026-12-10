@@ -8,7 +8,7 @@ deutsche Fassung maschinell übersetzen; die Kurzbeschreibung bitte von hier
 nehmen.
 
 Deutsch zusätzlich ergänzen (in der Liste unter 📱 WIDGET):
-`🌍 App in 14 Sprachen – Deutsch, Englisch, Italienisch, Slowenisch, Kroatisch, Ungarisch, Tschechisch, Slowakisch, Polnisch, Rumänisch, Französisch, Spanisch, Niederländisch, Türkisch`
+`🌍 App in 20 Sprachen – Deutsch, Englisch, Italienisch, Slowenisch, Kroatisch, Ungarisch, Tschechisch, Slowakisch, Polnisch, Rumänisch, Französisch, Spanisch, Niederländisch, Türkisch`
 
 ## Kurzbeschreibungen (max. 80)
 

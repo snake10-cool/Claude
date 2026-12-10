@@ -10,6 +10,12 @@ import 'fr.dart';
 import 'es.dart';
 import 'nl.dart';
 import 'tr.dart';
+import 'pt.dart';
+import 'da.dart';
+import 'sv.dart';
+import 'uk.dart';
+import 'bg.dart';
+import 'sr.dart';
 
 /// Alle Übersetzungen außer Englisch, nach Sprachcode.
 const uebersetzungen = <String, Map<String, String>>{
@@ -25,4 +31,10 @@ const uebersetzungen = <String, Map<String, String>>{
   'es': esTexte,
   'nl': nlTexte,
   'tr': trTexte,
+  'pt': ptTexte,
+  'da': daTexte,
+  'sv': svTexte,
+  'uk': ukTexte,
+  'bg': bgTexte,
+  'sr': srTexte,
 };
