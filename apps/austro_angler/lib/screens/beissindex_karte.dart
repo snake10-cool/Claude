@@ -9,6 +9,7 @@ import '../services/beisszeit.dart';
 import '../services/fern_konfig.dart';
 import '../services/sonne.dart';
 import '../services/wetter.dart';
+import '../i18n/sprache.dart';
 
 /// Beißindex 0–100 als Ring, dazu Wetter-Kacheln und die besten Zeiten
 /// des Tages – für die Heute-Seite und die Gewässer-Ansicht.
@@ -77,10 +78,10 @@ class _BeissindexKarteState extends State<BeissindexKarte> {
           return Card(
             child: ListTile(
               leading: const Text('🌡️', style: TextStyle(fontSize: 24)),
-              title: const Text('Beißindex gerade nicht verfügbar'),
-              subtitle: const Text('Ohne Internet gibt es keine Wetterdaten.'),
+              title: const T('Beißindex gerade nicht verfügbar'),
+              subtitle: const T('Ohne Internet gibt es keine Wetterdaten.'),
               trailing: IconButton(
-                tooltip: 'Nochmal laden',
+                tooltip: tr('Nochmal laden'),
                 icon: const Icon(Icons.refresh),
                 onPressed: () => setState(() => _daten = _laden()),
               ),
@@ -126,9 +127,9 @@ class _BeissindexKarteState extends State<BeissindexKarte> {
                     const SizedBox(height: 10),
                     BeissZeitleiste(index),
                     const SizedBox(height: 8),
-                    Text(index.fensterText,
+                    T(index.fensterText,
                         style: text.titleSmall),
-                    Text('Schätzung aus Wetter, Mond und Dämmerung.',
+                    T('Schätzung aus Wetter, Mond und Dämmerung.',
                         style: text.bodySmall),
                     if (widget.planer && funktionAn('planer'))
                       Align(
@@ -140,7 +141,7 @@ class _BeissindexKarteState extends State<BeissindexKarte> {
                               MaterialPageRoute(
                                   builder: (_) => const AngelplanerScreen())),
                           icon: const Icon(Icons.date_range_outlined),
-                          label: const Text('Ganze Woche planen'),
+                          label: const T('Ganze Woche planen'),
                         ),
                       ),
                   ],
@@ -160,7 +161,7 @@ class _Label extends StatelessWidget {
   final String text;
 
   @override
-  Widget build(BuildContext context) => Text(text,
+  Widget build(BuildContext context) => T(text,
       style: Theme.of(context).textTheme.labelMedium?.copyWith(
           color: Theme.of(context).colorScheme.onSurfaceVariant,
           letterSpacing: 1));
@@ -185,7 +186,7 @@ class _Kachel extends StatelessWidget {
                 FittedBox(
                   fit: BoxFit.scaleDown,
                   alignment: Alignment.centerLeft,
-                  child: Text(wert,
+                  child: T(wert,
                       style: Theme.of(context).textTheme.titleLarge),
                 ),
               ],
@@ -223,7 +224,7 @@ class _Ring extends StatelessWidget {
             Text('${index.wert}',
                 style: (design.neu ? text.displayLarge : text.displaySmall)
                     ?.copyWith(fontWeight: FontWeight.w700, height: 1)),
-            Text(index.wort,
+            T(index.wort,
                 style: text.labelLarge?.copyWith(
                     color: gut ? Colors.green.shade400 : schema.secondary,
                     letterSpacing: 1)),

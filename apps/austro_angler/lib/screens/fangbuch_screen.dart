@@ -26,6 +26,7 @@ import 'story_screen.dart';
 import 'widgets.dart';
 import '../services/fern_konfig.dart';
 import '../services/ki.dart';
+import '../i18n/sprache.dart';
 
 class FangbuchScreen extends StatefulWidget {
   const FangbuchScreen({super.key});
@@ -71,10 +72,10 @@ class _FangbuchScreenState extends State<FangbuchScreen> {
 
     return Scaffold(
       appBar: AppBar(
-        title: const Text('Mein Fangbuch'),
+        title: const T('Mein Fangbuch'),
         actions: [
           IconButton(
-            tooltip: 'Statistik & Abzeichen',
+            tooltip: tr('Statistik & Abzeichen'),
             icon: const Icon(Icons.bar_chart),
             onPressed: () => Navigator.of(context).push(
               MaterialPageRoute(builder: (_) => const StatistikScreen()),
@@ -87,14 +88,14 @@ class _FangbuchScreenState extends State<FangbuchScreen> {
           MaterialPageRoute(builder: (_) => const FangFormular()),
         ),
         icon: const Icon(Icons.add),
-        label: const Text('Fang eintragen'),
+        label: const T('Fang eintragen'),
       ),
       body: online
           ? StreamBuilder<List<Fang>>(
               stream: _streamFuer(konto!.uid!),
               builder: (context, snap) {
                 if (snap.hasError) {
-                  return const Center(child: Text('Laden fehlgeschlagen.'));
+                  return const Center(child: T('Laden fehlgeschlagen.'));
                 }
                 if (!snap.hasData) {
                   return const Center(child: CircularProgressIndicator());
@@ -132,7 +133,7 @@ class _FangListe extends StatelessWidget {
         if (faenge.isEmpty)
           const Padding(
             padding: EdgeInsets.all(32),
-            child: Text(
+            child: T(
               'Noch keine Fänge.\nPetri Heil beim nächsten Mal! 🎣',
               textAlign: TextAlign.center,
             ),
@@ -207,7 +208,7 @@ class WochenChallengeKarte extends StatelessWidget {
               }),
             ],
             const SizedBox(height: 4),
-            Text('Neue Aufgaben jeden Montag. ⭐ = geschaffte Challenges.',
+            T('Neue Aufgaben jeden Montag. ⭐ = geschaffte Challenges.',
                 style: text.bodySmall),
           ],
         ),
@@ -291,8 +292,8 @@ class _Zahl extends StatelessWidget {
     return Flexible(
       child: Column(
         children: [
-          Text(wert, style: text.titleMedium, overflow: TextOverflow.ellipsis),
-          Text(label, style: text.bodySmall, overflow: TextOverflow.ellipsis),
+          T(wert, style: text.titleMedium, overflow: TextOverflow.ellipsis),
+          T(label, style: text.bodySmall, overflow: TextOverflow.ellipsis),
         ],
       ),
     );
@@ -352,7 +353,7 @@ class FangKarte extends StatelessWidget {
                       children: [
                         Icon(Icons.play_circle_fill, color: Colors.white),
                         SizedBox(width: 8),
-                        Text('Video ansehen',
+                        T('Video ansehen',
                             style: TextStyle(color: Colors.white)),
                       ],
                     ),
@@ -382,7 +383,7 @@ class FangKarte extends StatelessWidget {
                         ),
                     ],
                   ),
-                  if (details.isNotEmpty) Text(details),
+                  if (details.isNotEmpty) T(details),
                   if (fang.nutzerName.isNotEmpty)
                     NutzerLink(fang.uid, fang.nutzerName, vorsatz: 'von '),
                   Text(
@@ -396,12 +397,12 @@ class FangKarte extends StatelessWidget {
                     Text(wetterKurz(w), style: text.bodySmall),
                   if (fang.notiz.isNotEmpty) ...[
                     const SizedBox(height: 4),
-                    Text(fang.notiz),
+                    T(fang.notiz),
                   ],
                   if (geschichte) ...[
                     const SizedBox(height: 6),
-                    Text('📖 Fang-Geschichte', style: text.labelLarge),
-                    Text(
+                    T('📖 Fang-Geschichte', style: text.labelLarge),
+                    T(
                       fang.geschichte,
                       maxLines: 3,
                       overflow: TextOverflow.ellipsis,
@@ -415,16 +416,16 @@ class FangKarte extends StatelessWidget {
                             builder: (context) => AlertDialog(
                               title: Text('📖 ${fisch?.name ?? ''}'),
                               content: SingleChildScrollView(
-                                  child: Text(fang.geschichte)),
+                                  child: T(fang.geschichte)),
                               actions: [
                                 TextButton(
                                   onPressed: () => Navigator.pop(context),
-                                  child: const Text('Schließen'),
+                                  child: const T('Schließen'),
                                 ),
                               ],
                             ),
                           ),
-                          child: const Text('Weiterlesen'),
+                          child: const T('Weiterlesen'),
                         ),
                       ),
                   ],
@@ -710,17 +711,17 @@ class _FangFormularState extends State<FangFormular> {
     final ja = await showDialog<bool>(
       context: context,
       builder: (context) => AlertDialog(
-        title: const Text('Fang löschen?'),
-        content: const Text(
+        title: const T('Fang löschen?'),
+        content: const T(
             'Der Fang wird samt Foto und Video endgültig gelöscht.'),
         actions: [
           TextButton(
             onPressed: () => Navigator.pop(context, false),
-            child: const Text('Abbrechen'),
+            child: const T('Abbrechen'),
           ),
           FilledButton(
             onPressed: () => Navigator.pop(context, true),
-            child: const Text('Löschen'),
+            child: const T('Löschen'),
           ),
         ],
       ),
@@ -755,14 +756,14 @@ class _FangFormularState extends State<FangFormular> {
         actions: [
           if (widget.fang != null)
             IconButton(
-              tooltip: 'Als Bild teilen',
+              tooltip: tr('Als Bild teilen'),
               icon: const Icon(Icons.share_outlined),
               onPressed: () => Navigator.of(context).push(MaterialPageRoute(
                   builder: (_) => StoryScreen(widget.fang!))),
             ),
           if (widget.fang?.oeffentlich == true && funktionAn('fang_link'))
             IconButton(
-              tooltip: 'Link teilen',
+              tooltip: tr('Link teilen'),
               icon: const Icon(Icons.link),
               onPressed: () => fangLinkTeilen(widget.fang!.id,
                   (fischById(widget.fang!.fischId)?.name ?? 'Fang')
@@ -771,7 +772,7 @@ class _FangFormularState extends State<FangFormular> {
             ),
           if (widget.fang != null)
             IconButton(
-              tooltip: 'Löschen',
+              tooltip: tr('Löschen'),
               icon: const Icon(Icons.delete_outline),
               onPressed: _loescht || _speichert ? null : _loeschen,
             ),
@@ -798,16 +799,16 @@ class _FangFormularState extends State<FangFormular> {
                   TextButton.icon(
                     onPressed: () => _fotoWaehlen(ImageSource.camera),
                     icon: const Icon(Icons.photo_camera),
-                    label: const Text('Foto'),
+                    label: const T('Foto'),
                   ),
                 TextButton.icon(
                   onPressed: () => _fotoWaehlen(ImageSource.gallery),
                   icon: const Icon(Icons.photo_library),
-                  label: const Text('Galerie'),
+                  label: const T('Galerie'),
                 ),
                 if (_neuesFoto != null || zeigeAltesFoto)
                   IconButton(
-                    tooltip: 'Foto entfernen',
+                    tooltip: tr('Foto entfernen'),
                     onPressed: () => setState(() {
                       _neuesFoto = null;
                       _fotoEntfernen = true;
@@ -841,7 +842,7 @@ class _FangFormularState extends State<FangFormular> {
               else if (widget.fang?.hatVideo == true && !_videoEntfernen)
                 const Padding(
                   padding: EdgeInsets.symmetric(vertical: 4),
-                  child: Text('🎬 Dieser Fang hat ein Video.'),
+                  child: T('🎬 Dieser Fang hat ein Video.'),
                 ),
               Wrap(
                 crossAxisAlignment: WrapCrossAlignment.center,
@@ -857,18 +858,18 @@ class _FangFormularState extends State<FangFormular> {
                     TextButton.icon(
                       onPressed: () => _videoAufnehmen(ImageSource.camera),
                       icon: const Icon(Icons.videocam),
-                      label: const Text('Video (max. 10 s)'),
+                      label: const T('Video (max. 10 s)'),
                     ),
                     TextButton.icon(
                       onPressed: () => _videoAufnehmen(ImageSource.gallery),
                       icon: const Icon(Icons.video_library),
-                      label: const Text('Aus Galerie'),
+                      label: const T('Aus Galerie'),
                     ),
                   ],
                   if (_neuesVideo != null ||
                       (widget.fang?.hatVideo == true && !_videoEntfernen))
                     IconButton(
-                      tooltip: 'Video entfernen',
+                      tooltip: tr('Video entfernen'),
                       onPressed: () => setState(() {
                         _neuesVideo = null;
                         _videoEntfernen = true;
@@ -885,12 +886,12 @@ class _FangFormularState extends State<FangFormular> {
             initialValue: _fischId,
             // Lange Artnamen kürzen statt über den Rand zu ragen.
             isExpanded: true,
-            decoration: const InputDecoration(labelText: 'Fischart'),
+            decoration: InputDecoration(labelText: tr('Fischart')),
             items: [
               for (final f in fische)
                 DropdownMenuItem(
                     value: f.id,
-                    child: Text(f.name, overflow: TextOverflow.ellipsis)),
+                    child: T(f.name, overflow: TextOverflow.ellipsis)),
             ],
             onChanged: (v) => setState(() => _fischId = v!),
           ),
@@ -902,9 +903,9 @@ class _FangFormularState extends State<FangFormular> {
                   controller: _laenge,
                   keyboardType: TextInputType.number,
                   decoration: InputDecoration(
-                    labelText: 'Länge (cm)',
+                    labelText: tr('Länge (cm)'),
                     suffixIcon: IconButton(
-                      tooltip: 'Per Foto messen',
+                      tooltip: tr('Per Foto messen'),
                       icon: const Icon(Icons.straighten),
                       onPressed: () async {
                         final cm = await Navigator.of(context).push<double>(
@@ -924,7 +925,7 @@ class _FangFormularState extends State<FangFormular> {
                 child: TextField(
                   controller: _gewicht,
                   keyboardType: TextInputType.number,
-                  decoration: const InputDecoration(labelText: 'Gewicht (g)'),
+                  decoration: InputDecoration(labelText: tr('Gewicht (g)')),
                   onChanged: (_) => setState(() {}),
                 ),
               ),
@@ -948,10 +949,10 @@ class _FangFormularState extends State<FangFormular> {
           DropdownButtonFormField<Bundesland>(
             key: ValueKey(_land),
             initialValue: _land,
-            decoration: const InputDecoration(labelText: 'Bundesland'),
+            decoration: InputDecoration(labelText: tr('Bundesland')),
             items: [
               for (final b in Bundesland.values)
-                DropdownMenuItem(value: b, child: Text(b.name)),
+                DropdownMenuItem(value: b, child: T(b.name)),
             ],
             onChanged: (v) => setState(() => _land = v!),
           ),
@@ -959,10 +960,10 @@ class _FangFormularState extends State<FangFormular> {
           TextField(
             controller: _koeder,
             decoration: InputDecoration(
-              labelText: 'Köder',
+              labelText: tr('Köder'),
               suffixIcon: online
                   ? IconButton(
-                      tooltip: 'Aus der Köder-Box',
+                      tooltip: tr('Aus der Köder-Box'),
                       icon: const Icon(Icons.phishing),
                       onPressed: () async {
                         final k = await Navigator.of(context).push<String>(
@@ -984,7 +985,7 @@ class _FangFormularState extends State<FangFormular> {
                   contentPadding: EdgeInsets.zero,
                   leading: const Icon(Icons.calendar_today),
                   title: Text(datumText(_datum)),
-                  subtitle: const Text('Datum'),
+                  subtitle: const T('Datum'),
                   onTap: () async {
                     final d = await showDatePicker(
                       context: context,
@@ -1004,7 +1005,7 @@ class _FangFormularState extends State<FangFormular> {
                   contentPadding: EdgeInsets.zero,
                   leading: const Icon(Icons.schedule),
                   title: Text(uhrText(_datum)),
-                  subtitle: const Text('Uhrzeit'),
+                  subtitle: const T('Uhrzeit'),
                   onTap: () async {
                     final t = await showTimePicker(
                       context: context,
@@ -1026,11 +1027,11 @@ class _FangFormularState extends State<FangFormular> {
               title: Text(_ort == null
                   ? 'Fangort auf der Karte wählen (optional)'
                   : 'Fangort gewählt ✓'),
-              subtitle: const Text('Bleibt privat – nur du siehst ihn'),
+              subtitle: const T('Bleibt privat – nur du siehst ihn'),
               trailing: _ort == null
                   ? const Icon(Icons.chevron_right)
                   : IconButton(
-                      tooltip: 'Ort entfernen',
+                      tooltip: tr('Ort entfernen'),
                       icon: const Icon(Icons.close),
                       onPressed: () => setState(() {
                         _ort = null;
@@ -1056,16 +1057,16 @@ class _FangFormularState extends State<FangFormular> {
             ),
           SwitchListTile(
             contentPadding: EdgeInsets.zero,
-            title: const Text('Zurückgesetzt'),
-            subtitle: const Text('Catch & Release – Tipps unter Statistik'),
+            title: const T('Zurückgesetzt'),
+            subtitle: const T('Catch & Release – Tipps unter Statistik'),
             value: _zurueck,
             onChanged: (v) => setState(() => _zurueck = v),
           ),
           if (online)
             SwitchListTile(
               contentPadding: EdgeInsets.zero,
-              title: const Text('Öffentlich teilen'),
-              subtitle: const Text('In der Community sichtbar'),
+              title: const T('Öffentlich teilen'),
+              subtitle: const T('In der Community sichtbar'),
               value: _oeffentlich,
               onChanged: (v) => setState(() => _oeffentlich = v),
             ),
@@ -1073,7 +1074,7 @@ class _FangFormularState extends State<FangFormular> {
             controller: _notiz,
             maxLines: 3,
             maxLength: 500,
-            decoration: const InputDecoration(labelText: 'Notiz (Wetter …)'),
+            decoration: InputDecoration(labelText: tr('Notiz (Wetter …)')),
           ),
           Autocomplete<String>(
             initialValue: TextEditingValue(text: _ausruestung.text),
@@ -1084,9 +1085,9 @@ class _FangFormularState extends State<FangFormular> {
               controller: controller,
               focusNode: focus,
               maxLength: 100,
-              decoration: const InputDecoration(
-                labelText: 'Ausrüstung (optional)',
-                hintText: 'z. B. Spinnrute 2,40 m',
+              decoration: InputDecoration(
+                labelText: tr('Ausrüstung (optional)'),
+                hintText: tr('z. B. Spinnrute 2,40 m'),
                 counterText: '',
               ),
               onChanged: (v) => _ausruestung.text = v,
@@ -1097,16 +1098,16 @@ class _FangFormularState extends State<FangFormular> {
             tilePadding: EdgeInsets.zero,
             initiallyExpanded: _geschichte.text.isNotEmpty,
             leading: const Icon(Icons.auto_stories_outlined),
-            title: const Text('Fang-Geschichte erzählen (optional)'),
+            title: const T('Fang-Geschichte erzählen (optional)'),
             children: [
               TextField(
                 controller: _geschichte,
                 maxLines: 8,
                 minLines: 4,
                 maxLength: 3000,
-                decoration: const InputDecoration(
-                  hintText: 'Wie war der Drill? Was ist passiert? '
-                      'Geschichten werden im Feed hervorgehoben.',
+                decoration: InputDecoration(
+                  hintText: tr('Wie war der Drill? Was ist passiert? '
+                      'Geschichten werden im Feed hervorgehoben.'),
                   border: OutlineInputBorder(),
                 ),
               ),
@@ -1122,7 +1123,7 @@ class _FangFormularState extends State<FangFormular> {
             child: _speichert
                 ? const SizedBox.square(
                     dimension: 20, child: CircularProgressIndicator())
-                : const Text('Speichern'),
+                : const T('Speichern'),
           ),
         ],
       ),

@@ -6,6 +6,7 @@ import '../main.dart';
 import '../models/bundesland.dart';
 import '../models/fisch.dart';
 import 'lexikon_screen.dart';
+import '../i18n/sprache.dart';
 
 /// Status einer Fischart an einem Tag – für die Ampel-Pille.
 enum RegelStatus {
@@ -51,7 +52,7 @@ class StatusPille extends StatelessWidget {
         border: Border.all(color: farbe, width: 1.4),
         borderRadius: BorderRadius.circular(20),
       ),
-      child: Text(status.text,
+      child: T(status.text,
           style: Theme.of(context)
               .textTheme
               .labelMedium
@@ -96,7 +97,7 @@ class _RegelnScreenState extends State<RegelnScreen> {
         liste.where((f) => RegelStatus.von(f, land, heute) == RegelStatus.offen);
 
     return Scaffold(
-      appBar: AppBar(title: const Text('Regeln heute')),
+      appBar: AppBar(title: const T('Regeln heute')),
       body: ListView(
         padding: const EdgeInsets.fromLTRB(12, 4, 12, 24),
         children: [
@@ -112,7 +113,7 @@ class _RegelnScreenState extends State<RegelnScreen> {
                   Padding(
                     padding: const EdgeInsets.only(right: 6),
                     child: ChoiceChip(
-                      label: Text(b.name),
+                      label: T(b.name),
                       selected: b == land,
                       onSelected: (_) => setState(() => _land = b),
                     ),
@@ -146,13 +147,13 @@ class _RegelnScreenState extends State<RegelnScreen> {
                   padding: const EdgeInsets.fromLTRB(16, 12, 16, 6),
                   child: Row(
                     children: [
-                      Expanded(child: Text('ART', style: text.labelMedium)),
+                      Expanded(child: T('ART', style: text.labelMedium)),
                       SizedBox(
                           width: 104,
-                          child: Text('STATUS', style: text.labelMedium)),
+                          child: T('STATUS', style: text.labelMedium)),
                       SizedBox(
                           width: 60,
-                          child: Text('MASS',
+                          child: T('MASS',
                               textAlign: TextAlign.right,
                               style: text.labelMedium)),
                     ],
@@ -200,7 +201,7 @@ class _RegelnScreenState extends State<RegelnScreen> {
             ),
           ),
           const SizedBox(height: 8),
-          Text(
+          T(
             'Immer aktuelle Landes- und Revierregeln prüfen. Revierordnungen '
             'können strenger sein als das Landesgesetz.',
             style: text.bodySmall,

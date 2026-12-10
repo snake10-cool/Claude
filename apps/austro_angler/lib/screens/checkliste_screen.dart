@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'widgets.dart';
 import 'package:shared_preferences/shared_preferences.dart';
+import '../i18n/sprache.dart';
 
 const _standard = [
   'Amtliche Fischerkarte / Gastkarte',
@@ -56,7 +57,7 @@ class _ChecklisteScreenState extends State<ChecklisteScreen> {
     final text = await showDialog<String>(
       context: context,
       builder: (context) => AlertDialog(
-        title: const Text('Eigener Punkt'),
+        title: const T('Eigener Punkt'),
         content: TextField(
           controller: c,
           autofocus: true,
@@ -65,10 +66,10 @@ class _ChecklisteScreenState extends State<ChecklisteScreen> {
         actions: [
           TextButton(
               onPressed: () => Navigator.pop(context),
-              child: const Text('Abbrechen')),
+              child: const T('Abbrechen')),
           FilledButton(
               onPressed: () => Navigator.pop(context, c.text),
-              child: const Text('Hinzufügen')),
+              child: const T('Hinzufügen')),
         ],
       ),
     );
@@ -89,7 +90,7 @@ class _ChecklisteScreenState extends State<ChecklisteScreen> {
         title: Text('Checkliste ($fertig/${_punkte.length})'),
         actions: [
           IconButton(
-            tooltip: 'Alle Häkchen entfernen',
+            tooltip: tr('Alle Häkchen entfernen'),
             icon: const Icon(Icons.restart_alt),
             onPressed: () {
               setState(() => _erledigt.clear());
@@ -110,7 +111,7 @@ class _ChecklisteScreenState extends State<ChecklisteScreen> {
                 if (fertig == _punkte.length && _punkte.isNotEmpty)
                   const Padding(
                     padding: EdgeInsets.all(16),
-                    child: Text('Alles dabei – Petri Heil! 🎣',
+                    child: T('Alles dabei – Petri Heil! 🎣',
                         textAlign: TextAlign.center,
                         style: TextStyle(fontSize: 18)),
                   ),
@@ -126,7 +127,7 @@ class _ChecklisteScreenState extends State<ChecklisteScreen> {
                       _speichern();
                     },
                     child: CheckboxListTile(
-                      title: Text(p),
+                      title: T(p),
                       value: _erledigt.contains(p),
                       onChanged: (v) {
                         setState(() =>
@@ -137,7 +138,7 @@ class _ChecklisteScreenState extends State<ChecklisteScreen> {
                   ),
                 const Padding(
                   padding: EdgeInsets.all(16),
-                  child: Text('Tipp: Zur Seite wischen löscht einen Punkt.'),
+                  child: T('Tipp: Zur Seite wischen löscht einen Punkt.'),
                 ),
               ],
             ),

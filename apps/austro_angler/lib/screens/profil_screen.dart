@@ -9,6 +9,7 @@ import 'fangbuch_screen.dart';
 import 'kommentare_screen.dart';
 import 'melden.dart';
 import 'widgets.dart';
+import '../i18n/sprache.dart';
 
 /// Öffnet das öffentliche Profil eines Nutzers.
 void profilOeffnen(BuildContext context, String uid, String name) {
@@ -98,13 +99,13 @@ class _ProfilScreenState extends State<ProfilScreen> {
                 }
               },
               itemBuilder: (_) => [
-                const PopupMenuItem(value: 'melden', child: Text('🚩 Nutzer melden')),
+                const PopupMenuItem(value: 'melden', child: T('🚩 Nutzer melden')),
                 if (blockiert)
                   const PopupMenuItem(
-                      value: 'entblocken', child: Text('🔓 Blockierung aufheben'))
+                      value: 'entblocken', child: T('🔓 Blockierung aufheben'))
                 else
                   const PopupMenuItem(
-                      value: 'blockieren', child: Text('🚫 Blockieren')),
+                      value: 'blockieren', child: T('🚫 Blockieren')),
               ],
             ),
         ],
@@ -141,7 +142,7 @@ class _ProfilScreenState extends State<ProfilScreen> {
               if (blockiert)
                 const Padding(
                   padding: EdgeInsets.all(24),
-                  child: Text('Du hast diese Person blockiert.',
+                  child: T('Du hast diese Person blockiert.',
                       textAlign: TextAlign.center),
                 )
               else if (snap.connectionState != ConnectionState.done)
@@ -155,7 +156,7 @@ class _ProfilScreenState extends State<ProfilScreen> {
                 if (faenge.isEmpty)
                   const Padding(
                     padding: EdgeInsets.all(24),
-                    child: Text('Noch keine geteilten Fänge.',
+                    child: T('Noch keine geteilten Fänge.',
                         textAlign: TextAlign.center),
                   ),
                 for (final f in faenge)
@@ -199,17 +200,17 @@ class _FreundKnopf extends StatelessWidget {
                     actions: [
                       TextButton(
                           onPressed: () => Navigator.pop(context, false),
-                          child: const Text('Abbrechen')),
+                          child: const T('Abbrechen')),
                       FilledButton(
                           onPressed: () => Navigator.pop(context, true),
-                          child: const Text('Entfernen')),
+                          child: const T('Entfernen')),
                     ],
                   ),
                 );
                 if (ok == true) await fangDienst.freundEntfernen(ich, andere);
               },
               icon: const Icon(Icons.how_to_reg),
-              label: const Text('Freunde ✓'),
+              label: const T('Freunde ✓'),
             ),
           );
         }
@@ -222,7 +223,7 @@ class _FreundKnopf extends StatelessWidget {
                   onPressed: () => fangDienst.anfrageAnnehmen(
                       ich, konto.name ?? '', andere, name),
                   icon: const Icon(Icons.person_add_alt_1),
-                  label: const Text('Anfrage annehmen'),
+                  label: const T('Anfrage annehmen'),
                 ),
               );
             }
@@ -235,7 +236,7 @@ class _FreundKnopf extends StatelessWidget {
                       onPressed: () =>
                           fangDienst.anfrageZurueckziehen(ich, andere),
                       icon: const Icon(Icons.hourglass_top),
-                      label: const Text('Anfrage gesendet – zurückziehen'),
+                      label: const T('Anfrage gesendet – zurückziehen'),
                     ),
                   );
                 }
@@ -255,7 +256,7 @@ class _FreundKnopf extends StatelessWidget {
                       }
                     },
                     icon: const Icon(Icons.person_add),
-                    label: const Text('Freundschaftsanfrage senden'),
+                    label: const T('Freundschaftsanfrage senden'),
                   ),
                 );
               },
@@ -304,8 +305,8 @@ class _ProfilStatistik extends StatelessWidget {
     Widget zahl(String wert, String label) => Expanded(
           child: Column(
             children: [
-              Text(wert, style: text.titleLarge, textAlign: TextAlign.center),
-              Text(label, style: text.bodySmall, textAlign: TextAlign.center),
+              T(wert, style: text.titleLarge, textAlign: TextAlign.center),
+              T(label, style: text.bodySmall, textAlign: TextAlign.center),
             ],
           ),
         );
@@ -355,7 +356,7 @@ class _ProfilStatistik extends StatelessWidget {
               ),
             ],
             const SizedBox(height: 4),
-            Text('Nur aus öffentlich geteilten Fängen.', style: text.bodySmall),
+            T('Nur aus öffentlich geteilten Fängen.', style: text.bodySmall),
           ],
         ),
       ),

@@ -4,6 +4,7 @@ import '../main.dart';
 import '../services/abo.dart';
 import 'widgets.dart';
 import '../services/fern_konfig.dart';
+import '../i18n/sprache.dart';
 
 /// Ob ⭐-Funktionen gerade frei sind (vor dem Start für alle).
 bool hatPremium(BuildContext context) =>
@@ -27,8 +28,8 @@ class PremiumSperre extends StatelessWidget {
         return Card(
           child: ListTile(
             leading: const Text('⭐', style: TextStyle(fontSize: 26)),
-            title: Text(titel),
-            subtitle: const Text('Premium-Funktion – 7 Tage gratis testen'),
+            title: T(titel),
+            subtitle: const T('Premium-Funktion – 7 Tage gratis testen'),
             trailing: const Icon(Icons.lock_outline),
             onTap: () => Navigator.of(context).push(
                 MaterialPageRoute(builder: (_) => const PremiumScreen())),
@@ -69,15 +70,15 @@ class _PremiumScreenState extends State<PremiumScreen> {
     final text = Theme.of(context).textTheme;
     final konto = KontoScope.of(context);
     return Scaffold(
-      appBar: AppBar(title: const Text('⭐ Premium')),
+      appBar: AppBar(title: const T('⭐ Premium')),
       body: ListenableBuilder(
         listenable: aboDienst,
         builder: (context, _) => ListView(
           padding: const EdgeInsets.all(16),
           children: [
-            Text('Austro Angler Premium', style: text.headlineSmall),
+            T('Austro Angler Premium', style: text.headlineSmall),
             const SizedBox(height: 4),
-            const Text('Alles, was du zum legalen Fischen brauchst, und die '
+            const T('Alles, was du zum legalen Fischen brauchst, und die '
                 'ganze Community bleiben gratis. Premium gibt dir Extras – '
                 'und hilft, die App weiterzuentwickeln.'),
             const SizedBox(height: 12),
@@ -85,8 +86,8 @@ class _PremiumScreenState extends State<PremiumScreen> {
               ListTile(
                 dense: true,
                 contentPadding: EdgeInsets.zero,
-                leading: Text(icon, style: const TextStyle(fontSize: 22)),
-                title: Text(t),
+                leading: T(icon, style: const TextStyle(fontSize: 22)),
+                title: T(t),
               ),
             const SizedBox(height: 12),
             if (!premiumPflicht)
@@ -125,10 +126,10 @@ class _PremiumScreenState extends State<PremiumScreen> {
             if (AboDienst.unterstuetzt && aboDienst.verfuegbar)
               TextButton(
                 onPressed: aboDienst.wiederherstellen,
-                child: const Text('Käufe wiederherstellen'),
+                child: const T('Käufe wiederherstellen'),
               ),
             const SizedBox(height: 8),
-            Text(
+            T(
               'Das Abo läuft über Google Play und verlängert sich automatisch. '
               'Kündigen kannst du jederzeit in Google Play unter "Abos". '
               'Den Monats-Challenge-Gewinn (1 Monat Premium) vergibt das Team.',

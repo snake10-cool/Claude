@@ -12,6 +12,7 @@ import '../services/abo.dart';
 import '../services/alle_gewaesser.dart';
 import '../services/fang_dienst.dart';
 import 'konto_screen.dart';
+import '../i18n/sprache.dart';
 
 /// Webseite mit Datenschutz, Nutzungsbedingungen, Impressum usw.
 const webseite = 'https://austro-angler-202495bd.web.app';
@@ -32,11 +33,11 @@ class FunktionAus extends StatelessWidget {
             children: [
               const Text('🛠️', style: TextStyle(fontSize: 44)),
               const SizedBox(height: 8),
-              Text('$name ist gerade vorübergehend nicht verfügbar.',
+              Text(trx('{} ist gerade vorübergehend nicht verfügbar.', [tr(name)]),
                   textAlign: TextAlign.center,
                   style: Theme.of(context).textTheme.titleMedium),
               const SizedBox(height: 4),
-              const Text('Wir arbeiten daran – bald geht es wieder.',
+              const T('Wir arbeiten daran – bald geht es wieder.',
                   textAlign: TextAlign.center),
             ],
           ),
@@ -52,7 +53,7 @@ class FunktionAusSeite extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) => Scaffold(
-        appBar: AppBar(title: Text(name)),
+        appBar: AppBar(title: T(name)),
         body: FunktionAus(name),
       );
 }
@@ -79,7 +80,7 @@ class BundeslandWahl extends StatelessWidget {
     return DropdownMenu<Bundesland>(
       key: ValueKey(speicher.bundesland),
       initialSelection: speicher.bundesland,
-      label: const Text('Bundesland'),
+      label: const T('Bundesland'),
       menuHeight: 460,
       leadingIcon: const Icon(Icons.place_outlined),
       expandedInsets: EdgeInsets.zero,
@@ -113,7 +114,7 @@ class HinweisKarte extends StatelessWidget {
             Icon(icon, color: farben.onSecondaryContainer),
             const SizedBox(width: 12),
             Expanded(
-              child: Text(
+              child: T(
                 text,
                 style: TextStyle(color: farben.onSecondaryContainer),
               ),
@@ -140,13 +141,13 @@ class AnmeldenKarte extends StatelessWidget {
           children: [
             const Icon(Icons.account_circle_outlined, size: 48),
             const SizedBox(height: 8),
-            Text(text, textAlign: TextAlign.center),
+            T(text, textAlign: TextAlign.center),
             const SizedBox(height: 12),
             FilledButton(
               onPressed: () => Navigator.of(context).push(
                 MaterialPageRoute(builder: (_) => const KontoScreen()),
               ),
-              child: const Text('Anmelden oder registrieren'),
+              child: const T('Anmelden oder registrieren'),
             ),
           ],
         ),
@@ -208,16 +209,16 @@ Future<bool> loeschenBestaetigen(BuildContext context, String was) async {
   final ja = await showDialog<bool>(
     context: context,
     builder: (context) => AlertDialog(
-      title: Text('$was löschen?'),
-      content: const Text('Das kann nicht rückgängig gemacht werden.'),
+      title: Text(trx('{} löschen?', [tr(was)])),
+      content: const T('Das kann nicht rückgängig gemacht werden.'),
       actions: [
         TextButton(
           onPressed: () => Navigator.pop(context, false),
-          child: const Text('Abbrechen'),
+          child: const T('Abbrechen'),
         ),
         FilledButton(
           onPressed: () => Navigator.pop(context, true),
-          child: const Text('Löschen'),
+          child: const T('Löschen'),
         ),
       ],
     ),
@@ -234,7 +235,7 @@ String uhrText(DateTime d) =>
     '${d.hour.toString().padLeft(2, '0')}:${d.minute.toString().padLeft(2, '0')}';
 
 void meldung(BuildContext context, String text) =>
-    ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(text)));
+    ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(tr(text))));
 
 /// Bild aus den App-Daten mit Quellenangabe darunter.
 class QuellenBild extends StatelessWidget {
@@ -262,7 +263,7 @@ class QuellenBild extends StatelessWidget {
           ),
         ),
         const SizedBox(height: 4),
-        Text(quelle.text,
+        T(quelle.text,
             style: Theme.of(context).textTheme.bodySmall,
             maxLines: 2,
             overflow: TextOverflow.ellipsis),
@@ -288,7 +289,7 @@ class PremiumMarke extends StatelessWidget {
           color: Colors.amber.shade600,
           borderRadius: BorderRadius.circular(8),
         ),
-        child: const Text('⭐ Premium',
+        child: const T('⭐ Premium',
             style: TextStyle(fontSize: 11, color: Colors.black,
                 fontWeight: FontWeight.w600)),
       ),
@@ -308,7 +309,7 @@ class Titel extends StatelessWidget {
     return Row(
       children: [
         Flexible(
-            child: Text(text, style: Theme.of(context).textTheme.titleMedium)),
+            child: T(text, style: Theme.of(context).textTheme.titleMedium)),
         if (premium) ...[const SizedBox(width: 8), const PremiumMarke()],
       ],
     );
@@ -371,7 +372,7 @@ class GewaesserFeld extends StatelessWidget {
         focusNode: focus,
         decoration: InputDecoration(
           labelText: label,
-          hintText: 'Name eintippen, z. B. Mattig',
+          hintText: tr('Name eintippen, z. B. Mattig'),
         ),
         onChanged: (v) => geaendert(v.trim(), alleGewaesser.zuName(v)),
       ),

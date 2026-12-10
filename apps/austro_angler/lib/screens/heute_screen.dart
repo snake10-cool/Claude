@@ -26,6 +26,7 @@ import 'widgets.dart';
 import 'zielfisch_screen.dart';
 import '../services/fern_konfig.dart';
 import 'beissindex_karte.dart';
+import '../i18n/sprache.dart';
 
 /// Startseite: was heute am Wasser zählt – auf einen Blick.
 class HeuteScreen extends StatefulWidget {
@@ -76,7 +77,7 @@ class _HeuteScreenState extends State<HeuteScreen> {
 
     return Scaffold(
       appBar: AppBar(
-        title: const Text('Heute'),
+        title: const T('Heute'),
         actions: const [NeuigkeitenGlocke()],
       ),
       body: ListenableBuilder(
@@ -142,10 +143,10 @@ class _PetriKarte extends StatelessWidget {
       child: ListTile(
         contentPadding: const EdgeInsets.fromLTRB(16, 6, 8, 6),
         leading: const Text('🎣', style: TextStyle(fontSize: 30)),
-        title: const Text('Frag Petri – dein KI-Angelguide'),
-        subtitle: const Text('Köder, Regeln, Taktik – oder Fisch per Foto bestimmen'),
+        title: const T('Frag Petri – dein KI-Angelguide'),
+        subtitle: const T('Köder, Regeln, Taktik – oder Fisch per Foto bestimmen'),
         trailing: IconButton(
-          tooltip: 'Fisch per Foto bestimmen',
+          tooltip: tr('Fisch per Foto bestimmen'),
           icon: const Icon(Icons.photo_camera_outlined),
           onPressed: () => oeffnen(const PetriFotoScreen()),
         ),
@@ -190,9 +191,9 @@ class _Schnellzugriff extends StatelessWidget {
                       padding: const EdgeInsets.symmetric(vertical: 12),
                       child: Column(
                         children: [
-                          Text(symbol, style: const TextStyle(fontSize: 26)),
+                          T(symbol, style: const TextStyle(fontSize: 26)),
                           const SizedBox(height: 4),
-                          Text(titel,
+                          T(titel,
                               textAlign: TextAlign.center,
                               style: Theme.of(context).textTheme.labelLarge),
                         ],
@@ -235,8 +236,8 @@ class _WetterKarteState extends State<_WetterKarte> {
       return Card(
         child: ListTile(
           leading: const Text('🌤️', style: TextStyle(fontSize: 26)),
-          title: const Text('Wetter & Beißzeit'),
-          subtitle: const Text('Heimatort wählen, dann siehst du hier '
+          title: const T('Wetter & Beißzeit'),
+          subtitle: const T('Heimatort wählen, dann siehst du hier '
               'Wetter und die besten Angeltage.'),
           trailing: const Icon(Icons.chevron_right),
           onTap: () => Navigator.of(context).push(
@@ -272,7 +273,7 @@ class _WetterKarteState extends State<_WetterKarte> {
                     : '${d.hour}:${d.minute.toString().padLeft(2, '0')}';
                 return Row(
                   children: [
-                    Text(symbol, style: const TextStyle(fontSize: 34)),
+                    T(symbol, style: const TextStyle(fontSize: 34)),
                     const SizedBox(width: 12),
                     Expanded(
                       child: Column(
@@ -341,16 +342,16 @@ class _MeineGewaesser extends StatelessWidget {
             const Titel('⭐ Meine Gewässer'),
             const SizedBox(height: 4),
             if (liste.isEmpty)
-              const Text('Tippe bei einem Gewässer auf den Stern, dann '
+              const T('Tippe bei einem Gewässer auf den Stern, dann '
                   'erscheint es hier.')
             else
               for (final g in liste)
                 ListTile(
                   contentPadding: EdgeInsets.zero,
                   dense: true,
-                  leading: Text(g.fischQuelle.zeichen,
+                  leading: T(g.fischQuelle.zeichen,
                       style: const TextStyle(fontSize: 20)),
-                  title: Text(g.anzeigeName),
+                  title: T(g.anzeigeName),
                   subtitle: Text([
                     g.typ.name,
                     if (g.bezirk.isNotEmpty) 'Bezirk ${g.bezirk}',
@@ -409,7 +410,7 @@ class _Lieblingsfische extends StatelessWidget {
                   onPressed: () => Navigator.of(context).push(
                       MaterialPageRoute(
                           builder: (_) => const ZielfischScreen())),
-                  child: const Text('Zielfisch'),
+                  child: const T('Zielfisch'),
                 ),
               ],
             ),
@@ -422,7 +423,7 @@ class _Lieblingsfische extends StatelessWidget {
                 trailing: !funktionAn('zielfisch')
                     ? null
                     : IconButton(
-                  tooltip: 'Wo und womit?',
+                  tooltip: tr('Wo und womit?'),
                   icon: const Icon(Icons.my_location),
                   onPressed: () => Navigator.of(context).push(
                       MaterialPageRoute(

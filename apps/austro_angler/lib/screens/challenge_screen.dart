@@ -6,6 +6,7 @@ import '../models/bundesland.dart';
 import '../services/fang_dienst.dart';
 import 'profil_screen.dart';
 import 'widgets.dart';
+import '../i18n/sprache.dart';
 
 /// Fische, die sich für eine Challenge eignen. Pro Monat wird einer gewählt,
 /// der in OÖ an diesem Monat nicht geschont ist.
@@ -79,11 +80,11 @@ class _ChallengeListeState extends State<ChallengeListe> {
                 style: text.titleLarge),
             Text('Größte(r) ${fisch.name}', style: text.titleMedium),
             if (aktuell)
-              const Text('Gewinn: 1 Monat ⭐ Premium gratis! Zählt nur, wenn der '
+              const T('Gewinn: 1 Monat ⭐ Premium gratis! Zählt nur, wenn der '
                   'Fang öffentlich geteilt ist und die Länge eingetragen ist.'),
             const SizedBox(height: 8),
             if (liste.isEmpty)
-              const Text('Noch keine Teilnehmer – sei die oder der Erste!'),
+              const T('Noch keine Teilnehmer – sei die oder der Erste!'),
             for (var i = 0; i < liste.length && i < 10; i++)
               ListTile(
                 dense: true,
@@ -111,16 +112,16 @@ class _ChallengeListeState extends State<ChallengeListe> {
                   final ok = await showDialog<bool>(
                     context: context,
                     builder: (context) => AlertDialog(
-                      title: const Text('Gewinn vergeben?'),
+                      title: const T('Gewinn vergeben?'),
                       content: Text('${at(sieger.name)} bekommt 1 Monat '
                           'Premium.'),
                       actions: [
                         TextButton(
                             onPressed: () => Navigator.pop(context, false),
-                            child: const Text('Abbrechen')),
+                            child: const T('Abbrechen')),
                         FilledButton(
                             onPressed: () => Navigator.pop(context, true),
-                            child: const Text('Vergeben')),
+                            child: const T('Vergeben')),
                       ],
                     ),
                   );
@@ -136,7 +137,7 @@ class _ChallengeListeState extends State<ChallengeListe> {
                   }
                 },
                 icon: const Icon(Icons.card_giftcard),
-                label: const Text('Admin: Gewinn (1 Monat Premium) vergeben'),
+                label: const T('Admin: Gewinn (1 Monat Premium) vergeben'),
               ),
           ],
         ),
@@ -160,7 +161,7 @@ class _ChallengeListeState extends State<ChallengeListe> {
             return ListView(children: const [
               Padding(
                   padding: EdgeInsets.all(32),
-                  child: Text('Challenge konnte nicht laden.')),
+                  child: T('Challenge konnte nicht laden.')),
             ]);
           }
           if (!snap.hasData) {

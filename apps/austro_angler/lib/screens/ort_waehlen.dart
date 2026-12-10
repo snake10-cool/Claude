@@ -5,6 +5,7 @@ import 'package:latlong2/latlong.dart';
 import '../services/kachel_cache.dart';
 
 import 'gewaesser_screen.dart';
+import '../i18n/sprache.dart';
 
 /// Karte zum Antippen eines Ortes. Gibt den gewählten Punkt zurück.
 /// Es wird nichts automatisch ermittelt – man wählt den Ort selbst.
@@ -24,13 +25,13 @@ class _OrtWaehlenState extends State<OrtWaehlen> {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: const Text('Fangort wählen'),
+        title: const T('Fangort wählen'),
         actions: [
           TextButton(
             onPressed: _punkt == null
                 ? null
                 : () => Navigator.pop(context, _punkt),
-            child: const Text('Übernehmen'),
+            child: const T('Übernehmen'),
           ),
         ],
       ),
@@ -78,7 +79,7 @@ class _OrtWaehlenState extends State<OrtWaehlen> {
             child: Card(
               child: Padding(
                 padding: EdgeInsets.all(10),
-                child: Text(
+                child: T(
                   'Tippe auf die Stelle, wo du gefangen hast. Der '
                   'Ort bleibt privat – nur du siehst ihn.',
                 ),

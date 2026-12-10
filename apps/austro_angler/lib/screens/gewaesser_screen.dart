@@ -22,6 +22,7 @@ import 'widgets.dart';
 import '../services/fern_konfig.dart';
 import 'karte_screen.dart';
 import 'beissindex_karte.dart';
+import '../i18n/sprache.dart';
 
 class GewaesserScreen extends StatefulWidget {
   const GewaesserScreen({super.key});
@@ -144,12 +145,12 @@ class _GewaesserScreenState extends State<GewaesserScreen> {
                   key: ValueKey('bezirk-${land.name}-${speicher.bezirk}'),
                   width: breite,
                   initialSelection: speicher.bezirk,
-                  label: const Text('Bezirk'),
+                  label: const T('Bezirk'),
                   enableFilter: true,
                   requestFocusOnTap: true,
                   menuHeight: 360,
                   dropdownMenuEntries: [
-                    const DropdownMenuEntry(value: '', label: 'Alle Bezirke'),
+                    DropdownMenuEntry(value: '', label: tr('Alle Bezirke')),
                     for (final b in bezirke)
                       DropdownMenuEntry(value: b, label: b),
                   ],
@@ -163,12 +164,12 @@ class _GewaesserScreenState extends State<GewaesserScreen> {
                   width: breite,
                   enabled: gemeinden.isNotEmpty,
                   initialSelection: speicher.gemeinde,
-                  label: const Text('Ort'),
+                  label: const T('Ort'),
                   enableFilter: true,
                   requestFocusOnTap: true,
                   menuHeight: 360,
                   dropdownMenuEntries: [
-                    const DropdownMenuEntry(value: '', label: 'Alle Orte'),
+                    DropdownMenuEntry(value: '', label: tr('Alle Orte')),
                     for (final g in gemeinden)
                       DropdownMenuEntry(value: g, label: g),
                   ],
@@ -184,9 +185,9 @@ class _GewaesserScreenState extends State<GewaesserScreen> {
         ),
       const SizedBox(height: 8),
       TextField(
-        decoration: const InputDecoration(
+        decoration: InputDecoration(
           prefixIcon: Icon(Icons.search),
-          hintText: 'Gewässer suchen',
+          hintText: tr('Gewässer suchen'),
           border: OutlineInputBorder(),
           isDense: true,
         ),
@@ -236,7 +237,7 @@ class _GewaesserScreenState extends State<GewaesserScreen> {
             ),
           ),
           PopupMenuButton<_Sortierung>(
-            tooltip: 'Sortieren',
+            tooltip: tr('Sortieren'),
             initialValue: _sortierungVon(speicher),
             onSelected: (s) async {
               if (s == _Sortierung.heimat && speicher.heimat.isEmpty) {
@@ -252,12 +253,12 @@ class _GewaesserScreenState extends State<GewaesserScreen> {
                       ? 'Nähe zu meinem Ort …'
                       : 'Nähe zu ${speicher.heimatName}')),
               const PopupMenuItem(
-                  value: _Sortierung.groesse, child: Text('Größte zuerst')),
+                  value: _Sortierung.groesse, child: T('Größte zuerst')),
               const PopupMenuItem(
-                  value: _Sortierung.name, child: Text('Name A–Z')),
+                  value: _Sortierung.name, child: T('Name A–Z')),
               const PopupMenuItem(
                   value: _Sortierung.entfernung,
-                  child: Text('Nähe zu Braunau')),
+                  child: T('Nähe zu Braunau')),
             ],
             child: const Padding(
               padding: EdgeInsets.all(8),
@@ -270,8 +271,8 @@ class _GewaesserScreenState extends State<GewaesserScreen> {
         Card(
           child: ExpansionTile(
             leading: const Icon(Icons.badge_outlined),
-            title: const Text('Was brauche ich zum Fischen?'),
-            subtitle: Text(land.name),
+            title: const T('Was brauche ich zum Fischen?'),
+            subtitle: T(land.name),
             childrenPadding: const EdgeInsets.fromLTRB(16, 0, 16, 12),
             children: [
               for (final p in karte.punkte)
@@ -281,7 +282,7 @@ class _GewaesserScreenState extends State<GewaesserScreen> {
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
                       const Text('•  '),
-                      Expanded(child: Text(p)),
+                      Expanded(child: T(p)),
                     ],
                   ),
                 ),
@@ -296,7 +297,7 @@ class _GewaesserScreenState extends State<GewaesserScreen> {
       else if (liste.isEmpty)
         const Padding(
           padding: EdgeInsets.all(24),
-          child: Text('Nichts gefunden.', textAlign: TextAlign.center),
+          child: T('Nichts gefunden.', textAlign: TextAlign.center),
         ),
     ];
 
@@ -312,7 +313,7 @@ class _GewaesserScreenState extends State<GewaesserScreen> {
               'bekommt.',
         ),
         icon: const Icon(Icons.add_location_alt_outlined),
-        label: const Text('Gewässer fehlt? Vorschlagen'),
+        label: const T('Gewässer fehlt? Vorschlagen'),
       ),
       const SizedBox(height: 8),
       const HinweisKarte(
@@ -333,7 +334,7 @@ class _GewaesserScreenState extends State<GewaesserScreen> {
     ];
 
     return Scaffold(
-      appBar: AppBar(title: const Text('Wo darf ich fischen?')),
+      appBar: AppBar(title: const T('Wo darf ich fischen?')),
       body: CustomScrollView(
         slivers: [
           SliverPadding(
@@ -431,7 +432,7 @@ class GewaesserDetail extends StatelessWidget {
 
     return Scaffold(
       appBar: AppBar(
-        title: Text(g.name),
+        title: T(g.name),
         actions: [
           ListenableBuilder(
             listenable: SpeicherScope.of(context),
@@ -464,7 +465,7 @@ class GewaesserDetail extends StatelessWidget {
               ].join(' · '),
               style: text.labelLarge),
           const SizedBox(height: 8),
-          Text(g.beschreibung),
+          T(g.beschreibung),
           if (g.hinweis != null) ...[
             const SizedBox(height: 12),
             HinweisKarte(g.hinweis!, icon: Icons.warning_amber),
@@ -480,30 +481,30 @@ class GewaesserDetail extends StatelessWidget {
           if (KontoScope.of(context) != null) WasBeisstKarte(g),
           if (g.typ.fliesst) AbflussKarte(g),
           const SizedBox(height: 16),
-          Text('Preise', style: text.titleMedium),
+          T('Preise', style: text.titleMedium),
           if (g.preise.isEmpty)
             const Padding(
               padding: EdgeInsets.symmetric(vertical: 8),
-              child: Text('Noch nicht bekannt – bitte beim Revier erfragen.'),
+              child: T('Noch nicht bekannt – bitte beim Revier erfragen.'),
             )
           else
             for (final p in g.preise)
               ListTile(
                 dense: true,
                 contentPadding: EdgeInsets.zero,
-                title: Text(p.art),
-                trailing: Text(p.euroText, style: text.titleMedium),
+                title: T(p.art),
+                trailing: T(p.euroText, style: text.titleMedium),
               ),
           if (KontoScope.of(context) != null) _CommunityPreise(g),
           TextButton.icon(
             onPressed: () => preisErgaenzen(context, g),
             icon: const Icon(Icons.add_card),
-            label: const Text('Preis ergänzen'),
+            label: const T('Preis ergänzen'),
           ),
           const SizedBox(height: 8),
-          Text('Karten bekommst du hier', style: text.titleMedium),
+          T('Karten bekommst du hier', style: text.titleMedium),
           const SizedBox(height: 4),
-          Text(g.kartenverkauf),
+          T(g.kartenverkauf),
           if (g.lizenzUrl == null && landesverbaende[g.land] != null)
             Padding(
               padding: const EdgeInsets.only(top: 8),
@@ -522,7 +523,7 @@ class GewaesserDetail extends StatelessWidget {
                 onPressed: () => launchUrl(Uri.parse(g.lizenzUrl!),
                     mode: LaunchMode.externalApplication),
                 icon: const Icon(Icons.shopping_cart_outlined),
-                label: const Text('Lizenz kaufen / Infos (Website)'),
+                label: const T('Lizenz kaufen / Infos (Website)'),
               ),
             ),
           const SizedBox(height: 16),
@@ -541,12 +542,12 @@ class GewaesserDetail extends StatelessWidget {
                     avatar: f.regel(g.land).istGeschont(heute) == true
                         ? const Icon(Icons.block, size: 18)
                         : null,
-                    label: Text(f.name),
+                    label: T(f.name),
                   ),
             ],
           ),
           const SizedBox(height: 4),
-          Text('⛔ = heute Schonzeit', style: text.bodySmall),
+          T('⛔ = heute Schonzeit', style: text.bodySmall),
           if (KontoScope.of(context) != null) ...[
             const SizedBox(height: 12),
             GepruefteInfosKarte(g),
@@ -568,7 +569,7 @@ class GewaesserDetail extends StatelessWidget {
                             'Worauf soll ich gehen, und wie gehe ich es an?')));
               },
               icon: const Icon(Icons.auto_awesome_outlined),
-              label: const Text('Petri zu diesem Gewässer fragen'),
+              label: const T('Petri zu diesem Gewässer fragen'),
             ),
           ],
           const SizedBox(height: 16),
@@ -576,7 +577,7 @@ class GewaesserDetail extends StatelessWidget {
             onPressed: () => inGoogleMapsOeffnen(
                 g.position.latitude, g.position.longitude),
             icon: const Icon(Icons.map_outlined),
-            label: const Text('In Google Maps öffnen'),
+            label: const T('In Google Maps öffnen'),
           ),
           const SizedBox(height: 8),
           OutlinedButton.icon(
@@ -588,7 +589,7 @@ class GewaesserDetail extends StatelessWidget {
               hinweis: 'Was stimmt nicht oder fehlt? Z. B. neuer Preis.',
             ),
             icon: const Icon(Icons.flag_outlined),
-            label: const Text('Falsche oder fehlende Info melden'),
+            label: const T('Falsche oder fehlende Info melden'),
           ),
           const SizedBox(height: 16),
           if (KontoScope.of(context) != null) BewertungenKarte(g),
@@ -636,7 +637,7 @@ class _WetterKarteState extends State<WetterKarte> {
             if (snap.hasError) {
               return Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
-                children: [const Text('Wetter gerade nicht verfügbar.'), mond],
+                children: [const T('Wetter gerade nicht verfügbar.'), mond],
               );
             }
             if (w == null) {
@@ -651,7 +652,7 @@ class _WetterKarteState extends State<WetterKarte> {
               children: [
                 Row(
                   children: [
-                    Text(icon, style: const TextStyle(fontSize: 36)),
+                    T(icon, style: const TextStyle(fontSize: 36)),
                     const SizedBox(width: 12),
                     Expanded(
                       child: Column(
@@ -676,7 +677,7 @@ class _WetterKarteState extends State<WetterKarte> {
                     '${_uhr(w.sonnenuntergang)}'),
                 mond,
                 const SizedBox(height: 4),
-                Text('Wetter: Open-Meteo', style: text.bodySmall),
+                T('Wetter: Open-Meteo', style: text.bodySmall),
               ],
             );
           },
@@ -712,13 +713,13 @@ class _CommunityPreiseState extends State<_CommunityPreise> {
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
             const SizedBox(height: 4),
-            Text('✓ Von der Community ergänzt (geprüft)',
+            T('✓ Von der Community ergänzt (geprüft)',
                 style: text.labelLarge),
             for (final p in preise)
               ListTile(
                 dense: true,
                 contentPadding: EdgeInsets.zero,
-                title: Text(p.art),
+                title: T(p.art),
                 subtitle: Text('${at(p.von)} · ${datumText(p.datum)}'),
                 trailing: Row(
                   mainAxisSize: MainAxisSize.min,
@@ -727,7 +728,7 @@ class _CommunityPreiseState extends State<_CommunityPreise> {
                         style: text.titleMedium),
                     if (admin)
                       IconButton(
-                        tooltip: 'Entfernen',
+                        tooltip: tr('Entfernen'),
                         icon: const Icon(Icons.close, size: 18),
                         onPressed: () => fangDienst.gepruefterPreisEntfernen(
                             widget.g.id, p),
@@ -771,10 +772,10 @@ Future<void> preisErgaenzen(BuildContext context, Gewaesser g) async {
             children: [
               DropdownButtonFormField<String>(
                 initialValue: art,
-                decoration: const InputDecoration(labelText: 'Karte'),
+                decoration: InputDecoration(labelText: tr('Karte')),
                 items: [
                   for (final a in arten)
-                    DropdownMenuItem(value: a, child: Text(a)),
+                    DropdownMenuItem(value: a, child: T(a)),
                 ],
                 onChanged: (v) => setState(() => art = v!),
               ),
@@ -782,18 +783,18 @@ Future<void> preisErgaenzen(BuildContext context, Gewaesser g) async {
                 controller: euro,
                 keyboardType:
                     const TextInputType.numberWithOptions(decimal: true),
-                decoration: const InputDecoration(
-                    labelText: 'Preis', suffixText: '€'),
+                decoration: InputDecoration(
+                    labelText: tr('Preis'), suffixText: '€'),
               ),
               TextField(
                 controller: notiz,
                 maxLength: 300,
-                decoration: const InputDecoration(
-                  labelText: 'Woher weißt du das? (optional)',
-                  hintText: 'z. B. Aushang am Gewässer, Website, Jahr',
+                decoration: InputDecoration(
+                  labelText: tr('Woher weißt du das? (optional)'),
+                  hintText: tr('z. B. Aushang am Gewässer, Website, Jahr'),
                 ),
               ),
-              const Text('Ein Admin prüft den Preis, bevor er für alle '
+              const T('Ein Admin prüft den Preis, bevor er für alle '
                   'sichtbar wird.'),
             ],
           ),
@@ -801,11 +802,11 @@ Future<void> preisErgaenzen(BuildContext context, Gewaesser g) async {
         actions: [
           TextButton(
             onPressed: () => Navigator.pop(context, false),
-            child: const Text('Abbrechen'),
+            child: const T('Abbrechen'),
           ),
           FilledButton(
             onPressed: () => Navigator.pop(context, true),
-            child: const Text('Vorschlagen'),
+            child: const T('Vorschlagen'),
           ),
         ],
       ),
@@ -859,14 +860,14 @@ class _BeisszeitKarteState extends State<BeisszeitKarte> {
           future: _tage,
           builder: (context, snap) {
             if (snap.hasError) {
-              return const Text('Beißzeit gerade nicht verfügbar.');
+              return const T('Beißzeit gerade nicht verfügbar.');
             }
             if (!snap.hasData) {
               return const SizedBox(
                   height: 40, child: Center(child: CircularProgressIndicator()));
             }
             final tage = snap.data!;
-            if (tage.isEmpty) return const Text('Keine Daten.');
+            if (tage.isEmpty) return const T('Keine Daten.');
             final heute = tage.first;
             return Column(
               crossAxisAlignment: CrossAxisAlignment.start,
@@ -876,10 +877,10 @@ class _BeisszeitKarteState extends State<BeisszeitKarte> {
                 Text('Heute: ${heute.fische}  (${heute.punkte}/5)',
                     style: Theme.of(context).textTheme.titleLarge),
                 for (final g in heute.gruende) Text('• $g'),
-                const Text('• Beste Zeiten: Morgen- und Abenddämmerung'),
+                const T('• Beste Zeiten: Morgen- und Abenddämmerung'),
                 const SizedBox(height: 8),
                 const Row(children: [
-                  Text('Nächste Tage  '),
+                  T('Nächste Tage  '),
                   PremiumMarke(),
                 ]),
                 const SizedBox(height: 4),
@@ -890,14 +891,14 @@ class _BeisszeitKarteState extends State<BeisszeitKarte> {
                         child: Column(
                           children: [
                             Text(_wochentage[t.tag.weekday - 1]),
-                            Text(t.fische, style: const TextStyle(fontSize: 11)),
+                            T(t.fische, style: const TextStyle(fontSize: 11)),
                           ],
                         ),
                       ),
                   ],
                 ),
                 const SizedBox(height: 6),
-                Text('Faustregel aus Luftdruck, Mond, Wolken und Wind – '
+                T('Faustregel aus Luftdruck, Mond, Wolken und Wind – '
                     'keine Garantie 😉',
                     style: Theme.of(context).textTheme.bodySmall),
               ],
@@ -935,12 +936,12 @@ class _AbflussKarteState extends State<AbflussKarte> {
               onPressed: () => launchUrl(Uri.parse('https://ehyd.gv.at'),
                   mode: LaunchMode.externalApplication),
               icon: const Icon(Icons.open_in_new, size: 18),
-              label: const Text('Offizielle Pegel (eHYD)'),
+              label: const T('Offizielle Pegel (eHYD)'),
             );
             if (snap.hasError || (a != null && a.werte.isEmpty)) {
               return Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
-                children: [const Text('💧 Abfluss gerade nicht verfügbar.'), link],
+                children: [const T('💧 Abfluss gerade nicht verfügbar.'), link],
               );
             }
             if (a == null) {
@@ -974,7 +975,7 @@ class _AbflussKarteState extends State<AbflussKarte> {
                           ? 'Weniger Wasser als üblich.'
                           : 'Etwa normale Wasserführung.'),
                 const SizedBox(height: 8),
-                const Row(children: [Text('Verlauf 14 Tage  '), PremiumMarke()]),
+                const Row(children: [T('Verlauf 14 Tage  '), PremiumMarke()]),
                 const SizedBox(height: 4),
                 SizedBox(
                   height: 50,
@@ -1002,7 +1003,7 @@ class _AbflussKarteState extends State<AbflussKarte> {
                     ],
                   ),
                 ),
-                Text('Links vergangene Woche, rechts Vorhersage. Modelldaten '
+                T('Links vergangene Woche, rechts Vorhersage. Modelldaten '
                     '(Open-Meteo/GloFAS), bei kleinen Bächen ungenau.',
                     style: text.bodySmall),
                 link,
@@ -1028,9 +1029,9 @@ class DaemmerungKarte extends StatelessWidget {
     Widget zeile(String icon, String text, String zeit) => Padding(
           padding: const EdgeInsets.symmetric(vertical: 2),
           child: Row(children: [
-            SizedBox(width: 28, child: Text(icon)),
-            Expanded(child: Text(text)),
-            Text(zeit, style: const TextStyle(fontWeight: FontWeight.w600)),
+            SizedBox(width: 28, child: T(icon)),
+            Expanded(child: T(text)),
+            T(zeit, style: const TextStyle(fontWeight: FontWeight.w600)),
           ]),
         );
     return Card(
@@ -1048,7 +1049,7 @@ class DaemmerungKarte extends StatelessWidget {
             zeile('🌇', 'Sonnenuntergang', u(z.untergang)),
             zeile('🌌', 'Abenddämmerung endet', u(z.abenddaemmerung)),
             const SizedBox(height: 4),
-            Text('Die Dämmerung ist meist die beste Beißzeit – vor allem für '
+            T('Die Dämmerung ist meist die beste Beißzeit – vor allem für '
                 'Zander, Hecht und Forelle.',
                 style: Theme.of(context).textTheme.bodySmall),
           ],
@@ -1079,7 +1080,7 @@ class _WasBeisstKarteState extends State<WasBeisstKarte> {
         child: FutureBuilder<List<Fang>>(
           future: _faenge,
           builder: (context, snap) {
-            if (snap.hasError) return const Text('🎣 Fänge gerade nicht verfügbar.');
+            if (snap.hasError) return const T('🎣 Fänge gerade nicht verfügbar.');
             if (!snap.hasData) {
               return const SizedBox(
                   height: 40, child: Center(child: CircularProgressIndicator()));
@@ -1110,7 +1111,7 @@ class _WasBeisstKarteState extends State<WasBeisstKarte> {
                 const Titel('🎣 Was beißt gerade?'),
                 const SizedBox(height: 6),
                 if (letzter == null)
-                  const Text('Hier wurde noch nichts geteilt – sei die oder '
+                  const T('Hier wurde noch nichts geteilt – sei die oder '
                       'der Erste!')
                 else
                   Text('Letzter Fang: ${fischById(letzter.fischId)?.name ?? ''}'
@@ -1119,7 +1120,7 @@ class _WasBeisstKarteState extends State<WasBeisstKarte> {
                 if (neu.isNotEmpty) ...[
                   const SizedBox(height: 8),
                   const Row(children: [
-                    Text('Letzte 14 Tage  '),
+                    T('Letzte 14 Tage  '),
                     PremiumMarke(),
                   ]),
                   Text('${neu.length} Fänge · Fische: '
@@ -1128,7 +1129,7 @@ class _WasBeisstKarteState extends State<WasBeisstKarte> {
                 ],
                 if (alleArten.isNotEmpty) ...[
                   const SizedBox(height: 8),
-                  const Text('Hier schon gefangen:'),
+                  const T('Hier schon gefangen:'),
                   const SizedBox(height: 4),
                   Wrap(
                     spacing: 6,
@@ -1145,7 +1146,7 @@ class _WasBeisstKarteState extends State<WasBeisstKarte> {
                   ),
                 ],
                 const SizedBox(height: 4),
-                Text('Aus öffentlich geteilten Fängen der Community.',
+                T('Aus öffentlich geteilten Fängen der Community.',
                     style: text.bodySmall),
               ],
             );
@@ -1196,9 +1197,9 @@ class _BewertungenKarteState extends State<BewertungenKarte> {
                 controller: tipp,
                 maxLines: 3,
                 maxLength: 300,
-                decoration: const InputDecoration(
-                  hintText: 'Tipp für andere, z. B. Parkplatz, beste Stelle, '
-                      'Köder …',
+                decoration: InputDecoration(
+                  hintText: tr('Tipp für andere, z. B. Parkplatz, beste Stelle, '
+                      'Köder …'),
                 ),
               ),
             ],
@@ -1206,10 +1207,10 @@ class _BewertungenKarteState extends State<BewertungenKarte> {
           actions: [
             TextButton(
                 onPressed: () => Navigator.pop(context, false),
-                child: const Text('Abbrechen')),
+                child: const T('Abbrechen')),
             FilledButton(
                 onPressed: () => Navigator.pop(context, true),
-                child: const Text('Speichern')),
+                child: const T('Speichern')),
           ],
         ),
       ),
@@ -1234,7 +1235,7 @@ class _BewertungenKarteState extends State<BewertungenKarte> {
         return Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            Text('⭐ Bewertungen', style: text.titleMedium),
+            T('⭐ Bewertungen', style: text.titleMedium),
             const SizedBox(height: 4),
             Text(liste.isEmpty
                 ? 'Noch keine Bewertungen.'
@@ -1251,7 +1252,7 @@ class _BewertungenKarteState extends State<BewertungenKarte> {
                 contentPadding: EdgeInsets.zero,
                 title: Text('${'★' * b.sterne}${'☆' * (5 - b.sterne)}  '
                     '${at(b.nutzerName)}'),
-                subtitle: b.tipp.isEmpty ? null : Text(b.tipp),
+                subtitle: b.tipp.isEmpty ? null : T(b.tipp),
                 trailing: b.uid == konto.uid || konto.istAdmin
                     ? IconButton(
                         icon: const Icon(Icons.delete_outline, size: 18),
@@ -1302,7 +1303,7 @@ class _GepruefteInfosKarteState extends State<GepruefteInfosKarte> {
                         child: Titel('🙋 Von Anglern ergänzt (geprüft)')),
                     if (admin)
                       IconButton(
-                        tooltip: 'Alle entfernen',
+                        tooltip: tr('Alle entfernen'),
                         icon: const Icon(Icons.delete_outline),
                         onPressed: () =>
                             fangDienst.gepruefteInfosLoeschen(widget.g.id),
@@ -1326,13 +1327,13 @@ class _GepruefteInfosKarteState extends State<GepruefteInfosKarte> {
                 for (final e in infos.eintraege) ...[
                   const Divider(),
                   if (e['verkauf'] case final String v) Text('🎫 $v'),
-                  if (e['text'] case final String t) Text(t),
+                  if (e['text'] case final String t) T(t),
                   if (e['url'] case final String u)
                     TextButton.icon(
                       onPressed: () => launchUrl(Uri.parse(u),
                           mode: LaunchMode.externalApplication),
                       icon: const Icon(Icons.open_in_new, size: 18),
-                      label: Text(u, overflow: TextOverflow.ellipsis),
+                      label: T(u, overflow: TextOverflow.ellipsis),
                     ),
                   Text('von ${at(e['von'] as String? ?? '')}',
                       style: text.bodySmall),
@@ -1406,7 +1407,7 @@ class InfoKnoepfe extends StatelessWidget {
                 child: OutlinedButton.icon(
                   onPressed: () => _wuenschen(context),
                   icon: const Icon(Icons.record_voice_over_outlined),
-                  label: const Text('Mehr Infos wünschen'),
+                  label: const T('Mehr Infos wünschen'),
                 ),
               ),
               const SizedBox(width: 8),
@@ -1418,7 +1419,7 @@ class InfoKnoepfe extends StatelessWidget {
                         builder: (_) => InfosErgaenzenScreen(g)));
                   },
                   icon: const Icon(Icons.edit_note),
-                  label: const Text('Infos ergänzen'),
+                  label: const T('Infos ergänzen'),
                 ),
               ),
             ],
@@ -1502,12 +1503,12 @@ class _InfosErgaenzenScreenState extends State<InfosErgaenzenScreen> {
       body: ListView(
         padding: const EdgeInsets.all(16),
         children: [
-          Text('Welche Fische gibt es hier?', style: text.titleMedium),
+          T('Welche Fische gibt es hier?', style: text.titleMedium),
           const SizedBox(height: 6),
           TextField(
-            decoration: const InputDecoration(
+            decoration: InputDecoration(
               prefixIcon: Icon(Icons.search),
-              hintText: 'Fisch suchen',
+              hintText: tr('Fisch suchen'),
               isDense: true,
             ),
             onChanged: (v) => setState(() => _suche = v.trim()),
@@ -1519,7 +1520,7 @@ class _InfosErgaenzenScreenState extends State<InfosErgaenzenScreen> {
             children: [
               for (final f in auswahl)
                 FilterChip(
-                  label: Text(f.name),
+                  label: T(f.name),
                   selected: _fische.contains(f.id),
                   onSelected: (an) => setState(
                       () => an ? _fische.add(f.id) : _fische.remove(f.id)),
@@ -1530,30 +1531,30 @@ class _InfosErgaenzenScreenState extends State<InfosErgaenzenScreen> {
           TextField(
             controller: _verkauf,
             maxLength: 300,
-            decoration: const InputDecoration(
-              labelText: 'Wo gibt es die Lizenz / Tageskarte?',
-              hintText: 'z. B. Gasthaus Post, Verein XY, hejfish',
+            decoration: InputDecoration(
+              labelText: tr('Wo gibt es die Lizenz / Tageskarte?'),
+              hintText: tr('z. B. Gasthaus Post, Verein XY, hejfish'),
             ),
           ),
           TextField(
             controller: _url,
             maxLength: 300,
             keyboardType: TextInputType.url,
-            decoration: const InputDecoration(labelText: 'Website (optional)'),
+            decoration: InputDecoration(labelText: tr('Website (optional)')),
           ),
           TextField(
             controller: _text,
             maxLength: 1000,
             maxLines: 4,
-            decoration: const InputDecoration(
-              labelText: 'Sonstiges (Regeln, Tipps, Preise …)',
+            decoration: InputDecoration(
+              labelText: tr('Sonstiges (Regeln, Tipps, Preise …)'),
             ),
           ),
           const SizedBox(height: 8),
           FilledButton.icon(
             onPressed: _sendet ? null : _senden,
             icon: const Icon(Icons.send),
-            label: const Text('Zur Prüfung schicken'),
+            label: const T('Zur Prüfung schicken'),
           ),
           const SizedBox(height: 8),
           const HinweisKarte(
@@ -1614,7 +1615,7 @@ class SchonzeitCountdown extends StatelessWidget {
                     children: [
                       Text('${offen ? '✅' : '⏳'} $name',
                           style: Theme.of(context).textTheme.labelLarge),
-                      Text(text, style: Theme.of(context).textTheme.bodySmall),
+                      T(text, style: Theme.of(context).textTheme.bodySmall),
                     ],
                   ),
                 ),
@@ -1654,7 +1655,7 @@ class _WassertempKarteState extends State<WassertempKarte> {
     final grad = await showDialog<double>(
       context: context,
       builder: (context) => AlertDialog(
-        title: const Text('Wassertemperatur gemessen'),
+        title: const T('Wassertemperatur gemessen'),
         content: TextField(
           controller: eingabe,
           autofocus: true,
@@ -1664,12 +1665,12 @@ class _WassertempKarteState extends State<WassertempKarte> {
         actions: [
           TextButton(
               onPressed: () => Navigator.pop(context),
-              child: const Text('Abbrechen')),
+              child: const T('Abbrechen')),
           FilledButton(
             onPressed: () => Navigator.pop(context,
                 double.tryParse(eingabe.text.replaceAll(',', '.').trim()) ??
                     double.nan),
-            child: const Text('Speichern'),
+            child: const T('Speichern'),
           ),
         ],
       ),
@@ -1750,9 +1751,9 @@ class _WassertempKarteState extends State<WassertempKarte> {
               TextButton.icon(
                 onPressed: _melden,
                 icon: const Icon(Icons.thermostat, size: 18),
-                label: const Text('Selbst gemessen? Eintragen'),
+                label: const T('Selbst gemessen? Eintragen'),
               ),
-            Text('Die Schätzung ist nur ein grober Richtwert.',
+            T('Die Schätzung ist nur ein grober Richtwert.',
                 style: text.bodySmall),
           ],
         ),

@@ -7,6 +7,7 @@ import '../main.dart';
 import 'pruefungsmodus_screen.dart';
 import 'widgets.dart';
 import '../services/fern_konfig.dart';
+import '../i18n/sprache.dart';
 
 const _fragenProRunde = 10;
 
@@ -63,7 +64,7 @@ class _PruefungScreenState extends State<PruefungScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: const Text('Fischerprüfung üben')),
+      appBar: AppBar(title: const T('Fischerprüfung üben')),
       body: Padding(
         padding: const EdgeInsets.all(16),
         child: switch (_runde) {
@@ -97,14 +98,14 @@ class _PruefungScreenState extends State<PruefungScreen> {
         FilledButton.icon(
           onPressed: _start,
           icon: const Icon(Icons.play_arrow),
-          label: const Text('Runde starten'),
+          label: const T('Runde starten'),
         ),
         const SizedBox(height: 8),
         OutlinedButton.icon(
           onPressed: () => Navigator.of(context).push(MaterialPageRoute(
               builder: (_) => const PruefungsModusScreen())),
           icon: const Icon(Icons.timer_outlined),
-          label: const Text('⭐ Prüfungsmodus (25 Fragen, 15 Minuten)'),
+          label: const T('⭐ Prüfungsmodus (25 Fragen, 15 Minuten)'),
         ),
         const Spacer(),
         const HinweisKarte(
@@ -124,7 +125,7 @@ class _PruefungScreenState extends State<PruefungScreen> {
         const SizedBox(height: 8),
         Text('Frage ${_nummer + 1} von ${_runde!.length} · ${frage.thema}'),
         const SizedBox(height: 16),
-        Text(frage.text, style: Theme.of(context).textTheme.titleLarge),
+        T(frage.text, style: Theme.of(context).textTheme.titleLarge),
         const SizedBox(height: 16),
         for (final a in _antworten)
           Padding(
@@ -142,7 +143,7 @@ class _PruefungScreenState extends State<PruefungScreen> {
                             : null,
               ),
               onPressed: () => _waehlen(a),
-              child: Text(a),
+              child: T(a),
             ),
           ),
         if (_gewaehlt != null) ...[
@@ -153,7 +154,7 @@ class _PruefungScreenState extends State<PruefungScreen> {
             icon: _gewaehlt == richtig ? Icons.check_circle : Icons.cancel,
           ),
           const SizedBox(height: 12),
-          FilledButton(onPressed: _weiter, child: const Text('Weiter')),
+          FilledButton(onPressed: _weiter, child: const T('Weiter')),
         ],
       ],
     );
@@ -175,7 +176,7 @@ class _PruefungScreenState extends State<PruefungScreen> {
         Text(gut ? 'Petri Heil – das sitzt!' : 'Weiter üben, du schaffst das!',
             textAlign: TextAlign.center),
         const SizedBox(height: 24),
-        FilledButton(onPressed: _start, child: const Text('Neue Runde')),
+        FilledButton(onPressed: _start, child: const T('Neue Runde')),
       ],
     );
   }

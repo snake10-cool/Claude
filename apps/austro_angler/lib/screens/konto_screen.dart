@@ -6,6 +6,7 @@ import '../services/konto.dart';
 import 'profil_screen.dart';
 import 'vereine_screen.dart';
 import 'widgets.dart';
+import '../i18n/sprache.dart';
 
 class KontoScreen extends StatelessWidget {
   const KontoScreen({super.key});
@@ -14,7 +15,7 @@ class KontoScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     final konto = KontoScope.of(context);
     return Scaffold(
-      appBar: AppBar(title: const Text('Konto')),
+      appBar: AppBar(title: const T('Konto')),
       body: konto == null
           ? const Padding(
               padding: EdgeInsets.all(16),
@@ -77,31 +78,31 @@ class _Profil extends StatelessWidget {
     final ok = await showDialog<bool>(
       context: context,
       builder: (context) => AlertDialog(
-        title: const Text('Konto löschen?'),
+        title: const T('Konto löschen?'),
         content: Column(
           mainAxisSize: MainAxisSize.min,
           children: [
-            const Text('Alle deine Fänge, Fotos und dein Name werden '
+            const T('Alle deine Fänge, Fotos und dein Name werden '
                 'endgültig gelöscht. Das kann man nicht rückgängig machen.'),
             const SizedBox(height: 12),
             TextField(
               controller: passwort,
               obscureText: true,
-              decoration: const InputDecoration(labelText: 'Passwort'),
+              decoration: InputDecoration(labelText: tr('Passwort')),
             ),
           ],
         ),
         actions: [
           TextButton(
             onPressed: () => Navigator.pop(context, false),
-            child: const Text('Abbrechen'),
+            child: const T('Abbrechen'),
           ),
           FilledButton(
             style: FilledButton.styleFrom(
               backgroundColor: Theme.of(context).colorScheme.error,
             ),
             onPressed: () => Navigator.pop(context, true),
-            child: const Text('Endgültig löschen'),
+            child: const T('Endgültig löschen'),
           ),
         ],
       ),
@@ -148,7 +149,7 @@ class _Profil extends StatelessWidget {
             child: Center(
               child: Chip(
                 avatar: Icon(Icons.admin_panel_settings, size: 18),
-                label: Text('Administrator'),
+                label: T('Administrator'),
               ),
             ),
           ),
@@ -160,7 +161,7 @@ class _Profil extends StatelessWidget {
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  const Text('📧 Bitte bestätige deine E-Mail-Adresse. Wir '
+                  const T('📧 Bitte bestätige deine E-Mail-Adresse. Wir '
                       'haben dir einen Link geschickt (auch im Spam-Ordner '
                       'schauen).'),
                   const SizedBox(height: 8),
@@ -174,7 +175,7 @@ class _Profil extends StatelessWidget {
                             meldung(context, 'Noch nicht bestätigt.');
                           }
                         },
-                        child: const Text('Ich habe bestätigt'),
+                        child: const T('Ich habe bestätigt'),
                       ),
                       TextButton(
                         onPressed: () async {
@@ -187,7 +188,7 @@ class _Profil extends StatelessWidget {
                             if (context.mounted) meldung(context, '$e');
                           }
                         },
-                        child: const Text('Erneut senden'),
+                        child: const T('Erneut senden'),
                       ),
                     ],
                   ),
@@ -200,15 +201,15 @@ class _Profil extends StatelessWidget {
             child: ListTile(
               leading: const Icon(Icons.cloud_upload_outlined),
               title: Text('$lokal Fänge nur auf diesem Handy'),
-              subtitle: const Text('Ins Konto hochladen (zuerst privat)'),
+              subtitle: const T('Ins Konto hochladen (zuerst privat)'),
               onTap: () => _hochladen(context),
             ),
           ),
         Card(
           child: ListTile(
             leading: const Icon(Icons.badge_outlined),
-            title: const Text('Mein öffentliches Profil'),
-            subtitle: const Text('So sehen dich andere'),
+            title: const T('Mein öffentliches Profil'),
+            subtitle: const T('So sehen dich andere'),
             trailing: const Icon(Icons.chevron_right),
             onTap: () => profilOeffnen(context, konto.uid!, konto.name ?? ''),
           ),
@@ -216,7 +217,7 @@ class _Profil extends StatelessWidget {
         Card(
           child: ListTile(
             leading: const Icon(Icons.groups_2_outlined),
-            title: const Text('Mein Verein'),
+            title: const T('Mein Verein'),
             subtitle: Text(konto.verein.isEmpty
                 ? 'Freiwillig – für die Vereins-Rangliste'
                 : konto.verein),
@@ -234,14 +235,14 @@ class _Profil extends StatelessWidget {
                   title: Text(at(e.value)),
                   trailing: TextButton(
                     onPressed: () => fangDienst.entblocken(konto.uid!, e.key),
-                    child: const Text('Aufheben'),
+                    child: const T('Aufheben'),
                   ),
                 ),
             ],
           ),
         ListTile(
           leading: const Icon(Icons.logout),
-          title: const Text('Abmelden'),
+          title: const T('Abmelden'),
           onTap: () {
             Navigator.of(context).popUntil((r) => r.isFirst);
             konto.abmelden();
@@ -250,7 +251,7 @@ class _Profil extends StatelessWidget {
         ListTile(
           leading: Icon(Icons.delete_forever,
               color: Theme.of(context).colorScheme.error),
-          title: const Text('Konto und alle Daten löschen'),
+          title: const T('Konto und alle Daten löschen'),
           onTap: () => _loeschen(context),
         ),
       ],
@@ -327,8 +328,8 @@ class _AnmeldenState extends State<AnmeldeFormular> {
       children: [
         SegmentedButton<bool>(
           segments: const [
-            ButtonSegment(value: false, label: Text('Anmelden')),
-            ButtonSegment(value: true, label: Text('Registrieren')),
+            ButtonSegment(value: false, label: T('Anmelden')),
+            ButtonSegment(value: true, label: T('Registrieren')),
           ],
           selected: {_neu},
           onSelectionChanged: (s) => setState(() {
@@ -340,10 +341,10 @@ class _AnmeldenState extends State<AnmeldeFormular> {
         if (_neu) ...[
           TextField(
             controller: _name,
-            decoration: const InputDecoration(
-              labelText: 'Dein @Name (einzigartig, öffentlich)',
+            decoration: InputDecoration(
+              labelText: tr('Dein @Name (einzigartig, öffentlich)'),
               prefixText: '@',
-              helperText: 'Kein echter Name nötig, z. B. hechtjaeger99',
+              helperText: tr('Kein echter Name nötig, z. B. hechtjaeger99'),
             ),
           ),
           const SizedBox(height: 12),
@@ -352,13 +353,13 @@ class _AnmeldenState extends State<AnmeldeFormular> {
           controller: _email,
           keyboardType: TextInputType.emailAddress,
           autofillHints: const [AutofillHints.email],
-          decoration: const InputDecoration(labelText: 'E-Mail'),
+          decoration: InputDecoration(labelText: tr('E-Mail')),
         ),
         const SizedBox(height: 12),
         TextField(
           controller: _passwort,
           obscureText: true,
-          decoration: const InputDecoration(labelText: 'Passwort'),
+          decoration: InputDecoration(labelText: tr('Passwort')),
           onSubmitted: (_) => _los(),
         ),
         if (_neu)
@@ -366,7 +367,7 @@ class _AnmeldenState extends State<AnmeldeFormular> {
             contentPadding: EdgeInsets.zero,
             value: _agb,
             onChanged: (v) => setState(() => _agb = v ?? false),
-            title: const Text(
+            title: const T(
               'Ich akzeptiere die Nutzungsbedingungen und halte mich an die '
               'Regeln: keine Beleidigungen, nur eigene Fotos, keine '
               'untermaßigen oder geschonten Fische entnehmen. Ich bin '
@@ -379,11 +380,11 @@ class _AnmeldenState extends State<AnmeldeFormular> {
             children: [
               TextButton(
                 onPressed: () => webseiteOeffnen('nutzungsbedingungen'),
-                child: const Text('Nutzungsbedingungen'),
+                child: const T('Nutzungsbedingungen'),
               ),
               TextButton(
                 onPressed: () => webseiteOeffnen('datenschutz'),
-                child: const Text('Datenschutz'),
+                child: const T('Datenschutz'),
               ),
             ],
           ),
@@ -403,7 +404,7 @@ class _AnmeldenState extends State<AnmeldeFormular> {
         if (!_neu)
           TextButton(
             onPressed: _vergessen,
-            child: const Text('Passwort vergessen?'),
+            child: const T('Passwort vergessen?'),
           ),
         const SizedBox(height: 16),
         const HinweisKarte(
@@ -432,8 +433,8 @@ class AnmeldeSeite extends StatelessWidget {
               children: [
                 const SizedBox(height: 24),
                 const Text('🎣', style: TextStyle(fontSize: 56)),
-                Text('Austro Angler', style: text.headlineMedium),
-                const Text('Fischen im Bezirk Braunau und Umgebung'),
+                T('Austro Angler', style: text.headlineMedium),
+                const T('Fischen im Bezirk Braunau und Umgebung'),
                 const Expanded(child: AnmeldeFormular()),
               ],
             ),
@@ -450,7 +451,7 @@ Future<void> _vereinWaehlen(BuildContext context, Konto konto) async {
   final neu = await showDialog<String>(
     context: context,
     builder: (context) => AlertDialog(
-      title: const Text('Mein Verein'),
+      title: const T('Mein Verein'),
       content: Column(
         mainAxisSize: MainAxisSize.min,
         children: [
@@ -464,23 +465,23 @@ Future<void> _vereinWaehlen(BuildContext context, Konto konto) async {
               controller: controller,
               focusNode: focus,
               maxLength: 60,
-              decoration: const InputDecoration(
-                hintText: 'z. B. SAC Mattig Braunau',
+              decoration: InputDecoration(
+                hintText: tr('z. B. SAC Mattig Braunau'),
               ),
               onChanged: (v) => eingabe.text = v,
             ),
           ),
-          const Text('Leer lassen = kein Verein. Ab jetzt zählen deine '
+          const T('Leer lassen = kein Verein. Ab jetzt zählen deine '
               'neuen Fänge für deinen Verein.'),
         ],
       ),
       actions: [
         TextButton(
             onPressed: () => Navigator.pop(context),
-            child: const Text('Abbrechen')),
+            child: const T('Abbrechen')),
         FilledButton(
             onPressed: () => Navigator.pop(context, eingabe.text.trim()),
-            child: const Text('Speichern')),
+            child: const T('Speichern')),
       ],
     ),
   );
@@ -569,7 +570,7 @@ class _BestaetigenSeiteState extends State<BestaetigenSeite>
                     textAlign: TextAlign.center,
                     style: TextStyle(fontSize: 64)),
                 const SizedBox(height: 16),
-                Text('Bitte bestätige deine E-Mail',
+                T('Bitte bestätige deine E-Mail',
                     textAlign: TextAlign.center, style: text.headlineSmall),
                 const SizedBox(height: 12),
                 Text(
@@ -587,12 +588,12 @@ class _BestaetigenSeiteState extends State<BestaetigenSeite>
                 const SizedBox(height: 8),
                 OutlinedButton(
                   onPressed: _nochmalSenden,
-                  child: const Text('E-Mail nochmal senden'),
+                  child: const T('E-Mail nochmal senden'),
                 ),
                 const SizedBox(height: 8),
                 TextButton(
                   onPressed: konto.abmelden,
-                  child: const Text('Abmelden / andere E-Mail verwenden'),
+                  child: const T('Abmelden / andere E-Mail verwenden'),
                 ),
               ],
             ),

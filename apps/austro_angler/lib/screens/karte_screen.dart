@@ -11,6 +11,7 @@ import '../services/alle_gewaesser.dart';
 import 'gewaesser_screen.dart';
 import '../services/fern_konfig.dart';
 import 'widgets.dart';
+import '../i18n/sprache.dart';
 
 /// Öffnet einen Punkt in der Google-Maps-App (dort auch mit Route).
 Future<void> inGoogleMapsOeffnen(double lat, double lon) => launchUrl(
@@ -158,7 +159,7 @@ class _KarteScreenState extends State<KarteScreen> {
   Widget build(BuildContext context) {
     if (!funktionAn('karte')) {
       return Scaffold(
-          appBar: AppBar(title: const Text('Karte')),
+          appBar: AppBar(title: const T('Karte')),
           body: const FunktionAus('Die Karte'));
     }
     // Die Google-Karte gibt es nur in der Handy-App.
@@ -168,12 +169,12 @@ class _KarteScreenState extends State<KarteScreen> {
         (defaultTargetPlatform == TargetPlatform.android ||
             defaultTargetPlatform == TargetPlatform.iOS);
     return Scaffold(
-      appBar: AppBar(title: const Text('Karte')),
+      appBar: AppBar(title: const T('Karte')),
       body: !handy
           ? const Center(
               child: Padding(
                 padding: EdgeInsets.all(24),
-                child: Text('Die Karte gibt es in der Handy-App.',
+                child: T('Die Karte gibt es in der Handy-App.',
                     textAlign: TextAlign.center),
               ),
             )
@@ -209,7 +210,7 @@ class _KarteScreenState extends State<KarteScreen> {
                             FilterChip(
                               avatar: CircleAvatar(
                                   radius: 6, backgroundColor: a.farbe),
-                              label: Text(a.name),
+                              label: T(a.name),
                               selected: _zeigen.contains(a),
                               showCheckmark: false,
                               onSelected: (an) {
@@ -224,7 +225,7 @@ class _KarteScreenState extends State<KarteScreen> {
                         Card(
                           child: Padding(
                             padding: const EdgeInsets.all(8),
-                            child: Text(
+                            child: T(
                               'Viele Gewässer hier – hineinzoomen, um alle zu sehen.',
                               textAlign: TextAlign.center,
                               style: Theme.of(context).textTheme.bodySmall,
@@ -238,7 +239,7 @@ class _KarteScreenState extends State<KarteScreen> {
             ),
       floatingActionButton: handy
           ? FloatingActionButton.small(
-              tooltip: 'Zum Heimatort',
+              tooltip: tr('Zum Heimatort'),
               onPressed: () => _karte?.animateCamera(
                   CameraUpdate.newLatLngZoom(_start(context), 11)),
               child: const Icon(Icons.home_outlined),
@@ -285,7 +286,7 @@ class _Suche extends StatelessWidget {
             if (t.isNotEmpty) gewaehlt(t.first);
           },
           decoration: InputDecoration(
-            hintText: 'Gewässer suchen',
+            hintText: tr('Gewässer suchen'),
             prefixIcon: const Icon(Icons.search),
             filled: true,
             border: OutlineInputBorder(
@@ -313,7 +314,7 @@ class _Suche extends StatelessWidget {
                   ListTile(
                     dense: true,
                     leading: Text(g.ausOsm ? '📍' : '✅'),
-                    title: Text(g.anzeigeName),
+                    title: T(g.anzeigeName),
                     subtitle: Text([
                       g.typ.name,
                       if (g.bezirk.isNotEmpty) 'Bezirk ${g.bezirk}',

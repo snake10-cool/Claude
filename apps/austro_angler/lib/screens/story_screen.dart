@@ -12,6 +12,7 @@ import '../data/fische.dart';
 import '../models/fang.dart';
 import '../services/fang_dienst.dart';
 import 'widgets.dart';
+import '../i18n/sprache.dart';
 
 /// Macht aus einem Fang ein Bild zum Teilen (WhatsApp, Instagram …).
 class StoryScreen extends StatefulWidget {
@@ -57,7 +58,7 @@ class _StoryScreenState extends State<StoryScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: const Text('Fang teilen')),
+      appBar: AppBar(title: const T('Fang teilen')),
       body: ListView(
         padding: const EdgeInsets.all(16),
         children: [
@@ -75,7 +76,7 @@ class _StoryScreenState extends State<StoryScreen> {
           FilledButton.icon(
             onPressed: _teilt ? null : _teilen,
             icon: const Icon(Icons.share),
-            label: const Text('Bild teilen'),
+            label: const T('Bild teilen'),
           ),
         ],
       ),
@@ -109,7 +110,7 @@ class _StoryKarte extends StatelessWidget {
         crossAxisAlignment: CrossAxisAlignment.start,
         mainAxisSize: MainAxisSize.min,
         children: [
-          const Text('🎣 PETRI HEIL!',
+          const T('🎣 PETRI HEIL!',
               style: TextStyle(color: Colors.amber, fontSize: 22,
                   fontWeight: FontWeight.w800, letterSpacing: 1.5)),
           const SizedBox(height: 10),
@@ -155,7 +156,7 @@ class _StoryKarte extends StatelessWidget {
                       style: weiss.copyWith(fontWeight: FontWeight.w600)),
                 ),
               const Spacer(),
-              Text('Austro Angler',
+              T('Austro Angler',
                   style: weiss.copyWith(fontSize: 12, color: Colors.white70)),
             ],
           ),

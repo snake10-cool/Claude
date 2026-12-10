@@ -11,6 +11,7 @@ import '../main.dart';
 import '../models/fang.dart';
 import '../services/fang_dienst.dart';
 import 'widgets.dart';
+import '../i18n/sprache.dart';
 
 const _monate = ['Jänner', 'Februar', 'März', 'April', 'Mai', 'Juni', 'Juli',
   'August', 'September', 'Oktober', 'November', 'Dezember'];
@@ -113,7 +114,7 @@ class _AngeljahrScreenState extends State<AngeljahrScreen> {
         .length;
 
     return Scaffold(
-      appBar: AppBar(title: const Text('Dein Angeljahr ⭐')),
+      appBar: AppBar(title: const T('Dein Angeljahr ⭐')),
       body: ListView(
         padding: const EdgeInsets.all(16),
         children: [
@@ -175,7 +176,7 @@ class _AngeljahrScreenState extends State<AngeljahrScreen> {
                     if (_schneidertage != null && _schneidertage! > 0)
                       _Zahl('$_schneidertage', 'Schneidertage – gehört dazu 😅'),
                     const SizedBox(height: 16),
-                    const Text('🎣 Austro Angler',
+                    const T('🎣 Austro Angler',
                         style: TextStyle(color: Colors.white70)),
                   ],
                 ),
@@ -186,12 +187,12 @@ class _AngeljahrScreenState extends State<AngeljahrScreen> {
           FilledButton.icon(
             onPressed: _teilt || f.isEmpty ? null : _teilen,
             icon: const Icon(Icons.share),
-            label: const Text('Als Bild teilen'),
+            label: const T('Als Bild teilen'),
           ),
           if (f.isEmpty)
             const Padding(
               padding: EdgeInsets.only(top: 8),
-              child: Text('In diesem Jahr noch keine Fänge eingetragen.'),
+              child: T('In diesem Jahr noch keine Fänge eingetragen.'),
             ),
         ],
       ),
@@ -212,12 +213,12 @@ class _Zahl extends StatelessWidget {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          Text(wert,
+          T(wert,
               style: const TextStyle(
                   fontSize: 24,
                   fontWeight: FontWeight.bold,
                   color: Color(0xFFFFD54F))),
-          Text(text),
+          T(text),
         ],
       ),
     );

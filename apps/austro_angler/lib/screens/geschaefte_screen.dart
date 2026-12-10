@@ -7,6 +7,7 @@ import '../services/alle_gewaesser.dart';
 import 'melden.dart';
 import 'widgets.dart';
 import 'karte_screen.dart';
+import '../i18n/sprache.dart';
 
 /// Angelgeschäfte aus OpenStreetMap.
 class GeschaefteScreen extends StatelessWidget {
@@ -19,7 +20,7 @@ class GeschaefteScreen extends StatelessWidget {
         ? null
         : LatLng(speicher.heimatLat!, speicher.heimatLon!);
     return Scaffold(
-      appBar: AppBar(title: const Text('Angelgeschäfte')),
+      appBar: AppBar(title: const T('Angelgeschäfte')),
       body: ListenableBuilder(
         listenable: alleGewaesser,
         builder: (context, _) {
@@ -50,13 +51,13 @@ class GeschaefteScreen extends StatelessWidget {
               else if (liste.isEmpty)
                 const Padding(
                   padding: EdgeInsets.all(16),
-                  child: Text('Hier ist noch kein Angelgeschäft eingetragen.'),
+                  child: T('Hier ist noch kein Angelgeschäft eingetragen.'),
                 ),
               for (final l in liste)
                 Card(
                   child: ListTile(
                     leading: const CircleAvatar(child: Icon(Icons.storefront)),
-                    title: Text(l.name),
+                    title: T(l.name),
                     subtitle: Text([
                       if (l.adresse.isNotEmpty) l.adresse else l.ort,
                       if (heimat != null) '${km(l)} km',
@@ -76,10 +77,10 @@ class GeschaefteScreen extends StatelessWidget {
                       'für die Mattig).',
                 ),
                 icon: const Icon(Icons.add_business_outlined),
-                label: const Text('Geschäft fehlt? Vorschlagen'),
+                label: const T('Geschäft fehlt? Vorschlagen'),
               ),
               const SizedBox(height: 8),
-              Text(
+              T(
                 'Daten © OpenStreetMap-Mitwirkende (ODbL). Öffnungszeiten ohne '
                 'Gewähr.',
                 style: Theme.of(context).textTheme.bodySmall,
@@ -103,7 +104,7 @@ Future<void> geschaeftZeigen(BuildContext context, Angelgeschaeft l) =>
             mainAxisSize: MainAxisSize.min,
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              Text(l.name, style: Theme.of(context).textTheme.titleLarge),
+              T(l.name, style: Theme.of(context).textTheme.titleLarge),
               Text([l.ort, 'Bezirk ${l.bezirk}']
                   .where((t) => t.isNotEmpty)
                   .join(' · ')),
@@ -120,21 +121,21 @@ Future<void> geschaeftZeigen(BuildContext context, Angelgeschaeft l) =>
                     onPressed: () => inGoogleMapsOeffnen(
                         l.position.latitude, l.position.longitude),
                     icon: const Icon(Icons.map_outlined),
-                    label: const Text('In Google Maps öffnen'),
+                    label: const T('In Google Maps öffnen'),
                   ),
                   if (l.telefon.isNotEmpty)
                     OutlinedButton.icon(
                       onPressed: () => launchUrl(
                           Uri.parse('tel:${l.telefon.replaceAll(' ', '')}')),
                       icon: const Icon(Icons.phone),
-                      label: const Text('Anrufen'),
+                      label: const T('Anrufen'),
                     ),
                   if (l.website.isNotEmpty)
                     OutlinedButton.icon(
                       onPressed: () => launchUrl(Uri.parse(l.website),
                           mode: LaunchMode.externalApplication),
                       icon: const Icon(Icons.open_in_new),
-                      label: const Text('Website'),
+                      label: const T('Website'),
                     ),
                 ],
               ),

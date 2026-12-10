@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import '../main.dart';
 import '../services/fang_dienst.dart';
 import 'widgets.dart';
+import '../i18n/sprache.dart';
 
 const _arten = ['Rute', 'Rolle', 'Schnur', 'Montage', 'Sonstiges'];
 
@@ -35,7 +36,7 @@ class _AusruestungScreenState extends State<AusruestungScreen> {
                   children: [
                     for (final a in _arten)
                       ChoiceChip(
-                        label: Text(a),
+                        label: T(a),
                         selected: art == a,
                         onSelected: (_) => setState(() => art = a),
                       ),
@@ -44,14 +45,14 @@ class _AusruestungScreenState extends State<AusruestungScreen> {
                 TextField(
                   controller: name,
                   maxLength: 100,
-                  decoration: const InputDecoration(
-                      labelText: 'Name', hintText: 'z. B. Spinnrute 2,40 m'),
+                  decoration: InputDecoration(
+                      labelText: tr('Name'), hintText: tr('z. B. Spinnrute 2,40 m')),
                 ),
                 TextField(
                   controller: notiz,
                   maxLength: 300,
-                  decoration: const InputDecoration(
-                      labelText: 'Notiz', hintText: 'Wurfgewicht, Marke …'),
+                  decoration: InputDecoration(
+                      labelText: tr('Notiz'), hintText: tr('Wurfgewicht, Marke …')),
                 ),
               ],
             ),
@@ -59,7 +60,7 @@ class _AusruestungScreenState extends State<AusruestungScreen> {
           actions: [
             TextButton(
                 onPressed: () => Navigator.pop(context, false),
-                child: const Text('Abbrechen')),
+                child: const T('Abbrechen')),
             // Ohne Namen geht nichts – Knopf erst aktiv, wenn einer da ist.
             ListenableBuilder(
               listenable: name,
@@ -67,7 +68,7 @@ class _AusruestungScreenState extends State<AusruestungScreen> {
                   onPressed: name.text.trim().isEmpty
                       ? null
                       : () => Navigator.pop(context, true),
-                  child: const Text('Speichern')),
+                  child: const T('Speichern')),
             ),
           ],
         ),
@@ -92,7 +93,7 @@ class _AusruestungScreenState extends State<AusruestungScreen> {
     final konto = KontoScope.of(context);
     if (konto?.uid == null) {
       return Scaffold(
-        appBar: AppBar(title: const Text('Meine Ausrüstung')),
+        appBar: AppBar(title: const T('Meine Ausrüstung')),
         body: const Padding(
           padding: EdgeInsets.all(16),
           child: AnmeldenKarte('Melde dich an, um deine Ausrüstung zu '
@@ -103,11 +104,11 @@ class _AusruestungScreenState extends State<AusruestungScreen> {
     final uid = konto!.uid!;
     _liste ??= fangDienst.ausruestung(uid);
     return Scaffold(
-      appBar: AppBar(title: const Text('Meine Ausrüstung')),
+      appBar: AppBar(title: const T('Meine Ausrüstung')),
       floatingActionButton: FloatingActionButton.extended(
         onPressed: () => _bearbeiten(uid),
         icon: const Icon(Icons.add),
-        label: const Text('Hinzufügen'),
+        label: const T('Hinzufügen'),
       ),
       body: StreamBuilder<List<Ausruestung>>(
         stream: _liste,
@@ -137,7 +138,7 @@ class _AusruestungScreenState extends State<AusruestungScreen> {
                         _ => Icons.handyman,
                       }),
                     ),
-                    title: Text(a.name),
+                    title: T(a.name),
                     subtitle: Text([a.art, if (a.notiz.isNotEmpty) a.notiz]
                         .join(' · ')),
                     onTap: () => _bearbeiten(uid, a),

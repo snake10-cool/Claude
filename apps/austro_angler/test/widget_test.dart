@@ -14,6 +14,8 @@ import 'package:austro_angler/data/koeder.dart';
 import 'package:austro_angler/data/texte.dart';
 import 'package:austro_angler/data/gewaesser.dart';
 import 'package:austro_angler/main.dart';
+import 'package:austro_angler/i18n/en.dart';
+import 'package:austro_angler/i18n/sprache.dart';
 import 'package:austro_angler/models/bundesland.dart';
 import 'package:austro_angler/models/fang.dart';
 import 'package:austro_angler/models/fisch.dart';
@@ -364,7 +366,7 @@ void main() {
 
   testWidgets('App startet ohne Firebase und alle Tabs öffnen',
       (tester) async {
-    SharedPreferences.setMockInitialValues({'einfuehrung': true, 'wasIstNeu': 99});
+    SharedPreferences.setMockInitialValues({'sprache': 'de', 'einfuehrung': true, 'wasIstNeu': 99});
     final speicher = await Speicher.oeffnen();
     await tester.runAsync(alleGewaesser.laden);
     await tester.pumpWidget(AustroAnglerApp(speicher: speicher));
@@ -529,7 +531,7 @@ void main() {
       petriKi.neuerChat();
       petriKi.rest = null;
     });
-    SharedPreferences.setMockInitialValues({'einfuehrung': true, 'wasIstNeu': 99});
+    SharedPreferences.setMockInitialValues({'sprache': 'de', 'einfuehrung': true, 'wasIstNeu': 99});
     final speicher = await Speicher.oeffnen();
     await tester.pumpWidget(AustroAnglerApp(speicher: speicher));
     await tester.pump();
@@ -610,7 +612,7 @@ void main() {
 
   testWidgets('Angel-Karriere: Level-up wird gefeiert und gemerkt',
       (tester) async {
-    SharedPreferences.setMockInitialValues({
+    SharedPreferences.setMockInitialValues({'sprache': 'de', 
       'einfuehrung': true,
       'wasIstNeu': 99,
       'besteQuizPunkte': 10,
@@ -658,7 +660,7 @@ void main() {
     tester.view.physicalSize = const Size(1080, 2400);
     tester.view.devicePixelRatio = 2.5;
     addTearDown(tester.view.reset);
-    SharedPreferences.setMockInitialValues({'einfuehrung': true, 'wasIstNeu': 99});
+    SharedPreferences.setMockInitialValues({'sprache': 'de', 'einfuehrung': true, 'wasIstNeu': 99});
     final speicher = await Speicher.oeffnen();
     liveAngeln.sitzung = Sitzung(
         start: DateTime.now().subtract(const Duration(hours: 1)),
@@ -692,5 +694,27 @@ void main() {
     expect(liveAngeln.sitzung!.mitgenommen, 1);
     expect(find.text('Mitgenommen: 1 von 1'), findsOneWidget);
     expect(find.textContaining('Tageslimit erreicht'), findsWidgets);
+  });
+
+  test('Übersetzungen: tr und trx', () {
+    sprachCode = 'en';
+    expect(tr('Einstellungen'), 'Settings');
+    expect(tr('Gibt es nicht'), 'Gibt es nicht');
+    expect(trx('{} löschen?', [tr('Fang')]), 'Delete Catch?');
+    sprachCode = 'de';
+    expect(tr('Einstellungen'), 'Einstellungen');
+    expect(en.length, greaterThan(700));
+  });
+
+  testWidgets('App auf Englisch', (tester) async {
+    SharedPreferences.setMockInitialValues(
+        {'sprache': 'en', 'einfuehrung': true, 'wasIstNeu': 99});
+    final speicher = await Speicher.oeffnen();
+    await tester.pumpWidget(AustroAnglerApp(speicher: speicher));
+    await tester.pump();
+    expect(find.text('Today'), findsWidgets);
+    expect(find.text('Waters'), findsWidgets);
+    await tester.pumpWidget(const SizedBox());
+    sprachCode = 'de';
   });
 }

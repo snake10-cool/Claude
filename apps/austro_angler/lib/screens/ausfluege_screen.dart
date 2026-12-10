@@ -4,6 +4,7 @@ import '../main.dart';
 import '../models/fang.dart';
 import '../services/fang_dienst.dart';
 import 'widgets.dart';
+import '../i18n/sprache.dart';
 
 /// Ganze Angeltage erfassen – auch die ohne Fang ("Schneidertage").
 class AusfluegeScreen extends StatefulWidget {
@@ -91,7 +92,7 @@ class _AusfluegeScreenState extends State<AusfluegeScreen> {
                   maxLines: 2,
                   maxLength: 300,
                   decoration:
-                      const InputDecoration(labelText: 'Notiz (Bedingungen …)'),
+                      InputDecoration(labelText: tr('Notiz (Bedingungen …)')),
                 ),
                 if (fehler != null)
                   Text(fehler!,
@@ -103,7 +104,7 @@ class _AusfluegeScreenState extends State<AusfluegeScreen> {
           actions: [
             TextButton(
                 onPressed: () => Navigator.pop(context, false),
-                child: const Text('Abbrechen')),
+                child: const T('Abbrechen')),
             FilledButton(
                 onPressed: () {
                   if (!ende.isAfter(start)) {
@@ -113,7 +114,7 @@ class _AusfluegeScreenState extends State<AusfluegeScreen> {
                   }
                   Navigator.pop(context, true);
                 },
-                child: const Text('Speichern')),
+                child: const T('Speichern')),
           ],
         ),
       ),
@@ -139,19 +140,19 @@ class _AusfluegeScreenState extends State<AusfluegeScreen> {
     final uid = KontoScope.of(context)?.uid;
     if (uid == null) {
       return Scaffold(
-        appBar: AppBar(title: const Text('Angeltage')),
-        body: const Center(child: Text('Bitte anmelden.')),
+        appBar: AppBar(title: const T('Angeltage')),
+        body: const Center(child: T('Bitte anmelden.')),
       );
     }
     _ausfluege ??= fangDienst.ausfluege(uid);
     _faenge ??= fangDienst.meineFaenge(uid);
     final text = Theme.of(context).textTheme;
     return Scaffold(
-      appBar: AppBar(title: const Text('Meine Angeltage')),
+      appBar: AppBar(title: const T('Meine Angeltage')),
       floatingActionButton: FloatingActionButton.extended(
         onPressed: () => _bearbeiten(uid),
         icon: const Icon(Icons.add),
-        label: const Text('Angeltag'),
+        label: const T('Angeltag'),
       ),
       body: StreamBuilder<List<Ausflug>>(
         stream: _ausfluege,
@@ -194,7 +195,7 @@ class _AusfluegeScreenState extends State<AusfluegeScreen> {
                 if (ausfluege.isEmpty)
                   const Padding(
                     padding: EdgeInsets.all(24),
-                    child: Text(
+                    child: T(
                         'Trag deine Angeltage ein – auch die ohne Fang. Fänge '
                         'im selben Zeitraum werden automatisch zugeordnet.',
                         textAlign: TextAlign.center),
@@ -205,7 +206,7 @@ class _AusfluegeScreenState extends State<AusfluegeScreen> {
                       leading: Text(
                           faengeIm(a, faenge).isEmpty ? '🪣' : '🎣',
                           style: const TextStyle(fontSize: 28)),
-                      title: Text(a.gewaesser),
+                      title: T(a.gewaesser),
                       subtitle: Text([
                         '${datumText(a.start)}, ${uhrText(a.start)}–${uhrText(a.ende)}',
                         faengeIm(a, faenge).isEmpty
@@ -217,7 +218,7 @@ class _AusfluegeScreenState extends State<AusfluegeScreen> {
                       onTap: () => _bearbeiten(uid, a),
                       trailing: IconButton(
                         icon: const Icon(Icons.delete_outline),
-                        tooltip: 'Löschen',
+                        tooltip: tr('Löschen'),
                         onPressed: () async {
                           if (await loeschenBestaetigen(context, 'Angeltag')) {
                             await fangDienst.ausflugLoeschen(uid, a.id);

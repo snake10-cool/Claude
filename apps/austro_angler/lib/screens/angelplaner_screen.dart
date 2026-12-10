@@ -9,6 +9,7 @@ import '../services/fern_konfig.dart';
 import '../services/wecker.dart';
 import 'beissindex_karte.dart';
 import 'widgets.dart';
+import '../i18n/sprache.dart';
 
 const _wt = ['Mo', 'Di', 'Mi', 'Do', 'Fr', 'Sa', 'So'];
 const _wtLang = [
@@ -58,10 +59,10 @@ class _AngelplanerScreenState extends State<AngelplanerScreen> {
     if (_plan == null && orte.isNotEmpty) _laden();
     return Scaffold(
       appBar: AppBar(
-        title: const Text('Angelplaner'),
+        title: const T('Angelplaner'),
         actions: [
           IconButton(
-            tooltip: 'Neu laden',
+            tooltip: tr('Neu laden'),
             icon: const Icon(Icons.refresh),
             onPressed: orte.isEmpty ? null : () => setState(_laden),
           ),
@@ -96,7 +97,7 @@ class _AngelplanerScreenState extends State<AngelplanerScreen> {
                     const SizedBox(height: 8),
                     _Woche(plan, bester: bester),
                     const SizedBox(height: 10),
-                    Text(
+                    T(
                       'Schätzung aus Wettervorhersage, Mond und Dämmerung. Je '
                       'weiter weg der Tag, desto unsicherer. Tippe auf einen '
                       'Tag für die besten Zeiten.',
@@ -180,7 +181,7 @@ class _BesterTag extends StatelessWidget {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            Text('DEIN BESTER ANGELTAG',
+            T('DEIN BESTER ANGELTAG',
                 style: text.labelMedium
                     ?.copyWith(color: akzent, letterSpacing: 1.3)),
             const SizedBox(height: 4),
@@ -195,7 +196,7 @@ class _BesterTag extends StatelessWidget {
                           style: text.headlineMedium),
                       Text(_fenster(t.tag), style: text.titleLarge),
                       const SizedBox(height: 2),
-                      Text(t.ort.name, style: text.bodyLarge),
+                      T(t.ort.name, style: text.bodyLarge),
                     ],
                   ),
                 ),
@@ -208,7 +209,7 @@ class _BesterTag extends StatelessWidget {
             FilledButton.icon(
               onPressed: () => _erinnern(context),
               icon: const Icon(Icons.notifications_active_outlined),
-              label: const Text('Erinnere mich'),
+              label: const T('Erinnere mich'),
             ),
           ],
         ),
@@ -276,7 +277,7 @@ class _Woche extends StatelessWidget {
           children: [
             Text('${_wtLang[t.tag.weekday - 1]}, ${t.tag.day}.${t.tag.month}.',
                 style: text.headlineSmall),
-            Text(o.name, style: text.bodyLarge),
+            T(o.name, style: text.bodyLarge),
             const SizedBox(height: 10),
             Row(
               children: [
@@ -309,7 +310,7 @@ class _Woche extends StatelessWidget {
           children: [
             Padding(
               padding: const EdgeInsets.only(left: 4, bottom: 8),
-              child: Text('DIE NÄCHSTEN 7 TAGE', style: text.labelMedium),
+              child: T('DIE NÄCHSTEN 7 TAGE', style: text.labelMedium),
             ),
             Row(
               children: [
@@ -329,7 +330,7 @@ class _Woche extends StatelessWidget {
                   children: [
                     SizedBox(
                       width: 92,
-                      child: Text(o.name,
+                      child: T(o.name,
                           maxLines: 2,
                           overflow: TextOverflow.ellipsis,
                           style: text.labelLarge),

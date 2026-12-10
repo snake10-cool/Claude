@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
 
+import '../i18n/sprache.dart';
+
 import '../data/fische.dart';
 import '../main.dart';
 import 'glossar_screen.dart';
@@ -20,14 +22,14 @@ class _EinstellungenScreenState extends State<EinstellungenScreen> {
     final speicher = SpeicherScope.of(context);
     final text = Theme.of(context).textTheme;
     return Scaffold(
-      appBar: AppBar(title: const Text('Einstellungen')),
+      appBar: AppBar(title: const T('Einstellungen')),
       body: ListView(
         padding: const EdgeInsets.all(12),
         children: [
           Card(
             child: ListTile(
               leading: const Icon(Icons.home_outlined),
-              title: const Text('Mein Heimatort'),
+              title: const T('Mein Heimatort'),
               subtitle: Text(speicher.heimat.isEmpty
                   ? 'Nicht gewählt'
                   : speicher.heimatName),
@@ -44,29 +46,41 @@ class _EinstellungenScreenState extends State<EinstellungenScreen> {
                 children: [
                   const Titel('🎨 Aussehen'),
                   const SizedBox(height: 8),
-                  Text('Design', style: text.titleSmall),
+                  T('Design', style: text.titleSmall),
                   const SizedBox(height: 4),
                   SegmentedButton<AppDesign>(
                     showSelectedIcon: false,
                     segments: [
                       for (final d in AppDesign.values)
-                        ButtonSegment(value: d, label: Text(d.titel)),
+                        ButtonSegment(value: d, label: T(d.titel)),
                     ],
                     selected: {speicher.design},
                     onSelectionChanged: (s) => speicher.designSetzen(s.first),
                   ),
                   const SizedBox(height: 12),
-                  Text('Hell oder dunkel', style: text.titleSmall),
+                  T('Hell oder dunkel', style: text.titleSmall),
                   const SizedBox(height: 4),
                   SegmentedButton<Darstellung>(
                     showSelectedIcon: false,
                     segments: [
                       for (final d in Darstellung.values)
-                        ButtonSegment(value: d, label: Text(d.titel)),
+                        ButtonSegment(value: d, label: T(d.titel)),
                     ],
                     selected: {speicher.darstellung},
                     onSelectionChanged: (s) =>
                         speicher.darstellungSetzen(s.first),
+                  ),
+                  const SizedBox(height: 12),
+                  T('Sprache · Language', style: text.titleSmall),
+                  const SizedBox(height: 4),
+                  SegmentedButton<Sprache>(
+                    showSelectedIcon: false,
+                    segments: [
+                      for (final s in Sprache.values)
+                        ButtonSegment(value: s, label: T(s.titel)),
+                    ],
+                    selected: {speicher.sprache},
+                    onSelectionChanged: (s) => speicher.spracheSetzen(s.first),
                   ),
                 ],
               ),
@@ -75,8 +89,8 @@ class _EinstellungenScreenState extends State<EinstellungenScreen> {
           Card(
             child: SwitchListTile(
               secondary: const Icon(Icons.child_care),
-              title: const Text('Jungangler-Modus'),
-              subtitle: const Text('Einfache Erklärungen, größere Schrift, '
+              title: const T('Jungangler-Modus'),
+              subtitle: const T('Einfache Erklärungen, größere Schrift, '
                   'Begriffe zum Antippen'),
               value: speicher.jungangler,
               onChanged: speicher.junganglerSetzen,
@@ -86,7 +100,7 @@ class _EinstellungenScreenState extends State<EinstellungenScreen> {
             Card(
               child: ListTile(
                 leading: const Icon(Icons.menu_book),
-                title: const Text('Angel-Wörterbuch'),
+                title: const T('Angel-Wörterbuch'),
                 trailing: const Icon(Icons.chevron_right),
                 onTap: () => Navigator.of(context).push(
                     MaterialPageRoute(builder: (_) => const GlossarScreen())),
@@ -99,7 +113,7 @@ class _EinstellungenScreenState extends State<EinstellungenScreen> {
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
                   const Titel('⏳ Schonzeit-Countdown'),
-                  Text('Für diese Fische zeigt der Gewässer-Tab oben, wie '
+                  T('Für diese Fische zeigt der Gewässer-Tab oben, wie '
                       'lange die Schonzeit noch dauert.',
                       style: text.bodySmall),
                   const SizedBox(height: 8),
@@ -110,7 +124,7 @@ class _EinstellungenScreenState extends State<EinstellungenScreen> {
                       for (final f in fische.where((f) =>
                           !f.ausgestorben && !f.geschuetzt))
                         FilterChip(
-                          label: Text(f.name),
+                          label: T(f.name),
                           selected: speicher.lieblingsfische.contains(f.id),
                           onSelected: (_) =>
                               speicher.lieblingsfischUmschalten(f.id),

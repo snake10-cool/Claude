@@ -4,6 +4,7 @@ import '../main.dart';
 import '../services/fang_dienst.dart';
 import 'konto_screen.dart';
 import 'widgets.dart';
+import '../i18n/sprache.dart';
 
 /// Schickt eine Meldung an den Betreiber (braucht ein Konto).
 Future<void> meldenDialog(
@@ -28,7 +29,7 @@ Future<void> meldenDialog(
   final text = await showDialog<String>(
     context: context,
     builder: (context) => AlertDialog(
-      title: Text(titel),
+      title: T(titel),
       content: TextField(
         controller: controller,
         maxLines: 5,
@@ -38,11 +39,11 @@ Future<void> meldenDialog(
       actions: [
         TextButton(
           onPressed: () => Navigator.pop(context),
-          child: const Text('Abbrechen'),
+          child: const T('Abbrechen'),
         ),
         FilledButton(
           onPressed: () => Navigator.pop(context, controller.text.trim()),
-          child: const Text('Senden'),
+          child: const T('Senden'),
         ),
       ],
     ),
@@ -66,16 +67,16 @@ Future<void> blockierenDialog(
     context: context,
     builder: (context) => AlertDialog(
       title: Text('${at(name)} blockieren?'),
-      content: const Text('Du siehst dann keine Fänge, Kommentare und '
+      content: const T('Du siehst dann keine Fänge, Kommentare und '
           'Angeltage mehr von dieser Person. Du kannst das unter Konto → '
           'Blockierte Nutzer wieder aufheben.'),
       actions: [
         TextButton(
             onPressed: () => Navigator.pop(context, false),
-            child: const Text('Abbrechen')),
+            child: const T('Abbrechen')),
         FilledButton(
             onPressed: () => Navigator.pop(context, true),
-            child: const Text('Blockieren')),
+            child: const T('Blockieren')),
       ],
     ),
   );

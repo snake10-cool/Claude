@@ -13,6 +13,7 @@ import 'konto_screen.dart';
 import 'profil_screen.dart';
 import 'widgets.dart';
 import '../services/fern_konfig.dart';
+import '../i18n/sprache.dart';
 
 /// Eigene Wettfischen: anlegen, mit Code beitreten, Rangliste.
 class WettfischenScreen extends StatelessWidget {
@@ -23,7 +24,7 @@ class WettfischenScreen extends StatelessWidget {
     if (!funktionAn('wettfischen')) return const FunktionAusSeite('Eigene Wettfischen');
     final konto = KontoScope.of(context);
     return Scaffold(
-      appBar: AppBar(title: const Text('Eigene Wettfischen')),
+      appBar: AppBar(title: const T('Eigene Wettfischen')),
       body: konto?.angemeldet != true || konto?.uid == null
           ? Center(
               child: Padding(
@@ -33,7 +34,7 @@ class WettfischenScreen extends StatelessWidget {
                   children: [
                     const Text('🏆', style: TextStyle(fontSize: 48)),
                     const SizedBox(height: 8),
-                    const Text(
+                    const T(
                         'Mach dein eigenes Wettfischen mit Freunden, Familie '
                         'oder dem Verein. Dafür brauchst du ein Konto.',
                         textAlign: TextAlign.center),
@@ -42,7 +43,7 @@ class WettfischenScreen extends StatelessWidget {
                       onPressed: () => Navigator.of(context).push(
                           MaterialPageRoute(
                               builder: (_) => const KontoScreen())),
-                      child: const Text('Anmelden'),
+                      child: const T('Anmelden'),
                     ),
                   ],
                 ),
@@ -54,7 +55,7 @@ class WettfischenScreen extends StatelessWidget {
               onPressed: () => Navigator.of(context).push(MaterialPageRoute(
                   builder: (_) => const _AnlegenScreen())),
               icon: const Icon(Icons.add),
-              label: const Text('Neues Wettfischen'),
+              label: const T('Neues Wettfischen'),
             )
           : null,
     );
@@ -128,8 +129,8 @@ class _ListeState extends State<_Liste> {
                           FilteringTextInputFormatter.allow(
                               RegExp('[A-Za-z0-9]')),
                         ],
-                        decoration: const InputDecoration(
-                          hintText: 'z. B. K7PX2M',
+                        decoration: InputDecoration(
+                          hintText: tr('z. B. K7PX2M'),
                           counterText: '',
                           border: OutlineInputBorder(),
                         ),
@@ -139,7 +140,7 @@ class _ListeState extends State<_Liste> {
                     const SizedBox(width: 8),
                     FilledButton(
                       onPressed: _tritt ? null : _beitreten,
-                      child: const Text('Beitreten'),
+                      child: const T('Beitreten'),
                     ),
                   ],
                 ),
@@ -154,7 +155,7 @@ class _ListeState extends State<_Liste> {
             if (snap.hasError) {
               return const Padding(
                 padding: EdgeInsets.all(16),
-                child: Text('Laden fehlgeschlagen.'),
+                child: T('Laden fehlgeschlagen.'),
               );
             }
             final ids = snap.data;
@@ -164,7 +165,7 @@ class _ListeState extends State<_Liste> {
             if (ids.isEmpty) {
               return const Padding(
                 padding: EdgeInsets.all(24),
-                child: Text(
+                child: T(
                     'Noch kein Wettfischen. Leg eins an und schick den Code '
                     'an deine Freunde – gewertet wird automatisch aus dem '
                     'Fangbuch.',
@@ -202,7 +203,7 @@ class _Kachel extends StatelessWidget {
         return Card(
           child: ListTile(
             leading: const Text('🏆', style: TextStyle(fontSize: 26)),
-            title: Text(w.titel),
+            title: T(w.titel),
             subtitle: Text('$status · ${w.wertung.text} · ${w.fischText}'),
             trailing: const Icon(Icons.chevron_right),
             onTap: () => Navigator.of(context).push(
@@ -299,48 +300,48 @@ class _AnlegenScreenState extends State<_AnlegenScreen> {
   Widget build(BuildContext context) {
     final letzterTag = _bis.subtract(const Duration(days: 1));
     return Scaffold(
-      appBar: AppBar(title: const Text('Neues Wettfischen')),
+      appBar: AppBar(title: const T('Neues Wettfischen')),
       body: ListView(
         padding: const EdgeInsets.all(16),
         children: [
           TextField(
             controller: _titel,
             maxLength: 60,
-            decoration: const InputDecoration(
-              labelText: 'Name',
-              hintText: 'z. B. Hechtcup am Inn',
+            decoration: InputDecoration(
+              labelText: tr('Name'),
+              hintText: tr('z. B. Hechtcup am Inn'),
               border: OutlineInputBorder(),
             ),
           ),
           const SizedBox(height: 8),
           GewaesserFeld(
             anfang: '',
-            label: 'Gewässer (optional, nur zur Info)',
+            label: tr('Gewässer (optional, nur zur Info)'),
             geaendert: (name, _) => _gewaesser = name,
           ),
           const SizedBox(height: 12),
           DropdownButtonFormField<String>(
             initialValue: _fischId,
             isExpanded: true,
-            decoration: const InputDecoration(
-              labelText: 'Welche Fische zählen?',
+            decoration: InputDecoration(
+              labelText: tr('Welche Fische zählen?'),
               border: OutlineInputBorder(),
             ),
             items: [
-              const DropdownMenuItem(value: '', child: Text('Alle Fischarten')),
+              const DropdownMenuItem(value: '', child: T('Alle Fischarten')),
               for (final f in fische.where((f) => !f.ausgestorben))
-                DropdownMenuItem(value: f.id, child: Text(f.name)),
+                DropdownMenuItem(value: f.id, child: T(f.name)),
             ],
             onChanged: (v) => setState(() => _fischId = v ?? ''),
           ),
           const SizedBox(height: 12),
-          Text('Wertung', style: Theme.of(context).textTheme.titleSmall),
+          T('Wertung', style: Theme.of(context).textTheme.titleSmall),
           const SizedBox(height: 4),
           SegmentedButton<Wertung>(
             showSelectedIcon: false,
             segments: [
               for (final w in Wertung.values)
-                ButtonSegment(value: w, label: Text(w.text)),
+                ButtonSegment(value: w, label: T(w.text)),
             ],
             selected: {_wertung},
             onSelectionChanged: (s) => setState(() => _wertung = s.first),
@@ -366,14 +367,14 @@ class _AnlegenScreenState extends State<_AnlegenScreen> {
             ],
           ),
           const SizedBox(height: 16),
-          const Text(
+          const T(
               'Gewertet wird automatisch: Alle Fänge im Zeitraum, die die '
               'Teilnehmer ins Fangbuch eintragen. Fair bleiben – Petri Heil! 🎣'),
           const SizedBox(height: 16),
           FilledButton.icon(
             onPressed: _speichert ? null : _anlegen,
             icon: const Icon(Icons.emoji_events),
-            label: const Text('Anlegen und Code bekommen'),
+            label: const T('Anlegen und Code bekommen'),
           ),
         ],
       ),
@@ -432,7 +433,7 @@ class _WettfischenDetailState extends State<WettfischenDetail> {
             body: Center(
                 child: snap.connectionState == ConnectionState.waiting
                     ? const CircularProgressIndicator()
-                    : const Text('Dieses Wettfischen gibt es nicht mehr.')),
+                    : const T('Dieses Wettfischen gibt es nicht mehr.')),
           );
         }
         WidgetsBinding.instance.addPostFrameCallback((_) => _melden(w));
@@ -440,7 +441,7 @@ class _WettfischenDetailState extends State<WettfischenDetail> {
         final ichErsteller = w.ersteller == konto.uid;
         return Scaffold(
           appBar: AppBar(
-            title: Text(w.titel),
+            title: T(w.titel),
             actions: [
               PopupMenuButton<String>(
                 onSelected: (a) async {
@@ -458,10 +459,10 @@ class _WettfischenDetailState extends State<WettfischenDetail> {
                 itemBuilder: (_) => [
                   if (!ichErsteller)
                     const PopupMenuItem(
-                        value: 'verlassen', child: Text('Verlassen')),
+                        value: 'verlassen', child: T('Verlassen')),
                   if (ichErsteller || konto.istAdmin)
                     const PopupMenuItem(
-                        value: 'loeschen', child: Text('Löschen')),
+                        value: 'loeschen', child: T('Löschen')),
                 ],
               ),
             ],
@@ -500,14 +501,14 @@ class _WettfischenDetailState extends State<WettfischenDetail> {
                           const SizedBox(height: 8),
                           Row(
                             children: [
-                              Text('Code: ', style: text.titleMedium),
+                              T('Code: ', style: text.titleMedium),
                               SelectableText(w.code,
                                   style: text.headlineSmall?.copyWith(
                                       letterSpacing: 4,
                                       fontWeight: FontWeight.bold)),
                               const Spacer(),
                               IconButton(
-                                tooltip: 'Code kopieren',
+                                tooltip: tr('Code kopieren'),
                                 icon: const Icon(Icons.copy),
                                 onPressed: () {
                                   Clipboard.setData(
@@ -516,7 +517,7 @@ class _WettfischenDetailState extends State<WettfischenDetail> {
                                 },
                               ),
                               IconButton(
-                                tooltip: 'Einladen',
+                                tooltip: tr('Einladen'),
                                 icon: const Icon(Icons.share),
                                 onPressed: () => _teilen(w),
                               ),
@@ -567,11 +568,11 @@ class _WettfischenDetailState extends State<WettfischenDetail> {
                     FilledButton.icon(
                       onPressed: () => urkundePdf(w, liste),
                       icon: const Icon(Icons.workspace_premium),
-                      label: const Text('Urkunde erstellen'),
+                      label: const T('Urkunde erstellen'),
                     ),
                   ],
                   const SizedBox(height: 12),
-                  Text(
+                  T(
                     'Dein Stand wird beim Öffnen automatisch aus deinem '
                     'Fangbuch aktualisiert (bis 3 Tage nach dem Ende).',
                     style: text.bodySmall,

@@ -17,6 +17,7 @@ import 'gewaesser_screen.dart';
 import 'glossar_screen.dart';
 import 'widgets.dart';
 import '../services/fern_konfig.dart';
+import '../i18n/sprache.dart';
 
 /// Teilt den Merkmal-Text in einzelne Punkte (an Kommas und Satzenden).
 List<String> merkmalPunkte(String text) {
@@ -91,7 +92,7 @@ class _LexikonScreenState extends State<LexikonScreen> {
         title: Text('Fischlexikon (${fische.length} Arten)'),
         actions: [
           IconButton(
-            tooltip: 'Welcher Fisch ist das?',
+            tooltip: tr('Welcher Fisch ist das?'),
             icon: const Icon(Icons.manage_search),
             onPressed: () => Navigator.of(
               context,
@@ -109,9 +110,9 @@ class _LexikonScreenState extends State<LexikonScreen> {
           ),
           const SizedBox(height: 8),
           TextField(
-            decoration: const InputDecoration(
+            decoration: InputDecoration(
               prefixIcon: Icon(Icons.search),
-              hintText: 'Fisch oder Familie suchen',
+              hintText: tr('Fisch oder Familie suchen'),
               border: OutlineInputBorder(),
               isDense: true,
             ),
@@ -126,7 +127,7 @@ class _LexikonScreenState extends State<LexikonScreen> {
                   Padding(
                     padding: const EdgeInsets.only(right: 6),
                     child: ChoiceChip(
-                      label: Text(f.text),
+                      label: T(f.text),
                       selected: _filter == f,
                       onSelected: (_) => setState(() => _filter = f),
                     ),
@@ -141,7 +142,7 @@ class _LexikonScreenState extends State<LexikonScreen> {
           if (liste.isEmpty)
             const Padding(
               padding: EdgeInsets.all(24),
-              child: Text('Nichts gefunden.', textAlign: TextAlign.center),
+              child: T('Nichts gefunden.', textAlign: TextAlign.center),
             ),
           for (final f in liste)
             Card(
@@ -202,7 +203,7 @@ class _StatusPunkt extends StatelessWidget {
       null => (Colors.grey, '?'),
     };
     return Chip(
-      label: Text(text, style: const TextStyle(color: Colors.white)),
+      label: T(text, style: const TextStyle(color: Colors.white)),
       backgroundColor: farbe,
       side: BorderSide.none,
       visualDensity: VisualDensity.compact,
@@ -220,11 +221,11 @@ class FischDetail extends StatelessWidget {
     final text = Theme.of(context).textTheme;
     return Scaffold(
       appBar: AppBar(
-        title: Text(fisch.name),
+        title: T(fisch.name),
         actions: [
           if (!fisch.ausgestorben)
             IconButton(
-              tooltip: 'Im Schonzeit-Countdown zeigen',
+              tooltip: tr('Im Schonzeit-Countdown zeigen'),
               icon: Icon(
                 SpeicherScope.of(context).lieblingsfische.contains(fisch.id)
                     ? Icons.star
@@ -247,7 +248,7 @@ class FischDetail extends StatelessWidget {
             QuellenBild(bild, hoehe: 220),
             const SizedBox(height: 16),
           ],
-          Text('Erkennungsmerkmale', style: text.titleMedium),
+          T('Erkennungsmerkmale', style: text.titleMedium),
           const SizedBox(height: 4),
           for (final m in merkmalPunkte(fisch.merkmale))
             Padding(
@@ -256,7 +257,7 @@ class FischDetail extends StatelessWidget {
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
                   const Text('✔  '),
-                  Expanded(child: Text(m)),
+                  Expanded(child: T(m)),
                 ],
               ),
             ),
@@ -264,7 +265,7 @@ class FischDetail extends StatelessWidget {
           _Abschnitt('Lebensraum', fisch.lebensraum),
           _Abschnitt('Köder', fisch.koeder),
           if (koederTippsFuer(fisch.id) case final tipps?) ...[
-            Text('Köder-Ratgeber nach Jahreszeit', style: text.titleMedium),
+            T('Köder-Ratgeber nach Jahreszeit', style: text.titleMedium),
             const SizedBox(height: 4),
             for (var i = 0; i < 4; i++)
               Card(
@@ -283,7 +284,7 @@ class FischDetail extends StatelessWidget {
             const SizedBox(height: 12),
           ],
           if (Wecker.unterstuetzt) _WeckerKnopf(fisch),
-          Text('Schonzeit & Brittelmaß', style: text.titleMedium),
+          T('Schonzeit & Brittelmaß', style: text.titleMedium),
           const SizedBox(height: 8),
           Table(
             border: TableBorder.all(color: Theme.of(context).dividerColor),
@@ -313,11 +314,11 @@ class FischDetail extends StatelessWidget {
                 child: Text('${e.key.kurz}: ${e.value.hinweis}'),
               ),
           const SizedBox(height: 8),
-          Text(schonzeitenStand, style: text.bodySmall),
+          T(schonzeitenStand, style: text.bodySmall),
           ExpansionTile(
             tilePadding: EdgeInsets.zero,
-            title: Text('Rechtsquellen', style: text.titleSmall),
-            subtitle: const Text(
+            title: T('Rechtsquellen', style: text.titleSmall),
+            subtitle: const T(
               'Landesgesetze im RIS (Rechtsinformationssystem)',
             ),
             children: [
@@ -325,7 +326,7 @@ class FischDetail extends StatelessWidget {
                 ListTile(
                   dense: true,
                   contentPadding: EdgeInsets.zero,
-                  leading: Text(
+                  leading: T(
                     b.kurz,
                     style: const TextStyle(fontWeight: FontWeight.bold),
                   ),
@@ -367,9 +368,9 @@ class _Abschnitt extends StatelessWidget {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          Text(titel, style: Theme.of(context).textTheme.titleMedium),
+          T(titel, style: Theme.of(context).textTheme.titleMedium),
           const SizedBox(height: 4),
-          Text(inhalt),
+          T(inhalt),
         ],
       ),
     );
@@ -386,7 +387,7 @@ class _Zelle extends StatelessWidget {
   Widget build(BuildContext context) {
     return Padding(
       padding: const EdgeInsets.all(8),
-      child: Text(
+      child: T(
         text,
         style: fett ? const TextStyle(fontWeight: FontWeight.bold) : null,
       ),
@@ -426,7 +427,7 @@ class _WeckerKnopfState extends State<_WeckerKnopf> {
         secondary: const Icon(Icons.alarm),
         title: const Row(
           children: [
-            Flexible(child: Text('Schonzeit-Wecker')),
+            Flexible(child: T('Schonzeit-Wecker')),
             SizedBox(width: 8),
             PremiumMarke(),
           ],
@@ -565,9 +566,9 @@ class _WoGibtEsIhnState extends State<WoGibtEsIhn> {
         ),
         const SizedBox(height: 8),
         TextField(
-          decoration: const InputDecoration(
+          decoration: InputDecoration(
             prefixIcon: Icon(Icons.search),
-            hintText: 'Gewässer oder Ort suchen',
+            hintText: tr('Gewässer oder Ort suchen'),
             isDense: true,
             border: OutlineInputBorder(),
           ),
@@ -583,7 +584,7 @@ class _WoGibtEsIhnState extends State<WoGibtEsIhn> {
           children: [
             for (final s in _Sicherheit.values)
               ChoiceChip(
-                label: Text(s.text),
+                label: T(s.text),
                 selected: _sicherheit == s,
                 onSelected: (_) => setState(() {
                   _sicherheit = s;
@@ -607,7 +608,7 @@ class _WoGibtEsIhnState extends State<WoGibtEsIhn> {
         else if (treffer.isEmpty)
           const Padding(
             padding: EdgeInsets.all(16),
-            child: Text(
+            child: T(
               'Keine Gewässer gefunden. Probier einen anderen '
               'Filter oder wähle oben ein anderes Bundesland.',
             ),
@@ -617,7 +618,7 @@ class _WoGibtEsIhnState extends State<WoGibtEsIhn> {
             child: ListTile(
               dense: true,
               leading: Icon(g.typ.fliesst ? Icons.waves : Icons.water),
-              title: Text(g.name),
+              title: T(g.name),
               subtitle: Text(
                 '${g.typ.name} · ${g.ort}\n$grund',
                 maxLines: 3,
@@ -626,7 +627,7 @@ class _WoGibtEsIhnState extends State<WoGibtEsIhn> {
               isThreeLine: true,
               trailing: g.preise.isEmpty
                   ? null
-                  : Text(g.preise.first.euroText, style: text.titleSmall),
+                  : T(g.preise.first.euroText, style: text.titleSmall),
               onTap: () => Navigator.of(context)
                   .push(MaterialPageRoute(builder: (_) => GewaesserDetail(g))),
             ),
@@ -637,7 +638,7 @@ class _WoGibtEsIhnState extends State<WoGibtEsIhn> {
             child: Text('Mehr anzeigen (${treffer.length - _anzahl} weitere)'),
           ),
         const SizedBox(height: 4),
-        Text(
+        T(
           '✅ Geprüft · 📚 Fachquellen · 🎣 Fänge der Community · 🙋 von Anglern '
           'ergänzt – alles "sicher". ❔ = nur typisch für diesen Gewässertyp, '
           'also nicht sicher.',

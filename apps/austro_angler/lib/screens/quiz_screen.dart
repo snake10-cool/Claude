@@ -6,6 +6,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 import '../data/bilder.dart';
 import '../data/fische.dart';
 import '../models/fisch.dart';
+import '../i18n/sprache.dart';
 
 const _runden = 10;
 
@@ -82,7 +83,7 @@ class _FischQuizScreenState extends State<FischQuizScreen> {
     final text = Theme.of(context).textTheme;
     if (_runde >= _runden) {
       return Scaffold(
-        appBar: AppBar(title: const Text('Fisch-Quiz')),
+        appBar: AppBar(title: const T('Fisch-Quiz')),
         body: Center(
           child: Padding(
             padding: const EdgeInsets.all(24),
@@ -96,7 +97,7 @@ class _FischQuizScreenState extends State<FischQuizScreen> {
                 const SizedBox(height: 24),
                 FilledButton(
                   onPressed: () => setState(_neu),
-                  child: const Text('Nochmal spielen'),
+                  child: const T('Nochmal spielen'),
                 ),
               ],
             ),
@@ -110,7 +111,7 @@ class _FischQuizScreenState extends State<FischQuizScreen> {
       body: ListView(
         padding: const EdgeInsets.all(16),
         children: [
-          Text('Welcher Fisch ist das?', style: text.titleLarge,
+          T('Welcher Fisch ist das?', style: text.titleLarge,
               textAlign: TextAlign.center),
           const SizedBox(height: 12),
           ClipRRect(
@@ -138,16 +139,16 @@ class _FischQuizScreenState extends State<FischQuizScreen> {
                               : null,
                 ),
                 onPressed: () => _waehlen(f),
-                child: Text(f.name, style: const TextStyle(fontSize: 16)),
+                child: T(f.name, style: const TextStyle(fontSize: 16)),
               ),
             ),
           if (_gewaehlt != null) ...[
             const SizedBox(height: 8),
             Text(_gewaehlt == richtig ? 'Richtig! 🎉' : 'Das war: ${richtig.name}',
                 style: text.titleMedium, textAlign: TextAlign.center),
-            Text(richtig.merkmale, textAlign: TextAlign.center),
+            T(richtig.merkmale, textAlign: TextAlign.center),
             const SizedBox(height: 12),
-            FilledButton(onPressed: _weiter, child: const Text('Weiter')),
+            FilledButton(onPressed: _weiter, child: const T('Weiter')),
           ],
           const SizedBox(height: 12),
           Text('Punkte: $_punkte · Rekord: $_rekord',

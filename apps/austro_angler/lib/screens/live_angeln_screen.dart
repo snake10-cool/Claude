@@ -11,6 +11,7 @@ import '../services/fern_konfig.dart';
 import 'fangbuch_screen.dart';
 import 'petri_screen.dart';
 import 'widgets.dart';
+import '../i18n/sprache.dart';
 
 /// Live-Angeln: den Angeltag am Wasser mitschreiben – Uhr läuft, Bisse,
 /// Fänge und Köderwechsel mit einem Tipp, am Ende eine Zusammenfassung.
@@ -51,7 +52,7 @@ class _LiveAngelnScreenState extends State<LiveAngelnScreen> {
     return showDialog<String>(
       context: context,
       builder: (context) => AlertDialog(
-        title: Text(titel),
+        title: T(titel),
         content: TextField(
           controller: c,
           autofocus: true,
@@ -61,10 +62,10 @@ class _LiveAngelnScreenState extends State<LiveAngelnScreen> {
         actions: [
           TextButton(
               onPressed: () => Navigator.pop(context),
-              child: const Text('Abbrechen')),
+              child: const T('Abbrechen')),
           FilledButton(
               onPressed: () => Navigator.pop(context, c.text),
-              child: const Text('OK')),
+              child: const T('OK')),
         ],
       ),
     );
@@ -95,16 +96,16 @@ class _LiveAngelnScreenState extends State<LiveAngelnScreen> {
     final ok = await showDialog<bool>(
       context: context,
       builder: (context) => AlertDialog(
-        title: const Text('Angeltag beenden?'),
-        content: const Text('Du bekommst eine Zusammenfassung. Deine Fänge '
+        title: const T('Angeltag beenden?'),
+        content: const T('Du bekommst eine Zusammenfassung. Deine Fänge '
             'sind schon im Fangbuch gespeichert.'),
         actions: [
           TextButton(
               onPressed: () => Navigator.pop(context, false),
-              child: const Text('Weiter angeln')),
+              child: const T('Weiter angeln')),
           FilledButton(
               onPressed: () => Navigator.pop(context, true),
-              child: const Text('Beenden')),
+              child: const T('Beenden')),
         ],
       ),
     );
@@ -140,11 +141,11 @@ class _LiveAngelnScreenState extends State<LiveAngelnScreen> {
         final s = liveAngeln.sitzung;
         return Scaffold(
           appBar: AppBar(
-            title: const Text('Live-Angeln'),
+            title: const T('Live-Angeln'),
             actions: [
               if (s != null && s.eintraege.isNotEmpty)
                 IconButton(
-                  tooltip: 'Letzten Eintrag zurücknehmen',
+                  tooltip: tr('Letzten Eintrag zurücknehmen'),
                   icon: const Icon(Icons.undo),
                   onPressed: liveAngeln.rueckgaengig,
                 ),
@@ -165,9 +166,9 @@ class _LiveAngelnScreenState extends State<LiveAngelnScreen> {
           const RotWeissRot(),
           const SizedBox(height: 12),
         ],
-        Text('Angeltag starten', style: text.headlineSmall),
+        T('Angeltag starten', style: text.headlineSmall),
         const SizedBox(height: 6),
-        const Text('Die Uhr läuft, du tippst bei jedem Biss, Fang und '
+        const T('Die Uhr läuft, du tippst bei jedem Biss, Fang und '
             'Köderwechsel kurz drauf. Am Ende siehst du, was funktioniert '
             'hat – und der Tag landet in deinen Angeltagen.'),
         const SizedBox(height: 16),
@@ -178,9 +179,9 @@ class _LiveAngelnScreenState extends State<LiveAngelnScreen> {
         const SizedBox(height: 12),
         TextField(
           controller: _koeder,
-          decoration: const InputDecoration(
-            labelText: 'Köder zum Start',
-            hintText: 'z. B. Gummifisch 10 cm',
+          decoration: InputDecoration(
+            labelText: tr('Köder zum Start'),
+            hintText: tr('z. B. Gummifisch 10 cm'),
             prefixIcon: Icon(Icons.phishing),
           ),
         ),
@@ -188,9 +189,9 @@ class _LiveAngelnScreenState extends State<LiveAngelnScreen> {
         TextField(
           controller: _limit,
           keyboardType: TextInputType.number,
-          decoration: const InputDecoration(
-            labelText: 'Tageslimit laut Revier (optional)',
-            hintText: 'z. B. 2 – so viele Fische dürfen mit',
+          decoration: InputDecoration(
+            labelText: tr('Tageslimit laut Revier (optional)'),
+            hintText: tr('z. B. 2 – so viele Fische dürfen mit'),
             prefixIcon: Icon(Icons.shopping_basket_outlined),
           ),
         ),
@@ -205,7 +206,7 @@ class _LiveAngelnScreenState extends State<LiveAngelnScreen> {
                 limit: int.tryParse(_limit.text.trim()));
           },
           icon: const Icon(Icons.play_arrow),
-          label: const Text('Los geht’s'),
+          label: const T('Los geht’s'),
         ),
       ],
     );
@@ -229,7 +230,7 @@ class _LiveAngelnScreenState extends State<LiveAngelnScreen> {
                 Text(s.gewaesser.toUpperCase(),
                     textAlign: TextAlign.center, style: text.labelLarge),
                 const SizedBox(height: 4),
-                Text(uhr,
+                T(uhr,
                     style: text.displayMedium?.copyWith(
                         color: akzent,
                         fontFeatures: const [FontFeature.tabularFigures()])),
@@ -251,7 +252,7 @@ class _LiveAngelnScreenState extends State<LiveAngelnScreen> {
           child: ListTile(
             leading: const Text('🪝', style: TextStyle(fontSize: 24)),
             title: Text(s.koeder.isEmpty ? 'Kein Köder angegeben' : s.koeder),
-            subtitle: const Text('Aktueller Köder'),
+            subtitle: const T('Aktueller Köder'),
             trailing: TextButton(
               onPressed: () async {
                 final k = await _textAbfragen(
@@ -261,7 +262,7 @@ class _LiveAngelnScreenState extends State<LiveAngelnScreen> {
                   await liveAngeln.eintragen(Ereignis.koeder, k);
                 }
               },
-              child: const Text('Wechseln'),
+              child: const T('Wechseln'),
             ),
           ),
         ),
@@ -295,7 +296,7 @@ class _LiveAngelnScreenState extends State<LiveAngelnScreen> {
             }
           },
           icon: const Icon(Icons.edit_note),
-          label: const Text('Notiz'),
+          label: const T('Notiz'),
         ),
         if (funktionAn('ki'))
           TextButton.icon(
@@ -311,19 +312,19 @@ class _LiveAngelnScreenState extends State<LiveAngelnScreen> {
                           'jetzt probieren?')));
             },
             icon: const Icon(Icons.auto_awesome_outlined),
-            label: const Text('KI-Tipp von Petri'),
+            label: const T('KI-Tipp von Petri'),
           ),
         const SizedBox(height: 12),
         if (s.eintraege.isNotEmpty) ...[
-          Text('VERLAUF', style: text.labelMedium),
+          T('VERLAUF', style: text.labelMedium),
           const SizedBox(height: 4),
           for (final e in s.eintraege.reversed.take(30))
             ListTile(
               dense: true,
               contentPadding: EdgeInsets.zero,
-              leading: Text(e.art.symbol, style: const TextStyle(fontSize: 20)),
-              title: Text(e.art.titel),
-              subtitle: e.text.isEmpty ? null : Text(e.text),
+              leading: T(e.art.symbol, style: const TextStyle(fontSize: 20)),
+              title: T(e.art.titel),
+              subtitle: e.text.isEmpty ? null : T(e.text),
               trailing: Text(
                   '${zwei(e.zeit.hour)}:${zwei(e.zeit.minute)}',
                   style: text.bodySmall),
@@ -333,7 +334,7 @@ class _LiveAngelnScreenState extends State<LiveAngelnScreen> {
         FilledButton.tonalIcon(
           onPressed: _beenden,
           icon: const Icon(Icons.flag),
-          label: const Text('Angeltag beenden'),
+          label: const T('Angeltag beenden'),
         ),
       ],
     );
@@ -394,11 +395,11 @@ class _Zahl extends StatelessWidget {
           padding: const EdgeInsets.symmetric(vertical: 12, horizontal: 10),
           child: Column(
             children: [
-              Text(label,
+              T(label,
                   style: text.labelMedium?.copyWith(
                       color: Theme.of(context).colorScheme.onSurfaceVariant)),
               const SizedBox(height: 4),
-              Text(wert, style: text.headlineMedium),
+              T(wert, style: text.headlineMedium),
             ],
           ),
         ),
@@ -432,9 +433,9 @@ class _GrosserKnopf extends StatelessWidget {
           padding: const EdgeInsets.symmetric(vertical: 22),
           child: Column(
             children: [
-              Text(symbol, style: const TextStyle(fontSize: 38)),
+              T(symbol, style: const TextStyle(fontSize: 38)),
               const SizedBox(height: 4),
-              Text(titel,
+              T(titel,
                   style: Theme.of(context).textTheme.titleLarge?.copyWith(
                       color: hervor ? schema.onPrimary : schema.onSurface)),
             ],
@@ -460,14 +461,14 @@ class _Zusammenfassung extends StatelessWidget {
     final koeder = s.besterKoeder();
     final bisse = s.zaehle(Ereignis.biss), faenge = s.zaehle(Ereignis.fang);
     return Scaffold(
-      appBar: AppBar(title: const Text('Dein Angeltag')),
+      appBar: AppBar(title: const T('Dein Angeltag')),
       body: ListView(
         padding: const EdgeInsets.all(16),
         children: [
           Text(faenge > 0 ? 'Petri Heil! 🎉' : 'Schneidertag – nächstes Mal! 💪',
               style: text.headlineSmall),
           const SizedBox(height: 4),
-          Text(s.gewaesser, style: text.titleMedium),
+          T(s.gewaesser, style: text.titleMedium),
           const SizedBox(height: 12),
           Row(
             children: [
@@ -506,7 +507,7 @@ class _Zusammenfassung extends StatelessWidget {
           const SizedBox(height: 12),
           FilledButton(
             onPressed: () => Navigator.of(context).pop(),
-            child: const Text('Fertig'),
+            child: const T('Fertig'),
           ),
         ],
       ),

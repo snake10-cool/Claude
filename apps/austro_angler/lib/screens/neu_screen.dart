@@ -17,6 +17,7 @@ import 'regeln_screen.dart';
 import 'premium_screen.dart';
 import 'wettfischen_screen.dart';
 import 'zielfisch_screen.dart';
+import '../i18n/sprache.dart';
 
 /// Stand der Neuigkeiten. Bei jedem Update mit neuem „Was ist neu“ erhöhen.
 const neuigkeitenStand = 13;
@@ -35,7 +36,7 @@ class NeuScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     final text = Theme.of(context).textTheme;
     return Scaffold(
-      appBar: AppBar(title: const Text('Was ist neu?')),
+      appBar: AppBar(title: const T('Was ist neu?')),
       body: ListView(
         padding: const EdgeInsets.all(16),
         children: [
@@ -82,7 +83,7 @@ class NeuScreen extends StatelessWidget {
               'Das neue Design auf allen Seiten geprüft, lange Fischnamen im '
               'Fang-Formular passen jetzt.'),
           const SizedBox(height: 16),
-          Text('Aus Update 1.2', style: text.titleLarge),
+          T('Aus Update 1.2', style: text.titleLarge),
           const SizedBox(height: 8),
           const _DesignHeld(),
           const SizedBox(height: 8),
@@ -111,7 +112,7 @@ class NeuScreen extends StatelessWidget {
             childrenPadding: EdgeInsets.zero,
             shape: const Border(),
             collapsedShape: const Border(),
-            title: Text('Aus Update 1.1', style: text.titleLarge),
+            title: T('Aus Update 1.1', style: text.titleLarge),
             children: [
           const _DarfIchHeld(),
           const SizedBox(height: 8),
@@ -147,7 +148,7 @@ class NeuScreen extends StatelessWidget {
           const SizedBox(height: 16),
           FilledButton(
             onPressed: () => Navigator.of(context).pop(),
-            child: const Text('Los geht’s – Petri Heil!'),
+            child: const T('Los geht’s – Petri Heil!'),
           ),
         ],
       ),
@@ -196,7 +197,7 @@ class _Held13 extends StatelessWidget {
                     child: FilledButton.icon(
                       onPressed: () => oeffnen(const PetriScreen()),
                       icon: const Icon(Icons.chat_bubble_outline),
-                      label: const Text('Frag Petri'),
+                      label: const T('Frag Petri'),
                     ),
                   ),
                   const SizedBox(width: 10),
@@ -204,7 +205,7 @@ class _Held13 extends StatelessWidget {
                     child: OutlinedButton.icon(
                       onPressed: () => oeffnen(const PetriFotoScreen()),
                       icon: const Icon(Icons.photo_camera_outlined),
-                      label: const Text('Foto'),
+                      label: const T('Foto'),
                     ),
                   ),
                 ],
@@ -236,12 +237,12 @@ class _DesignHeld extends StatelessWidget {
           children: [
             const RotWeissRot(),
             const SizedBox(height: 12),
-            Text('DAS GROSSE UPDATE',
+            T('DAS GROSSE UPDATE',
                 style: text.labelLarge
                     ?.copyWith(color: akzent, letterSpacing: 1.4)),
-            Text('Neues Design. Mehr am Wasser.', style: text.headlineMedium),
+            T('Neues Design. Mehr am Wasser.', style: text.headlineMedium),
             const SizedBox(height: 6),
-            const Text('Klarer, dunkler, österreichischer. Gefällt dir das '
+            const T('Klarer, dunkler, österreichischer. Gefällt dir das '
                 'alte besser? Einfach umschalten – jederzeit auch in den '
                 'Einstellungen.'),
             const SizedBox(height: 12),
@@ -250,7 +251,7 @@ class _DesignHeld extends StatelessWidget {
               child: SegmentedButton<AppDesign>(
                 segments: [
                   for (final d in AppDesign.values)
-                    ButtonSegment(value: d, label: Text(d.titel)),
+                    ButtonSegment(value: d, label: T(d.titel)),
                 ],
                 selected: {speicher.design},
                 onSelectionChanged: (w) => speicher.designSetzen(w.first),
@@ -303,14 +304,14 @@ class _DarfIchHeld extends StatelessWidget {
                     const Text('🤔', style: TextStyle(fontSize: 40)),
                     const SizedBox(width: 12),
                     Expanded(
-                      child: Text('Neu: „Darf ich …?“',
+                      child: T('Neu: „Darf ich …?“',
                           style: text.headlineSmall
                               ?.copyWith(color: farben.onPrimary)),
                     ),
                   ],
                 ),
                 const SizedBox(height: 8),
-                Text(
+                T(
                   'Frag einfach, wie du redest. Die App versteht Fisch, '
                   'Gewässer, Tag und Länge – auch Mundart wie Waller, Rutte '
                   'oder Renke und Tippfehler – und antwortet sofort aus den '
@@ -334,7 +335,7 @@ class _DarfIchHeld extends StatelessWidget {
                       color: farben.primaryContainer,
                       borderRadius: BorderRadius.circular(16),
                     ),
-                    child: const Text(frage),
+                    child: const T(frage),
                   ),
                 ),
                 const SizedBox(height: 8),
@@ -348,14 +349,14 @@ class _DarfIchHeld extends StatelessWidget {
                   child: Row(
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
-                      Text(symbol, style: const TextStyle(fontSize: 28)),
+                      T(symbol, style: const TextStyle(fontSize: 28)),
                       const SizedBox(width: 10),
                       Expanded(
                         child: Column(
                           crossAxisAlignment: CrossAxisAlignment.start,
                           children: [
-                            Text(a.titel, style: text.titleMedium),
-                            if (a.punkte.isNotEmpty) Text(a.punkte.first),
+                            T(a.titel, style: text.titleMedium),
+                            if (a.punkte.isNotEmpty) T(a.punkte.first),
                           ],
                         ),
                       ),
@@ -394,9 +395,9 @@ class _Punkt extends StatelessWidget {
   @override
   Widget build(BuildContext context) => Card(
         child: ListTile(
-          leading: Text(symbol, style: const TextStyle(fontSize: 26)),
-          title: Text(titel),
-          subtitle: Text(text),
+          leading: T(symbol, style: const TextStyle(fontSize: 26)),
+          title: T(titel),
+          subtitle: T(text),
           trailing: onTap == null ? null : const Icon(Icons.chevron_right),
           onTap: onTap,
         ),

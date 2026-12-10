@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import '../main.dart';
 import 'heimat_screen.dart';
 import 'widgets.dart';
+import '../i18n/sprache.dart';
 
 /// Kurze Einführung beim ersten Start (und jederzeit unter "Mehr").
 class EinfuehrungScreen extends StatefulWidget {
@@ -87,15 +88,15 @@ class _EinfuehrungScreenState extends State<EinfuehrungScreen> {
                     ListView(
                       padding: const EdgeInsets.fromLTRB(28, 32, 28, 16),
                       children: [
-                        Text(s.symbol,
+                        T(s.symbol,
                             textAlign: TextAlign.center,
                             style: const TextStyle(fontSize: 72)),
                         const SizedBox(height: 24),
-                        Text(s.titel,
+                        T(s.titel,
                             textAlign: TextAlign.center,
                             style: text.headlineSmall),
                         const SizedBox(height: 12),
-                        Text(s.text,
+                        T(s.text,
                             textAlign: TextAlign.center,
                             style: text.bodyLarge),
                       ],
@@ -153,10 +154,10 @@ class _Einrichtung extends StatelessWidget {
         const Text('📍',
             textAlign: TextAlign.center, style: TextStyle(fontSize: 72)),
         const SizedBox(height: 24),
-        Text('Wo fischst du?',
+        T('Wo fischst du?',
             textAlign: TextAlign.center, style: text.headlineSmall),
         const SizedBox(height: 12),
-        Text(
+        T(
           'Wähle dein Bundesland – danach richten sich die Schonzeiten. '
           'Mit einem Heimatort siehst du Gewässer nach Entfernung sortiert. '
           'Kein GPS nötig, du kannst alles später unter „Mehr“ ändern.',

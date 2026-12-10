@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import '../data/bilder.dart';
 import '../data/knoten.dart';
 import 'widgets.dart';
+import '../i18n/sprache.dart';
 
 class KnotenScreen extends StatelessWidget {
   const KnotenScreen({super.key});
@@ -11,7 +12,7 @@ class KnotenScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     final text = Theme.of(context).textTheme;
     return Scaffold(
-      appBar: AppBar(title: const Text('Angelknoten')),
+      appBar: AppBar(title: const T('Angelknoten')),
       body: ListView(
         padding: const EdgeInsets.all(12),
         children: [
@@ -19,8 +20,8 @@ class KnotenScreen extends StatelessWidget {
             Card(
               child: ExpansionTile(
                 leading: const Icon(Icons.gesture),
-                title: Text(k.name),
-                subtitle: Text(k.wofuer),
+                title: T(k.name),
+                subtitle: T(k.wofuer),
                 childrenPadding: const EdgeInsets.fromLTRB(16, 0, 16, 16),
                 expandedCrossAxisAlignment: CrossAxisAlignment.start,
                 children: [
@@ -46,7 +47,7 @@ class KnotenScreen extends StatelessWidget {
               ),
             ),
           const SizedBox(height: 8),
-          Text(
+          T(
             'Tipp: Knoten vor dem Festziehen immer anfeuchten – sonst wird die '
             'Schnur durch die Reibung heiß und verliert Tragkraft.',
             style: text.bodySmall,

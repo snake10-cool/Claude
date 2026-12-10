@@ -1,5 +1,6 @@
 import 'dart:convert';
 
+import '../i18n/sprache.dart';
 import 'package:flutter/foundation.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
@@ -60,6 +61,7 @@ class Speicher extends ChangeNotifier {
   /// Aussehen: Design und hell/dunkel (unabhängig voneinander).
   AppDesign design = AppDesign.klassisch;
   Darstellung darstellung = Darstellung.system;
+  Sprache sprache = Sprache.system;
 
   /// Zuletzt weggeklicktes Fern-Banner (dessen ID).
   String bannerWeg = '';
@@ -102,6 +104,8 @@ class Speicher extends ChangeNotifier {
         fischerkarte = Map<String, String>.from(jsonDecode(karte) as Map);
       } catch (_) {}
     }
+    sprache = Sprache.values.asNameMap()[_prefs.getString('sprache')] ??
+        Sprache.system;
     darstellung =
         Darstellung.values.asNameMap()[_prefs.getString('darstellung')] ??
             Darstellung.system;
@@ -171,6 +175,12 @@ class Speicher extends ChangeNotifier {
     design = d;
     notifyListeners();
     await _prefs.setString('design', d.name);
+  }
+
+  Future<void> spracheSetzen(Sprache s) async {
+    sprache = s;
+    notifyListeners();
+    await _prefs.setString('sprache', s.name);
   }
 
   Future<void> darstellungSetzen(Darstellung d) async {

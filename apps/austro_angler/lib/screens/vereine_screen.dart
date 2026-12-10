@@ -6,6 +6,7 @@ import '../main.dart';
 import '../services/fang_dienst.dart';
 import 'gewaesser_screen.dart';
 import 'widgets.dart';
+import '../i18n/sprache.dart';
 
 class Verein {
   const Verein(this.id, this.name, this.ort, this.beschreibung, this.website,
@@ -76,7 +77,7 @@ class VereineScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: const Text('Vereine & Verbände')),
+      appBar: AppBar(title: const T('Vereine & Verbände')),
       body: ListView(
         padding: const EdgeInsets.all(12),
         children: [
@@ -84,8 +85,8 @@ class VereineScreen extends StatelessWidget {
             Card(
               child: ListTile(
                 leading: const CircleAvatar(child: Icon(Icons.groups_2)),
-                title: Text(v.name),
-                subtitle: Text(v.ort),
+                title: T(v.name),
+                subtitle: T(v.ort),
                 trailing: const Icon(Icons.chevron_right),
                 onTap: () => Navigator.of(context).push(
                     MaterialPageRoute(builder: (_) => VereinDetail(v))),
@@ -121,27 +122,27 @@ class _VereinDetailState extends State<VereinDetail> {
     final ok = await showDialog<bool>(
       context: context,
       builder: (context) => AlertDialog(
-        title: const Text('Termin eintragen'),
+        title: const T('Termin eintragen'),
         content: Column(
           mainAxisSize: MainAxisSize.min,
           children: [
             TextField(
                 controller: datum,
-                decoration: const InputDecoration(
-                    labelText: 'Datum, z. B. Sa, 12.4. 8:00')),
+                decoration: InputDecoration(
+                    labelText: tr('Datum, z. B. Sa, 12.4. 8:00'))),
             TextField(
                 controller: text,
-                decoration: const InputDecoration(
-                    labelText: 'Was? z. B. Arbeitseinsatz Enknach')),
+                decoration: InputDecoration(
+                    labelText: tr('Was? z. B. Arbeitseinsatz Enknach'))),
           ],
         ),
         actions: [
           TextButton(
               onPressed: () => Navigator.pop(context, false),
-              child: const Text('Abbrechen')),
+              child: const T('Abbrechen')),
           FilledButton(
               onPressed: () => Navigator.pop(context, true),
-              child: const Text('Speichern')),
+              child: const T('Speichern')),
         ],
       ),
     );
@@ -158,40 +159,40 @@ class _VereinDetailState extends State<VereinDetail> {
     final gewaesser =
         gewaesserListe.where((g) => v.gewaesserIds.contains(g.id)).toList();
     return Scaffold(
-      appBar: AppBar(title: Text(v.name)),
+      appBar: AppBar(title: T(v.name)),
       floatingActionButton: admin
           ? FloatingActionButton.extended(
               onPressed: _terminAnlegen,
               icon: const Icon(Icons.event),
-              label: const Text('Termin'),
+              label: const T('Termin'),
             )
           : null,
       body: ListView(
         padding: const EdgeInsets.all(16),
         children: [
-          Text(v.ort, style: text.labelLarge),
+          T(v.ort, style: text.labelLarge),
           const SizedBox(height: 8),
-          Text(v.beschreibung),
+          T(v.beschreibung),
           const SizedBox(height: 8),
           FilledButton.tonalIcon(
             onPressed: () => launchUrl(Uri.parse(v.website),
                 mode: LaunchMode.externalApplication),
             icon: const Icon(Icons.open_in_new),
-            label: const Text('Website'),
+            label: const T('Website'),
           ),
           const SizedBox(height: 16),
-          Text('Gewässer', style: text.titleMedium),
+          T('Gewässer', style: text.titleMedium),
           for (final g in gewaesser)
             ListTile(
               contentPadding: EdgeInsets.zero,
               leading: const Icon(Icons.water),
-              title: Text(g.name),
-              subtitle: Text(g.ort),
+              title: T(g.name),
+              subtitle: T(g.ort),
               onTap: () => Navigator.of(context).push(
                   MaterialPageRoute(builder: (_) => GewaesserDetail(g))),
             ),
           const SizedBox(height: 16),
-          Text('Termine', style: text.titleMedium),
+          T('Termine', style: text.titleMedium),
           if (KontoScope.of(context) != null)
             StreamBuilder<List<Eintrag>>(
               stream: _termine,
@@ -200,7 +201,7 @@ class _VereinDetailState extends State<VereinDetail> {
                 if (liste.isEmpty) {
                   return const Padding(
                     padding: EdgeInsets.symmetric(vertical: 8),
-                    child: Text('Keine Termine eingetragen.'),
+                    child: T('Keine Termine eingetragen.'),
                   );
                 }
                 return Column(
@@ -209,8 +210,8 @@ class _VereinDetailState extends State<VereinDetail> {
                       ListTile(
                         contentPadding: EdgeInsets.zero,
                         leading: const Icon(Icons.event_note),
-                        title: Text(t.text),
-                        subtitle: t.bezug.isEmpty ? null : Text(t.bezug),
+                        title: T(t.text),
+                        subtitle: t.bezug.isEmpty ? null : T(t.bezug),
                         trailing: admin
                             ? IconButton(
                                 icon: const Icon(Icons.delete_outline),

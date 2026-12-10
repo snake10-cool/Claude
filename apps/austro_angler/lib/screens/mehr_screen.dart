@@ -36,6 +36,7 @@ import 'wettfischen_screen.dart';
 import 'widgets.dart';
 import 'wuensche_screen.dart';
 import '../services/fern_konfig.dart';
+import '../i18n/sprache.dart';
 
 class MehrScreen extends StatelessWidget {
   const MehrScreen({super.key});
@@ -47,7 +48,7 @@ class MehrScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     final konto = KontoScope.of(context);
     return Scaffold(
-      appBar: AppBar(title: const Text('Austro Angler')),
+      appBar: AppBar(title: const T('Austro Angler')),
       body: ListView(
         padding: const EdgeInsets.all(12),
         children: [
@@ -189,7 +190,7 @@ class MehrScreen extends StatelessWidget {
                     applicationIcon: Image.asset('assets/icon/app.png',
                         width: 48, height: 48),
                     children: [
-                      const Text(
+                      const T(
                         'Alle Angaben zu Schonzeiten, Brittelmaßen und Preisen '
                         'ohne Gewähr. Es gelten immer die Landesgesetze und '
                         'die Lizenzbedingungen des Reviers.\n\n'
@@ -200,7 +201,7 @@ class MehrScreen extends StatelessWidget {
                       ),
                       TextButton(
                         onPressed: () => webseiteOeffnen('impressum'),
-                        child: const Text('Impressum'),
+                        child: const T('Impressum'),
                       ),
                     ],
                   )),
@@ -228,8 +229,8 @@ class _Eintrag extends StatelessWidget {
     return Card(
       child: ListTile(
         leading: Icon(icon),
-        title: Text(titel),
-        subtitle: Text(untertitel),
+        title: T(titel),
+        subtitle: T(untertitel),
         trailing: const Icon(Icons.chevron_right),
         onTap: onTap,
       ),

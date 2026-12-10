@@ -14,6 +14,7 @@ import 'petri_screen.dart';
 import 'widgets.dart';
 import 'zuruecksetzen_screen.dart';
 import '../services/fern_konfig.dart';
+import '../i18n/sprache.dart';
 
 class StatistikScreen extends StatefulWidget {
   const StatistikScreen({super.key});
@@ -33,12 +34,12 @@ class _StatistikScreenState extends State<StatistikScreen> {
         : fangDienst.meineFaenge(konto!.uid!).first;
 
     return Scaffold(
-      appBar: AppBar(title: const Text('Statistik & Abzeichen')),
+      appBar: AppBar(title: const T('Statistik & Abzeichen')),
       body: FutureBuilder<List<Fang>>(
         future: _faenge,
         builder: (context, snap) {
           if (snap.hasError) {
-            return const Center(child: Text('Laden fehlgeschlagen.'));
+            return const Center(child: T('Laden fehlgeschlagen.'));
           }
           if (!snap.hasData) {
             return const Center(child: CircularProgressIndicator());
@@ -51,8 +52,8 @@ class _StatistikScreenState extends State<StatistikScreen> {
                 Card(
                   child: ListTile(
                     leading: const Text('🎣', style: TextStyle(fontSize: 28)),
-                    title: const Text('Petri, werte mein Fangbuch aus'),
-                    subtitle: const Text('Die KI sucht Muster in deinen Fängen'),
+                    title: const T('Petri, werte mein Fangbuch aus'),
+                    subtitle: const T('Die KI sucht Muster in deinen Fängen'),
                     trailing: const Icon(Icons.auto_awesome_outlined),
                     onTap: () => Navigator.of(context).push(MaterialPageRoute(
                         builder: (_) => const PetriScreen(
@@ -65,8 +66,8 @@ class _StatistikScreenState extends State<StatistikScreen> {
                 Card(
                   child: ListTile(
                     leading: const Text('🏆', style: TextStyle(fontSize: 28)),
-                    title: const Text('Deine Angel-Karriere'),
-                    subtitle: const Text('Level, Rang und wofür es Punkte gibt'),
+                    title: const T('Deine Angel-Karriere'),
+                    subtitle: const T('Level, Rang und wofür es Punkte gibt'),
                     trailing: const Icon(Icons.chevron_right),
                     onTap: () => Navigator.of(context).push(MaterialPageRoute(
                         builder: (_) => const KarriereScreen())),
@@ -77,8 +78,8 @@ class _StatistikScreenState extends State<StatistikScreen> {
                 kind: Card(
                   child: ListTile(
                     leading: const Text('🎁', style: TextStyle(fontSize: 28)),
-                    title: const Text('Dein Angeljahr ⭐'),
-                    subtitle: const Text('Jahresrückblick zum Teilen'),
+                    title: const T('Dein Angeljahr ⭐'),
+                    subtitle: const T('Jahresrückblick zum Teilen'),
                     trailing: const Icon(Icons.chevron_right),
                     onTap: () => Navigator.of(context).push(
                       MaterialPageRoute(builder: (_) => AngeljahrScreen(f)),
@@ -223,8 +224,8 @@ class _Abzeichen extends StatelessWidget {
                         width: 72,
                         child: Column(
                           children: [
-                            Text(a.icon, style: const TextStyle(fontSize: 30)),
-                            Text(
+                            T(a.icon, style: const TextStyle(fontSize: 30)),
+                            T(
                               a.name,
                               textAlign: TextAlign.center,
                               maxLines: 2,
@@ -238,7 +239,7 @@ class _Abzeichen extends StatelessWidget {
               ],
             ),
             const SizedBox(height: 4),
-            Text(
+            T(
               'Tippe auf ein Abzeichen, um zu sehen, wie man es bekommt.',
               style: Theme.of(context).textTheme.bodySmall,
             ),
@@ -273,7 +274,7 @@ class _Rekorde extends StatelessWidget {
             if (liste.isEmpty)
               const Padding(
                 padding: EdgeInsets.only(top: 8),
-                child: Text('Trag bei deinen Fängen die Länge ein!'),
+                child: T('Trag bei deinen Fängen die Länge ein!'),
               ),
             for (final f in liste)
               ListTile(
@@ -321,7 +322,7 @@ class _Balken extends StatelessWidget {
             Titel(titel, premium: premium),
             const SizedBox(height: 8),
             if (maximum == 0)
-              const Text('Noch keine Daten.')
+              const T('Noch keine Daten.')
             else
               for (final e in werte.entries)
                 Padding(
@@ -330,7 +331,7 @@ class _Balken extends StatelessWidget {
                     children: [
                       SizedBox(
                         width: 110,
-                        child: Text(
+                        child: T(
                           e.key,
                           maxLines: 1,
                           overflow: TextOverflow.ellipsis,
@@ -384,7 +385,7 @@ class _Export extends StatelessWidget {
           children: [
             const Titel('📄 Fangbuch als PDF', premium: true),
             const SizedBox(height: 4),
-            const Text(
+            const T(
               'Zum Abgeben der Fangstatistik am Saisonende, zum '
               'Drucken oder Verschicken.',
             ),
@@ -408,7 +409,7 @@ class _Export extends StatelessWidget {
             ),
             if (funktionAn('csv')) ...[
             const SizedBox(height: 8),
-            const Text('Alle Fänge als Tabelle (Excel, Numbers, Google '
+            const T('Alle Fänge als Tabelle (Excel, Numbers, Google '
                 'Tabellen) – deine Daten gehören dir.'),
             const SizedBox(height: 4),
             OutlinedButton.icon(
@@ -424,7 +425,7 @@ class _Export extends StatelessWidget {
                       }
                     },
               icon: const Icon(Icons.table_chart_outlined),
-              label: const Text('Als CSV exportieren'),
+              label: const T('Als CSV exportieren'),
             ),
             ],
           ],
@@ -472,7 +473,7 @@ class _CatchRelease extends StatelessWidget {
                 MaterialPageRoute(builder: (_) => const ZuruecksetzenScreen()),
               ),
               icon: const Icon(Icons.tips_and_updates_outlined),
-              label: const Text('Tipps: schonend zurücksetzen'),
+              label: const T('Tipps: schonend zurücksetzen'),
             ),
           ],
         ),
@@ -517,7 +518,7 @@ class _RevierStatistikState extends State<_RevierStatistik> {
           children: [
             const Titel('📝 Fangstatistik fürs Revier', premium: true),
             const SizedBox(height: 4),
-            const Text(
+            const T(
               'Viele Vereine wollen am Saisonende wissen, was du '
               'entnommen hast. Die App füllt das Formular aus deinem '
               'Fangbuch aus.',
@@ -544,7 +545,7 @@ class _RevierStatistikState extends State<_RevierStatistik> {
               ),
               items: [
                 for (final g in gewaesser)
-                  DropdownMenuItem(value: g, child: Text(g)),
+                  DropdownMenuItem(value: g, child: T(g)),
               ],
               onChanged: (g) => setState(() => _gewaesser = g),
             ),
@@ -564,7 +565,7 @@ class _RevierStatistikState extends State<_RevierStatistik> {
                       }
                     },
               icon: const Icon(Icons.picture_as_pdf),
-              label: const Text('PDF erstellen'),
+              label: const T('PDF erstellen'),
             ),
           ],
         ),

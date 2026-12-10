@@ -4,6 +4,7 @@ import '../data/fische.dart';
 import '../main.dart';
 import '../models/fisch.dart';
 import 'widgets.dart';
+import '../i18n/sprache.dart';
 
 enum MonatStatus { offen, teilweise, geschont, unbekannt }
 
@@ -45,12 +46,12 @@ class KalenderScreen extends StatelessWidget {
           children: [
             Container(width: 14, height: 14, color: _farbe(s)),
             const SizedBox(width: 4),
-            Text(t, style: text.bodySmall),
+            T(t, style: text.bodySmall),
           ],
         );
 
     return Scaffold(
-      appBar: AppBar(title: const Text('Schonzeit-Kalender')),
+      appBar: AppBar(title: const T('Schonzeit-Kalender')),
       body: ListView(
         padding: const EdgeInsets.all(12),
         children: [

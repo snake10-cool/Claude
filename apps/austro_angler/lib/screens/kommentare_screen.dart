@@ -7,6 +7,7 @@ import 'fangbuch_screen.dart';
 import 'melden.dart';
 import 'profil_screen.dart';
 import 'widgets.dart';
+import '../i18n/sprache.dart';
 
 class KommentareScreen extends StatefulWidget {
   const KommentareScreen(this.fang, {super.key});
@@ -53,7 +54,7 @@ class _KommentareScreenState extends State<KommentareScreen> {
     final konto = KontoScope.of(context)!;
     final text = Theme.of(context).textTheme;
     return Scaffold(
-      appBar: AppBar(title: const Text('Kommentare')),
+      appBar: AppBar(title: const T('Kommentare')),
       body: Column(
         children: [
           Expanded(
@@ -67,16 +68,16 @@ class _KommentareScreenState extends State<KommentareScreen> {
                     FangKarte(widget.fang),
                     const SizedBox(height: 8),
                     if (snap.hasError)
-                      const Text('Laden fehlgeschlagen.')
+                      const T('Laden fehlgeschlagen.')
                     else if (!snap.hasData)
                       const Center(child: CircularProgressIndicator())
                     else if (liste.isNotEmpty)
-                      Text('Lange auf einen Kommentar drücken, um ihn zu melden.',
+                      T('Lange auf einen Kommentar drücken, um ihn zu melden.',
                           style: text.bodySmall)
                     else if (liste.isEmpty)
                       const Padding(
                         padding: EdgeInsets.all(16),
-                        child: Text(
+                        child: T(
                           'Noch keine Kommentare. Schreib den ersten!',
                           textAlign: TextAlign.center,
                         ),
@@ -90,7 +91,7 @@ class _KommentareScreenState extends State<KommentareScreen> {
                           ),
                           title: NutzerLink(k.uid, k.nutzerName,
                               stil: text.labelLarge),
-                          subtitle: Text(k.text),
+                          subtitle: T(k.text),
                           onLongPress: k.uid == konto.uid
                               ? null
                               : () => meldenDialog(
@@ -105,7 +106,7 @@ class _KommentareScreenState extends State<KommentareScreen> {
                                   konto.istAdmin ||
                                   widget.fang.uid == konto.uid
                               ? IconButton(
-                                  tooltip: 'Löschen',
+                                  tooltip: tr('Löschen'),
                                   icon: const Icon(
                                     Icons.delete_outline,
                                     size: 20,
@@ -131,8 +132,8 @@ class _KommentareScreenState extends State<KommentareScreen> {
                     child: TextField(
                       controller: _eingabe,
                       maxLength: 500,
-                      decoration: const InputDecoration(
-                        hintText: 'Kommentar schreiben …',
+                      decoration: InputDecoration(
+                        hintText: tr('Kommentar schreiben …'),
                         counterText: '',
                         border: OutlineInputBorder(),
                         isDense: true,

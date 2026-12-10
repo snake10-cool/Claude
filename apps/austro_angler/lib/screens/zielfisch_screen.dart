@@ -16,6 +16,7 @@ import 'gewaesser_screen.dart';
 import '../services/fern_konfig.dart';
 import 'petri_screen.dart';
 import 'widgets.dart';
+import '../i18n/sprache.dart';
 
 /// „Ich will Hecht“ → wo, wann, womit.
 class ZielfischScreen extends StatefulWidget {
@@ -52,7 +53,7 @@ class _ZielfischScreenState extends State<ZielfischScreen> {
     if (!funktionAn('zielfisch')) return const FunktionAusSeite('Zielfisch');
     final speicher = SpeicherScope.of(context);
     return Scaffold(
-      appBar: AppBar(title: const Text('Zielfisch')),
+      appBar: AppBar(title: const T('Zielfisch')),
       body: ListenableBuilder(
         listenable: alleGewaesser,
         builder: (context, _) {
@@ -60,7 +61,7 @@ class _ZielfischScreenState extends State<ZielfischScreen> {
           return ListView(
             padding: const EdgeInsets.all(16),
             children: [
-              Text('Welchen Fisch willst du fangen?',
+              T('Welchen Fisch willst du fangen?',
                   style: Theme.of(context).textTheme.titleMedium),
               const SizedBox(height: 8),
               _Auswahl(
@@ -82,7 +83,7 @@ class _ZielfischScreenState extends State<ZielfischScreen> {
                                       'heute ${f.name.split(' (').first} fange: '
                                       'Köder, Uhrzeit und Stelle.'))),
                       icon: const Icon(Icons.auto_awesome_outlined),
-                      label: const Text('KI-Tipp für heute'),
+                      label: const T('KI-Tipp für heute'),
                     ),
                   ),
                 const SizedBox(height: 8),
@@ -169,7 +170,7 @@ class _ZielfischScreenState extends State<ZielfischScreen> {
             leading: Text(
                 speicher.istFavorit(g.id) ? '⭐' : g.fischQuelle.zeichen,
                 style: const TextStyle(fontSize: 22)),
-            title: Text(g.anzeigeName),
+            title: T(g.anzeigeName),
             subtitle: Text([
               g.typ.name,
               if (g.bezirk.isNotEmpty) 'Bezirk ${g.bezirk}',
@@ -226,13 +227,13 @@ class _Auswahl extends StatelessWidget {
           key: ValueKey(gewaehlt?.id),
           initialValue: gewaehlt?.id,
           isExpanded: true,
-          decoration: const InputDecoration(
-            labelText: 'Andere Fischart',
+          decoration: InputDecoration(
+            labelText: tr('Andere Fischart'),
             border: OutlineInputBorder(),
           ),
           items: [
             for (final f in fische.where((f) => !f.ausgestorben))
-              DropdownMenuItem(value: f.id, child: Text(f.name)),
+              DropdownMenuItem(value: f.id, child: T(f.name)),
           ],
           onChanged: (id) {
             final f = fische.where((x) => x.id == id).firstOrNull;
@@ -273,8 +274,8 @@ class _Heute extends StatelessWidget {
                   height: 140, width: double.infinity, fit: BoxFit.cover),
             ),
           ListTile(
-            leading: Text(symbol, style: const TextStyle(fontSize: 28)),
-            title: Text(a.titel),
+            leading: T(symbol, style: const TextStyle(fontSize: 28)),
+            title: T(a.titel),
             subtitle: Text(a.punkte.isEmpty ? '' : a.punkte.first),
             trailing: const Icon(Icons.chat_bubble_outline),
             onTap: () => Navigator.of(context).push(MaterialPageRoute(

@@ -4,6 +4,7 @@ import '../main.dart';
 import '../services/wecker.dart';
 import 'fischerkarte_screen.dart';
 import 'widgets.dart';
+import '../i18n/sprache.dart';
 
 /// Eigene Fischerkarten und Lizenzen mit Ablaufdatum und Erinnerung.
 class LizenzenScreen extends StatefulWidget {
@@ -34,15 +35,15 @@ class _LizenzenScreenState extends State<LizenzenScreen> {
       context: context,
       builder: (context) => StatefulBuilder(
         builder: (context, setState) => AlertDialog(
-          title: const Text('Lizenz hinzufügen'),
+          title: const T('Lizenz hinzufügen'),
           content: Column(
             mainAxisSize: MainAxisSize.min,
             children: [
               TextField(
                 controller: name,
                 autofocus: true,
-                decoration: const InputDecoration(
-                    labelText: 'Name, z. B. Jahreslizenz Inn'),
+                decoration: InputDecoration(
+                    labelText: tr('Name, z. B. Jahreslizenz Inn')),
               ),
               ListTile(
                 contentPadding: EdgeInsets.zero,
@@ -63,10 +64,10 @@ class _LizenzenScreenState extends State<LizenzenScreen> {
           actions: [
             TextButton(
                 onPressed: () => Navigator.pop(context, false),
-                child: const Text('Abbrechen')),
+                child: const T('Abbrechen')),
             FilledButton(
                 onPressed: () => Navigator.pop(context, true),
-                child: const Text('Speichern')),
+                child: const T('Speichern')),
           ],
         ),
       ),
@@ -81,10 +82,10 @@ class _LizenzenScreenState extends State<LizenzenScreen> {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: const Text('Meine Lizenzen'),
+        title: const T('Meine Lizenzen'),
         actions: [
           IconButton(
-            tooltip: 'Fischerkarte',
+            tooltip: tr('Fischerkarte'),
             icon: const Icon(Icons.qr_code_2),
             onPressed: () => Navigator.of(context).push(MaterialPageRoute(
                 builder: (_) => const FischerkarteScreen())),
@@ -94,7 +95,7 @@ class _LizenzenScreenState extends State<LizenzenScreen> {
       floatingActionButton: FloatingActionButton.extended(
         onPressed: _liste == null ? null : _neu,
         icon: const Icon(Icons.add),
-        label: const Text('Lizenz'),
+        label: const T('Lizenz'),
       ),
       body: _liste == null
           ? const Center(child: CircularProgressIndicator())
@@ -109,7 +110,7 @@ class _LizenzenScreenState extends State<LizenzenScreen> {
                 if (_liste!.isEmpty)
                   const Padding(
                     padding: EdgeInsets.all(24),
-                    child: Text(
+                    child: T(
                         'Trag deine Fischerkarte und Lizenzen ein, damit du '
                         'nie mit abgelaufener Karte am Wasser stehst.',
                         textAlign: TextAlign.center),
@@ -129,7 +130,7 @@ class _LizenzenScreenState extends State<LizenzenScreen> {
                                 ? Colors.orange
                                 : Colors.green,
                       ),
-                      title: Text(l.name),
+                      title: T(l.name),
                       subtitle: Text(switch (_tageBis(l.ablauf)) {
                         < 0 => 'Abgelaufen am ${datumText(l.ablauf)}',
                         0 => 'Gültig bis heute (${datumText(l.ablauf)})',
@@ -138,7 +139,7 @@ class _LizenzenScreenState extends State<LizenzenScreen> {
                             '(noch $n Tage)',
                       }),
                       trailing: IconButton(
-                        tooltip: 'Löschen',
+                        tooltip: tr('Löschen'),
                         icon: const Icon(Icons.delete_outline),
                         onPressed: () async {
                           if (!await loeschenBestaetigen(context, l.name) ||

@@ -9,6 +9,7 @@ import '../services/fang_dienst.dart';
 import 'lexikon_screen.dart';
 import '../services/fern_konfig.dart';
 import 'widgets.dart';
+import '../i18n/sprache.dart';
 
 /// Stufen nach Fanghäufigkeit in Österreich – für Glanz im Album.
 enum Seltenheit {
@@ -82,12 +83,12 @@ class _AlbumScreenState extends State<AlbumScreen> {
         ? Future.value(SpeicherScope.of(context).faenge)
         : fangDienst.meineFaenge(konto!.uid!).first;
     return Scaffold(
-      appBar: AppBar(title: const Text('Arten-Sammelalbum')),
+      appBar: AppBar(title: const T('Arten-Sammelalbum')),
       body: FutureBuilder<List<Fang>>(
         future: _faenge,
         builder: (context, snap) {
           if (snap.hasError) {
-            return const Center(child: Text('Laden fehlgeschlagen.'));
+            return const Center(child: T('Laden fehlgeschlagen.'));
           }
           if (!snap.hasData) {
             return const Center(child: CircularProgressIndicator());
@@ -210,7 +211,7 @@ class _Karte extends StatelessWidget {
                       decoration: BoxDecoration(
                           color: s.farbe,
                           borderRadius: BorderRadius.circular(8)),
-                      child: Text(s.name,
+                      child: T(s.name,
                           style: const TextStyle(
                               color: Colors.white, fontSize: 10)),
                     ),
@@ -223,7 +224,7 @@ class _Karte extends StatelessWidget {
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  Text(name,
+                  T(name,
                       maxLines: 1,
                       overflow: TextOverflow.ellipsis,
                       style: Theme.of(context).textTheme.titleSmall),

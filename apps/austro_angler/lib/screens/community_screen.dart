@@ -16,6 +16,7 @@ import 'story_screen.dart';
 import 'treffen_screen.dart';
 import 'widgets.dart';
 import '../services/fern_konfig.dart';
+import '../i18n/sprache.dart';
 
 class CommunityScreen extends StatelessWidget {
   const CommunityScreen({super.key});
@@ -25,7 +26,7 @@ class CommunityScreen extends StatelessWidget {
     final konto = KontoScope.of(context);
     if (konto == null) {
       return Scaffold(
-        appBar: AppBar(title: const Text('Community')),
+        appBar: AppBar(title: const T('Community')),
         body: const Padding(
           padding: EdgeInsets.all(16),
           child: HinweisKarte(
@@ -41,7 +42,7 @@ class CommunityScreen extends StatelessWidget {
       length: 6,
       child: Scaffold(
         appBar: AppBar(
-          title: const Text('Community'),
+          title: const T('Community'),
           actions: [
             const NeuigkeitenGlocke(),
           ],
@@ -88,7 +89,7 @@ class _FeedState extends State<_Feed> with AutomaticKeepAliveClientMixin {
       stream: _stream,
       builder: (context, snap) {
         if (snap.hasError) {
-          return const Center(child: Text('Feed konnte nicht laden.'));
+          return const Center(child: T('Feed konnte nicht laden.'));
         }
         if (!snap.hasData) {
           return const Center(child: CircularProgressIndicator());
@@ -105,7 +106,7 @@ class _FeedState extends State<_Feed> with AutomaticKeepAliveClientMixin {
             if (faenge.isEmpty)
               const Padding(
                 padding: EdgeInsets.all(32),
-                child: Text(
+                child: T(
                   'Noch keine Fänge geteilt.\nSei der oder die Erste! 🎣',
                   textAlign: TextAlign.center,
                 ),
@@ -152,13 +153,13 @@ class _Anfragen extends StatelessWidget {
                       mainAxisSize: MainAxisSize.min,
                       children: [
                         IconButton(
-                          tooltip: 'Ablehnen',
+                          tooltip: tr('Ablehnen'),
                           icon: const Icon(Icons.close),
                           onPressed: () =>
                               fangDienst.anfrageAblehnen(konto.uid!, e.key),
                         ),
                         IconButton.filled(
-                          tooltip: 'Annehmen',
+                          tooltip: tr('Annehmen'),
                           icon: const Icon(Icons.check),
                           onPressed: () async {
                             try {
@@ -287,9 +288,9 @@ class _FreundeFeedState extends State<_FreundeFeed>
                   Expanded(
                     child: TextField(
                       controller: _eingabe,
-                      decoration: const InputDecoration(
+                      decoration: InputDecoration(
                         prefixText: '@',
-                        hintText: 'Freundschaftsanfrage an @Namen',
+                        hintText: tr('Freundschaftsanfrage an @Namen'),
                         border: OutlineInputBorder(),
                         isDense: true,
                       ),
@@ -329,7 +330,7 @@ class _FreundeFeedState extends State<_FreundeFeed>
               if (freunde.isEmpty)
                 const Padding(
                   padding: EdgeInsets.all(24),
-                  child: Text(
+                  child: T(
                     'Noch keine Freunde. Frag deine Angel-Kollegen nach '
                     'ihrem @Namen!',
                     textAlign: TextAlign.center,
@@ -340,7 +341,7 @@ class _FreundeFeedState extends State<_FreundeFeed>
                   future: _feed,
                   builder: (context, f) {
                     if (f.hasError) {
-                      return const Text('Laden fehlgeschlagen.');
+                      return const T('Laden fehlgeschlagen.');
                     }
                     if (!f.hasData) {
                       return const Padding(
@@ -351,7 +352,7 @@ class _FreundeFeedState extends State<_FreundeFeed>
                     if (f.data!.isEmpty) {
                       return const Padding(
                         padding: EdgeInsets.all(24),
-                        child: Text('Deine Freunde haben noch nichts geteilt.',
+                        child: T('Deine Freunde haben noch nichts geteilt.',
                             textAlign: TextAlign.center),
                       );
                     }
@@ -394,20 +395,20 @@ class _Aktionen extends StatelessWidget {
           label: Text('Petri Heil! ${fang.petriHeil.length}'),
         ),
         IconButton(
-          tooltip: 'Als Bild teilen',
+          tooltip: tr('Als Bild teilen'),
           icon: const Icon(Icons.share_outlined, size: 20),
           onPressed: () => Navigator.of(context).push(
               MaterialPageRoute(builder: (_) => StoryScreen(fang))),
         ),
         if (funktionAn('fang_link'))
         IconButton(
-          tooltip: 'Link teilen',
+          tooltip: tr('Link teilen'),
           icon: const Icon(Icons.link, size: 20),
           onPressed: () => fangLinkTeilen(fang.id,
               (fischById(fang.fischId)?.name ?? 'Fang').split(' (').first),
         ),
         IconButton(
-          tooltip: 'Kommentare',
+          tooltip: tr('Kommentare'),
           icon: const Icon(Icons.chat_bubble_outline, size: 20),
           onPressed: uid == null
               ? null
@@ -417,22 +418,22 @@ class _Aktionen extends StatelessWidget {
         const Spacer(),
         if (konto.istAdmin && !eigener)
           IconButton(
-            tooltip: 'Als Admin entfernen',
+            tooltip: tr('Als Admin entfernen'),
             icon: const Icon(Icons.delete_outline, size: 20),
             onPressed: () async {
               final ok = await showDialog<bool>(
                 context: context,
                 builder: (context) => AlertDialog(
-                  title: const Text('Fang entfernen?'),
+                  title: const T('Fang entfernen?'),
                   content: Text('Fang von ${at(fang.nutzerName)} löschen.'),
                   actions: [
                     TextButton(
                       onPressed: () => Navigator.pop(context, false),
-                      child: const Text('Abbrechen'),
+                      child: const T('Abbrechen'),
                     ),
                     FilledButton(
                       onPressed: () => Navigator.pop(context, true),
-                      child: const Text('Löschen'),
+                      child: const T('Löschen'),
                     ),
                   ],
                 ),
@@ -442,7 +443,7 @@ class _Aktionen extends StatelessWidget {
           ),
         if (!eigener && uid != null)
           PopupMenuButton<String>(
-            tooltip: 'Mehr',
+            tooltip: tr('Mehr'),
             icon: const Icon(Icons.more_vert, size: 20),
             onSelected: (wahl) async {
               if (wahl == 'melden') {
@@ -470,11 +471,11 @@ class _Aktionen extends StatelessWidget {
               }
             },
             itemBuilder: (_) => const [
-              PopupMenuItem(value: 'profil', child: Text('👤 Profil ansehen')),
-              PopupMenuItem(value: 'melden', child: Text('🚩 Beitrag melden')),
-              PopupMenuItem(value: 'nutzer', child: Text('🙋 Nutzer melden')),
+              PopupMenuItem(value: 'profil', child: T('👤 Profil ansehen')),
+              PopupMenuItem(value: 'melden', child: T('🚩 Beitrag melden')),
+              PopupMenuItem(value: 'nutzer', child: T('🙋 Nutzer melden')),
               PopupMenuItem(
-                  value: 'blockieren', child: Text('🚫 Nutzer blockieren')),
+                  value: 'blockieren', child: T('🚫 Nutzer blockieren')),
             ],
           ),
       ],
@@ -545,7 +546,7 @@ class _RanglisteState extends State<_Rangliste> {
             return ListView(children: const [
               Padding(
                 padding: EdgeInsets.all(32),
-                child: Text('Rangliste konnte nicht laden.'),
+                child: T('Rangliste konnte nicht laden.'),
               ),
             ]);
           }
@@ -584,8 +585,8 @@ class _RanglisteState extends State<_Rangliste> {
                   SegmentedButton<bool>(
                     showSelectedIcon: false,
                     segments: const [
-                      ButtonSegment(value: false, label: Text('Dieser Monat')),
-                      ButtonSegment(value: true, label: Text('Gesamt')),
+                      ButtonSegment(value: false, label: T('Dieser Monat')),
+                      ButtonSegment(value: true, label: T('Gesamt')),
                     ],
                     selected: {_gesamt},
                     onSelectionChanged: (s) => setState(() => _gesamt = s.first),
@@ -596,11 +597,11 @@ class _RanglisteState extends State<_Rangliste> {
                       ButtonSegment(
                           value: false,
                           icon: Icon(Icons.person),
-                          label: Text('Angler')),
+                          label: T('Angler')),
                       ButtonSegment(
                           value: true,
                           icon: Icon(Icons.groups_2),
-                          label: Text('Vereine')),
+                          label: T('Vereine')),
                     ],
                     selected: {_vereine},
                     onSelectionChanged: (s) =>
@@ -612,11 +613,11 @@ class _RanglisteState extends State<_Rangliste> {
               SegmentedButton<_Wertung>(
                 showSelectedIcon: false,
                 segments: const [
-                  ButtonSegment(value: _Wertung.faenge, label: Text('Fänge')),
+                  ButtonSegment(value: _Wertung.faenge, label: T('Fänge')),
                   ButtonSegment(
-                      value: _Wertung.petriHeil, label: Text('Petri Heil')),
+                      value: _Wertung.petriHeil, label: T('Petri Heil')),
                   ButtonSegment(
-                      value: _Wertung.groesster, label: Text('Größter')),
+                      value: _Wertung.groesster, label: T('Größter')),
                 ],
                 selected: {_wertung},
                 onSelectionChanged: (s) => setState(() => _wertung = s.first),
@@ -672,7 +673,7 @@ class _RanglisteState extends State<_Rangliste> {
                   ),
                 ),
               const SizedBox(height: 8),
-              Text(
+              T(
                 'Aus allen öffentlich geteilten Fängen. Jeder Eintrag wird '
                 'aktualisiert, wenn die Person ihr Fangbuch öffnet.',
                 style: text.bodySmall,
@@ -710,7 +711,7 @@ class _RekordeState extends State<_Rekorde> {
             return ListView(children: const [
               Padding(
                 padding: EdgeInsets.all(32),
-                child: Text('Rekorde konnten nicht laden.'),
+                child: T('Rekorde konnten nicht laden.'),
               ),
             ]);
           }
@@ -727,18 +728,18 @@ class _RekordeState extends State<_Rekorde> {
           return ListView(
             padding: const EdgeInsets.all(12),
             children: [
-              Text('Größte geteilte Fänge pro Fischart', style: text.titleMedium),
+              T('Größte geteilte Fänge pro Fischart', style: text.titleMedium),
               const SizedBox(height: 8),
               if (liste.isEmpty)
                 const Padding(
                   padding: EdgeInsets.all(24),
-                  child: Text('Noch keine Rekorde.'),
+                  child: T('Noch keine Rekorde.'),
                 ),
               for (final fisch in liste)
                 Card(
                   child: ListTile(
                     leading: const Text('🏆', style: TextStyle(fontSize: 28)),
-                    title: Text(fisch.name),
+                    title: T(fisch.name),
                     subtitle: Text([
                       at(rekorde[fisch.id]!.nutzerName),
                       if (rekorde[fisch.id]!.gewaesser.isNotEmpty)

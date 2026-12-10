@@ -4,6 +4,7 @@ import '../main.dart';
 import '../models/bundesland.dart';
 import '../services/alle_gewaesser.dart';
 import 'widgets.dart';
+import '../i18n/sprache.dart';
 
 /// Heimatort selbst wählen – die App fragt nie nach dem GPS-Standort.
 class HeimatScreen extends StatefulWidget {
@@ -45,7 +46,7 @@ class _HeimatScreenState extends State<HeimatScreen> {
         ? null
         : alleGewaesser.mitteVon(_land, _bezirk, _gemeinde);
     return Scaffold(
-      appBar: AppBar(title: const Text('Mein Heimatort')),
+      appBar: AppBar(title: const T('Mein Heimatort')),
       body: ListenableBuilder(
         listenable: alleGewaesser,
         builder: (context, _) => ListView(
@@ -61,7 +62,7 @@ class _HeimatScreenState extends State<HeimatScreen> {
             DropdownMenu<Bundesland>(
               expandedInsets: EdgeInsets.zero,
               initialSelection: _land,
-              label: const Text('Bundesland'),
+              label: const T('Bundesland'),
               menuHeight: 460,
               dropdownMenuEntries: [
                 for (final b in Bundesland.values)
@@ -79,7 +80,7 @@ class _HeimatScreenState extends State<HeimatScreen> {
               key: ValueKey('b-${_land.name}'),
               expandedInsets: EdgeInsets.zero,
               initialSelection: _bezirk.isEmpty ? null : _bezirk,
-              label: const Text('Bezirk'),
+              label: const T('Bezirk'),
               enableFilter: true,
               requestFocusOnTap: true,
               menuHeight: 360,
@@ -97,7 +98,7 @@ class _HeimatScreenState extends State<HeimatScreen> {
               expandedInsets: EdgeInsets.zero,
               enabled: gemeinden.isNotEmpty,
               initialSelection: _gemeinde.isEmpty ? null : _gemeinde,
-              label: const Text('Ort / Gemeinde'),
+              label: const T('Ort / Gemeinde'),
               enableFilter: true,
               requestFocusOnTap: true,
               menuHeight: 360,
@@ -121,7 +122,7 @@ class _HeimatScreenState extends State<HeimatScreen> {
                       }
                     },
               icon: const Icon(Icons.check),
-              label: const Text('Speichern'),
+              label: const T('Speichern'),
             ),
             if (speicher.heimat.isNotEmpty)
               TextButton(
@@ -129,7 +130,7 @@ class _HeimatScreenState extends State<HeimatScreen> {
                   await speicher.heimatLoeschen();
                   if (context.mounted) Navigator.pop(context);
                 },
-                child: const Text('Heimatort entfernen'),
+                child: const T('Heimatort entfernen'),
               ),
           ],
         ),

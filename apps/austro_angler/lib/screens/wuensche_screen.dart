@@ -7,6 +7,7 @@ import '../services/konto.dart';
 import 'widgets.dart';
 import '../services/fern_konfig.dart';
 import 'inhalte_admin_screen.dart';
+import '../i18n/sprache.dart';
 
 const _status = {
   'neu': ('🆕', 'Neu'),
@@ -23,7 +24,7 @@ class WuenscheScreen extends StatelessWidget {
     final konto = KontoScope.of(context);
     if (konto == null) {
       return Scaffold(
-        appBar: AppBar(title: const Text('Wünsche')),
+        appBar: AppBar(title: const T('Wünsche')),
         body: Padding(
           padding: const EdgeInsets.all(16),
           child: HinweisKarte(fernText('wuensche.hinweis'),
@@ -33,7 +34,7 @@ class WuenscheScreen extends StatelessWidget {
     }
     if (!konto.angemeldet) {
       return Scaffold(
-        appBar: AppBar(title: const Text('Wünsche')),
+        appBar: AppBar(title: const T('Wünsche')),
         body: const Padding(
           padding: EdgeInsets.all(16),
           child: AnmeldenKarte(
@@ -45,7 +46,7 @@ class WuenscheScreen extends StatelessWidget {
     }
     if (konto.istAdmin) return _AdminAnsicht(konto);
     return Scaffold(
-      appBar: AppBar(title: const Text('Wünsche')),
+      appBar: AppBar(title: const T('Wünsche')),
       body: _WunschListe(konto, admin: false),
     );
   }
@@ -62,7 +63,7 @@ class _AdminAnsicht extends StatelessWidget {
       length: 5,
       child: Scaffold(
         appBar: AppBar(
-          title: const Text('Admin 🛡️'),
+          title: const T('Admin 🛡️'),
           bottom: const TabBar(
             isScrollable: true,
             tabAlignment: TabAlignment.center,
@@ -139,21 +140,21 @@ class _WunschListeState extends State<_WunschListe>
     final antwort = await showDialog<String>(
       context: context,
       builder: (context) => AlertDialog(
-        title: const Text('Antwort'),
+        title: const T('Antwort'),
         content: TextField(
           controller: controller,
           maxLines: 4,
           maxLength: 500,
-          decoration: const InputDecoration(hintText: 'Sichtbar für den Nutzer'),
+          decoration: InputDecoration(hintText: tr('Sichtbar für den Nutzer')),
         ),
         actions: [
           TextButton(
             onPressed: () => Navigator.pop(context),
-            child: const Text('Abbrechen'),
+            child: const T('Abbrechen'),
           ),
           FilledButton(
             onPressed: () => Navigator.pop(context, controller.text.trim()),
-            child: const Text('Speichern'),
+            child: const T('Speichern'),
           ),
         ],
       ),
@@ -175,31 +176,31 @@ class _WunschListeState extends State<_WunschListe>
           padding: const EdgeInsets.all(12),
           children: [
             if (!widget.admin) ...[
-              Text('Was wünschst du dir für Austro Angler?',
+              T('Was wünschst du dir für Austro Angler?',
                   style: text.titleMedium),
               const SizedBox(height: 8),
               TextField(
                 controller: _text,
                 maxLines: 4,
                 maxLength: 1000,
-                decoration: const InputDecoration(
-                  hintText: 'Z. B. ein neues Gewässer, eine Funktion oder '
-                      'einen Fehler, der dir aufgefallen ist',
+                decoration: InputDecoration(
+                  hintText: tr('Z. B. ein neues Gewässer, eine Funktion oder '
+                      'einen Fehler, der dir aufgefallen ist'),
                   border: OutlineInputBorder(),
                 ),
               ),
               FilledButton.icon(
                 onPressed: _sendet ? null : _senden,
                 icon: const Icon(Icons.send),
-                label: const Text('Wunsch senden'),
+                label: const T('Wunsch senden'),
               ),
               const SizedBox(height: 24),
-              Text('Meine Wünsche', style: text.titleMedium),
+              T('Meine Wünsche', style: text.titleMedium),
             ],
             if (snap.hasError)
               const Padding(
                 padding: EdgeInsets.all(16),
-                child: Text('Laden fehlgeschlagen.'),
+                child: T('Laden fehlgeschlagen.'),
               )
             else if (!snap.hasData)
               const Padding(
@@ -209,7 +210,7 @@ class _WunschListeState extends State<_WunschListe>
             else if (liste.isEmpty)
               const Padding(
                 padding: EdgeInsets.all(16),
-                child: Text('Noch keine Wünsche.'),
+                child: T('Noch keine Wünsche.'),
               ),
             for (final w in liste)
               Card(
@@ -251,22 +252,22 @@ class _WunschListeState extends State<_WunschListe>
                                 const PopupMenuDivider(),
                                 const PopupMenuItem(
                                     value: 'antworten',
-                                    child: Text('💬 Antworten')),
+                                    child: T('💬 Antworten')),
                                 const PopupMenuItem(
                                     value: 'loeschen',
-                                    child: Text('🗑️ Löschen')),
+                                    child: T('🗑️ Löschen')),
                               ],
                             )
                           else if (w.status == 'neu')
                             IconButton(
-                              tooltip: 'Zurückziehen',
+                              tooltip: tr('Zurückziehen'),
                               icon: const Icon(Icons.delete_outline, size: 20),
                               onPressed: () => fangDienst.wunschLoeschen(w.id),
                             ),
                         ],
                       ),
                       const SizedBox(height: 4),
-                      Text(w.text),
+                      T(w.text),
                       if (w.antwort != null && w.antwort!.isNotEmpty) ...[
                         const SizedBox(height: 8),
                         Text('💬 Antwort: ${w.antwort}',
@@ -314,14 +315,14 @@ class _MeldungenListeState extends State<_MeldungenListe>
       stream: _stream,
       builder: (context, snap) {
         if (snap.hasError) {
-          return const Center(child: Text('Laden fehlgeschlagen.'));
+          return const Center(child: T('Laden fehlgeschlagen.'));
         }
         if (!snap.hasData) {
           return const Center(child: CircularProgressIndicator());
         }
         final liste = snap.data!;
         if (liste.isEmpty) {
-          return const Center(child: Text('Keine Meldungen. 👍'));
+          return const Center(child: T('Keine Meldungen. 👍'));
         }
         return ListView(
           padding: const EdgeInsets.all(12),
@@ -333,14 +334,14 @@ class _MeldungenListeState extends State<_MeldungenListe>
                   subtitle: Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
-                      Text(m.text),
+                      T(m.text),
                       const SizedBox(height: 4),
                       Text('Bezug: ${m.bezug} · ${datumText(m.erstellt)}',
                           style: text.bodySmall),
                     ],
                   ),
                   trailing: IconButton(
-                    tooltip: 'Erledigt',
+                    tooltip: tr('Erledigt'),
                     icon: const Icon(Icons.check),
                     onPressed: () => fangDienst.meldungLoeschen(m.id),
                   ),
@@ -376,14 +377,14 @@ class _PreisPruefungState extends State<_PreisPruefung>
       stream: _stream,
       builder: (context, snap) {
         if (snap.hasError) {
-          return const Center(child: Text('Laden fehlgeschlagen.'));
+          return const Center(child: T('Laden fehlgeschlagen.'));
         }
         if (!snap.hasData) {
           return const Center(child: CircularProgressIndicator());
         }
         final liste = snap.data!;
         if (liste.isEmpty) {
-          return const Center(child: Text('Keine Preise zu prüfen. 👍'));
+          return const Center(child: T('Keine Preise zu prüfen. 👍'));
         }
         return ListView(
           padding: const EdgeInsets.all(12),
@@ -395,7 +396,7 @@ class _PreisPruefungState extends State<_PreisPruefung>
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
-                      Text(v.gewaesserName, style: text.titleMedium),
+                      T(v.gewaesserName, style: text.titleMedium),
                       Text('${v.art}: € ${v.euro.toStringAsFixed(2).replaceAll('.', ',')}',
                           style: text.titleLarge),
                       Text('von ${at(v.nutzerName)}', style: text.bodySmall),
@@ -411,13 +412,13 @@ class _PreisPruefungState extends State<_PreisPruefung>
                               }
                             },
                             icon: const Icon(Icons.check),
-                            label: const Text('Freigeben'),
+                            label: const T('Freigeben'),
                           ),
                           const SizedBox(width: 8),
                           OutlinedButton.icon(
                             onPressed: () => fangDienst.preisAblehnen(v),
                             icon: const Icon(Icons.close),
-                            label: const Text('Ablehnen'),
+                            label: const T('Ablehnen'),
                           ),
                         ],
                       ),
@@ -455,14 +456,14 @@ class _InfoPruefungState extends State<_InfoPruefung>
       stream: _stream,
       builder: (context, snap) {
         if (snap.hasError) {
-          return const Center(child: Text('Laden fehlgeschlagen.'));
+          return const Center(child: T('Laden fehlgeschlagen.'));
         }
         if (!snap.hasData) {
           return const Center(child: CircularProgressIndicator());
         }
         final liste = snap.data!;
         if (liste.isEmpty) {
-          return const Center(child: Text('Keine Gewässer-Infos zu prüfen. 👍'));
+          return const Center(child: T('Keine Gewässer-Infos zu prüfen. 👍'));
         }
         return ListView(
           padding: const EdgeInsets.all(12),
@@ -474,13 +475,13 @@ class _InfoPruefungState extends State<_InfoPruefung>
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
-                      Text(v.gewaesserName, style: text.titleMedium),
+                      T(v.gewaesserName, style: text.titleMedium),
                       Text('von ${at(v.nutzerName)}', style: text.bodySmall),
                       if (v.fische.isNotEmpty)
                         Text('🐟 ${v.fische.map((id) => fischById(id)?.name ?? id).join(', ')}'),
                       if (v.verkauf.isNotEmpty) Text('🎫 ${v.verkauf}'),
                       if (v.url.isNotEmpty) Text('🔗 ${v.url}'),
-                      if (v.text.isNotEmpty) Text(v.text),
+                      if (v.text.isNotEmpty) T(v.text),
                       const SizedBox(height: 8),
                       Row(
                         children: [
@@ -492,13 +493,13 @@ class _InfoPruefungState extends State<_InfoPruefung>
                               }
                             },
                             icon: const Icon(Icons.check),
-                            label: const Text('Freigeben'),
+                            label: const T('Freigeben'),
                           ),
                           const SizedBox(width: 8),
                           OutlinedButton.icon(
                             onPressed: () => fangDienst.infoAblehnen(v),
                             icon: const Icon(Icons.close),
-                            label: const Text('Ablehnen'),
+                            label: const T('Ablehnen'),
                           ),
                         ],
                       ),
@@ -578,8 +579,8 @@ class _SteuerungState extends State<_Steuerung> {
                       controller: _text,
                       maxLength: 140,
                       maxLines: 2,
-                      decoration: const InputDecoration(
-                        hintText: 'z. B. Wetter gerade gestört – wird repariert.',
+                      decoration: InputDecoration(
+                        hintText: tr('z. B. Wetter gerade gestört – wird repariert.'),
                         border: OutlineInputBorder(),
                       ),
                     ),
@@ -587,7 +588,7 @@ class _SteuerungState extends State<_Steuerung> {
                       contentPadding: EdgeInsets.zero,
                       value: _warnung,
                       onChanged: (v) => setState(() => _warnung = v),
-                      title: const Text('Als Warnung (rot)'),
+                      title: const T('Als Warnung (rot)'),
                     ),
                     Wrap(
                       spacing: 8,
@@ -599,7 +600,7 @@ class _SteuerungState extends State<_Steuerung> {
                                   () => fernKonfig.bannerSetzen(_text.text,
                                       warnung: _warnung),
                                   'Banner gespeichert'),
-                          child: const Text('Banner zeigen'),
+                          child: const T('Banner zeigen'),
                         ),
                         OutlinedButton(
                           onPressed: _sendet || d.banner == null
@@ -611,7 +612,7 @@ class _SteuerungState extends State<_Steuerung> {
                                           warnung: false),
                                       'Banner entfernt');
                                 },
-                          child: const Text('Entfernen'),
+                          child: const T('Entfernen'),
                         ),
                       ],
                     ),
@@ -626,7 +627,7 @@ class _SteuerungState extends State<_Steuerung> {
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
                     const Titel('🔌 Funktionen'),
-                    Text('Ausgeschaltete Funktionen zeigen „vorübergehend nicht '
+                    T('Ausgeschaltete Funktionen zeigen „vorübergehend nicht '
                         'verfügbar“.', style: text.bodySmall),
                     for (final f in fernFunktionen.entries)
                       SwitchListTile(
@@ -637,7 +638,7 @@ class _SteuerungState extends State<_Steuerung> {
                             : (an) => _ausfuehren(
                                 () => fernKonfig.funktionSetzen(f.key, an: an),
                                 '${f.value} ${an ? 'an' : 'aus'}'),
-                        title: Text(f.value),
+                        title: T(f.value),
                       ),
                   ],
                 ),
@@ -646,8 +647,8 @@ class _SteuerungState extends State<_Steuerung> {
             Card(
               child: ListTile(
                 leading: const Icon(Icons.edit_note),
-                title: const Text('Inhalte bearbeiten'),
-                subtitle: const Text('Texte, Fischinfos, Köder, FAQ, '
+                title: const T('Inhalte bearbeiten'),
+                subtitle: const T('Texte, Fischinfos, Köder, FAQ, '
                     'Prüfungsfragen'),
                 trailing: const Icon(Icons.chevron_right),
                 onTap: () => Navigator.of(context).push(MaterialPageRoute<void>(
@@ -657,7 +658,7 @@ class _SteuerungState extends State<_Steuerung> {
             Card(
               child: ListTile(
                 leading: const Icon(Icons.dataset_outlined),
-                title: const Text('Daten-Korrekturen'),
+                title: const T('Daten-Korrekturen'),
                 subtitle: Text('${d.gewaesser.length} Gewässer · '
                     '${d.schonzeiten.length} Fischarten mit Schonzeit-Korrektur'),
               ),

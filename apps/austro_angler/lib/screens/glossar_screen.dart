@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../main.dart';
 import 'widgets.dart';
+import '../i18n/sprache.dart';
 
 /// Einfache Erklärungen für Kinder und Anfänger.
 const glossar = <(String, String)>[
@@ -53,14 +54,14 @@ class _GlossarScreenState extends State<GlossarScreen> {
             e.$1.toLowerCase().contains(s) || e.$2.toLowerCase().contains(s))
         .toList();
     return Scaffold(
-      appBar: AppBar(title: const Text('Angel-Wörterbuch')),
+      appBar: AppBar(title: const T('Angel-Wörterbuch')),
       body: ListView(
         padding: const EdgeInsets.all(12),
         children: [
           TextField(
-            decoration: const InputDecoration(
+            decoration: InputDecoration(
               prefixIcon: Icon(Icons.search),
-              hintText: 'Wort suchen',
+              hintText: tr('Wort suchen'),
               border: OutlineInputBorder(),
               isDense: true,
             ),
@@ -70,8 +71,8 @@ class _GlossarScreenState extends State<GlossarScreen> {
           for (final (wort, erklaerung) in liste)
             Card(
               child: ListTile(
-                title: Text(wort),
-                subtitle: Text(erklaerung),
+                title: T(wort),
+                subtitle: T(erklaerung),
               ),
             ),
         ],

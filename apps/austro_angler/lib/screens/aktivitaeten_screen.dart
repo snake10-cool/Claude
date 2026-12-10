@@ -4,6 +4,7 @@ import '../main.dart';
 import '../services/fang_dienst.dart';
 import 'profil_screen.dart';
 import 'widgets.dart';
+import '../i18n/sprache.dart';
 
 /// Zählt ungelesene Neuigkeiten; baut [builder] mit der Anzahl.
 class NeuigkeitenZaehler extends StatefulWidget {
@@ -47,7 +48,7 @@ class NeuigkeitenGlocke extends StatelessWidget {
     if (konto?.angemeldet != true) return const SizedBox.shrink();
     return NeuigkeitenZaehler(
       builder: (context, n) => IconButton(
-        tooltip: 'Neuigkeiten',
+        tooltip: tr('Neuigkeiten'),
         icon: Badge(
           isLabelVisible: n > 0,
           label: Text(n >= 20 ? '20+' : '$n'),
@@ -104,10 +105,10 @@ class _AktivitaetenScreenState extends State<AktivitaetenScreen> {
     final farben = Theme.of(context).colorScheme;
     return Scaffold(
       appBar: AppBar(
-        title: const Text('Neuigkeiten'),
+        title: const T('Neuigkeiten'),
         actions: [
           IconButton(
-            tooltip: 'Alle löschen',
+            tooltip: tr('Alle löschen'),
             icon: const Icon(Icons.delete_sweep_outlined),
             onPressed: () async {
               if (await loeschenBestaetigen(
@@ -123,7 +124,7 @@ class _AktivitaetenScreenState extends State<AktivitaetenScreen> {
         stream: _stream,
         builder: (context, snap) {
           if (snap.hasError) {
-            return const Center(child: Text('Laden fehlgeschlagen.'));
+            return const Center(child: T('Laden fehlgeschlagen.'));
           }
           if (!snap.hasData) {
             return const Center(child: CircularProgressIndicator());
@@ -133,7 +134,7 @@ class _AktivitaetenScreenState extends State<AktivitaetenScreen> {
             return const Center(
               child: Padding(
                 padding: EdgeInsets.all(32),
-                child: Text('Noch nichts Neues. Teile Fänge, dann bekommst du '
+                child: T('Noch nichts Neues. Teile Fänge, dann bekommst du '
                     'hier Petri Heil und Kommentare! 🎣',
                     textAlign: TextAlign.center),
               ),
@@ -150,14 +151,14 @@ class _AktivitaetenScreenState extends State<AktivitaetenScreen> {
                     color: neu ? farben.primaryContainer : null,
                     child: ListTile(
                       leading:
-                          Text(symbol, style: const TextStyle(fontSize: 26)),
-                      title: Text(titel),
+                          T(symbol, style: const TextStyle(fontSize: 26)),
+                      title: T(titel),
                       subtitle: Text([
                         if (a.text.isNotEmpty) '"${a.text}"',
                         '${datumText(a.erstellt)} ${uhrText(a.erstellt)}',
                       ].join('\n')),
                       trailing: neu
-                          ? const Badge(label: Text('neu'))
+                          ? const Badge(label: T('neu'))
                           : const Icon(Icons.person_outline),
                       onTap: a.uid.isEmpty
                           ? null

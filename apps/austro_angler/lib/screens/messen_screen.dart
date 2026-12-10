@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import 'package:image_picker/image_picker.dart';
 
 import 'widgets.dart';
+import '../i18n/sprache.dart';
 
 /// Gegenstände mit bekannter Länge zum Vergleich.
 const _referenzen = <(String, double)>[
@@ -64,7 +65,7 @@ class _MessenScreenState extends State<MessenScreen> {
     final ergebnis = _ergebnis;
     final text = Theme.of(context).textTheme;
     return Scaffold(
-      appBar: AppBar(title: const Text('Länge per Foto messen')),
+      appBar: AppBar(title: const T('Länge per Foto messen')),
       body: ListView(
         padding: const EdgeInsets.all(12),
         children: [
@@ -79,7 +80,7 @@ class _MessenScreenState extends State<MessenScreen> {
           DropdownButtonFormField<(String, double)>(
             initialValue: _referenz,
             isExpanded: true,
-            decoration: const InputDecoration(labelText: 'Vergleichsgegenstand'),
+            decoration: InputDecoration(labelText: tr('Vergleichsgegenstand')),
             items: [
               for (final r in _referenzen)
                 DropdownMenuItem(value: r, child: Text(r.$1)),
@@ -94,7 +95,7 @@ class _MessenScreenState extends State<MessenScreen> {
                   child: FilledButton.icon(
                     onPressed: () => _waehlen(ImageSource.camera),
                     icon: const Icon(Icons.photo_camera),
-                    label: const Text('Foto machen'),
+                    label: const T('Foto machen'),
                   ),
                 ),
               if (_hatKamera) const SizedBox(width: 8),
@@ -102,14 +103,14 @@ class _MessenScreenState extends State<MessenScreen> {
                 child: OutlinedButton.icon(
                   onPressed: () => _waehlen(ImageSource.gallery),
                   icon: const Icon(Icons.photo_library),
-                  label: const Text('Aus Galerie'),
+                  label: const T('Aus Galerie'),
                 ),
               ),
             ],
           ),
           if (_bild != null) ...[
             const SizedBox(height: 12),
-            Text(_anleitung, style: text.titleSmall),
+            T(_anleitung, style: text.titleSmall),
             const SizedBox(height: 6),
             ClipRRect(
               borderRadius: BorderRadius.circular(12),
@@ -138,7 +139,7 @@ class _MessenScreenState extends State<MessenScreen> {
                 ),
                 TextButton(
                   onPressed: () => setState(_punkte.clear),
-                  child: const Text('Zurücksetzen'),
+                  child: const T('Zurücksetzen'),
                 ),
               ],
             ),
@@ -146,7 +147,7 @@ class _MessenScreenState extends State<MessenScreen> {
               FilledButton.icon(
                 onPressed: () => Navigator.pop(context, ergebnis),
                 icon: const Icon(Icons.check),
-                label: const Text('Länge übernehmen'),
+                label: const T('Länge übernehmen'),
               ),
           ],
         ],

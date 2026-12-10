@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 
 import 'widgets.dart';
+import '../i18n/sprache.dart';
 
 const _tipps = <(String, String)>[
   ('💧 Nasse Hände', 'Fass den Fisch nur mit nassen Händen an. Trockene Hände zerstören die Schleimhaut, die ihn vor Pilzen und Krankheiten schützt.'),
@@ -21,7 +22,7 @@ class ZuruecksetzenScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: const Text('Schonend zurücksetzen')),
+      appBar: AppBar(title: const T('Schonend zurücksetzen')),
       body: ListView(
         padding: const EdgeInsets.all(12),
         children: [
@@ -32,7 +33,7 @@ class ZuruecksetzenScreen extends StatelessWidget {
           ),
           const SizedBox(height: 8),
           for (final (titel, text) in _tipps)
-            Card(child: ListTile(title: Text(titel), subtitle: Text(text))),
+            Card(child: ListTile(title: T(titel), subtitle: T(text))),
           const SizedBox(height: 8),
           const HinweisKarte(
             'Achtung: In manchen Revieren ist Zurücksetzen von maßigen '

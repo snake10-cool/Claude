@@ -9,6 +9,7 @@ import '../models/fisch.dart';
 import 'lexikon_screen.dart';
 import 'petri_screen.dart';
 import 'widgets.dart';
+import '../i18n/sprache.dart';
 
 /// Fisch bestimmen: ein paar Fragen beantworten, die App zeigt passende Arten.
 class BestimmungScreen extends StatefulWidget {
@@ -64,16 +65,16 @@ class _BestimmungScreenState extends State<BestimmungScreen> {
         _muster = null;
       });
 
-  Widget _frage<T>(String titel, String? hilfe, T? wert,
-      List<(T, String)> optionen, void Function(T?) setzen) {
+  Widget _frage<W>(String titel, String? hilfe, W? wert,
+      List<(W, String)> optionen, void Function(W?) setzen) {
     final text = Theme.of(context).textTheme;
     return Padding(
       padding: const EdgeInsets.only(bottom: 12),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          Text(titel, style: text.titleSmall),
-          if (hilfe != null) Text(hilfe, style: text.bodySmall),
+          T(titel, style: text.titleSmall),
+          if (hilfe != null) T(hilfe, style: text.bodySmall),
           const SizedBox(height: 4),
           Wrap(
             spacing: 6,
@@ -81,7 +82,7 @@ class _BestimmungScreenState extends State<BestimmungScreen> {
             children: [
               for (final (w, t) in optionen)
                 ChoiceChip(
-                  label: Text(t),
+                  label: T(t),
                   selected: wert == w,
                   onSelected: (an) => setState(() => setzen(an ? w : null)),
                 ),
@@ -106,11 +107,11 @@ class _BestimmungScreenState extends State<BestimmungScreen> {
 
     return Scaffold(
       appBar: AppBar(
-        title: const Text('Welcher Fisch ist das?'),
+        title: const T('Welcher Fisch ist das?'),
         actions: [
           if (_beantwortet > 0)
             IconButton(
-              tooltip: 'Von vorne',
+              tooltip: tr('Von vorne'),
               icon: const Icon(Icons.refresh),
               onPressed: _zuruecksetzen,
             ),
@@ -124,7 +125,7 @@ class _BestimmungScreenState extends State<BestimmungScreen> {
               onPressed: () => Navigator.of(context).push(MaterialPageRoute(
                   builder: (_) => const PetriFotoScreen())),
               icon: const Icon(Icons.photo_camera_outlined),
-              label: const Text('Mit Foto bestimmen (Petri-KI)'),
+              label: const T('Mit Foto bestimmen (Petri-KI)'),
             ),
             const SizedBox(height: 12),
           ],
@@ -179,16 +180,16 @@ class _BestimmungScreenState extends State<BestimmungScreen> {
           if (passend.isEmpty)
             const Padding(
               padding: EdgeInsets.symmetric(vertical: 8),
-              child: Text('Keine Art passt genau. Vielleicht passt eine '
+              child: T('Keine Art passt genau. Vielleicht passt eine '
                   'Antwort nicht ganz – schau bei "Fast passend".'),
             ),
           if (_beantwortet > 0 && fastPassend.isNotEmpty) ...[
             const SizedBox(height: 12),
-            Text('Fast passend (1 Merkmal anders)', style: text.titleSmall),
+            T('Fast passend (1 Merkmal anders)', style: text.titleSmall),
             for (final (f, _) in fastPassend.take(10)) _Kandidat(f),
           ],
           const SizedBox(height: 8),
-          Text(
+          T(
             'Nur eine Hilfe – Jungfische und Mischlinge sehen oft anders aus. '
             'Im Zweifel: zurücksetzen.',
             style: text.bodySmall,
@@ -215,8 +216,8 @@ class _Kandidat extends StatelessWidget {
                 child: Image.asset(fischBilder[fisch.id]!.pfad,
                     width: 56, height: 40, fit: BoxFit.cover),
               ),
-        title: Text(fisch.name),
-        subtitle: Text(fisch.familie),
+        title: T(fisch.name),
+        subtitle: T(fisch.familie),
         trailing: const Icon(Icons.chevron_right),
         onTap: () => Navigator.of(context)
             .push(MaterialPageRoute(builder: (_) => FischDetail(fisch))),

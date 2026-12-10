@@ -7,6 +7,7 @@ import '../services/fang_dienst.dart';
 import 'profil_screen.dart';
 import 'widgets.dart';
 import '../services/fern_konfig.dart';
+import '../i18n/sprache.dart';
 
 /// Gemeinsame Angeltage planen und zusagen.
 class TreffenListe extends StatefulWidget {
@@ -35,7 +36,7 @@ class _TreffenListeState extends State<TreffenListe>
       context: context,
       builder: (context) => StatefulBuilder(
         builder: (context, setState) => AlertDialog(
-          title: const Text('Angeltag planen'),
+          title: const T('Angeltag planen'),
           content: SingleChildScrollView(
             child: Column(
               mainAxisSize: MainAxisSize.min,
@@ -74,8 +75,8 @@ class _TreffenListeState extends State<TreffenListe>
                 TextField(
                   controller: text,
                   maxLength: 300,
-                  decoration: const InputDecoration(
-                    labelText: 'Infos (z. B. Treffpunkt, Zielfisch)',
+                  decoration: InputDecoration(
+                    labelText: tr('Infos (z. B. Treffpunkt, Zielfisch)'),
                   ),
                 ),
               ],
@@ -84,11 +85,11 @@ class _TreffenListeState extends State<TreffenListe>
           actions: [
             TextButton(
               onPressed: () => Navigator.pop(context, false),
-              child: const Text('Abbrechen'),
+              child: const T('Abbrechen'),
             ),
             FilledButton(
               onPressed: () => Navigator.pop(context, true),
-              child: const Text('Veröffentlichen'),
+              child: const T('Veröffentlichen'),
             ),
           ],
         ),
@@ -167,13 +168,13 @@ class _TreffenListeState extends State<TreffenListe>
         heroTag: 'treffen',
         onPressed: _neu,
         icon: const Icon(Icons.add),
-        label: const Text('Angeltag planen'),
+        label: const T('Angeltag planen'),
       ),
       body: StreamBuilder<List<Treffen>>(
         stream: _stream,
         builder: (context, snap) {
           if (snap.hasError) {
-            return const Center(child: Text('Laden fehlgeschlagen.'));
+            return const Center(child: T('Laden fehlgeschlagen.'));
           }
           if (!snap.hasData) {
             return const Center(child: CircularProgressIndicator());
@@ -185,7 +186,7 @@ class _TreffenListeState extends State<TreffenListe>
               if (liste.isEmpty)
                 const Padding(
                   padding: EdgeInsets.all(24),
-                  child: Text(
+                  child: T(
                     'Noch keine Angeltage geplant.\nPlan einen und lade die '
                     'anderen ein! 🎣',
                     textAlign: TextAlign.center,
@@ -207,7 +208,7 @@ class _TreffenListeState extends State<TreffenListe>
                           Text('📍 ${t.gewaesser}'),
                           _UnwetterHinweis(t,
                               key: ValueKey('${t.id}-${t.zeit}')),
-                          if (t.text.isNotEmpty) Text(t.text),
+                          if (t.text.isNotEmpty) T(t.text),
                           NutzerLink(t.uid, t.nutzerName,
                               vorsatz: 'Geplant von '),
                           const SizedBox(height: 6),
@@ -234,7 +235,7 @@ class _TreffenListeState extends State<TreffenListe>
                                     konto.name ?? '',
                                     dabei: false,
                                   ),
-                                  child: const Text('Doch nicht'),
+                                  child: const T('Doch nicht'),
                                 )
                               else
                                 FilledButton(
@@ -244,19 +245,19 @@ class _TreffenListeState extends State<TreffenListe>
                                     konto.name ?? '',
                                     dabei: true,
                                   ),
-                                  child: const Text('Bin dabei! 🙋'),
+                                  child: const T('Bin dabei! 🙋'),
                                 ),
                               const Spacer(),
                               if (t.uid == konto.uid ||
                                   t.zusagen.containsKey(konto.uid))
                                 IconButton(
-                                  tooltip: 'Freunde einladen',
+                                  tooltip: tr('Freunde einladen'),
                                   icon: const Icon(Icons.person_add_alt),
                                   onPressed: () => _einladen(t),
                                 ),
                               if (t.uid == konto.uid || konto.istAdmin)
                                 IconButton(
-                                  tooltip: 'Absagen/Löschen',
+                                  tooltip: tr('Absagen/Löschen'),
                                   icon: const Icon(Icons.delete_outline),
                                   onPressed: () =>
                                       fangDienst.treffenLoeschen(t.id),
@@ -304,7 +305,7 @@ class _FreundeWahlState extends State<_FreundeWahl> {
         children: [
           Padding(
             padding: const EdgeInsets.all(16),
-            child: Text('Wen willst du einladen?',
+            child: T('Wen willst du einladen?',
                 style: Theme.of(context).textTheme.titleMedium),
           ),
           Flexible(
@@ -369,14 +370,14 @@ class _Fahrten extends StatelessWidget {
       context: context,
       builder: (context) => StatefulBuilder(
         builder: (context, setState) => AlertDialog(
-          title: const Text('Fahrgemeinschaft'),
+          title: const T('Fahrgemeinschaft'),
           content: Column(
             mainAxisSize: MainAxisSize.min,
             children: [
               SegmentedButton<bool>(
                 segments: const [
-                  ButtonSegment(value: true, label: Text('Ich fahre')),
-                  ButtonSegment(value: false, label: Text('Suche Mitfahrt')),
+                  ButtonSegment(value: true, label: T('Ich fahre')),
+                  ButtonSegment(value: false, label: T('Suche Mitfahrt')),
                 ],
                 selected: {biete},
                 onSelectionChanged: (s) => setState(() => biete = s.first),
@@ -384,12 +385,12 @@ class _Fahrten extends StatelessWidget {
               TextField(
                 controller: von,
                 maxLength: 60,
-                decoration: const InputDecoration(labelText: 'Ab wo?'),
+                decoration: InputDecoration(labelText: tr('Ab wo?')),
               ),
               if (biete)
                 Row(
                   children: [
-                    const Text('Freie Plätze'),
+                    const T('Freie Plätze'),
                     const Spacer(),
                     IconButton(
                       onPressed: plaetze > 1
@@ -411,10 +412,10 @@ class _Fahrten extends StatelessWidget {
           actions: [
             TextButton(
                 onPressed: () => Navigator.pop(context, false),
-                child: const Text('Abbrechen')),
+                child: const T('Abbrechen')),
             FilledButton(
                 onPressed: () => Navigator.pop(context, true),
-                child: const Text('Eintragen')),
+                child: const T('Eintragen')),
           ],
         ),
       ),
@@ -462,12 +463,12 @@ class _Fahrten extends StatelessWidget {
               if (eigene != null)
                 TextButton(
                   onPressed: () => fangDienst.fahrtLoeschen(t.id, konto.uid!),
-                  child: const Text('Entfernen'),
+                  child: const T('Entfernen'),
                 ),
             ],
           ),
           if (t.fahrten.isNotEmpty)
-            Text('Treffpunkt und Uhrzeit am besten persönlich ausmachen.',
+            T('Treffpunkt und Uhrzeit am besten persönlich ausmachen.',
                 style: text.bodySmall),
         ],
       ),

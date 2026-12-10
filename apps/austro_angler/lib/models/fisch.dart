@@ -1,3 +1,4 @@
+import '../i18n/sprache.dart';
 import 'bundesland.dart';
 
 /// Ein Tag im Jahr (ohne Jahreszahl), z. B. 16.9.
@@ -133,8 +134,9 @@ class Fisch {
   final String _lebensraum;
   final String _koeder;
 
+  /// Fern-Korrektur vor eingebautem Text, danach übersetzt (siehe `tr`).
   String _text(String feld, String standard) =>
-      fischKorrekturen[id]?[feld] ?? standard;
+      tr(fischKorrekturen[id]?[feld] ?? standard);
 
   String get name => _text('name', _name);
   String get familie => _text('familie', _familie);

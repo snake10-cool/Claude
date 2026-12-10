@@ -8,6 +8,7 @@ import '../data/texte.dart';
 import '../models/fisch.dart';
 import '../services/fern_konfig.dart';
 import 'widgets.dart';
+import '../i18n/sprache.dart';
 
 /// Admin: Inhalte ohne App-Update ändern (Firestore `konfig/app`).
 /// Gilt sofort für alle; ungültige Einträge ignoriert die App.
@@ -19,7 +20,7 @@ class InhalteAdminScreen extends StatelessWidget {
     void oeffnen(Widget seite) => Navigator.of(context)
         .push(MaterialPageRoute<void>(builder: (_) => seite));
     return Scaffold(
-      appBar: AppBar(title: const Text('Inhalte bearbeiten')),
+      appBar: AppBar(title: const T('Inhalte bearbeiten')),
       body: ListenableBuilder(
         listenable: fernKonfig,
         builder: (context, _) {
@@ -195,7 +196,7 @@ class _FormularState extends State<_Formular> {
             runSpacing: 8,
             children: [
               FilledButton(
-                  onPressed: _speichern, child: const Text('Speichern')),
+                  onPressed: _speichern, child: const T('Speichern')),
               for (final a in widget.aktionen)
                 OutlinedButton(
                   onPressed: () => Navigator.of(context)
@@ -243,7 +244,7 @@ class _TexteSeite extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: const Text('Bildschirmtexte')),
+      appBar: AppBar(title: const T('Bildschirmtexte')),
       body: ListenableBuilder(
         listenable: fernKonfig,
         builder: (context, _) => ListView(
@@ -489,11 +490,11 @@ class _FaqSeite extends StatelessWidget {
   Widget build(BuildContext context) {
     final text = Theme.of(context).textTheme;
     return Scaffold(
-      appBar: AppBar(title: const Text('FAQ bearbeiten')),
+      appBar: AppBar(title: const T('FAQ bearbeiten')),
       floatingActionButton: FloatingActionButton.extended(
         onPressed: () => _neu(context, null),
         icon: const Icon(Icons.add),
-        label: const Text('Neue Frage'),
+        label: const T('Neue Frage'),
       ),
       body: ListenableBuilder(
         listenable: fernKonfig,
@@ -504,7 +505,7 @@ class _FaqSeite extends StatelessWidget {
             padding: const EdgeInsets.fromLTRB(12, 12, 12, 88),
             children: [
               if (neue.isNotEmpty) ...[
-                Text('Neu hinzugefügt', style: text.titleMedium),
+                T('Neu hinzugefügt', style: text.titleMedium),
                 for (final e in neue)
                   Card(
                     child: ListTile(
@@ -641,11 +642,11 @@ class _QuizSeite extends StatelessWidget {
   Widget build(BuildContext context) {
     final text = Theme.of(context).textTheme;
     return Scaffold(
-      appBar: AppBar(title: const Text('Prüfungsfragen')),
+      appBar: AppBar(title: const T('Prüfungsfragen')),
       floatingActionButton: FloatingActionButton.extended(
         onPressed: () => _neu(context, null),
         icon: const Icon(Icons.add),
-        label: const Text('Neue Frage'),
+        label: const T('Neue Frage'),
       ),
       body: ListenableBuilder(
         listenable: fernKonfig,
@@ -656,7 +657,7 @@ class _QuizSeite extends StatelessWidget {
             padding: const EdgeInsets.fromLTRB(12, 12, 12, 88),
             children: [
               if (neue.isNotEmpty) ...[
-                Text('Neu hinzugefügt', style: text.titleMedium),
+                T('Neu hinzugefügt', style: text.titleMedium),
                 for (final e in neue)
                   Card(
                     child: ListTile(

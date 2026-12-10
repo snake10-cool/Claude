@@ -14,6 +14,7 @@ import 'konto_screen.dart';
 import 'lexikon_screen.dart';
 import 'regeln_screen.dart';
 import 'widgets.dart';
+import '../i18n/sprache.dart';
 
 /// Beispielfragen für den Einstieg.
 const petriBeispiele = [
@@ -126,10 +127,10 @@ class _PetriScreenState extends State<PetriScreen> {
         konto?.angemeldet == true || PetriKi.testModus;
     return Scaffold(
       appBar: AppBar(
-        title: const Text('Petri-KI'),
+        title: const T('Petri-KI'),
         actions: [
           IconButton(
-            tooltip: 'Fisch per Foto bestimmen',
+            tooltip: tr('Fisch per Foto bestimmen'),
             icon: const Icon(Icons.photo_camera_outlined),
             onPressed: _foto,
           ),
@@ -138,7 +139,7 @@ class _PetriScreenState extends State<PetriScreen> {
             builder: (context, _) => petriKi.verlauf.isEmpty
                 ? const SizedBox.shrink()
                 : IconButton(
-                    tooltip: 'Neuer Chat',
+                    tooltip: tr('Neuer Chat'),
                     icon: const Icon(Icons.refresh),
                     onPressed: petriKi.denkt ? null : petriKi.neuerChat,
                   ),
@@ -199,17 +200,17 @@ class _Willkommen extends StatelessWidget {
                       child: Column(
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
-                          Text('KI-ANGELGUIDE',
+                          T('KI-ANGELGUIDE',
                               style: text.labelMedium?.copyWith(
                                   color: akzent, letterSpacing: 1.3)),
-                          Text('Frag Petri', style: text.headlineSmall),
+                          T('Frag Petri', style: text.headlineSmall),
                         ],
                       ),
                     ),
                   ],
                 ),
                 const SizedBox(height: 10),
-                const Text(
+                const T(
                     'Petri kennt die Schonzeiten und Brittelmaße deines '
                     'Bundeslands, dein Fangbuch und den heutigen Tag. Frag '
                     'einfach drauflos – wie einen erfahrenen Angelfreund.'),
@@ -217,25 +218,25 @@ class _Willkommen extends StatelessWidget {
                 FilledButton.tonalIcon(
                   onPressed: onFoto,
                   icon: const Icon(Icons.photo_camera_outlined),
-                  label: const Text('Fisch per Foto bestimmen'),
+                  label: const T('Fisch per Foto bestimmen'),
                 ),
               ],
             ),
           ),
         ),
         const SizedBox(height: 10),
-        Text('PROBIER ZUM BEISPIEL', style: text.labelMedium),
+        T('PROBIER ZUM BEISPIEL', style: text.labelMedium),
         const SizedBox(height: 6),
         Wrap(
           spacing: 6,
           runSpacing: 6,
           children: [
             for (final b in petriBeispiele)
-              ActionChip(label: Text(b), onPressed: () => onFrage(b)),
+              ActionChip(label: T(b), onPressed: () => onFrage(b)),
           ],
         ),
         const SizedBox(height: 14),
-        Text(
+        T(
           'Petri ist eine KI und kann sich irren. Bei Regeln gelten das '
           'Landesgesetz und die Revierordnung.',
           style: text.bodySmall,
@@ -323,7 +324,7 @@ class _Denkt extends StatelessWidget {
             child: CircularProgressIndicator(strokeWidth: 2.4),
           ),
           const SizedBox(width: 10),
-          Text('Petri denkt nach …',
+          T('Petri denkt nach …',
               style: Theme.of(context).textTheme.bodyMedium),
         ],
       ),
@@ -354,7 +355,7 @@ class _Eingabe extends StatelessWidget {
                 crossAxisAlignment: CrossAxisAlignment.end,
                 children: [
                   IconButton(
-                    tooltip: 'Foto',
+                    tooltip: tr('Foto'),
                     icon: const Icon(Icons.photo_camera_outlined),
                     onPressed: onFoto,
                   ),
@@ -366,8 +367,8 @@ class _Eingabe extends StatelessWidget {
                       maxLength: 2000,
                       textInputAction: TextInputAction.send,
                       onSubmitted: onSenden,
-                      decoration: const InputDecoration(
-                        hintText: 'Frag Petri …',
+                      decoration: InputDecoration(
+                        hintText: tr('Frag Petri …'),
                         counterText: '',
                         isDense: true,
                       ),
@@ -377,7 +378,7 @@ class _Eingabe extends StatelessWidget {
                   ListenableBuilder(
                     listenable: petriKi,
                     builder: (context, _) => IconButton.filled(
-                      tooltip: 'Senden',
+                      tooltip: tr('Senden'),
                       icon: const Icon(Icons.arrow_upward),
                       onPressed: petriKi.denkt
                           ? null
@@ -421,7 +422,7 @@ class _AnmeldenLeiste extends StatelessWidget {
           onPressed: () => Navigator.of(context)
               .push(MaterialPageRoute(builder: (_) => const KontoScreen())),
           icon: const Icon(Icons.login),
-          label: const Text('Anmelden, um Petri zu fragen'),
+          label: const T('Anmelden, um Petri zu fragen'),
         ),
       ),
     );
@@ -495,12 +496,12 @@ class _PetriFotoScreenState extends State<PetriFotoScreen> {
     final bild = _bild;
     final ergebnis = _ergebnis;
     return Scaffold(
-      appBar: AppBar(title: const Text('Fisch bestimmen')),
+      appBar: AppBar(title: const T('Fisch bestimmen')),
       body: ListView(
         padding: const EdgeInsets.all(16),
         children: [
           if (bild == null) ...[
-            Text('Welcher Fisch ist das?', style: text.headlineSmall),
+            T('Welcher Fisch ist das?', style: text.headlineSmall),
             const SizedBox(height: 6),
             Text(
               'Mach ein Foto vom ganzen Fisch, am besten von der Seite. Petri '
@@ -524,7 +525,7 @@ class _PetriFotoScreenState extends State<PetriFotoScreen> {
                 children: [
                   CircularProgressIndicator(),
                   SizedBox(height: 12),
-                  Text('Petri schaut genau hin …'),
+                  T('Petri schaut genau hin …'),
                 ],
               ),
             ),
@@ -544,7 +545,7 @@ class _PetriFotoScreenState extends State<PetriFotoScreen> {
                 onPressed: () => Navigator.of(context).push(
                     MaterialPageRoute(builder: (_) => const KontoScreen())),
                 icon: const Icon(Icons.login),
-                label: const Text('Anmelden, um Fotos zu bestimmen'),
+                label: const T('Anmelden, um Fotos zu bestimmen'),
               )
             else
               Row(
@@ -561,14 +562,14 @@ class _PetriFotoScreenState extends State<PetriFotoScreen> {
                     child: OutlinedButton.icon(
                       onPressed: () => _waehlen(ImageSource.gallery),
                       icon: const Icon(Icons.photo_library_outlined),
-                      label: const Text('Aus Galerie'),
+                      label: const T('Aus Galerie'),
                     ),
                   ),
                 ],
               ),
           ],
           const SizedBox(height: 14),
-          Text(
+          T(
             'KI-Bestimmung ohne Gewähr. Im Zweifel den Fisch schonend '
             'zurücksetzen.',
             style: text.bodySmall,
@@ -613,7 +614,7 @@ class FotoErgebnisKarte extends StatelessWidget {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            Text('PETRI ERKENNT',
+            T('PETRI ERKENNT',
                 style: text.labelMedium
                     ?.copyWith(color: akzent, letterSpacing: 1.3)),
             Row(
@@ -629,16 +630,16 @@ class FotoErgebnisKarte extends StatelessWidget {
                     border: Border.all(color: sicherheitFarbe, width: 1.4),
                     borderRadius: BorderRadius.circular(20),
                   ),
-                  child: Text(e.sicherheitText,
+                  child: T(e.sicherheitText,
                       style: text.labelMedium?.copyWith(
                           color: sicherheitFarbe, fontWeight: FontWeight.w700)),
                 ),
               ],
             ),
-            Text(f.familie, style: text.bodySmall),
+            T(f.familie, style: text.bodySmall),
             if (e.merkmale.isNotEmpty) ...[
               const SizedBox(height: 10),
-              Text('Daran erkannt', style: text.titleSmall),
+              T('Daran erkannt', style: text.titleSmall),
               const SizedBox(height: 4),
               for (final m in e.merkmale)
                 Padding(
@@ -648,7 +649,7 @@ class FotoErgebnisKarte extends StatelessWidget {
                     children: [
                       Icon(Icons.check, size: 18, color: akzent),
                       const SizedBox(width: 6),
-                      Expanded(child: Text(m)),
+                      Expanded(child: T(m)),
                     ],
                   ),
                 ),
@@ -679,11 +680,11 @@ class FotoErgebnisKarte extends StatelessWidget {
             ),
             if (e.hinweis.isNotEmpty) ...[
               const SizedBox(height: 10),
-              Text(e.hinweis, style: text.bodyMedium),
+              T(e.hinweis, style: text.bodyMedium),
             ],
             if (e.alternativen.isNotEmpty) ...[
               const SizedBox(height: 10),
-              Text('Könnte auch sein', style: text.titleSmall),
+              T('Könnte auch sein', style: text.titleSmall),
               const SizedBox(height: 4),
               for (final (id, grund) in e.alternativen)
                 ListTile(
@@ -691,7 +692,7 @@ class FotoErgebnisKarte extends StatelessWidget {
                   contentPadding: EdgeInsets.zero,
                   leading: const Icon(Icons.compare_arrows),
                   title: Text(fischById(id)!.name.split(' (').first),
-                  subtitle: grund.isEmpty ? null : Text(grund),
+                  subtitle: grund.isEmpty ? null : T(grund),
                   trailing: const Icon(Icons.chevron_right),
                   onTap: () => Navigator.of(context).push(MaterialPageRoute(
                       builder: (_) => FischDetail(fischById(id)!))),
@@ -702,14 +703,14 @@ class FotoErgebnisKarte extends StatelessWidget {
               onPressed: () => Navigator.of(context).push(MaterialPageRoute(
                   builder: (_) => FangFormular(vorFischId: f.id))),
               icon: const Icon(Icons.add),
-              label: const Text('Ins Fangbuch eintragen'),
+              label: const T('Ins Fangbuch eintragen'),
             ),
             const SizedBox(height: 6),
             OutlinedButton.icon(
               onPressed: () => Navigator.of(context).push(
                   MaterialPageRoute(builder: (_) => FischDetail(f))),
               icon: const Icon(Icons.menu_book_outlined),
-              label: const Text('Im Fischlexikon ansehen'),
+              label: const T('Im Fischlexikon ansehen'),
             ),
           ],
         ),

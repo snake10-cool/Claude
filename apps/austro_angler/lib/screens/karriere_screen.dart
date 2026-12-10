@@ -15,6 +15,7 @@ import '../services/fern_konfig.dart';
 import '../services/karriere.dart';
 import '../services/live_angeln.dart';
 import 'widgets.dart';
+import '../i18n/sprache.dart';
 
 /// Liefert die eigenen Fänge – am Handy oder (angemeldet) aus der Cloud.
 class MeineFaenge extends StatefulWidget {
@@ -184,10 +185,10 @@ class _KarriereScreenState extends State<KarriereScreen>
         final k = meineKarriere(context, faenge);
         return Scaffold(
           appBar: AppBar(
-            title: const Text('Angel-Karriere'),
+            title: const T('Angel-Karriere'),
             actions: [
               IconButton(
-                tooltip: 'Karriere teilen',
+                tooltip: tr('Karriere teilen'),
                 icon: const Icon(Icons.share_outlined),
                 onPressed: () => Navigator.of(context).push(MaterialPageRoute(
                     builder: (_) =>
@@ -211,7 +212,7 @@ class _KarriereScreenState extends State<KarriereScreen>
                   const SizedBox(height: 8),
                   _Rangleiter(k),
                   const SizedBox(height: 8),
-                  Text(
+                  T(
                     'Punkte gibt es für alles, was du einträgst, lernst und am '
                     'Wasser erlebst. Ehrliche Einträge machen die Karriere '
                     'wertvoll – Petri Heil!',
@@ -281,7 +282,7 @@ class _KarriereTeilenScreenState extends State<KarriereTeilenScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: const Text('Karriere teilen')),
+      appBar: AppBar(title: const T('Karriere teilen')),
       body: ListView(
         padding: const EdgeInsets.all(16),
         children: [
@@ -296,7 +297,7 @@ class _KarriereTeilenScreenState extends State<KarriereTeilenScreen> {
           FilledButton.icon(
             onPressed: _teilt ? null : _teilen,
             icon: const Icon(Icons.share),
-            label: const Text('Bild teilen'),
+            label: const T('Bild teilen'),
           ),
         ],
       ),
@@ -329,7 +330,7 @@ class _KarriereKarte extends StatelessWidget {
     Widget zahl(String wert, String was) => Expanded(
           child: Column(
             children: [
-              Text(wert, style: _gross.copyWith(fontSize: 30)),
+              T(wert, style: _gross.copyWith(fontSize: 30)),
               const SizedBox(height: 2),
               Text(was.toUpperCase(),
                   style: _klein.copyWith(fontSize: 11, letterSpacing: 1)),
@@ -353,7 +354,7 @@ class _KarriereKarte extends StatelessWidget {
           const SizedBox(height: 10),
           Align(
             alignment: Alignment.centerLeft,
-            child: Text('MEINE ANGEL-KARRIERE',
+            child: T('MEINE ANGEL-KARRIERE',
                 style: _klein.copyWith(
                     color: akzent, letterSpacing: 1.6, fontSize: 12,
                     fontWeight: FontWeight.w600)),
@@ -372,7 +373,7 @@ class _KarriereKarte extends StatelessWidget {
                 child: Column(
                   mainAxisSize: MainAxisSize.min,
                   children: [
-                    Text('LEVEL',
+                    T('LEVEL',
                         style: _klein.copyWith(letterSpacing: 1.6, fontSize: 12)),
                     Text('${k.level}', style: _gross.copyWith(fontSize: 72)),
                   ],
@@ -397,7 +398,7 @@ class _KarriereKarte extends StatelessWidget {
             ],
           ),
           const SizedBox(height: 18),
-          Text('Austro Angler · Die Angel-App für Österreich',
+          T('Austro Angler · Die Angel-App für Österreich',
               style: _klein.copyWith(fontSize: 12)),
         ],
       ),
@@ -473,7 +474,7 @@ class _Kopf extends StatelessWidget {
                   child: Column(
                     mainAxisSize: MainAxisSize.min,
                     children: [
-                      Text('LEVEL',
+                      T('LEVEL',
                           style: text.labelMedium?.copyWith(
                               color: schema.onSurfaceVariant,
                               letterSpacing: 1.4)),
@@ -536,7 +537,7 @@ class _Punkte extends StatelessWidget {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            Text('SO HAST DU GEPUNKTET', style: text.labelMedium),
+            T('SO HAST DU GEPUNKTET', style: text.labelMedium),
             const SizedBox(height: 6),
             for (final q in k.quellen)
               Padding(
@@ -545,7 +546,7 @@ class _Punkte extends StatelessWidget {
                   children: [
                     SizedBox(
                         width: 34,
-                        child: Text(q.symbol,
+                        child: T(q.symbol,
                             style: const TextStyle(fontSize: 22))),
                     Expanded(
                       child: Column(
@@ -556,7 +557,7 @@ class _Punkte extends StatelessWidget {
                                   ? '${q.titel}: ${q.anzahl > 0 ? 'ja' : 'noch nicht'}'
                                   : '${q.titel}: ${q.anzahl}',
                               style: text.titleSmall),
-                          Text(q.wie,
+                          T(q.wie,
                               style: text.bodySmall?.copyWith(color: leise)),
                         ],
                       ),
@@ -593,7 +594,7 @@ class _Rangleiter extends StatelessWidget {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            Text('RANGLEITER', style: text.labelMedium),
+            T('RANGLEITER', style: text.labelMedium),
             const SizedBox(height: 6),
             for (final r in raenge)
               Builder(builder: (context) {
@@ -612,9 +613,9 @@ class _Rangleiter extends StatelessWidget {
                     ),
                     child: Row(
                       children: [
-                        Text(r.symbol, style: const TextStyle(fontSize: 22)),
+                        T(r.symbol, style: const TextStyle(fontSize: 22)),
                         const SizedBox(width: 10),
-                        Expanded(child: Text(r.titel, style: text.titleSmall)),
+                        Expanded(child: T(r.titel, style: text.titleSmall)),
                         Text(
                           jetzt
                               ? 'DU'

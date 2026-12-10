@@ -8,6 +8,7 @@ import '../main.dart';
 import '../data/fragen.dart';
 import 'widgets.dart';
 import '../services/fern_konfig.dart';
+import '../i18n/sprache.dart';
 
 const _anzahl = 25;
 const _zeit = Duration(minutes: 15);
@@ -68,7 +69,7 @@ class _PruefungsModusScreenState extends State<PruefungsModusScreen> {
     final sekunden = rest.isNegative ? 0 : rest.inSeconds % 60;
     return Scaffold(
       appBar: AppBar(
-        title: const Text('Prüfungsmodus'),
+        title: const T('Prüfungsmodus'),
         actions: [
           if (!_fertig)
             Center(
@@ -95,7 +96,7 @@ class _PruefungsModusScreenState extends State<PruefungsModusScreen> {
         const SizedBox(height: 8),
         Text('Frage ${_nummer + 1} von ${_fragen.length} · ${f.thema}'),
         const SizedBox(height: 16),
-        Text(f.text, style: Theme.of(context).textTheme.titleLarge),
+        T(f.text, style: Theme.of(context).textTheme.titleLarge),
         const SizedBox(height: 16),
         for (final a in _antworten[_nummer])
           Padding(
@@ -106,13 +107,13 @@ class _PruefungsModusScreenState extends State<PruefungsModusScreen> {
                         alignment: Alignment.centerLeft,
                         padding: const EdgeInsets.all(14)),
                     onPressed: () {},
-                    child: Text(a))
+                    child: T(a))
                 : OutlinedButton(
                     style: OutlinedButton.styleFrom(
                         alignment: Alignment.centerLeft,
                         padding: const EdgeInsets.all(14)),
                     onPressed: () => setState(() => _gewaehlt[_nummer] = a),
-                    child: Text(a)),
+                    child: T(a)),
           ),
         const SizedBox(height: 12),
         Row(
@@ -120,18 +121,18 @@ class _PruefungsModusScreenState extends State<PruefungsModusScreen> {
             if (_nummer > 0)
               OutlinedButton(
                 onPressed: () => setState(() => _nummer--),
-                child: const Text('Zurück'),
+                child: const T('Zurück'),
               ),
             const Spacer(),
             if (_nummer < _fragen.length - 1)
               FilledButton(
                 onPressed: () => setState(() => _nummer++),
-                child: const Text('Weiter'),
+                child: const T('Weiter'),
               )
             else
               FilledButton(
                 onPressed: _abgeben,
-                child: const Text('Abgeben'),
+                child: const T('Abgeben'),
               ),
           ],
         ),
@@ -158,7 +159,7 @@ class _PruefungsModusScreenState extends State<PruefungsModusScreen> {
         const HinweisKarte('Übungsprüfung mit eigenen Fragen – die echte '
             'Fischerprüfung kann anders aufgebaut sein.'),
         const SizedBox(height: 8),
-        Text('Deine Fehler', style: text.titleMedium),
+        T('Deine Fehler', style: text.titleMedium),
         for (var i = 0; i < _fragen.length; i++)
           if (_gewaehlt[i] != _fragen[i].antworten.first)
             Card(

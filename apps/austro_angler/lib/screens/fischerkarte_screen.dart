@@ -4,6 +4,7 @@ import 'package:qr/qr.dart';
 import '../design.dart';
 import '../main.dart';
 import 'widgets.dart';
+import '../i18n/sprache.dart';
 
 /// Digitale Fischerkarte: Name, Kartenart, Nummer und Ablauf mit QR-Code –
 /// zum schnellen Herzeigen. Ersetzt nicht die amtliche Karte.
@@ -23,23 +24,23 @@ class FischerkarteScreen extends StatelessWidget {
       context: context,
       builder: (context) => StatefulBuilder(
         builder: (context, setState) => AlertDialog(
-          title: const Text('Fischerkarte'),
+          title: const T('Fischerkarte'),
           content: SingleChildScrollView(
             child: Column(
               mainAxisSize: MainAxisSize.min,
               children: [
                 TextField(
                     controller: name,
-                    decoration: const InputDecoration(labelText: 'Name')),
+                    decoration: InputDecoration(labelText: tr('Name'))),
                 const SizedBox(height: 8),
                 TextField(
                     controller: art,
-                    decoration: const InputDecoration(labelText: 'Kartenart')),
+                    decoration: InputDecoration(labelText: tr('Kartenart'))),
                 const SizedBox(height: 8),
                 TextField(
                     controller: nummer,
                     decoration:
-                        const InputDecoration(labelText: 'Kartennummer')),
+                        InputDecoration(labelText: tr('Kartennummer'))),
                 ListTile(
                   contentPadding: EdgeInsets.zero,
                   leading: const Icon(Icons.event),
@@ -60,10 +61,10 @@ class FischerkarteScreen extends StatelessWidget {
           actions: [
             TextButton(
                 onPressed: () => Navigator.pop(context, false),
-                child: const Text('Abbrechen')),
+                child: const T('Abbrechen')),
             FilledButton(
                 onPressed: () => Navigator.pop(context, true),
-                child: const Text('Speichern')),
+                child: const T('Speichern')),
           ],
         ),
       ),
@@ -84,11 +85,11 @@ class FischerkarteScreen extends StatelessWidget {
     final leer = (k['name'] ?? '').isEmpty && (k['nummer'] ?? '').isEmpty;
     return Scaffold(
       appBar: AppBar(
-        title: const Text('Fischerkarte'),
+        title: const T('Fischerkarte'),
         actions: [
           if (!leer)
             IconButton(
-              tooltip: 'Bearbeiten',
+              tooltip: tr('Bearbeiten'),
               icon: const Icon(Icons.edit_outlined),
               onPressed: () => _bearbeiten(context),
             ),
@@ -105,11 +106,11 @@ class FischerkarteScreen extends StatelessWidget {
                   children: [
                     const Text('🎫', style: TextStyle(fontSize: 44)),
                     const SizedBox(height: 8),
-                    Text('Deine Fischerkarte immer dabei',
+                    T('Deine Fischerkarte immer dabei',
                         style: Theme.of(context).textTheme.titleLarge,
                         textAlign: TextAlign.center),
                     const SizedBox(height: 6),
-                    const Text(
+                    const T(
                         'Trag Name, Kartenart, Nummer und Ablauf ein. Dann '
                         'hast du die Daten am Wasser mit QR-Code griffbereit.',
                         textAlign: TextAlign.center),
@@ -117,7 +118,7 @@ class FischerkarteScreen extends StatelessWidget {
                     FilledButton.icon(
                       onPressed: () => _bearbeiten(context),
                       icon: const Icon(Icons.add),
-                      label: const Text('Karte eintragen'),
+                      label: const T('Karte eintragen'),
                     ),
                   ],
                 ),
@@ -166,7 +167,7 @@ class FischerkarteKarte extends StatelessWidget {
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  Text('FISCHERKARTE',
+                  T('FISCHERKARTE',
                       style: text.labelMedium?.copyWith(
                           color: DesignInfo.von(context).akzent,
                           letterSpacing: 1.2)),

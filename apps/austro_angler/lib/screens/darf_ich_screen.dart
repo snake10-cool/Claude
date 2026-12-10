@@ -9,6 +9,7 @@ import 'lexikon_screen.dart';
 import 'premium_screen.dart';
 import '../services/fern_konfig.dart';
 import 'widgets.dart';
+import '../i18n/sprache.dart';
 
 DarfIch? _ki;
 List<Object>? _kiStand;
@@ -89,15 +90,15 @@ class _DarfIchScreenState extends State<DarfIchScreen> {
     final farben = Theme.of(context).colorScheme;
     final text = Theme.of(context).textTheme;
     return Scaffold(
-      appBar: AppBar(title: const Text('Darf ich …?')),
+      appBar: AppBar(title: const T('Darf ich …?')),
       body: ListenableBuilder(
         listenable: alleGewaesser,
         builder: (context, _) => ListView(
           padding: const EdgeInsets.all(16),
           children: [
-            Text('Frag einfach, wie du redest.', style: text.titleMedium),
+            T('Frag einfach, wie du redest.', style: text.titleMedium),
             const SizedBox(height: 4),
-            Text(
+            T(
               'Fisch, Gewässer, Tag und Länge – die Antwort kommt direkt aus '
               'den Schonzeiten und Brittelmaßen der Landesgesetze.',
               style: text.bodyMedium?.copyWith(color: farben.onSurfaceVariant),
@@ -113,11 +114,11 @@ class _DarfIchScreenState extends State<DarfIchScreen> {
                 minLines: 1,
                 maxLines: 3,
                 decoration: InputDecoration(
-                  hintText: 'z. B. Darf ich morgen am Inn einen Zander fangen?',
+                  hintText: tr('z. B. Darf ich morgen am Inn einen Zander fangen?'),
                   border: const OutlineInputBorder(),
                   prefixIcon: const Icon(Icons.chat_bubble_outline),
                   suffixIcon: IconButton(
-                    tooltip: 'Prüfen',
+                    tooltip: tr('Prüfen'),
                     icon: const Icon(Icons.send),
                     onPressed: _fragen,
                   ),
@@ -130,7 +131,7 @@ class _DarfIchScreenState extends State<DarfIchScreen> {
                   runSpacing: 6,
                   children: [
                     for (final b in _beispiele)
-                      ActionChip(label: Text(b), onPressed: () => _fragen(b)),
+                      ActionChip(label: T(b), onPressed: () => _fragen(b)),
                   ],
                 ),
               if (_antwort != null) ...[
@@ -139,7 +140,7 @@ class _DarfIchScreenState extends State<DarfIchScreen> {
               ],
             ],
             const SizedBox(height: 16),
-            Text(
+            T(
               'Alle Angaben ohne Gewähr. Es gelten immer das '
               'Landesfischereigesetz und die Lizenzbedingungen des Reviers.',
               style: text.bodySmall?.copyWith(color: farben.onSurfaceVariant),
@@ -163,17 +164,17 @@ class _Sperre extends StatelessWidget {
           children: [
             const Text('⭐', style: TextStyle(fontSize: 40)),
             const SizedBox(height: 8),
-            Text('„Darf ich …?“ ist eine Premium-Funktion',
+            T('„Darf ich …?“ ist eine Premium-Funktion',
                 style: Theme.of(context).textTheme.titleMedium,
                 textAlign: TextAlign.center),
             const SizedBox(height: 8),
-            const Text('Stell jede Frage zu Schonzeit, Brittelmaß und '
+            const T('Stell jede Frage zu Schonzeit, Brittelmaß und '
                 'Gewässer – 7 Tage gratis testen.', textAlign: TextAlign.center),
             const SizedBox(height: 12),
             FilledButton(
               onPressed: () => Navigator.of(context).push(
                   MaterialPageRoute(builder: (_) => const PremiumScreen())),
-              child: const Text('Premium ansehen'),
+              child: const T('Premium ansehen'),
             ),
           ],
         ),
@@ -214,9 +215,9 @@ class _AntwortKarte extends StatelessWidget {
           children: [
             Row(
               children: [
-                Text(symbol, style: const TextStyle(fontSize: 36)),
+                T(symbol, style: const TextStyle(fontSize: 36)),
                 const SizedBox(width: 12),
-                Expanded(child: Text(a.titel, style: text.titleLarge)),
+                Expanded(child: T(a.titel, style: text.titleLarge)),
               ],
             ),
             const SizedBox(height: 10),
@@ -226,7 +227,7 @@ class _AntwortKarte extends StatelessWidget {
               children: [
                 for (final v in a.verstanden)
                   Chip(
-                    label: Text(v),
+                    label: T(v),
                     visualDensity: VisualDensity.compact,
                   ),
               ],
@@ -239,7 +240,7 @@ class _AntwortKarte extends StatelessWidget {
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
                     const Text('•  '),
-                    Expanded(child: Text(p)),
+                    Expanded(child: T(p)),
                   ],
                 ),
               ),
@@ -262,7 +263,7 @@ class _AntwortKarte extends StatelessWidget {
                 onPressed: () => Navigator.of(context).push(MaterialPageRoute(
                     builder: (_) => FischDetail(a.fisch!))),
                 icon: const Icon(Icons.set_meal_outlined),
-                label: const Text('Alle Regeln zu diesem Fisch'),
+                label: const T('Alle Regeln zu diesem Fisch'),
               ),
             if (a.quelle != null)
               TextButton.icon(
@@ -322,9 +323,9 @@ class DarfIchFeld extends StatelessWidget {
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    Text('Darf ich …?',
+                    T('Darf ich …?',
                         style: Theme.of(context).textTheme.titleMedium),
-                    Text('„Darf ich morgen am Inn einen Zander mitnehmen?“',
+                    T('„Darf ich morgen am Inn einen Zander mitnehmen?“',
                         style: TextStyle(color: farben.onPrimaryContainer)),
                   ],
                 ),

@@ -6,6 +6,7 @@ import 'package:image_picker/image_picker.dart';
 import '../main.dart';
 import '../services/fang_dienst.dart';
 import 'widgets.dart';
+import '../i18n/sprache.dart';
 
 const _arten = ['Kunstköder', 'Gummifisch', 'Wobbler', 'Spinner', 'Blinker',
   'Fliege', 'Naturköder', 'Boilie', 'Sonstiges'];
@@ -59,22 +60,22 @@ class _KoederScreenState extends State<KoederScreen> {
                 ),
                 TextField(
                   controller: name,
-                  decoration: const InputDecoration(
-                      labelText: 'Name, z. B. Shad 10 cm Motoroil'),
+                  decoration: InputDecoration(
+                      labelText: tr('Name, z. B. Shad 10 cm Motoroil')),
                 ),
                 DropdownButtonFormField<String>(
                   initialValue: art,
-                  decoration: const InputDecoration(labelText: 'Art'),
+                  decoration: InputDecoration(labelText: tr('Art')),
                   items: [
                     for (final a in _arten)
-                      DropdownMenuItem(value: a, child: Text(a)),
+                      DropdownMenuItem(value: a, child: T(a)),
                   ],
                   onChanged: (v) => setState(() => art = v!),
                 ),
                 TextField(
                   controller: notiz,
                   maxLength: 200,
-                  decoration: const InputDecoration(labelText: 'Notiz'),
+                  decoration: InputDecoration(labelText: tr('Notiz')),
                 ),
               ],
             ),
@@ -82,7 +83,7 @@ class _KoederScreenState extends State<KoederScreen> {
           actions: [
             TextButton(
                 onPressed: () => Navigator.pop(context, false),
-                child: const Text('Abbrechen')),
+                child: const T('Abbrechen')),
             // Ohne Namen geht nichts – Knopf erst aktiv, wenn einer da ist.
             ListenableBuilder(
               listenable: name,
@@ -90,7 +91,7 @@ class _KoederScreenState extends State<KoederScreen> {
                   onPressed: name.text.trim().isEmpty
                       ? null
                       : () => Navigator.pop(context, true),
-                  child: const Text('Speichern')),
+                  child: const T('Speichern')),
             ),
           ],
         ),
@@ -114,8 +115,8 @@ class _KoederScreenState extends State<KoederScreen> {
     final uid = KontoScope.of(context)?.uid;
     if (uid == null) {
       return Scaffold(
-        appBar: AppBar(title: const Text('Köder-Box')),
-        body: const Center(child: Text('Bitte anmelden.')),
+        appBar: AppBar(title: const T('Köder-Box')),
+        body: const Center(child: T('Bitte anmelden.')),
       );
     }
     _stream ??= fangDienst.koederBox(uid);
@@ -125,7 +126,7 @@ class _KoederScreenState extends State<KoederScreen> {
       floatingActionButton: FloatingActionButton.extended(
         onPressed: () => _bearbeiten(uid),
         icon: const Icon(Icons.add),
-        label: const Text('Köder'),
+        label: const T('Köder'),
       ),
       body: StreamBuilder<List<Koeder>>(
         stream: _stream,
@@ -143,7 +144,7 @@ class _KoederScreenState extends State<KoederScreen> {
               if (liste.isEmpty)
                 const Padding(
                   padding: EdgeInsets.all(24),
-                  child: Text(
+                  child: T(
                       'Leg deine Lieblingsköder an. Beim Fang kannst du sie '
                       'dann einfach auswählen, und die Statistik zeigt, welcher '
                       'am besten fängt.',
@@ -158,7 +159,7 @@ class _KoederScreenState extends State<KoederScreen> {
                           : MemoryImage(base64Decode(k.foto!)),
                       child: k.foto == null ? const Icon(Icons.phishing) : null,
                     ),
-                    title: Text(k.name),
+                    title: T(k.name),
                     subtitle: Text([k.art, if (k.notiz.isNotEmpty) k.notiz]
                         .join(' · ')),
                     onTap: widget.auswahl
@@ -167,7 +168,7 @@ class _KoederScreenState extends State<KoederScreen> {
                     trailing: widget.auswahl
                         ? const Icon(Icons.check_circle_outline)
                         : IconButton(
-                            tooltip: 'Löschen',
+                            tooltip: tr('Löschen'),
                             icon: const Icon(Icons.delete_outline),
                             onPressed: () async {
                               if (await loeschenBestaetigen(context, 'Köder')) {

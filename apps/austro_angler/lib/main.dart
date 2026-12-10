@@ -2,6 +2,8 @@ import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:connectivity_plus/connectivity_plus.dart';
 import 'package:firebase_core/firebase_core.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter_localizations/flutter_localizations.dart';
+import 'i18n/sprache.dart';
 
 import 'firebase_options.dart';
 import 'screens/einfuehrung_screen.dart';
@@ -94,11 +96,17 @@ class AustroAnglerApp extends StatelessWidget {
             theme: designThema(speicher.design, Brightness.light),
             darkTheme: designThema(speicher.design, Brightness.dark),
             themeMode: speicher.darstellung.modus,
+            locale: speicher.sprache.locale,
+            supportedLocales: sprachLocales,
+            localeResolutionCallback: spracheAufloesen,
+            localizationsDelegates: GlobalMaterialLocalizations.delegates,
             home: const _Weiche(),
             // Jungangler-Modus: etwas größere Schrift.
             builder: (context, kind) => ListenableBuilder(
               listenable: Listenable.merge([speicher, fernKonfig]),
-              builder: (context, _) => speicher.jungangler
+              builder: (context, _) {
+                sprachCode = Localizations.localeOf(context).languageCode;
+                return speicher.jungangler
                   ? MediaQuery(
                       data: MediaQuery.of(context).copyWith(
                         textScaler: MediaQuery.textScalerOf(context)
@@ -106,7 +114,8 @@ class AustroAnglerApp extends StatelessWidget {
                       ),
                       child: kind!,
                     )
-                  : kind!,
+                  : kind!;
+              },
             ),
           ),
         ),
@@ -209,16 +218,16 @@ class _StartseiteState extends State<Startseite> {
             NavigationDestination(
                 icon: Icon(Icons.wb_sunny_outlined),
                 selectedIcon: Icon(Icons.wb_sunny),
-                label: 'Heute'),
-            NavigationDestination(icon: Icon(Icons.water), label: 'Gewässer'),
+                label: tr('Heute')),
+            NavigationDestination(icon: Icon(Icons.water), label: tr('Gewässer')),
             NavigationDestination(
                 icon: Icon(Icons.place_outlined),
                 selectedIcon: Icon(Icons.place),
-                label: 'Karte'),
+                label: tr('Karte')),
             NavigationDestination(
                 icon: Icon(Icons.book_outlined),
                 selectedIcon: Icon(Icons.book),
-                label: 'Fangbuch'),
+                label: tr('Fangbuch')),
             NavigationDestination(
               icon: NeuigkeitenZaehler(
                 builder: (context, n) => Badge(
@@ -227,9 +236,9 @@ class _StartseiteState extends State<Startseite> {
                   child: const Icon(Icons.groups_outlined),
                 ),
               ),
-              label: 'Feed',
+              label: tr('Feed'),
             ),
-            NavigationDestination(icon: Icon(Icons.menu), label: 'Mehr'),
+            NavigationDestination(icon: Icon(Icons.menu), label: tr('Mehr')),
           ],
         ),
       ),
@@ -264,10 +273,10 @@ class _FernBanner extends StatelessWidget {
             ),
             const SizedBox(width: 8),
             Expanded(
-              child: Text(b.text, style: TextStyle(color: schrift)),
+              child: T(b.text, style: TextStyle(color: schrift)),
             ),
             IconButton(
-              tooltip: 'Ausblenden',
+              tooltip: tr('Ausblenden'),
               icon: Icon(Icons.close, color: schrift, size: 20),
               onPressed: () => speicher.bannerAusblenden(b.id),
             ),
@@ -304,7 +313,7 @@ class _OfflineHinweis extends StatelessWidget {
                   Icon(Icons.cloud_off, color: Colors.white, size: 18),
                   SizedBox(width: 8),
                   Expanded(
-                    child: Text(
+                    child: T(
                       'Offline – Fänge werden gespeichert und später '
                       'hochgeladen.',
                       style: TextStyle(color: Colors.white),

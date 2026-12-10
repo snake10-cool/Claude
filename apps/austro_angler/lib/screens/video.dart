@@ -8,6 +8,7 @@ import 'package:video_compress/video_compress.dart';
 import 'package:video_player/video_player.dart';
 
 import '../services/fang_dienst.dart';
+import '../i18n/sprache.dart';
 
 /// Videos gibt es nur am Handy (Aufnehmen und Abspielen).
 bool get videoMoeglich =>
@@ -110,13 +111,13 @@ class _VideoAbspielerState extends State<VideoAbspieler> {
     if (!videoMoeglich) {
       return const Padding(
         padding: EdgeInsets.all(16),
-        child: Text('🎬 Videos kannst du in der Handy-App ansehen.'),
+        child: T('🎬 Videos kannst du in der Handy-App ansehen.'),
       );
     }
     if (_fehler != null) {
       return const Padding(
         padding: EdgeInsets.all(16),
-        child: Text('Video konnte nicht geladen werden.'),
+        child: T('Video konnte nicht geladen werden.'),
       );
     }
     final p = _player;
@@ -159,7 +160,7 @@ class VideoScreen extends StatelessWidget {
     return Scaffold(
       backgroundColor: Colors.black,
       appBar: AppBar(
-        title: Text(titel),
+        title: T(titel),
         backgroundColor: Colors.black,
         foregroundColor: Colors.white,
       ),
