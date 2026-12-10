@@ -1,7 +1,9 @@
-# Plan Version 1.4 – mehr Länder (Stand 10.12.2026)
+# Plan Version 1.1 – erstes Update (Ende Jänner / Anfang Februar 2027)
+
+Rhythmus: **einmal im Monat ein Update**, Patches und Fixes zwischendurch nach Bedarf.
 
 Reihenfolge: **erst 6 neue Sprachen** (pt, da, sv, uk, bg, sr → 20 Sprachen),
-**dann 1.4**. Gebaut wird nur auf Kommando.
+**dann der Rest von 1.1**. Gebaut wird nur auf Kommando.
 
 ## Länder
 - **Bayern (ganz):** alle benannten Gewässer aus OpenStreetMap.
@@ -60,3 +62,12 @@ Reihenfolge: **erst 6 neue Sprachen** (pt, da, sv, uk, bg, sr → 20 Sprachen),
 - Keine Noten oder Bewertungen bei Fängen im Profil.
 - **Admin: Premium verschenken** – für 1 Monat, 1 Jahr oder **lebenslang**
   (z. B. für Freunde), jederzeit widerrufbar. Läuft über das Konto, nicht über Google Play.
+
+## Update Rangliste (Feedback 10.12. abends)
+- **Eine** gemeinsame Rangliste (nicht pro Fisch). Punkte pro Fang aus:
+  Fischart, Länge im Vergleich zur typischen Länge der Art, Seltenheit der Art
+  im jeweiligen Gewässer und Land, Jahreszeit (Schonzeit/Saison), Monatsstärke.
+- Tab „Größte in cm“ pro Fischart bleibt zusätzlich.
+- **Automatische Prüfung** der Fänge (Plausibilität: Länge/Gewicht passend zur Art,
+  Foto vorhanden, Datum, Schonzeit/Brittelmaß, Doppel-Fänge). Nur Auffälliges
+  landet beim Admin; der Rest wird automatisch gewertet.
