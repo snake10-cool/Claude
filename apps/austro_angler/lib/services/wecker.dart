@@ -217,6 +217,35 @@ class Wecker {
         androidScheduleMode: AndroidScheduleMode.inexactAllowWhileIdle,
       );
     }
+    // Fangverbot-Alarm: am Vortag, bevor die Schonzeit beginnt.
+    id = 500;
+    for (final fischId in await fische()) {
+      final fisch = fischById(fischId);
+      final regel = fisch?.regel(land);
+      if (regel == null || regel.von == null || regel.istGeschont(jetzt) != false) {
+        continue;
+      }
+      final beginn = regel.von!.naechstes(jetzt);
+      final vortag = beginn.subtract(const Duration(days: 1));
+      final termin = tz.TZDateTime(tz.local, vortag.year, vortag.month, vortag.day, 18);
+      if (termin.isBefore(tz.TZDateTime.now(tz.local))) continue;
+      await _plugin.zonedSchedule(
+        id: id++,
+        title: trx('⛔ Ab morgen Schonzeit: {}', [fisch!.name]),
+        body: trx('In {} geschont bis {}. Gefangene Fische schonend zurücksetzen.', [land.name, '${regel.bis}']),
+        scheduledDate: termin,
+        notificationDetails: const NotificationDetails(
+          android: AndroidNotificationDetails(
+            'fangverbot',
+            'Fangverbot-Alarm',
+            channelDescription: 'Warnt am Vortag, wenn eine Schonzeit beginnt',
+            importance: Importance.high,
+            priority: Priority.high,
+          ),
+        ),
+        androidScheduleMode: AndroidScheduleMode.inexactAllowWhileIdle,
+      );
+    }
   }
 
   /// Erster Tag nach dem Ende der nächsten Schonzeit (oder null).

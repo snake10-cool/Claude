@@ -432,7 +432,8 @@ class _WeckerKnopfState extends State<_WeckerKnopf> {
           ],
         ),
         subtitle: Text(
-          trx('Erinnerung um 8 Uhr am Tag nach dem {}, wenn die Schonzeit in {} endet', [regel.bis, land.name]),
+          '${trx('Erinnerung um 8 Uhr am Tag nach dem {}, wenn die Schonzeit in {} endet', [regel.bis, land.name])}\n'
+          '${tr('Dazu ein Fangverbot-Alarm am Vortag, wenn die Schonzeit beginnt.')}',
         ),
         value: _an ?? false,
         onChanged: _an == null

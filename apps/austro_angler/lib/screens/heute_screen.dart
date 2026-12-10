@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:latlong2/latlong.dart';
 
 import '../data/fische.dart';
+import '../data/koeder.dart';
 import '../main.dart';
 import '../models/fang.dart';
 import '../models/fisch.dart';
@@ -115,6 +116,8 @@ class _HeuteScreenState extends State<HeuteScreen> {
             const _MeineGewaesser(),
             const SizedBox(height: 4),
             const _Lieblingsfische(),
+            const SizedBox(height: 4),
+            const _KoederTipp(),
             const SizedBox(height: 4),
             if (konto?.angemeldet == true && konto?.uid != null)
               StreamBuilder<List<Fang>>(
@@ -365,6 +368,45 @@ class _MeineGewaesser extends StatelessWidget {
 }
 
 /// Lieblingsfische: offen oder geschont – mit Sprung in den Zielfisch-Modus.
+/// Köder-Tipp des Tages: Lieblingsfisch (oder ein beliebter), der gerade
+/// nicht geschont ist, mit dem Tipp zur Jahreszeit.
+class _KoederTipp extends StatelessWidget {
+  const _KoederTipp();
+
+  @override
+  Widget build(BuildContext context) {
+    final speicher = SpeicherScope.of(context);
+    final heute = DateTime.now();
+    final land = speicher.bundesland;
+    bool offen(Fisch f) =>
+        !f.geschuetzt && f.regel(land).istGeschont(heute) != true;
+    List<Fisch> mitTipp(Iterable<String> ids) => [
+          for (final id in ids)
+            if (fischById(id) case final f?)
+              if (koederTippsFuer(id) != null && offen(f)) f,
+        ];
+    var kandidaten = mitTipp(speicher.lieblingsfische);
+    if (kandidaten.isEmpty) kandidaten = mitTipp(koederTipps.keys);
+    if (kandidaten.isEmpty) return const SizedBox.shrink();
+    final tagImJahr = heute.difference(DateTime(heute.year)).inDays;
+    final fisch = kandidaten[tagImJahr % kandidaten.length];
+    final zeit = switch (heute.month) {
+      3 || 4 || 5 => 0,
+      6 || 7 || 8 => 1,
+      9 || 10 || 11 => 2,
+      _ => 3,
+    };
+    final tipps = koederTippsFuer(fisch.id)!;
+    return Card(
+      child: ListTile(
+        leading: const Text('🪝', style: TextStyle(fontSize: 28)),
+        title: Text(trx('Köder-Tipp heute: {}', [fisch.name])),
+        subtitle: Text(tr(tipps[zeit.clamp(0, tipps.length - 1)])),
+      ),
+    );
+  }
+}
+
 class _Lieblingsfische extends StatelessWidget {
   const _Lieblingsfische();
 

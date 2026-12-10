@@ -23,6 +23,12 @@ class Speicher extends ChangeNotifier {
   final List<Fang> faenge = [];
   final List<Spot> spots = [];
   Bundesland bundesland = Bundesland.ooe;
+
+  /// Urlaubsmodus: bis zu diesem Tag gelten die Regeln von [bundesland],
+  /// danach wieder die des Heimat-Bundeslands ([heimatLand]).
+  DateTime? urlaubBis;
+  Bundesland heimatLand = Bundesland.ooe;
+  bool get imUrlaub => urlaubBis != null;
   int besteQuizPunkte = 0;
 
   /// Prüfungsmodus schon einmal bestanden (Angel-Karriere).
@@ -83,6 +89,19 @@ class Speicher extends ChangeNotifier {
     spots.addAll(_liste('spots').map(Spot.fromJson));
     bundesland =
         Bundesland.ausName(_prefs.getString('bundesland')) ?? Bundesland.ooe;
+    heimatLand = bundesland;
+    final ub = _prefs.getInt('urlaubBis');
+    final ul = Bundesland.ausName(_prefs.getString('urlaubLand'));
+    if (ub != null && ul != null) {
+      final bis = DateTime.fromMillisecondsSinceEpoch(ub);
+      if (DateTime.now().isBefore(bis.add(const Duration(days: 1)))) {
+        urlaubBis = bis;
+        bundesland = ul;
+      } else {
+        _prefs.remove('urlaubBis');
+        _prefs.remove('urlaubLand');
+      }
+    }
     besteQuizPunkte = _prefs.getInt('besteQuizPunkte') ?? 0;
     pruefungBestanden = _prefs.getBool('pruefungBestanden') ?? false;
     karriereGesehen = _prefs.getInt('karriereGesehen') ?? 1;
@@ -262,7 +281,25 @@ class Speicher extends ChangeNotifier {
     await _speichern('spots', spots);
   }
 
+  Future<void> urlaubStarten(Bundesland land, DateTime bis) async {
+    urlaubBis = DateTime(bis.year, bis.month, bis.day);
+    bundesland = land;
+    notifyListeners();
+    await _prefs.setString('urlaubLand', land.name);
+    await _prefs.setInt('urlaubBis', urlaubBis!.millisecondsSinceEpoch);
+  }
+
+  Future<void> urlaubBeenden() async {
+    urlaubBis = null;
+    bundesland = heimatLand;
+    notifyListeners();
+    await _prefs.remove('urlaubLand');
+    await _prefs.remove('urlaubBis');
+  }
+
   Future<void> bundeslandSetzen(Bundesland land) async {
+    if (imUrlaub) await urlaubBeenden();
+    heimatLand = land;
     if (land != bundesland) {
       bezirk = '';
       gemeinde = '';

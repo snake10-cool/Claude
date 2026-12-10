@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import '../i18n/sprache.dart';
 
 import '../data/fische.dart';
+import '../models/bundesland.dart';
 import '../main.dart';
 import 'glossar_screen.dart';
 import 'heimat_screen.dart';
@@ -17,6 +18,35 @@ class EinstellungenScreen extends StatefulWidget {
 }
 
 class _EinstellungenScreenState extends State<EinstellungenScreen> {
+  Future<void> _urlaubWaehlen(BuildContext context) async {
+    final speicher = SpeicherScope.of(context);
+    final land = await showDialog<Bundesland>(
+      context: context,
+      builder: (context) => SimpleDialog(
+        title: const T('Wohin geht der Urlaub?'),
+        children: [
+          for (final b in Bundesland.values)
+            if (b != speicher.heimatLand)
+              SimpleDialogOption(
+                onPressed: () => Navigator.pop(context, b),
+                child: Text(b.name),
+              ),
+        ],
+      ),
+    );
+    if (land == null || !context.mounted) return;
+    final heute = DateTime.now();
+    final bis = await showDatePicker(
+      context: context,
+      helpText: tr('Letzter Urlaubstag'),
+      firstDate: heute,
+      lastDate: heute.add(const Duration(days: 90)),
+      initialDate: heute.add(const Duration(days: 7)),
+    );
+    if (bis == null) return;
+    await speicher.urlaubStarten(land, bis);
+  }
+
   @override
   Widget build(BuildContext context) {
     final speicher = SpeicherScope.of(context);
@@ -86,6 +116,29 @@ class _EinstellungenScreenState extends State<EinstellungenScreen> {
                   ),
                 ],
               ),
+            ),
+          ),
+          Card(
+            child: ListTile(
+              leading: const Icon(Icons.luggage_outlined),
+              title: const T('Urlaubsmodus'),
+              subtitle: Text(speicher.imUrlaub
+                  ? trx('Regeln von {} bis {}.{}. – danach wieder {}', [
+                      speicher.bundesland.name,
+                      speicher.urlaubBis!.day,
+                      speicher.urlaubBis!.month,
+                      speicher.heimatLand.name,
+                    ])
+                  : tr('Im Urlaub gelten Schonzeiten und Mindestmaße eines '
+                      'anderen Bundeslands – automatisch bis zum letzten Tag.')),
+              trailing: speicher.imUrlaub
+                  ? IconButton(
+                      tooltip: tr('Beenden'),
+                      icon: const Icon(Icons.close),
+                      onPressed: speicher.urlaubBeenden,
+                    )
+                  : const Icon(Icons.chevron_right),
+              onTap: () => _urlaubWaehlen(context),
             ),
           ),
           Card(
