@@ -65,6 +65,45 @@ class _ProfilScreenState extends State<ProfilScreen> {
   Stream<bool>? _gesendet;
   Stream<Map<String, String>>? _anMich;
 
+  /// Nur Admin: Premium schenken oder widerrufen (z. B. für Freunde).
+  Future<void> _premiumAendern(String w) async {
+    final name = at(widget.name);
+    final text = switch (w) {
+      'premium31' => '$name bekommt 1 Monat Premium.',
+      'premium365' => '$name bekommt 1 Jahr Premium.',
+      'premium0' => '$name bekommt Premium lebenslang.',
+      _ => 'Premium von $name widerrufen?',
+    };
+    final ok = await showDialog<bool>(
+      context: context,
+      builder: (context) => AlertDialog(
+        title: const Text('Premium'),
+        content: Text(text),
+        actions: [
+          TextButton(
+              onPressed: () => Navigator.pop(context, false),
+              child: const T('Abbrechen')),
+          FilledButton(
+              onPressed: () => Navigator.pop(context, true),
+              child: const T('OK')),
+        ],
+      ),
+    );
+    if (ok != true) return;
+    try {
+      if (w == 'premiumweg') {
+        await fangDienst.premiumWiderrufen(widget.uid);
+      } else {
+        final tage = int.parse(w.substring(7));
+        await fangDienst.premiumSchenken(widget.uid,
+            tage: tage == 0 ? null : tage);
+      }
+      if (mounted) meldung(context, 'Erledigt ⭐');
+    } catch (e) {
+      if (mounted) meldung(context, trx('Fehler: {}', [e]));
+    }
+  }
+
   @override
   Widget build(BuildContext context) {
     final konto = KontoScope.of(context);
@@ -96,6 +135,8 @@ class _ProfilScreenState extends State<ProfilScreen> {
                   blockierenDialog(context, widget.uid, widget.name);
                 } else if (w == 'entblocken') {
                   fangDienst.entblocken(ich, widget.uid);
+                } else if (w.startsWith('premium')) {
+                  _premiumAendern(w);
                 }
               },
               itemBuilder: (_) => [
@@ -106,6 +147,13 @@ class _ProfilScreenState extends State<ProfilScreen> {
                 else
                   const PopupMenuItem(
                       value: 'blockieren', child: T('🚫 Blockieren')),
+                if (konto?.istAdmin ?? false) ...const [
+                  PopupMenuDivider(),
+                  PopupMenuItem(value: 'premium31', child: Text('⭐ Admin: 1 Monat Premium schenken')),
+                  PopupMenuItem(value: 'premium365', child: Text('⭐ Admin: 1 Jahr Premium schenken')),
+                  PopupMenuItem(value: 'premium0', child: Text('💎 Admin: Premium lebenslang')),
+                  PopupMenuItem(value: 'premiumweg', child: Text('✖ Admin: Premium widerrufen')),
+                ],
               ],
             ),
         ],

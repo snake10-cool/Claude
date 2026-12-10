@@ -680,6 +680,19 @@ class FangDienst {
     });
   }
 
+  /// Premium verschenken (z. B. an Freunde) – über das Konto, nicht über
+  /// Google Play. [tage] = null heißt lebenslang. Jederzeit widerrufbar.
+  Future<void> premiumSchenken(String uid, {int? tage, String grund = 'Geschenk'}) async {
+    if (tage != null) return premiumVergeben(uid, grund, tage: tage);
+    await _db.doc('premium/$uid').set({
+      'bis': Timestamp.fromDate(DateTime(2200)),
+      'grund': grund,
+      'lebenslang': true,
+    });
+  }
+
+  Future<void> premiumWiderrufen(String uid) => _db.doc('premium/$uid').delete();
+
   Future<Uint8List?> foto(String fangId) async {
     if (_fotoCache.containsKey(fangId)) return _fotoCache[fangId];
     try {

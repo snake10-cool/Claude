@@ -139,7 +139,9 @@ class _Profil extends StatelessWidget {
             child: Center(
               child: Chip(
                 avatar: const Text('⭐'),
-                label: Text(trx('Premium bis {}', [datumText(konto.premiumBis!)])),
+                label: Text(konto.premiumBis!.year >= 2100
+                    ? tr('Premium lebenslang')
+                    : trx('Premium bis {}', [datumText(konto.premiumBis!)])),
               ),
             ),
           ),
