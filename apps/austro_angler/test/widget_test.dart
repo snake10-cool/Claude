@@ -16,6 +16,7 @@ import 'package:austro_angler/data/gewaesser.dart';
 import 'package:austro_angler/main.dart';
 import 'package:austro_angler/i18n/en.dart';
 import 'package:austro_angler/i18n/sprache.dart';
+import 'package:austro_angler/i18n/uebersetzungen.dart';
 import 'package:austro_angler/models/bundesland.dart';
 import 'package:austro_angler/models/fang.dart';
 import 'package:austro_angler/models/fisch.dart';
@@ -704,6 +705,16 @@ void main() {
     sprachCode = 'de';
     expect(tr('Einstellungen'), 'Einstellungen');
     expect(en.length, greaterThan(700));
+    sprachCode = 'it';
+    expect(tr('Einstellungen'), 'Impostazioni');
+    sprachCode = 'hu';
+    expect(tr('Hecht'), 'Csuka');
+    sprachCode = 'de';
+    for (final m in uebersetzungen.values) {
+      expect(m.length, greaterThan(700));
+    }
+    expect(spracheAufloesen(const Locale('sl'), const []).languageCode, 'sl');
+    expect(spracheAufloesen(const Locale('ja'), const []).languageCode, 'en');
   });
 
   testWidgets('App auf Englisch', (tester) async {
