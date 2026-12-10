@@ -202,7 +202,7 @@ class _GewaesserScreenState extends State<GewaesserScreen> {
               padding: const EdgeInsets.only(right: 6),
               child: FilterChip(
                 avatar: const Text('⭐'),
-                label: Text('Meine (${speicher.favoriten.length})'),
+                label: Text(trx('Meine ({})', [speicher.favoriten.length])),
                 selected: _nurFavoriten,
                 onSelected: (v) => setState(() => _nurFavoriten = v),
               ),
@@ -218,7 +218,7 @@ class _GewaesserScreenState extends State<GewaesserScreen> {
               Padding(
                 padding: const EdgeInsets.only(right: 6),
                 child: ChoiceChip(
-                  label: Text(t?.name ?? 'Alle'),
+                  label: Text(tr(t?.name ?? 'Alle')),
                   selected: _typ == t,
                   onSelected: (_) => setState(() => _typ = t),
                 ),
@@ -230,9 +230,9 @@ class _GewaesserScreenState extends State<GewaesserScreen> {
         children: [
           Expanded(
             child: Text(
-              alleGewaesser.geladen
-                  ? '${liste.length} Gewässer'
-                  : 'Lade alle Gewässer …',
+              tr(alleGewaesser.geladen
+                  ? trx('{} Gewässer', [liste.length])
+                  : 'Lade alle Gewässer …'),
               style: text.labelLarge,
             ),
           ),
@@ -249,9 +249,9 @@ class _GewaesserScreenState extends State<GewaesserScreen> {
             itemBuilder: (_) => [
               PopupMenuItem(
                   value: _Sortierung.heimat,
-                  child: Text(speicher.heimat.isEmpty
+                  child: Text(tr(speicher.heimat.isEmpty
                       ? 'Nähe zu meinem Ort …'
-                      : 'Nähe zu ${speicher.heimatName}')),
+                      : trx('Nähe zu {}', [speicher.heimatName])))),
               const PopupMenuItem(
                   value: _Sortierung.groesse, child: T('Größte zuerst')),
               const PopupMenuItem(
@@ -326,8 +326,7 @@ class _GewaesserScreenState extends State<GewaesserScreen> {
         Padding(
           padding: const EdgeInsets.only(top: 8),
           child: Text(
-            'Gewässerdaten © OpenStreetMap-Mitwirkende (ODbL), Stand '
-            '${alleGewaesser.stand}',
+            trx('Gewässerdaten © OpenStreetMap-Mitwirkende (ODbL), Stand {}', [alleGewaesser.stand]),
             style: text.bodySmall,
           ),
         ),
@@ -395,7 +394,7 @@ class _GewaesserKachel extends StatelessWidget {
                 : farben.onPrimaryContainer,
           ),
         ),
-        title: Text(g.ausOsm ? g.name : '✅ ${g.name}'),
+        title: Text(tr(g.ausOsm ? g.name : '✅ ${g.name}')),
         subtitle: Text(
           '${g.typ.name}$groesse · ${g.ort}'
           '${heimat == null ? '' : ' · ${const Distance().as(LengthUnit.Kilometer, heimat!, g.position).round()} km'}',
@@ -405,7 +404,7 @@ class _GewaesserKachel extends StatelessWidget {
         trailing: g.ausOsm
             ? null
             : Text(
-                tag?.euroText ?? '?',
+                tr(tag?.euroText ?? '?'),
                 style: Theme.of(context).textTheme.titleMedium,
               ),
         onTap: () => Navigator.of(context).push(
@@ -440,13 +439,13 @@ class GewaesserDetail extends StatelessWidget {
               final speicher = SpeicherScope.of(context);
               final an = speicher.istFavorit(g.id);
               return IconButton(
-                tooltip: an ? 'Nicht mehr folgen' : 'Gewässer folgen',
+                tooltip: tr(an ? 'Nicht mehr folgen' : 'Gewässer folgen'),
                 icon: Icon(an ? Icons.star : Icons.star_border,
                     color: an ? Colors.amber : null),
                 onPressed: () {
                   speicher.favoritUmschalten(g.id);
                   meldung(context,
-                      an ? 'Du folgst ${g.name} nicht mehr.' : '⭐ Du folgst ${g.name}.');
+                      an ? trx('Du folgst {} nicht mehr.', [g.name]) : trx('⭐ Du folgst {}.', [g.name]));
                 },
               );
             },
@@ -457,12 +456,12 @@ class GewaesserDetail extends StatelessWidget {
         padding: const EdgeInsets.all(16),
         children: [
           Text(
-              [
+              tr([
                 g.typ.name,
                 g.ort,
-                if (g.bezirk.isNotEmpty && g.bezirk != g.ort) 'Bezirk ${g.bezirk}',
+                if (g.bezirk.isNotEmpty && g.bezirk != g.ort) trx('Bezirk {}', [g.bezirk]),
                 g.land.name,
-              ].join(' · '),
+              ].join(' · ')),
               style: text.labelLarge),
           const SizedBox(height: 8),
           T(g.beschreibung),
@@ -513,7 +512,7 @@ class GewaesserDetail extends StatelessWidget {
                     Uri.parse(landesverbaende[g.land]!.$2),
                     mode: LaunchMode.externalApplication),
                 icon: const Icon(Icons.open_in_new),
-                label: Text(landesverbaende[g.land]!.$1),
+                label: Text(tr(landesverbaende[g.land]!.$1)),
               ),
             ),
           if (g.lizenzUrl != null)
@@ -527,8 +526,8 @@ class GewaesserDetail extends StatelessWidget {
               ),
             ),
           const SizedBox(height: 16),
-          Text('Fischarten (${g.land.name})', style: text.titleMedium),
-          Text('${g.fischQuelle.zeichen} ${g.fischQuelle.text}'
+          Text(trx('Fischarten ({})', [g.land.name]), style: text.titleMedium),
+          Text('${g.fischQuelle.zeichen} ${tr(g.fischQuelle.text)}'
               '${g.fischQuelle == FischQuelle.typisch ? ' – nicht sicher' : ''}',
               style: text.bodySmall),
           const SizedBox(height: 4),
@@ -563,10 +562,7 @@ class GewaesserDetail extends StatelessWidget {
                 ];
                 Navigator.of(context).push(MaterialPageRoute(
                     builder: (_) => PetriScreen(
-                        frage: 'Ich will heute am Gewässer „${g.name}“ angeln '
-                            '(${g.typ.name}, ${g.ort}, ${g.land.name}'
-                            '${arten.isEmpty ? '' : '; Fischarten laut App: ${arten.join(', ')}'}). '
-                            'Worauf soll ich gehen, und wie gehe ich es an?')));
+                        frage: trx('Ich will heute am Gewässer „{}“ angeln ({}, {}, {}{}). Worauf soll ich gehen, und wie gehe ich es an?', [g.name, g.typ.name, g.ort, g.land.name, arten.isEmpty ? '' : trx('; Fischarten laut App: {}', [arten.join(', ')])]))));
               },
               icon: const Icon(Icons.auto_awesome_outlined),
               label: const T('Petri zu diesem Gewässer fragen'),
@@ -585,7 +581,7 @@ class GewaesserDetail extends StatelessWidget {
               context,
               typ: 'gewaesser-korrektur',
               bezug: g.id,
-              titel: 'Info zu ${g.name} melden',
+              titel: trx('Info zu {} melden', [g.name]),
               hinweis: 'Was stimmt nicht oder fehlt? Z. B. neuer Preis.',
             ),
             icon: const Icon(Icons.flag_outlined),
@@ -594,7 +590,7 @@ class GewaesserDetail extends StatelessWidget {
           const SizedBox(height: 16),
           if (KontoScope.of(context) != null) BewertungenKarte(g),
           const SizedBox(height: 16),
-          Text('Quelle: ${g.quelle} · Stand: ${g.stand}', style: text.bodySmall),
+          Text(trx('Quelle: {} · Stand: {}', [g.quelle, g.stand]), style: text.bodySmall),
         ],
       ),
     );
@@ -724,7 +720,7 @@ class _CommunityPreiseState extends State<_CommunityPreise> {
                 trailing: Row(
                   mainAxisSize: MainAxisSize.min,
                   children: [
-                    Text(Preis(p.art, p.euro).euroText,
+                    Text(tr(Preis(p.art, p.euro).euroText),
                         style: text.titleMedium),
                     if (admin)
                       IconButton(
@@ -765,7 +761,7 @@ Future<void> preisErgaenzen(BuildContext context, Gewaesser g) async {
     context: context,
     builder: (context) => StatefulBuilder(
       builder: (context, setState) => AlertDialog(
-        title: Text('Preis für ${g.name}'),
+        title: Text(trx('Preis für {}', [g.name])),
         content: SingleChildScrollView(
           child: Column(
             mainAxisSize: MainAxisSize.min,
@@ -890,7 +886,7 @@ class _BeisszeitKarteState extends State<BeisszeitKarte> {
                       Expanded(
                         child: Column(
                           children: [
-                            Text(_wochentage[t.tag.weekday - 1]),
+                            Text(tr(_wochentage[t.tag.weekday - 1])),
                             T(t.fische, style: const TextStyle(fontSize: 11)),
                           ],
                         ),
@@ -969,11 +965,11 @@ class _AbflussKarteState extends State<AbflussKarte> {
                 Text('Heute ca. ${heute.toStringAsFixed(heute < 10 ? 1 : 0)} m³/s  $trend',
                     style: text.titleMedium),
                 if (verhaeltnis != null)
-                  Text(verhaeltnis > 1.5
+                  Text(tr(verhaeltnis > 1.5
                       ? 'Deutlich mehr Wasser als üblich – Vorsicht, oft trüb.'
                       : verhaeltnis < 0.6
                           ? 'Weniger Wasser als üblich.'
-                          : 'Etwa normale Wasserführung.'),
+                          : 'Etwa normale Wasserführung.')),
                 const SizedBox(height: 8),
                 const Row(children: [T('Verlauf 14 Tage  '), PremiumMarke()]),
                 const SizedBox(height: 4),
@@ -1114,18 +1110,15 @@ class _WasBeisstKarteState extends State<WasBeisstKarte> {
                   const T('Hier wurde noch nichts geteilt – sei die oder '
                       'der Erste!')
                 else
-                  Text('Letzter Fang: ${fischById(letzter.fischId)?.name ?? ''}'
-                      '${letzter.laengeCm == null ? '' : ', ${letzter.laengeCm!.toStringAsFixed(0)} cm'}'
-                      ' am ${datumText(letzter.datum)} von ${at(letzter.nutzerName)}'),
+                  Text(trx('Letzter Fang: {}{} am {} von {}', [fischById(letzter.fischId)?.name ?? '', letzter.laengeCm == null ? '' : ', ${letzter.laengeCm!.toStringAsFixed(0)} cm', datumText(letzter.datum), at(letzter.nutzerName)])),
                 if (neu.isNotEmpty) ...[
                   const SizedBox(height: 8),
                   const Row(children: [
                     T('Letzte 14 Tage  '),
                     PremiumMarke(),
                   ]),
-                  Text('${neu.length} Fänge · Fische: '
-                      '${top(proArt, (id) => fischById(id)?.name ?? id)}'),
-                  if (koeder.isNotEmpty) Text('Köder: ${top(koeder, (k) => k)}'),
+                  Text(trx('{} Fänge · Fische: {}', [neu.length, top(proArt, (id) => fischById(id)?.name ?? id)])),
+                  if (koeder.isNotEmpty) Text(trx('Köder: {}', [top(koeder, (k) => k)])),
                 ],
                 if (alleArten.isNotEmpty) ...[
                   const SizedBox(height: 8),
@@ -1178,7 +1171,7 @@ class _BewertungenKarteState extends State<BewertungenKarte> {
       context: context,
       builder: (context) => StatefulBuilder(
         builder: (context, setState) => AlertDialog(
-          title: Text('${widget.g.name} bewerten'),
+          title: Text(trx('{} bewerten', [widget.g.name])),
           content: Column(
             mainAxisSize: MainAxisSize.min,
             children: [
@@ -1237,14 +1230,13 @@ class _BewertungenKarteState extends State<BewertungenKarte> {
           children: [
             T('⭐ Bewertungen', style: text.titleMedium),
             const SizedBox(height: 4),
-            Text(liste.isEmpty
+            Text(tr(liste.isEmpty
                 ? 'Noch keine Bewertungen.'
-                : '${schnitt.toStringAsFixed(1).replaceAll('.', ',')} von 5 '
-                    'Sternen (${liste.length})'),
+                : trx('{} von 5 Sternen ({})', [schnitt.toStringAsFixed(1).replaceAll('.', ','), liste.length]))),
             TextButton.icon(
               onPressed: () => _bewerten(eigene),
               icon: const Icon(Icons.rate_review_outlined),
-              label: Text(eigene == null ? 'Bewerten' : 'Meine Bewertung ändern'),
+              label: Text(tr(eigene == null ? 'Bewerten' : 'Meine Bewertung ändern')),
             ),
             for (final b in liste.take(20))
               ListTile(
@@ -1335,7 +1327,7 @@ class _GepruefteInfosKarteState extends State<GepruefteInfosKarte> {
                       icon: const Icon(Icons.open_in_new, size: 18),
                       label: T(u, overflow: TextOverflow.ellipsis),
                     ),
-                  Text('von ${at(e['von'] as String? ?? '')}',
+                  Text(trx('von {}', [at(e['von'] as String? ?? '')]),
                       style: text.bodySmall),
                 ],
               ],
@@ -1499,7 +1491,7 @@ class _InfosErgaenzenScreenState extends State<InfosErgaenzenScreen> {
             _fische.contains(f.id) || f.name.toLowerCase().contains(suche))
         .toList();
     return Scaffold(
-      appBar: AppBar(title: Text('Infos: ${widget.g.name}')),
+      appBar: AppBar(title: Text(trx('Infos: {}', [widget.g.name]))),
       body: ListView(
         padding: const EdgeInsets.all(16),
         children: [
@@ -1585,9 +1577,9 @@ class SchonzeitCountdown extends StatelessWidget {
       final offen = r.tageBisOffen(heute);
       final zu = r.tageBisSchonzeit(heute);
       if (offen != null) {
-        eintraege.add((f.name, 'noch $offen ${offen == 1 ? 'Tag' : 'Tage'} geschont', false));
+        eintraege.add((f.name, trx('noch {} {} geschont', [offen, offen == 1 ? 'Tag' : 'Tage']), false));
       } else if (zu != null && zu <= 30) {
-        eintraege.add((f.name, 'offen · Schonzeit in $zu Tagen', true));
+        eintraege.add((f.name, trx('offen · Schonzeit in {} Tagen', [zu]), true));
       } else if (r.istGeschont(heute) == false) {
         eintraege.add((f.name, 'offen', true));
       }
@@ -1723,14 +1715,11 @@ class _WassertempKarteState extends State<WassertempKarte> {
                       children: [
                         if (gemessen != null)
                           Text(
-                              '${gemessen.toStringAsFixed(1).replaceAll('.', ',')} °C '
-                              'gemessen von ${at(messungen.first.nutzerName)} '
-                              '(${datumText(messungen.first.zeit)})',
+                              trx('{} °C gemessen von {} ({})', [gemessen.toStringAsFixed(1).replaceAll('.', ','), at(messungen.first.nutzerName), datumText(messungen.first.zeit)]),
                               style: text.titleMedium),
                         if (s.data != null)
                           Text(
-                              'Geschätzt aus dem Wetter: ca. '
-                              '${s.data!.round()} °C',
+                              trx('Geschätzt aus dem Wetter: ca. {} °C', [s.data!.round()]),
                               style: gemessen == null
                                   ? text.titleMedium
                                   : text.bodySmall),
@@ -1739,7 +1728,7 @@ class _WassertempKarteState extends State<WassertempKarte> {
                           const LinearProgressIndicator(),
                         if (wert != null) ...[
                           const SizedBox(height: 4),
-                          Text(wassertemperaturTipp(wert)),
+                          Text(tr(wassertemperaturTipp(wert))),
                         ],
                       ],
                     );

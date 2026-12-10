@@ -154,7 +154,7 @@ class _TreffenListeState extends State<TreffenListe>
     }
     if (mounted) {
       meldung(context,
-          '${gewaehlt.length} ${gewaehlt.length == 1 ? 'Freund' : 'Freunde'} eingeladen 🎣');
+          trx('{} {} eingeladen 🎣', [gewaehlt.length, gewaehlt.length == 1 ? 'Freund' : 'Freunde']));
     }
   }
 
@@ -215,7 +215,7 @@ class _TreffenListeState extends State<TreffenListe>
                           Wrap(
                             spacing: 6,
                             children: [
-                              Text('Dabei (${t.zusagen.length}):'),
+                              Text(trx('Dabei ({}):', [t.zusagen.length])),
                               for (final z in t.zusagen.entries)
                                 NutzerLink(z.key, z.value,
                                     stil: Theme.of(context)
@@ -315,7 +315,7 @@ class _FreundeWahlState extends State<_FreundeWahl> {
                 for (final f in liste)
                   CheckboxListTile(
                     value: _gewaehlt.contains(f.key),
-                    title: Text(at(f.value)),
+                    title: Text(tr(at(f.value))),
                     onChanged: (an) => setState(() => an == true
                         ? _gewaehlt.add(f.key)
                         : _gewaehlt.remove(f.key)),
@@ -331,9 +331,9 @@ class _FreundeWahlState extends State<_FreundeWahl> {
                   onPressed: () => setState(() => _gewaehlt.length == liste.length
                       ? _gewaehlt.clear()
                       : _gewaehlt.addAll(widget.freunde.keys)),
-                  child: Text(_gewaehlt.length == liste.length
+                  child: Text(tr(_gewaehlt.length == liste.length
                       ? 'Keinen'
-                      : 'Alle'),
+                      : 'Alle')),
                 ),
                 const Spacer(),
                 FilledButton.icon(
@@ -341,7 +341,7 @@ class _FreundeWahlState extends State<_FreundeWahl> {
                       ? null
                       : () => Navigator.of(context).pop(_gewaehlt),
                   icon: const Icon(Icons.send),
-                  label: Text('Einladen (${_gewaehlt.length})'),
+                  label: Text(trx('Einladen ({})', [_gewaehlt.length])),
                 ),
               ],
             ),
@@ -445,10 +445,9 @@ class _Fahrten extends StatelessWidget {
           for (final e in t.fahrten.entries)
             if (!konto.istBlockiert(e.key))
               Text(
-                e.value.biete
-                    ? '🚗 ${at(e.value.name)} fährt ab ${e.value.von} – '
-                        '${e.value.plaetze} ${e.value.plaetze == 1 ? 'Platz' : 'Plätze'} frei'
-                    : '🙋 ${at(e.value.name)} sucht Mitfahrt ab ${e.value.von}',
+                tr(e.value.biete
+                    ? trx('🚗 {} fährt ab {} – {} {} frei', [at(e.value.name), e.value.von, e.value.plaetze, e.value.plaetze == 1 ? 'Platz' : 'Plätze'])
+                    : trx('🙋 {} sucht Mitfahrt ab {}', [at(e.value.name), e.value.von])),
                 style: text.bodyMedium,
               ),
           Wrap(
@@ -456,9 +455,9 @@ class _Fahrten extends StatelessWidget {
               TextButton.icon(
                 onPressed: () => _eintragen(context),
                 icon: const Icon(Icons.directions_car_outlined, size: 18),
-                label: Text(eigene == null
+                label: Text(tr(eigene == null
                     ? 'Fahrgemeinschaft'
-                    : 'Meinen Eintrag ändern'),
+                    : 'Meinen Eintrag ändern')),
               ),
               if (eigene != null)
                 TextButton(
@@ -517,7 +516,7 @@ class _UnwetterHinweisState extends State<_UnwetterHinweis> {
             color: Colors.orange.withValues(alpha: 0.2),
             borderRadius: BorderRadius.circular(8),
           ),
-          child: Text('⚠️ Wetter-Warnung: $w angesagt. Sicherheit geht vor!'),
+          child: Text(trx('⚠️ Wetter-Warnung: {} angesagt. Sicherheit geht vor!', [w])),
         );
       },
     );

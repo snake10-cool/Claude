@@ -5,6 +5,7 @@ import 'package:cloud_firestore/cloud_firestore.dart';
 import '../data/fische.dart';
 import '../models/fang.dart';
 import 'fang_dienst.dart';
+import '../i18n/sprache.dart';
 
 /// Wonach gewertet wird.
 enum Wertung {
@@ -204,7 +205,7 @@ class WettfischenDienst {
           {'titel': w.titel, 'bis': Timestamp.fromDate(w.bis)});
     await batch.commit();
     await fangDienst.nachricht(
-        w.ersteller, uid, name, 'wettfischen', 'ist „${w.titel}“ beigetreten');
+        w.ersteller, uid, name, 'wettfischen', trx('ist „{}“ beigetreten', [w.titel]));
     return w;
   }
 

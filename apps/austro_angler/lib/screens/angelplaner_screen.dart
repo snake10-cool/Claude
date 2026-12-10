@@ -131,7 +131,7 @@ class _Leer extends StatelessWidget {
 }
 
 String _fenster(PlanTag t) =>
-    t.index.fenster.isEmpty ? '' : '${t.index.fenster.first.$1}–${t.index.fenster.first.$2} Uhr';
+    t.index.fenster.isEmpty ? '' : trx('{}–{} Uhr', [t.index.fenster.first.$1, t.index.fenster.first.$2]);
 
 class _BesterTag extends StatelessWidget {
   const _BesterTag(this.t);
@@ -148,16 +148,14 @@ class _BesterTag extends StatelessWidget {
     }
     final ok = await Wecker.instanz.planerErinnern(
       wann,
-      '🎣 Top-Beißzeit: ${t.ort.name}',
-      '${_wtLang[tag.weekday - 1]} ${_fenster(t.tag)} – Beißindex '
-          '${t.tag.index.wert}. Petri Heil!',
+      trx('🎣 Top-Beißzeit: {}', [t.ort.name]),
+      trx('{} {} – Beißindex {}. Petri Heil!', [_wtLang[tag.weekday - 1], _fenster(t.tag), t.tag.index.wert]),
     );
     if (!context.mounted) return;
     meldung(
         context,
         ok
-            ? 'Erinnerung gestellt: ${_wtLang[wann.weekday - 1]} um '
-                '${wann.hour}:${wann.minute.toString().padLeft(2, '0')} Uhr.'
+            ? trx('Erinnerung gestellt: {} um {}:{} Uhr.', [_wtLang[wann.weekday - 1], wann.hour, wann.minute.toString().padLeft(2, '0')])
             : 'Erinnerungen gibt es nur in der Android-App.');
   }
 
@@ -194,7 +192,7 @@ class _BesterTag extends StatelessWidget {
                     children: [
                       Text('$wann, ${tag.day}.${tag.month}.',
                           style: text.headlineMedium),
-                      Text(_fenster(t.tag), style: text.titleLarge),
+                      Text(tr(_fenster(t.tag)), style: text.titleLarge),
                       const SizedBox(height: 2),
                       T(t.ort.name, style: text.bodyLarge),
                     ],
@@ -204,7 +202,7 @@ class _BesterTag extends StatelessWidget {
               ],
             ),
             const SizedBox(height: 10),
-            Text(t.tag.index.gruende.join(' · '), style: text.bodySmall),
+            Text(tr(t.tag.index.gruende.join(' · ')), style: text.bodySmall),
             const SizedBox(height: 12),
             FilledButton.icon(
               onPressed: () => _erinnern(context),
@@ -291,7 +289,7 @@ class _Woche extends StatelessWidget {
             const SizedBox(height: 12),
             BeissZeitleiste(t.index),
             const SizedBox(height: 10),
-            Text(t.index.gruende.join(' · '), style: text.bodySmall),
+            Text(tr(t.index.gruende.join(' · ')), style: text.bodySmall),
           ],
         ),
       ),
@@ -317,7 +315,7 @@ class _Woche extends StatelessWidget {
                 const SizedBox(width: 92),
                 for (final t in tage)
                   Expanded(
-                    child: Text(_wt[t.weekday - 1],
+                    child: Text(tr(_wt[t.weekday - 1]),
                         textAlign: TextAlign.center, style: text.labelMedium),
                   ),
               ],

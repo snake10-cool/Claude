@@ -76,7 +76,7 @@ class _EinfuehrungScreenState extends State<EinfuehrungScreen> {
               alignment: Alignment.centerRight,
               child: TextButton(
                 onPressed: _letzte ? null : _fertig,
-                child: Text(_letzte ? '' : 'Überspringen'),
+                child: Text(tr(_letzte ? '' : 'Überspringen')),
               ),
             ),
             Expanded(
@@ -129,7 +129,7 @@ class _EinfuehrungScreenState extends State<EinfuehrungScreen> {
                 width: double.infinity,
                 child: FilledButton(
                   onPressed: _letzte ? _fertig : _weiter,
-                  child: Text(_letzte ? 'Los geht\'s!' : 'Weiter'),
+                  child: Text(tr(_letzte ? 'Los geht\'s!' : 'Weiter')),
                 ),
               ),
             ),
@@ -173,9 +173,9 @@ class _Einrichtung extends StatelessWidget {
             onPressed: () => Navigator.of(context).push(
                 MaterialPageRoute(builder: (_) => const HeimatScreen())),
             icon: const Icon(Icons.home_outlined),
-            label: Text(speicher.heimat.isEmpty
+            label: Text(tr(speicher.heimat.isEmpty
                 ? 'Heimatort wählen'
-                : 'Heimatort: ${speicher.heimatName}'),
+                : trx('Heimatort: {}', [speicher.heimatName]))),
           ),
         ),
       ],

@@ -79,9 +79,7 @@ class _ZielfischScreenState extends State<ZielfischScreen> {
                       onPressed: () => Navigator.of(context).push(
                           MaterialPageRoute(
                               builder: (_) => PetriScreen(
-                                  frage: 'Gib mir 3 konkrete Tipps, wie ich '
-                                      'heute ${f.name.split(' (').first} fange: '
-                                      'Köder, Uhrzeit und Stelle.'))),
+                                  frage: trx('Gib mir 3 konkrete Tipps, wie ich heute {} fange: Köder, Uhrzeit und Stelle.', [f.name.split(' (').first])))),
                       icon: const Icon(Icons.auto_awesome_outlined),
                       label: const T('KI-Tipp für heute'),
                     ),
@@ -146,10 +144,8 @@ class _ZielfischScreenState extends State<ZielfischScreen> {
             return Card(
               child: ListTile(
                 leading: const Text('📅', style: TextStyle(fontSize: 26)),
-                title: Text('Bester Tag: ${wt[b.tag.weekday - 1]} '
-                    '${b.tag.day}.${b.tag.month}.  ${b.fische}'),
-                subtitle: Text('${b.gruende.take(2).join(' · ')}\n'
-                    'Beißzeit-Prognose für ${_beissOrt!.anzeigeName}'),
+                title: Text(trx('Bester Tag: {} {}.{}.  {}', [wt[b.tag.weekday - 1], b.tag.day, b.tag.month, b.fische])),
+                subtitle: Text(trx('{}\nBeißzeit-Prognose für {}', [b.gruende.take(2).join(' · '), _beissOrt!.anzeigeName])),
                 isThreeLine: true,
               ),
             );
@@ -157,10 +153,10 @@ class _ZielfischScreenState extends State<ZielfischScreen> {
         ),
       const SizedBox(height: 8),
       Text(
-        top.isEmpty
-            ? 'Keine Gewässer mit $name in ${speicher.bundesland.name} gefunden.'
+        tr(top.isEmpty
+            ? trx('Keine Gewässer mit {} in {} gefunden.', [name, speicher.bundesland.name])
             : '$name in ${speicher.bundesland.name}'
-                '${heimat != null ? ' – nach Entfernung' : ''}',
+                '${heimat != null ? ' – nach Entfernung' : ''}'),
         style: Theme.of(context).textTheme.titleMedium,
       ),
       const SizedBox(height: 4),
@@ -168,15 +164,15 @@ class _ZielfischScreenState extends State<ZielfischScreen> {
         Card(
           child: ListTile(
             leading: Text(
-                speicher.istFavorit(g.id) ? '⭐' : g.fischQuelle.zeichen,
+                tr(speicher.istFavorit(g.id) ? '⭐' : g.fischQuelle.zeichen),
                 style: const TextStyle(fontSize: 22)),
             title: T(g.anzeigeName),
-            subtitle: Text([
+            subtitle: Text(tr([
               g.typ.name,
-              if (g.bezirk.isNotEmpty) 'Bezirk ${g.bezirk}',
+              if (g.bezirk.isNotEmpty) trx('Bezirk {}', [g.bezirk]),
               if (heimat != null) '${km(g).round()} km',
               g.fischQuelle.text,
-            ].join(' · ')),
+            ].join(' · '))),
             trailing: const Icon(Icons.chevron_right),
             onTap: () => Navigator.of(context).push(
                 MaterialPageRoute(builder: (_) => GewaesserDetail(g))),
@@ -185,7 +181,7 @@ class _ZielfischScreenState extends State<ZielfischScreen> {
       if (treffer.length > top.length)
         Padding(
           padding: const EdgeInsets.all(8),
-          child: Text('… und ${treffer.length - top.length} weitere.',
+          child: Text(trx('… und {} weitere.', [treffer.length - top.length]),
               textAlign: TextAlign.center),
         ),
     ];
@@ -216,7 +212,7 @@ class _Auswahl extends StatelessWidget {
           children: [
             for (final f in schnell)
               ChoiceChip(
-                label: Text(f.name.split(' (').first),
+                label: Text(tr(f.name.split(' (').first)),
                 selected: gewaehlt?.id == f.id,
                 onSelected: (_) => onWahl(f),
               ),
@@ -256,7 +252,7 @@ class _Heute extends StatelessWidget {
     final speicher = SpeicherScope.of(context);
     final name = f.name.split(' (').first;
     final a = darfIch.fragen(
-        'Darf ich heute $name fangen', DateTime.now(), speicher.bundesland);
+        trx('Darf ich heute {} fangen', [name]), DateTime.now(), speicher.bundesland);
     final symbol = switch (a.ampel) {
       Ampel.ja => '✅',
       Ampel.achtung => '⚠️',
@@ -276,11 +272,11 @@ class _Heute extends StatelessWidget {
           ListTile(
             leading: T(symbol, style: const TextStyle(fontSize: 28)),
             title: T(a.titel),
-            subtitle: Text(a.punkte.isEmpty ? '' : a.punkte.first),
+            subtitle: Text(tr(a.punkte.isEmpty ? '' : a.punkte.first)),
             trailing: const Icon(Icons.chat_bubble_outline),
             onTap: () => Navigator.of(context).push(MaterialPageRoute(
                 builder: (_) => DarfIchScreen(
-                    frage: 'Darf ich heute $name fangen?'))),
+                    frage: trx('Darf ich heute {} fangen?', [name])))),
           ),
         ],
       ),
@@ -300,8 +296,8 @@ class _Koeder extends StatelessWidget {
     return Card(
       child: ListTile(
         leading: const Text('🪝', style: TextStyle(fontSize: 26)),
-        title: Text('Köder jetzt (${jahreszeitNamen[jz]})'),
-        subtitle: Text(tipp ?? f.koeder),
+        title: Text(trx('Köder jetzt ({})', [jahreszeitNamen[jz]])),
+        subtitle: Text(tr(tipp ?? f.koeder)),
       ),
     );
   }

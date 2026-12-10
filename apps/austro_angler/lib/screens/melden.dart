@@ -34,7 +34,7 @@ Future<void> meldenDialog(
         controller: controller,
         maxLines: 5,
         maxLength: 1000,
-        decoration: InputDecoration(hintText: hinweis),
+        decoration: InputDecoration(hintText: tr(hinweis)),
       ),
       actions: [
         TextButton(
@@ -66,7 +66,7 @@ Future<void> blockierenDialog(
   final ok = await showDialog<bool>(
     context: context,
     builder: (context) => AlertDialog(
-      title: Text('${at(name)} blockieren?'),
+      title: Text(trx('{} blockieren?', [at(name)])),
       content: const T('Du siehst dann keine Fänge, Kommentare und '
           'Angeltage mehr von dieser Person. Du kannst das unter Konto → '
           'Blockierte Nutzer wieder aufheben.'),
@@ -82,5 +82,5 @@ Future<void> blockierenDialog(
   );
   if (ok != true) return;
   await fangDienst.blockieren(konto!.uid!, andereUid, name);
-  if (context.mounted) meldung(context, '${at(name)} ist blockiert.');
+  if (context.mounted) meldung(context, trx('{} ist blockiert.', [at(name)]));
 }

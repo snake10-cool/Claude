@@ -48,7 +48,7 @@ class _AusfluegeScreenState extends State<AusfluegeScreen> {
       context: context,
       builder: (context) => StatefulBuilder(
         builder: (context, setState) => AlertDialog(
-          title: Text(alt == null ? 'Angeltag eintragen' : 'Angeltag bearbeiten'),
+          title: Text(tr(alt == null ? 'Angeltag eintragen' : 'Angeltag bearbeiten')),
           content: SingleChildScrollView(
             child: Column(
               mainAxisSize: MainAxisSize.min,
@@ -95,7 +95,7 @@ class _AusfluegeScreenState extends State<AusfluegeScreen> {
                       InputDecoration(labelText: tr('Notiz (Bedingungen …)')),
                 ),
                 if (fehler != null)
-                  Text(fehler!,
+                  Text(tr(fehler!),
                       style: TextStyle(
                           color: Theme.of(context).colorScheme.error)),
               ],
@@ -181,12 +181,10 @@ class _AusfluegeScreenState extends State<AusfluegeScreen> {
                       children: [
                         const Titel('📈 Ehrliche Bilanz', premium: true),
                         const SizedBox(height: 6),
-                        Text('${ausfluege.length} Angeltage · '
-                            '${stunden.toStringAsFixed(0)} Stunden am Wasser'),
-                        Text('$gefangen Fänge · $schneider Schneidertage'),
+                        Text(trx('{} Angeltage · {} Stunden am Wasser', [ausfluege.length, stunden.toStringAsFixed(0)])),
+                        Text(trx('{} Fänge · {} Schneidertage', [gefangen, schneider])),
                         if (stunden > 0)
-                          Text('Ø ${(gefangen / stunden).toStringAsFixed(2).replaceAll('.', ',')} '
-                              'Fische pro Stunde',
+                          Text(trx('Ø {} Fische pro Stunde', [(gefangen / stunden).toStringAsFixed(2).replaceAll('.', ',')]),
                               style: text.titleMedium),
                       ],
                     ),
@@ -204,16 +202,16 @@ class _AusfluegeScreenState extends State<AusfluegeScreen> {
                   Card(
                     child: ListTile(
                       leading: Text(
-                          faengeIm(a, faenge).isEmpty ? '🪣' : '🎣',
+                          tr(faengeIm(a, faenge).isEmpty ? '🪣' : '🎣'),
                           style: const TextStyle(fontSize: 28)),
                       title: T(a.gewaesser),
-                      subtitle: Text([
+                      subtitle: Text(tr([
                         '${datumText(a.start)}, ${uhrText(a.start)}–${uhrText(a.ende)}',
                         faengeIm(a, faenge).isEmpty
                             ? 'Schneidertag'
-                            : '${faengeIm(a, faenge).length} Fänge',
+                            : trx('{} Fänge', [faengeIm(a, faenge).length]),
                         if (a.notiz.isNotEmpty) a.notiz,
-                      ].join('\n')),
+                      ].join('\n'))),
                       isThreeLine: true,
                       onTap: () => _bearbeiten(uid, a),
                       trailing: IconButton(

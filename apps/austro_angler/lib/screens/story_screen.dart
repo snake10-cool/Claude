@@ -44,12 +44,10 @@ class _StoryScreenState extends State<StoryScreen> {
       final fisch = fischById(widget.fang.fischId)?.name ?? '';
       await SharePlus.instance.share(ShareParams(
         files: [XFile(datei.path, mimeType: 'image/png')],
-        text: 'Petri Heil! $fisch'
-            '${widget.fang.laengeCm == null ? '' : ' mit ${widget.fang.laengeCm!.toStringAsFixed(0)} cm'}'
-            ' 🎣 – gefangen mit Austro Angler',
+        text: trx('Petri Heil! {}{} 🎣 – gefangen mit Austro Angler', [fisch, widget.fang.laengeCm == null ? '' : trx(' mit {} cm', [widget.fang.laengeCm!.toStringAsFixed(0)])]),
       ));
     } catch (e) {
-      if (mounted) meldung(context, 'Teilen fehlgeschlagen: $e');
+      if (mounted) meldung(context, trx('Teilen fehlgeschlagen: {}', [e]));
     } finally {
       if (mounted) setState(() => _teilt = false);
     }
@@ -128,18 +126,18 @@ class _StoryKarte extends StatelessWidget {
             ),
           ),
           const SizedBox(height: 12),
-          Text(fisch?.name ?? fang.fischId,
+          Text(tr(fisch?.name ?? fang.fischId),
               style: weiss.copyWith(fontSize: 26, fontWeight: FontWeight.bold)),
           if (fang.laengeCm != null || fang.gewichtG != null)
             Text(
-              [
+              tr([
                 if (fang.laengeCm != null)
                   '${fang.laengeCm!.toStringAsFixed(0)} cm',
                 if (fang.gewichtG != null)
                   fang.gewichtG! >= 1000
                       ? '${(fang.gewichtG! / 1000).toStringAsFixed(1).replaceAll('.', ',')} kg'
                       : '${fang.gewichtG} g',
-              ].join(' · '),
+              ].join(' · ')),
               style: weiss.copyWith(fontSize: 20, color: Colors.amber),
             ),
           const SizedBox(height: 6),
@@ -151,7 +149,7 @@ class _StoryKarte extends StatelessWidget {
             children: [
               if (fang.nutzerName.isNotEmpty)
                 Flexible(
-                  child: Text(at(fang.nutzerName),
+                  child: Text(tr(at(fang.nutzerName)),
                       overflow: TextOverflow.ellipsis,
                       style: weiss.copyWith(fontWeight: FontWeight.w600)),
                 ),

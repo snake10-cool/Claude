@@ -26,7 +26,7 @@ class _AusruestungScreenState extends State<AusruestungScreen> {
       context: context,
       builder: (context) => StatefulBuilder(
         builder: (context, setState) => AlertDialog(
-          title: Text(alt == null ? 'Neue Ausrüstung' : 'Bearbeiten'),
+          title: Text(tr(alt == null ? 'Neue Ausrüstung' : 'Bearbeiten')),
           content: SingleChildScrollView(
             child: Column(
               mainAxisSize: MainAxisSize.min,
@@ -139,8 +139,8 @@ class _AusruestungScreenState extends State<AusruestungScreen> {
                       }),
                     ),
                     title: T(a.name),
-                    subtitle: Text([a.art, if (a.notiz.isNotEmpty) a.notiz]
-                        .join(' · ')),
+                    subtitle: Text(tr([a.art, if (a.notiz.isNotEmpty) a.notiz]
+                        .join(' · '))),
                     onTap: () => _bearbeiten(uid, a),
                     trailing: IconButton(
                       icon: const Icon(Icons.delete_outline),

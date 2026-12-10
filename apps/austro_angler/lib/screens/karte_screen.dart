@@ -102,7 +102,7 @@ class _KarteScreenState extends State<KarteScreen> {
               title: g.ausOsm ? g.anzeigeName : '✅ ${g.anzeigeName}',
               snippet: [
                 g.typ.name,
-                if (g.bezirk.isNotEmpty) 'Bezirk ${g.bezirk}',
+                if (g.bezirk.isNotEmpty) trx('Bezirk {}', [g.bezirk]),
                 'Antippen für Details',
               ].join(' · '),
               onTap: () => Navigator.of(context).push(
@@ -313,12 +313,12 @@ class _Suche extends StatelessWidget {
                 for (final g in optionen)
                   ListTile(
                     dense: true,
-                    leading: Text(g.ausOsm ? '📍' : '✅'),
+                    leading: Text(tr(g.ausOsm ? '📍' : '✅')),
                     title: T(g.anzeigeName),
-                    subtitle: Text([
+                    subtitle: Text(tr([
                       g.typ.name,
-                      if (g.bezirk.isNotEmpty) 'Bezirk ${g.bezirk}',
-                    ].join(' · ')),
+                      if (g.bezirk.isNotEmpty) trx('Bezirk {}', [g.bezirk]),
+                    ].join(' · '))),
                     onTap: () => waehlen(g),
                   ),
               ],

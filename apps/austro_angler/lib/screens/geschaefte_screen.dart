@@ -40,9 +40,9 @@ class GeschaefteScreen extends StatelessWidget {
               Padding(
                 padding: const EdgeInsets.symmetric(vertical: 8),
                 child: Text(
-                  heimat == null
-                      ? '${liste.length} Geschäfte in ${speicher.bundesland.name}'
-                      : 'Nächste zuerst (von ${speicher.heimatName})',
+                  tr(heimat == null
+                      ? trx('{} Geschäfte in {}', [liste.length, speicher.bundesland.name])
+                      : trx('Nächste zuerst (von {})', [speicher.heimatName])),
                   style: Theme.of(context).textTheme.labelLarge,
                 ),
               ),
@@ -58,10 +58,10 @@ class GeschaefteScreen extends StatelessWidget {
                   child: ListTile(
                     leading: const CircleAvatar(child: Icon(Icons.storefront)),
                     title: T(l.name),
-                    subtitle: Text([
+                    subtitle: Text(tr([
                       if (l.adresse.isNotEmpty) l.adresse else l.ort,
                       if (heimat != null) '${km(l)} km',
-                    ].join(' · ')),
+                    ].join(' · '))),
                     trailing: const Icon(Icons.chevron_right),
                     onTap: () => geschaeftZeigen(context, l),
                   ),
@@ -105,9 +105,9 @@ Future<void> geschaeftZeigen(BuildContext context, Angelgeschaeft l) =>
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
               T(l.name, style: Theme.of(context).textTheme.titleLarge),
-              Text([l.ort, 'Bezirk ${l.bezirk}']
+              Text(tr([l.ort, trx('Bezirk {}', [l.bezirk])]
                   .where((t) => t.isNotEmpty)
-                  .join(' · ')),
+                  .join(' · '))),
               const SizedBox(height: 8),
               if (l.adresse.isNotEmpty) Text('📍 ${l.adresse}'),
               if (l.oeffnungszeiten.isNotEmpty)

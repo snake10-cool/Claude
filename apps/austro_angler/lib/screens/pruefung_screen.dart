@@ -84,13 +84,12 @@ class _PruefungScreenState extends State<PruefungScreen> {
         const Icon(Icons.school, size: 72),
         const SizedBox(height: 16),
         Text(
-          '${aktuelleFragen().length} Übungsfragen zu Fischkunde, Gewässern, '
-          'Geräten, Tierschutz und Recht.',
+          trx('{} Übungsfragen zu Fischkunde, Gewässern, Geräten, Tierschutz und Recht.', [aktuelleFragen().length]),
           textAlign: TextAlign.center,
         ),
         const SizedBox(height: 8),
         Text(
-          'Dein Rekord: $beste von $_fragenProRunde',
+          trx('Dein Rekord: {} von {}', [beste, _fragenProRunde]),
           textAlign: TextAlign.center,
           style: Theme.of(context).textTheme.titleMedium,
         ),
@@ -123,7 +122,7 @@ class _PruefungScreenState extends State<PruefungScreen> {
       children: [
         LinearProgressIndicator(value: (_nummer + 1) / _runde!.length),
         const SizedBox(height: 8),
-        Text('Frage ${_nummer + 1} von ${_runde!.length} · ${frage.thema}'),
+        Text(trx('Frage {} von {} · {}', [_nummer + 1, _runde!.length, frage.thema])),
         const SizedBox(height: 16),
         T(frage.text, style: Theme.of(context).textTheme.titleLarge),
         const SizedBox(height: 16),
@@ -167,13 +166,13 @@ class _PruefungScreenState extends State<PruefungScreen> {
       mainAxisAlignment: MainAxisAlignment.center,
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        Text(gut ? '🎉' : '💪', style: const TextStyle(fontSize: 64),
+        Text(tr(gut ? '🎉' : '💪'), style: const TextStyle(fontSize: 64),
             textAlign: TextAlign.center),
         const SizedBox(height: 16),
-        Text('$_richtig von ${_runde!.length} richtig',
+        Text(trx('{} von {} richtig', [_richtig, _runde!.length]),
             style: text.headlineSmall, textAlign: TextAlign.center),
         const SizedBox(height: 8),
-        Text(gut ? 'Petri Heil – das sitzt!' : 'Weiter üben, du schaffst das!',
+        Text(tr(gut ? 'Petri Heil – das sitzt!' : 'Weiter üben, du schaffst das!'),
             textAlign: TextAlign.center),
         const SizedBox(height: 24),
         FilledButton(onPressed: _start, child: const T('Neue Runde')),

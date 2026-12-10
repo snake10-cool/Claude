@@ -263,9 +263,9 @@ class _WetterKarteState extends State<_WetterKarte> {
               builder: (context, snap) {
                 final w = snap.data;
                 if (w == null) {
-                  return Text(snap.hasError
+                  return Text(tr(snap.hasError
                       ? '🌡️ Wetter gerade nicht verfügbar'
-                      : '🌡️ Wetter wird geladen …');
+                      : '🌡️ Wetter wird geladen …'));
                 }
                 final (symbol, text) = w.beschreibung;
                 String uhr(DateTime? d) => d == null
@@ -307,10 +307,7 @@ class _WetterKarteState extends State<_WetterKarte> {
                 return Padding(
                   padding: const EdgeInsets.only(top: 8),
                   child: Text(
-                    'Beißzeit heute: ${heute.fische}'
-                    '${heute.gruende.isEmpty ? '' : ' – ${heute.gruende.first}'}\n'
-                    'Bester Tag: ${wt[b.tag.weekday - 1]} '
-                    '${b.tag.day}.${b.tag.month}. ${b.fische}',
+                    trx('Beißzeit heute: {}{}\nBester Tag: {} {}.{}. {}', [heute.fische, heute.gruende.isEmpty ? '' : ' – ${heute.gruende.first}', wt[b.tag.weekday - 1], b.tag.day, b.tag.month, b.fische]),
                   ),
                 );
               },
@@ -352,10 +349,10 @@ class _MeineGewaesser extends StatelessWidget {
                   leading: T(g.fischQuelle.zeichen,
                       style: const TextStyle(fontSize: 20)),
                   title: T(g.anzeigeName),
-                  subtitle: Text([
+                  subtitle: Text(tr([
                     g.typ.name,
-                    if (g.bezirk.isNotEmpty) 'Bezirk ${g.bezirk}',
-                  ].join(' · ')),
+                    if (g.bezirk.isNotEmpty) trx('Bezirk {}', [g.bezirk]),
+                  ].join(' · '))),
                   trailing: const Icon(Icons.chevron_right),
                   onTap: () => Navigator.of(context).push(
                       MaterialPageRoute(builder: (_) => GewaesserDetail(g))),
@@ -386,11 +383,11 @@ class _Lieblingsfische extends StatelessWidget {
       if (geschont == null) return '❔ bitte prüfen';
       if (geschont) {
         final tage = r.tageBisOffen(heute);
-        return tage == null ? '⛔ geschont' : '⛔ geschont, noch $tage Tage';
+        return tage == null ? '⛔ geschont' : trx('⛔ geschont, noch {} Tage', [tage]);
       }
       final bis = r.tageBisSchonzeit(heute);
       return bis != null && bis <= 14
-          ? '⚠️ offen, Schonzeit in $bis Tagen'
+          ? trx('⚠️ offen, Schonzeit in {} Tagen', [bis])
           : '✅ offen';
     }
 
@@ -403,8 +400,7 @@ class _Lieblingsfische extends StatelessWidget {
             Row(
               children: [
                 Expanded(
-                    child: Titel('🐟 Lieblingsfische in '
-                        '${speicher.bundesland.name}')),
+                    child: Titel(trx('🐟 Lieblingsfische in {}', [speicher.bundesland.name]))),
                 if (funktionAn('zielfisch'))
                 TextButton(
                   onPressed: () => Navigator.of(context).push(
@@ -418,8 +414,8 @@ class _Lieblingsfische extends StatelessWidget {
               ListTile(
                 contentPadding: EdgeInsets.zero,
                 dense: true,
-                title: Text(f.name.split(' (').first),
-                subtitle: Text(status(f)),
+                title: Text(tr(f.name.split(' (').first)),
+                subtitle: Text(tr(status(f))),
                 trailing: !funktionAn('zielfisch')
                     ? null
                     : IconButton(

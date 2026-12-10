@@ -48,7 +48,7 @@ class _LizenzenScreenState extends State<LizenzenScreen> {
               ListTile(
                 contentPadding: EdgeInsets.zero,
                 leading: const Icon(Icons.event),
-                title: Text('Gültig bis ${datumText(ablauf)}'),
+                title: Text(trx('Gültig bis {}', [datumText(ablauf)])),
                 onTap: () async {
                   final d = await showDatePicker(
                     context: context,
@@ -131,13 +131,12 @@ class _LizenzenScreenState extends State<LizenzenScreen> {
                                 : Colors.green,
                       ),
                       title: T(l.name),
-                      subtitle: Text(switch (_tageBis(l.ablauf)) {
-                        < 0 => 'Abgelaufen am ${datumText(l.ablauf)}',
-                        0 => 'Gültig bis heute (${datumText(l.ablauf)})',
-                        1 => 'Gültig bis morgen (${datumText(l.ablauf)})',
-                        final n => 'Gültig bis ${datumText(l.ablauf)} '
-                            '(noch $n Tage)',
-                      }),
+                      subtitle: Text(tr(switch (_tageBis(l.ablauf)) {
+                        < 0 => trx('Abgelaufen am {}', [datumText(l.ablauf)]),
+                        0 => trx('Gültig bis heute ({})', [datumText(l.ablauf)]),
+                        1 => trx('Gültig bis morgen ({})', [datumText(l.ablauf)]),
+                        final n => trx('Gültig bis {} (noch {} Tage)', [datumText(l.ablauf), n]),
+                      })),
                       trailing: IconButton(
                         tooltip: tr('Löschen'),
                         icon: const Icon(Icons.delete_outline),

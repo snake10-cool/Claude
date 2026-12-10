@@ -101,7 +101,7 @@ class _BeissindexKarteState extends State<BeissindexKarte> {
                     const SizedBox(height: 8),
                     Center(child: _Ring(index)),
                     const SizedBox(height: 8),
-                    Text(index.gruende.join(' · '),
+                    Text(tr(index.gruende.join(' · ')),
                         textAlign: TextAlign.center,
                         style: text.bodySmall),
                   ],
@@ -303,7 +303,7 @@ class BeissZeitleiste extends StatelessWidget {
           mainAxisAlignment: MainAxisAlignment.spaceBetween,
           children: [
             for (final h in [4, 8, 12, 16, 20])
-              Text(h.toString().padLeft(2, '0'),
+              Text(tr(h.toString().padLeft(2, '0')),
                   style: Theme.of(context).textTheme.bodySmall),
           ],
         ),

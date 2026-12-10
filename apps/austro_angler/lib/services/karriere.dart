@@ -2,6 +2,7 @@ import '../data/fische.dart';
 import '../models/fang.dart';
 import '../screens/album_screen.dart' show Seltenheit, seltenheit;
 import 'abzeichen.dart';
+import '../i18n/sprache.dart';
 
 /// Ein Rang der Angel-Karriere.
 typedef Rang = ({int abLevel, String titel, String symbol});
@@ -118,28 +119,28 @@ Karriere karriereBerechnen({
       titel: 'Fänge eingetragen',
       anzahl: faenge.length,
       xp: faenge.length * Xp.fang,
-      wie: '+${Xp.fang} je Fang',
+      wie: trx('+{} je Fang', [Xp.fang]),
     ),
     (
       symbol: '📏',
       titel: 'Mit Länge gemessen',
       anzahl: gemessen,
       xp: gemessen * Xp.laenge,
-      wie: '+${Xp.laenge} je Fang mit Länge',
+      wie: trx('+{} je Fang mit Länge', [Xp.laenge]),
     ),
     (
       symbol: '🤲',
       titel: 'Schonend zurückgesetzt',
       anzahl: zurueck,
       xp: zurueck * Xp.zurueckgesetzt,
-      wie: '+${Xp.zurueckgesetzt} je zurückgesetztem Fisch',
+      wie: trx('+{} je zurückgesetztem Fisch', [Xp.zurueckgesetzt]),
     ),
     (
       symbol: '📒',
       titel: 'Arten im Sammelalbum',
       anzahl: arten.length,
       xp: arten.length * Xp.neueArt,
-      wie: '+${Xp.neueArt} je neuer Art',
+      wie: trx('+{} je neuer Art', [Xp.neueArt]),
     ),
     (
       symbol: '💎',
@@ -153,35 +154,35 @@ Karriere karriereBerechnen({
       titel: 'Wochen-Challenges',
       anzahl: challenges,
       xp: challenges * Xp.challenge,
-      wie: '+${Xp.challenge} je geschaffter Challenge',
+      wie: trx('+{} je geschaffter Challenge', [Xp.challenge]),
     ),
     (
       symbol: '🏅',
       titel: 'Abzeichen',
       anzahl: abzeichen,
       xp: abzeichen * Xp.abzeichen,
-      wie: '+${Xp.abzeichen} je Abzeichen',
+      wie: trx('+{} je Abzeichen', [Xp.abzeichen]),
     ),
     (
       symbol: '⏱️',
       titel: 'Live-Angeltage',
       anzahl: liveTage,
       xp: liveTage * Xp.liveTag,
-      wie: '+${Xp.liveTag} je Live-Angeln ab 30 Minuten',
+      wie: trx('+{} je Live-Angeln ab 30 Minuten', [Xp.liveTag]),
     ),
     (
       symbol: '🎓',
       titel: 'Prüfungsmodus bestanden',
       anzahl: pruefungBestanden ? 1 : 0,
       xp: pruefungBestanden ? Xp.pruefung : 0,
-      wie: '+${Xp.pruefung} einmalig',
+      wie: trx('+{} einmalig', [Xp.pruefung]),
     ),
     (
       symbol: '🧠',
       titel: 'Quiz-Rekord (Punkte)',
       anzahl: quizRekord,
       xp: quizRekord * Xp.quizPunkt,
-      wie: '+${Xp.quizPunkt} je Punkt im besten Übungsdurchgang',
+      wie: trx('+{} je Punkt im besten Übungsdurchgang', [Xp.quizPunkt]),
     ),
   ]);
 }

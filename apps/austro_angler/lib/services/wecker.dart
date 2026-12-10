@@ -9,6 +9,7 @@ import 'package:timezone/timezone.dart' as tz;
 import '../data/fische.dart';
 import '../models/bundesland.dart';
 import '../models/fisch.dart';
+import '../i18n/sprache.dart';
 
 /// Schonzeit-Wecker: Erinnerung am Morgen, wenn die Schonzeit eines Fisches
 /// endet. Funktioniert am Handy (Android), am PC nicht.
@@ -178,8 +179,7 @@ class Wecker {
         await _plugin.zonedSchedule(
           id: 1000 + id++,
           title: '🪪 ${l.name} $text',
-          body: 'Gültig bis ${l.ablauf.day}.${l.ablauf.month}.${l.ablauf.year} '
-              '– rechtzeitig verlängern!',
+          body: trx('Gültig bis {}.{}.{} – rechtzeitig verlängern!', [l.ablauf.day, l.ablauf.month, l.ablauf.year]),
           scheduledDate: termin,
           notificationDetails: const NotificationDetails(
             android: AndroidNotificationDetails(
@@ -202,9 +202,8 @@ class Wecker {
       final termin = tz.TZDateTime(tz.local, ende.year, ende.month, ende.day, 8);
       await _plugin.zonedSchedule(
         id: id++,
-        title: '🎣 ${fisch!.name} ist wieder offen!',
-        body: 'Die Schonzeit in ${land.name} ist vorbei. Petri Heil! '
-            '(Brittelmaß: ${fisch.regel(land).mindestmassText})',
+        title: trx('🎣 {} ist wieder offen!', [fisch!.name]),
+        body: trx('Die Schonzeit in {} ist vorbei. Petri Heil! (Brittelmaß: {})', [land.name, fisch.regel(land).mindestmassText]),
         scheduledDate: termin,
         notificationDetails: const NotificationDetails(
           android: AndroidNotificationDetails(

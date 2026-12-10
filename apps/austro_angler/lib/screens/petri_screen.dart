@@ -394,9 +394,9 @@ class _Eingabe extends StatelessWidget {
                     : Padding(
                         padding: const EdgeInsets.only(top: 2),
                         child: Text(
-                          petriKi.rest == 1
+                          tr(petriKi.rest == 1
                               ? 'Heute noch 1 KI-Frage'
-                              : 'Heute noch ${petriKi.rest} KI-Fragen',
+                              : trx('Heute noch {} KI-Fragen', [petriKi.rest])),
                           style: Theme.of(context).textTheme.bodySmall,
                         ),
                       ),
@@ -504,10 +504,7 @@ class _PetriFotoScreenState extends State<PetriFotoScreen> {
             T('Welcher Fisch ist das?', style: text.headlineSmall),
             const SizedBox(height: 6),
             Text(
-              'Mach ein Foto vom ganzen Fisch, am besten von der Seite. Petri '
-              'erkennt ${fische.where((f) => !f.ausgestorben).length} heimische '
-              'Arten – und die App sagt dir gleich, ob die Art heute bei dir '
-              'geschont ist.',
+              trx('Mach ein Foto vom ganzen Fisch, am besten von der Seite. Petri erkennt {} heimische Arten – und die App sagt dir gleich, ob die Art heute bei dir geschont ist.', [fische.where((f) => !f.ausgestorben).length]),
             ),
             const SizedBox(height: 18),
           ] else
@@ -554,7 +551,7 @@ class _PetriFotoScreenState extends State<PetriFotoScreen> {
                     child: FilledButton.icon(
                       onPressed: () => _waehlen(ImageSource.camera),
                       icon: const Icon(Icons.photo_camera_outlined),
-                      label: Text(bild == null ? 'Foto machen' : 'Neues Foto'),
+                      label: Text(tr(bild == null ? 'Foto machen' : 'Neues Foto')),
                     ),
                   ),
                   const SizedBox(width: 10),
@@ -620,7 +617,7 @@ class FotoErgebnisKarte extends StatelessWidget {
             Row(
               children: [
                 Expanded(
-                  child: Text(f.name.split(' (').first,
+                  child: Text(tr(f.name.split(' (').first),
                       style: text.headlineMedium),
                 ),
                 Container(
@@ -667,14 +664,14 @@ class FotoErgebnisKarte extends StatelessWidget {
                   Row(
                     children: [
                       Expanded(
-                          child: Text('Heute in ${land.name}',
+                          child: Text(trx('Heute in {}', [land.name]),
                               style: text.titleSmall)),
                       StatusPille(status),
                     ],
                   ),
                   const SizedBox(height: 6),
-                  Text('Schonzeit: ${regel.schonzeitText}'),
-                  Text('Brittelmaß: ${regel.mindestmassText}'),
+                  Text(trx('Schonzeit: {}', [regel.schonzeitText])),
+                  Text(trx('Brittelmaß: {}', [regel.mindestmassText])),
                 ],
               ),
             ),
@@ -691,7 +688,7 @@ class FotoErgebnisKarte extends StatelessWidget {
                   dense: true,
                   contentPadding: EdgeInsets.zero,
                   leading: const Icon(Icons.compare_arrows),
-                  title: Text(fischById(id)!.name.split(' (').first),
+                  title: Text(tr(fischById(id)!.name.split(' (').first)),
                   subtitle: grund.isEmpty ? null : T(grund),
                   trailing: const Icon(Icons.chevron_right),
                   onTap: () => Navigator.of(context).push(MaterialPageRoute(

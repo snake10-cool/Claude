@@ -91,7 +91,7 @@ class _StatistikScreenState extends State<StatistikScreen> {
               _CatchRelease(f),
               _Rekorde(f),
               _Balken(
-                '📅 Fänge pro Monat (${DateTime.now().year})',
+                trx('📅 Fänge pro Monat ({})', [DateTime.now().year]),
                 _proMonat(f),
                 premium: true,
               ),
@@ -206,7 +206,7 @@ class _Abzeichen extends StatelessWidget {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            Titel('🏅 Abzeichen ($erreicht von ${alleAbzeichen.length})'),
+            Titel(trx('🏅 Abzeichen ({} von {})', [erreicht, alleAbzeichen.length])),
             const SizedBox(height: 8),
             Wrap(
               spacing: 8,
@@ -215,7 +215,7 @@ class _Abzeichen extends StatelessWidget {
                 for (final a in alleAbzeichen)
                   Tooltip(
                     message:
-                        '${a.name}: ${a.beschreibung}'
+                        '${a.name}: ${tr(a.beschreibung)}'
                         '${a.premium ? ' (⭐ Premium)' : ''}',
                     triggerMode: TooltipTriggerMode.tap,
                     child: Opacity(
@@ -280,12 +280,12 @@ class _Rekorde extends StatelessWidget {
               ListTile(
                 dense: true,
                 contentPadding: EdgeInsets.zero,
-                title: Text(fischById(f.fischId)?.name ?? f.fischId),
+                title: Text(tr(fischById(f.fischId)?.name ?? f.fischId)),
                 subtitle: Text(
-                  [
+                  tr([
                     datumText(f.datum),
                     if (f.gewaesser.isNotEmpty) f.gewaesser,
-                  ].join(' · '),
+                  ].join(' · ')),
                 ),
                 trailing: Text(
                   '${f.laengeCm!.toStringAsFixed(0)} cm',
@@ -399,7 +399,7 @@ class _Export extends StatelessWidget {
                       try {
                         await fangbuchAlsPdf(faenge, j, name);
                       } catch (e) {
-                        if (context.mounted) meldung(context, 'PDF-Fehler: $e');
+                        if (context.mounted) meldung(context, trx('PDF-Fehler: {}', [e]));
                       }
                     },
                     icon: const Icon(Icons.picture_as_pdf),
@@ -420,7 +420,7 @@ class _Export extends StatelessWidget {
                         await fangbuchCsvTeilen(faenge);
                       } catch (e) {
                         if (context.mounted) {
-                          meldung(context, 'Export fehlgeschlagen: $e');
+                          meldung(context, trx('Export fehlgeschlagen: {}', [e]));
                         }
                       }
                     },
@@ -458,15 +458,14 @@ class _CatchRelease extends StatelessWidget {
             const Titel('🤝 Catch & Release'),
             const SizedBox(height: 6),
             Text(
-              '$zurueck von ${faenge.length} Fischen zurückgesetzt ($quote %)',
+              trx('{} von {} Fischen zurückgesetzt ({} %)', [zurueck, faenge.length, quote]),
             ),
             const SizedBox(height: 6),
             LinearProgressIndicator(value: quote / 100, minHeight: 8),
             const SizedBox(height: 8),
             for (final e in proArt.entries.where((e) => e.value.$1 > 0))
               Text(
-                '${fischById(e.key)?.name ?? e.key}: '
-                '${e.value.$1} von ${e.value.$2} zurück',
+                trx('{}: {} von {} zurück', [fischById(e.key)?.name ?? e.key, e.value.$1, e.value.$2]),
               ),
             TextButton.icon(
               onPressed: () => Navigator.of(context).push(
@@ -539,9 +538,9 @@ class _RevierStatistikState extends State<_RevierStatistik> {
               isExpanded: true,
               value: gewaehlt,
               hint: Text(
-                gewaesser.isEmpty
-                    ? 'Keine Fänge mit Gewässer in $_jahr'
-                    : 'Gewässer wählen',
+                tr(gewaesser.isEmpty
+                    ? trx('Keine Fänge mit Gewässer in {}', [_jahr])
+                    : 'Gewässer wählen'),
               ),
               items: [
                 for (final g in gewaesser)
@@ -561,7 +560,7 @@ class _RevierStatistikState extends State<_RevierStatistik> {
                           widget.name,
                         );
                       } catch (e) {
-                        if (context.mounted) meldung(context, 'PDF-Fehler: $e');
+                        if (context.mounted) meldung(context, trx('PDF-Fehler: {}', [e]));
                       }
                     },
               icon: const Icon(Icons.picture_as_pdf),

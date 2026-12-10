@@ -94,7 +94,7 @@ class _PruefungsModusScreenState extends State<PruefungsModusScreen> {
       children: [
         LinearProgressIndicator(value: (_nummer + 1) / _fragen.length),
         const SizedBox(height: 8),
-        Text('Frage ${_nummer + 1} von ${_fragen.length} · ${f.thema}'),
+        Text(trx('Frage {} von {} · {}', [_nummer + 1, _fragen.length, f.thema])),
         const SizedBox(height: 16),
         T(f.text, style: Theme.of(context).textTheme.titleLarge),
         const SizedBox(height: 16),
@@ -137,8 +137,7 @@ class _PruefungsModusScreenState extends State<PruefungsModusScreen> {
           ],
         ),
         const SizedBox(height: 16),
-        Text('Beantwortet: ${_gewaehlt.where((g) => g != null).length} von '
-            '${_fragen.length}'),
+        Text(trx('Beantwortet: {} von {}', [_gewaehlt.where((g) => g != null).length, _fragen.length])),
       ],
     );
   }
@@ -149,11 +148,11 @@ class _PruefungsModusScreenState extends State<PruefungsModusScreen> {
     return ListView(
       padding: const EdgeInsets.all(16),
       children: [
-        Text(bestanden ? '🎉' : '📚',
+        Text(tr(bestanden ? '🎉' : '📚'),
             style: const TextStyle(fontSize: 64), textAlign: TextAlign.center),
-        Text(bestanden ? 'Bestanden!' : 'Noch nicht bestanden',
+        Text(tr(bestanden ? 'Bestanden!' : 'Noch nicht bestanden'),
             style: text.headlineSmall, textAlign: TextAlign.center),
-        Text('$_richtig von ${_fragen.length} richtig (80 % nötig)',
+        Text(trx('{} von {} richtig (80 % nötig)', [_richtig, _fragen.length]),
             textAlign: TextAlign.center),
         const SizedBox(height: 16),
         const HinweisKarte('Übungsprüfung mit eigenen Fragen – die echte '
@@ -164,11 +163,9 @@ class _PruefungsModusScreenState extends State<PruefungsModusScreen> {
           if (_gewaehlt[i] != _fragen[i].antworten.first)
             Card(
               child: ListTile(
-                title: Text(_fragen[i].text),
+                title: Text(tr(_fragen[i].text)),
                 subtitle: Text(
-                  'Deine Antwort: ${_gewaehlt[i] ?? '–'}\n'
-                  'Richtig: ${_fragen[i].antworten.first}\n'
-                  '${_fragen[i].erklaerung}',
+                  trx('Deine Antwort: {}\nRichtig: {}\n{}', [_gewaehlt[i] ?? '–', _fragen[i].antworten.first, _fragen[i].erklaerung]),
                 ),
               ),
             ),

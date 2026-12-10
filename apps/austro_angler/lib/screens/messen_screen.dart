@@ -53,7 +53,7 @@ class _MessenScreenState extends State<MessenScreen> {
   }
 
   String get _anleitung => switch (_punkte.length) {
-        0 => '1️⃣ Tippe auf ein Ende der ${_referenz.$1.split(' (').first}.',
+        0 => trx('1️⃣ Tippe auf ein Ende der {}.', [_referenz.$1.split(' (').first]),
         1 => '2️⃣ Jetzt auf das andere Ende.',
         2 => '3️⃣ Tippe auf die Maulspitze des Fisches.',
         3 => '4️⃣ Jetzt auf das Ende der Schwanzflosse.',
@@ -83,7 +83,7 @@ class _MessenScreenState extends State<MessenScreen> {
             decoration: InputDecoration(labelText: tr('Vergleichsgegenstand')),
             items: [
               for (final r in _referenzen)
-                DropdownMenuItem(value: r, child: Text(r.$1)),
+                DropdownMenuItem(value: r, child: Text(tr(r.$1))),
             ],
             onChanged: (r) => setState(() => _referenz = r ?? _referenz),
           ),
@@ -131,9 +131,9 @@ class _MessenScreenState extends State<MessenScreen> {
               children: [
                 Expanded(
                   child: Text(
-                    ergebnis == null
+                    tr(ergebnis == null
                         ? ''
-                        : 'Länge: ca. ${ergebnis.toStringAsFixed(0)} cm',
+                        : trx('Länge: ca. {} cm', [ergebnis.toStringAsFixed(0)])),
                     style: text.headlineSmall,
                   ),
                 ),

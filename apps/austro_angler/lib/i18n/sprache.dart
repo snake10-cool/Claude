@@ -56,11 +56,13 @@ String tr(String deutsch) {
 }
 
 /// Übersetzt eine Vorlage mit `{}`-Platzhaltern, z. B.
-/// `trx('{} Fänge', [5])` → „5 Fänge“ / „5 catches“.
+/// `trx('{} Fänge', [5])` → „5 Fänge“ / „5 catches“. Text-Werte werden
+/// ebenfalls übersetzt (z. B. Fischnamen), Unbekanntes bleibt wie es ist.
 String trx(String vorlage, List<Object?> werte) {
   var i = 0;
+  String wert(Object? w) => w is String ? tr(w) : '$w';
   return tr(vorlage).replaceAllMapped(
-      '{}', (_) => i < werte.length ? '${werte[i++]}' : '');
+      '{}', (_) => i < werte.length ? wert(werte[i++]) : '');
 }
 
 /// Wie [Text], aber übersetzt – und baut sich bei Sprachwechsel neu.

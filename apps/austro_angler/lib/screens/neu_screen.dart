@@ -50,7 +50,7 @@ class NeuScreen extends StatelessWidget {
           const SizedBox(height: 8),
           const _Held13(),
           const SizedBox(height: 16),
-          Text(fernText('neu.titel'), style: text.titleLarge),
+          Text(tr(fernText('neu.titel')), style: text.titleLarge),
           const SizedBox(height: 8),
           if (funktionAn('ki')) ...[
             _Punkt('🎣', 'Petri-KI – dein KI-Angelguide',
@@ -176,19 +176,19 @@ class _Held13 extends StatelessWidget {
           children: [
             const RotWeissRot(),
             const SizedBox(height: 12),
-            Text(ki ? 'DAS KI-UPDATE' : 'DAS GROSSE UPDATE',
+            Text(tr(ki ? 'DAS KI-UPDATE' : 'DAS GROSSE UPDATE'),
                 style: text.labelLarge
                     ?.copyWith(color: akzent, letterSpacing: 1.4)),
-            Text(ki ? 'Petri – dein KI-Angelguide.' : 'Deine Angel-Karriere.',
+            Text(tr(ki ? 'Petri – dein KI-Angelguide.' : 'Deine Angel-Karriere.'),
                 style: text.headlineMedium),
             const SizedBox(height: 6),
-            Text(ki
+            Text(tr(ki
                 ? 'Frag Petri alles rund ums Angeln – Köder, Taktik, Regeln. Oder '
                     'fotografier deinen Fang: Petri erkennt die Art und sagt dir '
                     'gleich, ob sie heute geschont ist.'
                 : 'Ab sofort sammelst du Punkte für alles, was du am Wasser '
                     'erlebst und in der App lernst – vom Grünschnabel bis zum '
-                    'Huchen-König. Schau, welches Level du schon hast!'),
+                    'Huchen-König. Schau, welches Level du schon hast!')),
             const SizedBox(height: 12),
             if (ki)
               Row(
@@ -371,9 +371,9 @@ class _DarfIchHeld extends StatelessWidget {
                               ? const DarfIchScreen()
                               : const PremiumScreen())),
                   icon: const Icon(Icons.chat_bubble_outline),
-                  label: Text(premium
+                  label: Text(tr(premium
                       ? 'Jetzt fragen'
-                      : '⭐ Mit Premium – 7 Tage gratis testen'),
+                      : '⭐ Mit Premium – 7 Tage gratis testen')),
                 ),
               ],
             ),

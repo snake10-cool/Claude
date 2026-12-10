@@ -80,7 +80,7 @@ class _ProfilScreenState extends State<ProfilScreen> {
 
     return Scaffold(
       appBar: AppBar(
-        title: Text(at(widget.name)),
+        title: Text(tr(at(widget.name))),
         actions: [
           if (fremd)
             PopupMenuButton<String>(
@@ -89,7 +89,7 @@ class _ProfilScreenState extends State<ProfilScreen> {
                   meldenDialog(context,
                       typ: 'nutzer',
                       bezug: '${widget.uid} (${at(widget.name)})',
-                      titel: '${at(widget.name)} melden',
+                      titel: trx('{} melden', [at(widget.name)]),
                       hinweis: 'Was ist das Problem? Z. B. Beleidigungen, '
                           'Spam, falsche Angaben.');
                 } else if (w == 'blockieren') {
@@ -118,7 +118,7 @@ class _ProfilScreenState extends State<ProfilScreen> {
             padding: const EdgeInsets.all(12),
             children: [
               const Icon(Icons.account_circle, size: 80),
-              Text(at(widget.name),
+              Text(tr(at(widget.name)),
                   style: text.headlineSmall, textAlign: TextAlign.center),
               FutureBuilder(
                 future: _info,
@@ -126,11 +126,11 @@ class _ProfilScreenState extends State<ProfilScreen> {
                   final info = i.data;
                   if (info == null) return const SizedBox.shrink();
                   return Text(
-                    [
+                    tr([
                       if (info.verein.isNotEmpty) '🎣 ${info.verein}',
                       if (info.seit != null)
                         'dabei seit ${info.seit!.month}/${info.seit!.year}',
-                    ].join(' · '),
+                    ].join(' · ')),
                     textAlign: TextAlign.center,
                     style: text.bodySmall,
                   );
@@ -150,7 +150,7 @@ class _ProfilScreenState extends State<ProfilScreen> {
               else ...[
                 _ProfilStatistik(faenge),
                 const SizedBox(height: 8),
-                Text('Geteilte Fänge (${faenge.length})',
+                Text(trx('Geteilte Fänge ({})', [faenge.length]),
                     style: text.titleMedium),
                 const SizedBox(height: 4),
                 if (faenge.isEmpty)
@@ -196,7 +196,7 @@ class _FreundKnopf extends StatelessWidget {
                 final ok = await showDialog<bool>(
                   context: context,
                   builder: (context) => AlertDialog(
-                    title: Text('${at(name)} als Freund entfernen?'),
+                    title: Text(trx('{} als Freund entfernen?', [at(name)])),
                     actions: [
                       TextButton(
                           onPressed: () => Navigator.pop(context, false),
@@ -327,17 +327,14 @@ class _ProfilStatistik extends StatelessWidget {
             ]),
             const Divider(),
             if (groesster != null)
-              Text('🏆 Größter Fang: ${fischById(groesster.fischId)?.name ?? ''} '
-                  'mit ${groesster.laengeCm!.toStringAsFixed(0)} cm'),
+              Text(trx('🏆 Größter Fang: {} mit {} cm', [fischById(groesster.fischId)?.name ?? '', groesster.laengeCm!.toStringAsFixed(0)])),
             if (lieblingsfisch != null)
-              Text('🐟 Lieblingsfisch: '
-                  '${fischById(lieblingsfisch)?.name ?? lieblingsfisch} '
-                  '(${arten[lieblingsfisch]}×)'),
+              Text(trx('🐟 Lieblingsfisch: {} ({}×)', [fischById(lieblingsfisch)?.name ?? lieblingsfisch, arten[lieblingsfisch]])),
             if (lieblingsgewaesser != null)
-              Text('📍 Lieblingsgewässer: $lieblingsgewaesser'),
+              Text(trx('📍 Lieblingsgewässer: {}', [lieblingsgewaesser])),
             if (abzeichen.isNotEmpty) ...[
               const SizedBox(height: 8),
-              Text('🏅 Abzeichen (${abzeichen.length})',
+              Text(trx('🏅 Abzeichen ({})', [abzeichen.length]),
                   style: text.labelLarge),
               const SizedBox(height: 4),
               Wrap(
@@ -346,7 +343,7 @@ class _ProfilStatistik extends StatelessWidget {
                 children: [
                   for (final a in abzeichen)
                     Tooltip(
-                      message: '${a.name}: ${a.beschreibung}',
+                      message: '${a.name}: ${tr(a.beschreibung)}',
                       child: Chip(
                         visualDensity: VisualDensity.compact,
                         label: Text('${a.icon} ${a.name}'),

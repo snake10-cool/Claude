@@ -142,12 +142,12 @@ class _Anfragen extends StatelessWidget {
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                Titel('👋 Freundschaftsanfragen (${anfragen.length})'),
+                Titel(trx('👋 Freundschaftsanfragen ({})', [anfragen.length])),
                 for (final e in anfragen.entries)
                   ListTile(
                     contentPadding: EdgeInsets.zero,
                     leading: const CircleAvatar(child: Icon(Icons.person)),
-                    title: Text(at(e.value)),
+                    title: Text(tr(at(e.value))),
                     onTap: () => profilOeffnen(context, e.key, e.value),
                     trailing: Row(
                       mainAxisSize: MainAxisSize.min,
@@ -167,7 +167,7 @@ class _Anfragen extends StatelessWidget {
                                   konto.name ?? '', e.key, e.value);
                               if (context.mounted) {
                                 meldung(context,
-                                    '${at(e.value)} ist jetzt dein Freund. 🎣');
+                                    trx('{} ist jetzt dein Freund. 🎣', [at(e.value)]));
                               }
                             } catch (_) {
                               if (context.mounted) {
@@ -241,7 +241,7 @@ class _FreundeFeedState extends State<_FreundeFeed>
       await fangDienst.anfrageAnHandle(_uid!, konto.name ?? '', handle);
       _eingabe.clear();
       if (mounted) {
-        meldung(context, 'Freundschaftsanfrage an ${at(handle)} geschickt. 🎣');
+        meldung(context, trx('Freundschaftsanfrage an {} geschickt. 🎣', [at(handle)]));
       }
     } catch (e) {
       if (mounted) meldung(context, '$e'.replaceFirst('Exception: ', ''));
@@ -305,7 +305,7 @@ class _FreundeFeedState extends State<_FreundeFeed>
                 ],
               ),
               const SizedBox(height: 8),
-              Text('Dein Name zum Teilen: ${at(konto.name ?? '')}',
+              Text(trx('Dein Name zum Teilen: {}', [at(konto.name ?? '')]),
                   style: Theme.of(context).textTheme.bodySmall),
               _Anfragen(_anfragen),
               const SizedBox(height: 8),
@@ -316,7 +316,7 @@ class _FreundeFeedState extends State<_FreundeFeed>
                   for (final e in freunde.entries)
                     ActionChip(
                       avatar: const Icon(Icons.person, size: 18),
-                      label: Text(at(e.value)),
+                      label: Text(tr(at(e.value))),
                       onPressed: () => Navigator.of(context).push(
                         MaterialPageRoute(
                           builder: (_) =>
@@ -392,7 +392,7 @@ class _Aktionen extends StatelessWidget {
               : () => fangDienst.petriHeil(fang, uid,
                   an: !gegeben, name: konto.name ?? ''),
           icon: Icon(gegeben ? Icons.thumb_up : Icons.thumb_up_outlined),
-          label: Text('Petri Heil! ${fang.petriHeil.length}'),
+          label: Text(trx('Petri Heil! {}', [fang.petriHeil.length])),
         ),
         IconButton(
           tooltip: tr('Als Bild teilen'),
@@ -425,7 +425,7 @@ class _Aktionen extends StatelessWidget {
                 context: context,
                 builder: (context) => AlertDialog(
                   title: const T('Fang entfernen?'),
-                  content: Text('Fang von ${at(fang.nutzerName)} löschen.'),
+                  content: Text(trx('Fang von {} löschen.', [at(fang.nutzerName)])),
                   actions: [
                     TextButton(
                       onPressed: () => Navigator.pop(context, false),
@@ -460,7 +460,7 @@ class _Aktionen extends StatelessWidget {
                   context,
                   typ: 'nutzer',
                   bezug: '${fang.uid} (${at(fang.nutzerName)})',
-                  titel: '${at(fang.nutzerName)} melden',
+                  titel: trx('{} melden', [at(fang.nutzerName)]),
                   hinweis: 'Was ist das Problem? (z. B. Beleidigungen, Spam, '
                       'Fake-Fänge)',
                 );
@@ -626,10 +626,10 @@ class _RanglisteState extends State<_Rangliste> {
               if (top.isEmpty)
                 Padding(
                   padding: const EdgeInsets.all(24),
-                  child: Text(_vereine
+                  child: Text(tr(_vereine
                       ? 'Noch kein Verein dabei. Trag unter Mehr → Mein '
                           'Konto deinen Verein ein!'
-                      : 'Noch niemand in der Rangliste.'),
+                      : 'Noch niemand in der Rangliste.')),
                 ),
               for (var i = 0; i < top.length; i++)
                 Card(
@@ -645,29 +645,27 @@ class _RanglisteState extends State<_Rangliste> {
                       width: 36,
                       child: Center(
                         child: Text(
-                          switch (i) {
+                          tr(switch (i) {
                             0 => '🥇',
                             1 => '🥈',
                             2 => '🥉',
                             _ => '${i + 1}.',
-                          },
+                          }),
                           style: i < 3
                               ? const TextStyle(fontSize: 26)
                               : text.titleMedium,
                         ),
                       ),
                     ),
-                    title: Text(top[i].value.name),
-                    subtitle: Text('${top[i].value.faenge} Fänge · '
-                        '${top[i].value.petriHeil} × Petri Heil'
-                        '${_vereine ? ' · ${top[i].value.mitglieder.length} Angler' : ''}'),
+                    title: Text(tr(top[i].value.name)),
+                    subtitle: Text(trx('{} Fänge · {} × Petri Heil{}', [top[i].value.faenge, top[i].value.petriHeil, _vereine ? trx(' · {} Angler', [top[i].value.mitglieder.length]) : ''])),
                     trailing: Text(
-                      switch (_wertung) {
+                      tr(switch (_wertung) {
                         _Wertung.faenge => '${top[i].value.faenge}',
                         _Wertung.petriHeil => '${top[i].value.petriHeil}',
                         _Wertung.groesster =>
                           '${top[i].value.groesster.toStringAsFixed(0)} cm',
-                      },
+                      }),
                       style: text.titleLarge,
                     ),
                   ),
@@ -740,12 +738,12 @@ class _RekordeState extends State<_Rekorde> {
                   child: ListTile(
                     leading: const Text('🏆', style: TextStyle(fontSize: 28)),
                     title: T(fisch.name),
-                    subtitle: Text([
+                    subtitle: Text(tr([
                       at(rekorde[fisch.id]!.nutzerName),
                       if (rekorde[fisch.id]!.gewaesser.isNotEmpty)
                         rekorde[fisch.id]!.gewaesser,
                       datumText(rekorde[fisch.id]!.datum),
-                    ].join(' · ')),
+                    ].join(' · '))),
                     trailing: Text(
                       '${rekorde[fisch.id]!.laengeCm!.toStringAsFixed(0)} cm',
                       style: text.titleLarge,

@@ -1,4 +1,5 @@
 import 'wetter.dart';
+import '../i18n/sprache.dart';
 
 /// Beißzeit-Prognose als Faustregel aus Luftdruck, Mond, Wolken und Wind.
 ///
@@ -43,7 +44,7 @@ List<BeissTag> beisszeit(List<Stunde> stunden) {
     final trend = mittag.druck - morgen.druck;
     if (trend <= -1 && trend >= -4) {
       wert += 1;
-      gruende.add('Luftdruck fällt leicht (${trend.toStringAsFixed(1)} hPa)');
+      gruende.add(trx('Luftdruck fällt leicht ({} hPa)', [trend.toStringAsFixed(1)]));
     } else if (trend < -4) {
       wert -= 0.5;
       gruende.add('Luftdruck fällt stark – Unwetter möglich');
@@ -60,7 +61,7 @@ List<BeissTag> beisszeit(List<Stunde> stunden) {
         .reduce((a, b) => a < b ? a : b);
     if (abstand < 0.07) {
       wert += 0.8;
-      gruende.add('${mondText(phase).$2} – oft gute Beißphase');
+      gruende.add(trx('{} – oft gute Beißphase', [mondText(phase).$2]));
     }
 
     if (mittag.wolken > 60) {

@@ -55,14 +55,14 @@ class MehrScreen extends StatelessWidget {
           Card(
             child: ListTile(
               leading: const Icon(Icons.account_circle),
-              title: Text(konto?.angemeldet == true
+              title: Text(tr(konto?.angemeldet == true
                   ? konto!.name ?? 'Mein Konto'
-                  : 'Anmelden / Registrieren'),
-              subtitle: Text(konto == null
+                  : 'Anmelden / Registrieren')),
+              subtitle: Text(tr(konto == null
                   ? 'Online-Funktionen kommen bald'
                   : konto.angemeldet
                       ? 'Mein Konto'
-                      : 'Fänge teilen und auf allen Geräten speichern'),
+                      : 'Fänge teilen und auf allen Geräten speichern')),
               trailing: const Icon(Icons.chevron_right),
               onTap: () => _oeffnen(context, const KontoScreen()),
             ),

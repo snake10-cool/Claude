@@ -33,7 +33,7 @@ class _KoederScreenState extends State<KoederScreen> {
       context: context,
       builder: (context) => StatefulBuilder(
         builder: (context, setState) => AlertDialog(
-          title: Text(alt == null ? 'Neuer Köder' : 'Köder bearbeiten'),
+          title: Text(tr(alt == null ? 'Neuer Köder' : 'Köder bearbeiten')),
           content: SingleChildScrollView(
             child: Column(
               mainAxisSize: MainAxisSize.min,
@@ -122,7 +122,7 @@ class _KoederScreenState extends State<KoederScreen> {
     _stream ??= fangDienst.koederBox(uid);
     return Scaffold(
       appBar: AppBar(
-          title: Text(widget.auswahl ? 'Köder auswählen' : 'Meine Köder-Box')),
+          title: Text(tr(widget.auswahl ? 'Köder auswählen' : 'Meine Köder-Box'))),
       floatingActionButton: FloatingActionButton.extended(
         onPressed: () => _bearbeiten(uid),
         icon: const Icon(Icons.add),
@@ -160,8 +160,8 @@ class _KoederScreenState extends State<KoederScreen> {
                       child: k.foto == null ? const Icon(Icons.phishing) : null,
                     ),
                     title: T(k.name),
-                    subtitle: Text([k.art, if (k.notiz.isNotEmpty) k.notiz]
-                        .join(' · ')),
+                    subtitle: Text(tr([k.art, if (k.notiz.isNotEmpty) k.notiz]
+                        .join(' · '))),
                     onTap: widget.auswahl
                         ? () => Navigator.pop(context, k.name)
                         : () => _bearbeiten(uid, k),

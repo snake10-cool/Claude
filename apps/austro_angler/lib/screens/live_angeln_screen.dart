@@ -56,7 +56,7 @@ class _LiveAngelnScreenState extends State<LiveAngelnScreen> {
         content: TextField(
           controller: c,
           autofocus: true,
-          decoration: InputDecoration(hintText: hinweis),
+          decoration: InputDecoration(hintText: tr(hinweis)),
           onSubmitted: (v) => Navigator.pop(context, v),
         ),
         actions: [
@@ -85,10 +85,10 @@ class _LiveAngelnScreenState extends State<LiveAngelnScreen> {
     if (!mounted || !mit || s.limit == null) return;
     if (schonVoll) {
       meldung(context,
-          'Achtung: Dein Tageslimit von ${s.limit} Fischen war schon erreicht!');
+          trx('Achtung: Dein Tageslimit von {} Fischen war schon erreicht!', [s.limit]));
     } else if (s.limitErreicht) {
       meldung(context,
-          'Tageslimit erreicht (${s.limit} Fische) – ab jetzt nur noch zurücksetzen.');
+          trx('Tageslimit erreicht ({} Fische) – ab jetzt nur noch zurücksetzen.', [s.limit]));
     }
   }
 
@@ -227,14 +227,14 @@ class _LiveAngelnScreenState extends State<LiveAngelnScreen> {
             padding: const EdgeInsets.all(16),
             child: Column(
               children: [
-                Text(s.gewaesser.toUpperCase(),
+                Text(tr(s.gewaesser.toUpperCase()),
                     textAlign: TextAlign.center, style: text.labelLarge),
                 const SizedBox(height: 4),
                 T(uhr,
                     style: text.displayMedium?.copyWith(
                         color: akzent,
                         fontFeatures: const [FontFeature.tabularFigures()])),
-                Text('seit ${zwei(s.start.hour)}:${zwei(s.start.minute)} Uhr',
+                Text(trx('seit {}:{} Uhr', [zwei(s.start.hour), zwei(s.start.minute)]),
                     style: text.bodySmall),
               ],
             ),
@@ -251,7 +251,7 @@ class _LiveAngelnScreenState extends State<LiveAngelnScreen> {
         Card(
           child: ListTile(
             leading: const Text('🪝', style: TextStyle(fontSize: 24)),
-            title: Text(s.koeder.isEmpty ? 'Kein Köder angegeben' : s.koeder),
+            title: Text(tr(s.koeder.isEmpty ? 'Kein Köder angegeben' : s.koeder)),
             subtitle: const T('Aktueller Köder'),
             trailing: TextButton(
               onPressed: () async {
@@ -304,12 +304,7 @@ class _LiveAngelnScreenState extends State<LiveAngelnScreen> {
               final d = s.dauer(DateTime.now());
               Navigator.of(context).push(MaterialPageRoute(
                   builder: (_) => PetriScreen(
-                      frage: 'Ich angle gerade am ${s.gewaesser}'
-                          '${s.koeder.isEmpty ? '' : ' mit ${s.koeder}'}. Seit '
-                          '${d.inHours} h ${d.inMinutes % 60} min hatte ich '
-                          '${s.zaehle(Ereignis.biss)} Bisse und '
-                          '${s.zaehle(Ereignis.fang)} Fänge. Was soll ich '
-                          'jetzt probieren?')));
+                      frage: trx('Ich angle gerade am {}{}. Seit {} h {} min hatte ich {} Bisse und {} Fänge. Was soll ich jetzt probieren?', [s.gewaesser, s.koeder.isEmpty ? '' : trx(' mit {}', [s.koeder]), d.inHours, d.inMinutes % 60, s.zaehle(Ereignis.biss), s.zaehle(Ereignis.fang)]))));
             },
             icon: const Icon(Icons.auto_awesome_outlined),
             label: const T('KI-Tipp von Petri'),
@@ -345,9 +340,9 @@ String _zusammenfassungText(Sitzung s, DateTime ende) {
   final d = ende.difference(s.start);
   final koeder = s.besterKoeder();
   return [
-    'Live-Angeln: ${d.inHours} h ${d.inMinutes % 60} min',
-    '${s.zaehle(Ereignis.biss)} Bisse, ${s.zaehle(Ereignis.fang)} Fänge',
-    if (koeder != null) 'Bester Köder: $koeder',
+    trx('Live-Angeln: {} h {} min', [d.inHours, d.inMinutes % 60]),
+    trx('{} Bisse, {} Fänge', [s.zaehle(Ereignis.biss), s.zaehle(Ereignis.fang)]),
+    if (koeder != null) trx('Bester Köder: {}', [koeder]),
   ].join(' · ');
 }
 
@@ -364,15 +359,15 @@ class _Limit extends StatelessWidget {
     return Card(
       color: voll ? schema.errorContainer : null,
       child: ListTile(
-        leading: Text(voll ? '⛔' : '🧺', style: const TextStyle(fontSize: 24)),
-        title: Text('Mitgenommen: ${s.mitgenommen} von ${s.limit}',
+        leading: Text(tr(voll ? '⛔' : '🧺'), style: const TextStyle(fontSize: 24)),
+        title: Text(trx('Mitgenommen: {} von {}', [s.mitgenommen, s.limit]),
             style: TextStyle(color: voll ? schema.onErrorContainer : null)),
         subtitle: Text(
-          voll
+          tr(voll
               ? 'Tageslimit erreicht – ab jetzt nur noch zurücksetzen.'
               : s.limit! - s.mitgenommen == 1
                   ? 'Noch 1 Fisch darf mit.'
-                  : 'Noch ${s.limit! - s.mitgenommen} Fische dürfen mit.',
+                  : trx('Noch {} Fische dürfen mit.', [s.limit! - s.mitgenommen])),
           style: TextStyle(color: voll ? schema.onErrorContainer : null),
         ),
       ),
@@ -465,7 +460,7 @@ class _Zusammenfassung extends StatelessWidget {
       body: ListView(
         padding: const EdgeInsets.all(16),
         children: [
-          Text(faenge > 0 ? 'Petri Heil! 🎉' : 'Schneidertag – nächstes Mal! 💪',
+          Text(tr(faenge > 0 ? 'Petri Heil! 🎉' : 'Schneidertag – nächstes Mal! 💪'),
               style: text.headlineSmall),
           const SizedBox(height: 4),
           T(s.gewaesser, style: text.titleMedium),
@@ -480,19 +475,19 @@ class _Zusammenfassung extends StatelessWidget {
           Card(
             child: ListTile(
               leading: const Text('🪝', style: TextStyle(fontSize: 24)),
-              title: Text(koeder ?? 'Noch kein Lieblingsköder'),
-              subtitle: Text(koeder == null
+              title: Text(tr(koeder ?? 'Noch kein Lieblingsköder')),
+              subtitle: Text(tr(koeder == null
                   ? 'Trag Bisse ein, dann siehst du hier, welcher Köder lief.'
-                  : 'Bester Köder heute'),
+                  : 'Bester Köder heute')),
             ),
           ),
           Card(
             child: ListTile(
               leading: const Text('⏱️', style: TextStyle(fontSize: 24)),
               title: Text(
-                  '${s.bisseProStunde(ende).toStringAsFixed(1)} Bisse pro Stunde'),
+                  trx('{} Bisse pro Stunde', [s.bisseProStunde(ende).toStringAsFixed(1)])),
               subtitle: Text(
-                  '${s.zaehle(Ereignis.koeder)} Köderwechsel · ${s.zaehle(Ereignis.notiz)} Notizen'),
+                  trx('{} Köderwechsel · {} Notizen', [s.zaehle(Ereignis.koeder), s.zaehle(Ereignis.notiz)])),
             ),
           ),
           const SizedBox(height: 8),

@@ -74,11 +74,11 @@ class _ChallengeListeState extends State<ChallengeListe> {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            Text(aktuell
-                ? '🏁 Challenge ${_monate[monat.month - 1]}'
-                : '🏆 Ergebnis ${_monate[monat.month - 1]}',
+            Text(tr(aktuell
+                ? trx('🏁 Challenge {}', [_monate[monat.month - 1]])
+                : trx('🏆 Ergebnis {}', [_monate[monat.month - 1]])),
                 style: text.titleLarge),
-            Text('Größte(r) ${fisch.name}', style: text.titleMedium),
+            Text(trx('Größte(r) {}', [fisch.name]), style: text.titleMedium),
             if (aktuell)
               const T('Gewinn: 1 Monat ⭐ Premium gratis! Zählt nur, wenn der '
                   'Fang öffentlich geteilt ist und die Länge eingetragen ist.'),
@@ -90,17 +90,17 @@ class _ChallengeListeState extends State<ChallengeListe> {
                 dense: true,
                 contentPadding: EdgeInsets.zero,
                 leading: Text(
-                  i == 0 ? '🥇' : i == 1 ? '🥈' : i == 2 ? '🥉' : '${i + 1}.',
+                  tr(i == 0 ? '🥇' : i == 1 ? '🥈' : i == 2 ? '🥉' : '${i + 1}.'),
                   style: const TextStyle(fontSize: 22),
                 ),
                 title: NutzerLink(liste[i].uid, liste[i].name,
                     stil: text.bodyLarge),
-                subtitle: Text([
+                subtitle: Text(tr([
                   if (liste[i].challengeDatum != null)
                     datumText(liste[i].challengeDatum!),
                   if (liste[i].challengeGewaesser.isNotEmpty)
                     liste[i].challengeGewaesser,
-                ].join(' · ')),
+                ].join(' · '))),
                 trailing: Text(
                     '${liste[i].challengeLaenge!.toStringAsFixed(0)} cm',
                     style: text.titleMedium),
@@ -113,8 +113,7 @@ class _ChallengeListeState extends State<ChallengeListe> {
                     context: context,
                     builder: (context) => AlertDialog(
                       title: const T('Gewinn vergeben?'),
-                      content: Text('${at(sieger.name)} bekommt 1 Monat '
-                          'Premium.'),
+                      content: Text(trx('{} bekommt 1 Monat Premium.', [at(sieger.name)])),
                       actions: [
                         TextButton(
                             onPressed: () => Navigator.pop(context, false),
@@ -128,12 +127,12 @@ class _ChallengeListeState extends State<ChallengeListe> {
                   if (ok != true) return;
                   try {
                     await fangDienst.premiumVergeben(sieger.uid,
-                        'Monats-Challenge ${_monate[monat.month - 1]} ${monat.year}');
+                        trx('Monats-Challenge {} {}', [_monate[monat.month - 1], monat.year]));
                     if (context.mounted) {
                       meldung(context, 'Premium vergeben ⭐');
                     }
                   } catch (e) {
-                    if (context.mounted) meldung(context, 'Fehler: $e');
+                    if (context.mounted) meldung(context, trx('Fehler: {}', [e]));
                   }
                 },
                 icon: const Icon(Icons.card_giftcard),

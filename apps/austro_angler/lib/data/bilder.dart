@@ -1,3 +1,4 @@
+import '../i18n/sprache.dart';
 // Automatisch erzeugt von tools/bilder_holen.py – nicht von Hand ändern.
 
 class BildQuelle {
@@ -8,7 +9,7 @@ class BildQuelle {
   final String urheber;
   final String lizenz;
 
-  String get text => 'Bild: $urheber, $lizenz, via Wikimedia Commons';
+  String get text => trx('Bild: {}, {}, via Wikimedia Commons', [urheber, lizenz]);
 }
 
 const fischBilder = <String, BildQuelle>{

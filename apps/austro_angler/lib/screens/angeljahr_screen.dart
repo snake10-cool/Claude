@@ -73,10 +73,10 @@ class _AngeljahrScreenState extends State<AngeljahrScreen> {
       await datei.writeAsBytes(daten!.buffer.asUint8List());
       await SharePlus.instance.share(ShareParams(
         files: [XFile(datei.path, mimeType: 'image/png')],
-        text: 'Mein Angeljahr $_jahr 🎣 – mit Austro Angler',
+        text: trx('Mein Angeljahr {} 🎣 – mit Austro Angler', [_jahr]),
       ));
     } catch (e) {
-      if (mounted) meldung(context, 'Teilen fehlgeschlagen: $e');
+      if (mounted) meldung(context, trx('Teilen fehlgeschlagen: {}', [e]));
     } finally {
       if (mounted) setState(() => _teilt = false);
     }
@@ -151,24 +151,24 @@ class _AngeljahrScreenState extends State<AngeljahrScreen> {
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    Text('Mein Angeljahr $_jahr',
+                    Text(trx('Mein Angeljahr {}', [_jahr]),
                         style: const TextStyle(
                             fontSize: 28, fontWeight: FontWeight.bold)),
                     const SizedBox(height: 4),
-                    Text(at(KontoScope.of(context)?.name ?? ''),
+                    Text(tr(at(KontoScope.of(context)?.name ?? '')),
                         style: const TextStyle(color: Colors.white70)),
                     const SizedBox(height: 20),
-                    _Zahl('${f.length}', 'Fänge an $tage Tagen'),
+                    _Zahl('${f.length}', trx('Fänge an {} Tagen', [tage])),
                     _Zahl('${arten.length}', 'verschiedene Fischarten'),
                     if (groesster != null)
                       _Zahl('${groesster.laengeCm!.toStringAsFixed(0)} cm',
-                          'größter Fang: ${fischById(groesster.fischId)?.name ?? ''}'),
+                          trx('größter Fang: {}', [fischById(groesster.fischId)?.name ?? ''])),
                     if (lieblingsfisch != null)
                       _Zahl(fischById(lieblingsfisch)?.name ?? lieblingsfisch,
-                          'mein Fisch des Jahres (${arten[lieblingsfisch]}×)'),
+                          trx('mein Fisch des Jahres ({}×)', [arten[lieblingsfisch]])),
                     if (lieblingsgewaesser != null)
                       _Zahl(lieblingsgewaesser,
-                          'Lieblingsgewässer (${gewaesser[lieblingsgewaesser]} Fänge)'),
+                          trx('Lieblingsgewässer ({} Fänge)', [gewaesser[lieblingsgewaesser]])),
                     if (besterMonat != null)
                       _Zahl(_monate[besterMonat], 'bester Monat'),
                     if (zurueck > 0)

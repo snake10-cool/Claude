@@ -11,6 +11,7 @@ import 'konto.dart';
 import 'speicher.dart';
 import 'wecker.dart';
 import 'wetter.dart';
+import '../i18n/sprache.dart';
 
 /// Prüft beim Start, ob an geplanten Angeltagen Unwetter droht, und meldet
 /// das einmal als Benachrichtigung.
@@ -32,8 +33,7 @@ Future<void> angeltageWarnen(Konto? konto) async {
       await Wecker.instanz.hinweisEinmal(
         'treffen-${t.id}-${t.zeit.millisecondsSinceEpoch}',
         '⚠️ Unwetter am Angeltag',
-        '${t.gewaesser}, ${t.zeit.day}.${t.zeit.month}.: $warnung angesagt. '
-            'Sicherheit geht vor!',
+        trx('{}, {}.{}.: {} angesagt. Sicherheit geht vor!', [t.gewaesser, t.zeit.day, t.zeit.month, warnung]),
       );
     }
   } catch (e) {
@@ -54,7 +54,7 @@ Future<void> startbildschirmAktualisieren(Speicher speicher) async {
     final heute = tage.isEmpty ? null : tage.first;
     final (icon, beschreibung) = wetter.beschreibung;
     final zeilen = [
-      if (heute != null) 'Beißzeit heute: ${heute.fische}',
+      if (heute != null) trx('Beißzeit heute: {}', [heute.fische]),
       '$icon ${wetter.temperatur.round()} °C, $beschreibung',
       'Wind ${wetter.wind.round()} km/h',
     ];
@@ -62,7 +62,7 @@ Future<void> startbildschirmAktualisieren(Speicher speicher) async {
     for (final id in speicher.lieblingsfische.take(2)) {
       final f = fischById(id);
       final tageBis = f?.regel(speicher.bundesland).tageBisOffen(heuteDatum);
-      if (f != null && tageBis != null) zeilen.add('⏳ ${f.name}: noch $tageBis Tage');
+      if (f != null && tageBis != null) zeilen.add(trx('⏳ {}: noch {} Tage', [f.name, tageBis]));
     }
     await HomeWidget.saveWidgetData<String>('titel', '🎣 $name');
     await HomeWidget.saveWidgetData<String>('text', zeilen.join('\n'));

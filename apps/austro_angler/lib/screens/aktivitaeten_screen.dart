@@ -51,7 +51,7 @@ class NeuigkeitenGlocke extends StatelessWidget {
         tooltip: tr('Neuigkeiten'),
         icon: Badge(
           isLabelVisible: n > 0,
-          label: Text(n >= 20 ? '20+' : '$n'),
+          label: Text(tr(n >= 20 ? '20+' : '$n')),
           child: Icon(n > 0
               ? Icons.notifications_active
               : Icons.notifications_outlined),
@@ -89,12 +89,12 @@ class _AktivitaetenScreenState extends State<AktivitaetenScreen> {
   }
 
   static (String, String) _art(Eintrag a) => switch (a.typ) {
-        'petri' => ('👍', '${at(a.nutzerName)} sagt Petri Heil!'),
-        'kommentar' => ('💬', '${at(a.nutzerName)} hat kommentiert'),
-        'anfrage' => ('🤝', '${at(a.nutzerName)} möchte dein Freund sein'),
-        'freund' => ('🎉', '${at(a.nutzerName)} hat deine Anfrage angenommen'),
-        'wettfischen' => ('🏆', '${at(a.nutzerName)}: Wettfischen'),
-        'treffen' => ('🎣', '${at(a.nutzerName)} lädt dich zum Angeln ein'),
+        'petri' => ('👍', trx('{} sagt Petri Heil!', [at(a.nutzerName)])),
+        'kommentar' => ('💬', trx('{} hat kommentiert', [at(a.nutzerName)])),
+        'anfrage' => ('🤝', trx('{} möchte dein Freund sein', [at(a.nutzerName)])),
+        'freund' => ('🎉', trx('{} hat deine Anfrage angenommen', [at(a.nutzerName)])),
+        'wettfischen' => ('🏆', trx('{}: Wettfischen', [at(a.nutzerName)])),
+        'treffen' => ('🎣', trx('{} lädt dich zum Angeln ein', [at(a.nutzerName)])),
         _ => ('🔔', at(a.nutzerName)),
       };
 
@@ -153,10 +153,10 @@ class _AktivitaetenScreenState extends State<AktivitaetenScreen> {
                       leading:
                           T(symbol, style: const TextStyle(fontSize: 26)),
                       title: T(titel),
-                      subtitle: Text([
-                        if (a.text.isNotEmpty) '"${a.text}"',
+                      subtitle: Text(tr([
+                        if (a.text.isNotEmpty) '"${tr(a.text)}"',
                         '${datumText(a.erstellt)} ${uhrText(a.erstellt)}',
-                      ].join('\n')),
+                      ].join('\n'))),
                       trailing: neu
                           ? const Badge(label: T('neu'))
                           : const Icon(Icons.person_outline),

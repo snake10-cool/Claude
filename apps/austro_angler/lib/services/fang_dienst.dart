@@ -7,6 +7,7 @@ import 'package:latlong2/latlong.dart';
 
 import '../models/fang.dart';
 import 'wettfischen.dart';
+import '../i18n/sprache.dart';
 
 /// Ein Wunsch oder eine Meldung.
 class Eintrag {
@@ -1027,8 +1028,7 @@ class FangDienst {
       _offline(_wuensche.add({
         'uid': uid,
         'nutzerName': nutzerName,
-        'text': '@$nutzerName wünscht sich mehr Infos zum Gewässer '
-            '"$gewaesserName" (Fischarten, Lizenz, Preise).',
+        'text': trx('@{} wünscht sich mehr Infos zum Gewässer "{}" (Fischarten, Lizenz, Preise).', [nutzerName, gewaesserName]),
         'typ': 'infos',
         'bezug': gewaesserId,
         'status': 'neu',

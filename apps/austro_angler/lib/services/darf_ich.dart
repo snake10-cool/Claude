@@ -10,6 +10,7 @@ import '../data/gewaesser.dart' show zuordnung;
 import '../models/bundesland.dart';
 import '../models/fisch.dart';
 import '../models/gewaesser.dart';
+import '../i18n/sprache.dart';
 
 enum Ampel { ja, achtung, nein, info }
 
@@ -536,34 +537,28 @@ class DarfIch {
     final name = fisch.name.split(' (').first;
 
     if (fisch.ausgestorben) {
-      nein('$name gilt in Österreich als ausgestorben oder verschollen. '
-          'Falls du einen fängst: sofort schonend zurücksetzen und dem '
-          'Landesfischereiverband melden.');
+      nein(trx('{} gilt in Österreich als ausgestorben oder verschollen. Falls du einen fängst: sofort schonend zurücksetzen und dem Landesfischereiverband melden.', [name]));
     } else if (r.ganzjaehrigGeschont) {
-      nein('$name ist ${_in(land)} ganzjährig geschont – '
-          'gefangen? Sofort schonend zurücksetzen.');
+      nein(trx('{} ist {} ganzjährig geschont – gefangen? Sofort schonend zurücksetzen.', [name, _in(land)]));
     } else if (r.unbekannt) {
-      achtung('Für $name ${_in(land)} haben wir keine gesicherten Daten. '
-          'Bitte beim Revier nachfragen.');
+      achtung(trx('Für {} {} haben wir keine gesicherten Daten. Bitte beim Revier nachfragen.', [name, _in(land)]));
     } else {
       final ganzOffen = !_geschontImZeitraum(r, f.von, f.bis);
       final ganzZu = _ganzGeschont(r, f.von, f.bis);
       if (ganzZu) {
         final bis = r.bis!;
         final tage = r.tageBisOffen(f.von);
-        nein('Schonzeit: ${r.schonzeitText} – $name ist ${f.datumText} geschont'
-            '${tage != null && f.datumText == 'heute' ? ' (noch $tage Tage, ab ${_naechster(bis)} wieder offen)' : ''}.');
+        nein(trx('Schonzeit: {} – {} ist {} geschont{}.', [r.schonzeitText, name, f.datumText, tage != null && f.datumText == 'heute' ? trx(' (noch {} Tage, ab {} wieder offen)', [tage, _naechster(bis)]) : '']));
       } else if (!ganzOffen) {
-        achtung('Teilweise Schonzeit: ${r.schonzeitText}. '
-            '${f.datumText[0].toUpperCase()}${f.datumText.substring(1)} ist nur ein Teil erlaubt.');
+        achtung(trx('Teilweise Schonzeit: {}. {}{} ist nur ein Teil erlaubt.', [r.schonzeitText, f.datumText[0].toUpperCase(), f.datumText.substring(1)]));
       } else if (r.von != null) {
-        punkte.add('Keine Schonzeit ${f.datumText} (Schonzeit ist ${r.schonzeitText}).');
+        punkte.add(trx('Keine Schonzeit {} (Schonzeit ist {}).', [f.datumText, r.schonzeitText]));
         final bald = r.tageBisSchonzeit(f.von);
         if (bald != null && bald <= 14) {
-          achtung('Achtung: In $bald Tagen beginnt die Schonzeit.');
+          achtung(trx('Achtung: In {} Tagen beginnt die Schonzeit.', [bald]));
         }
       } else {
-        punkte.add('$name hat ${_in(land)} keine Schonzeit.');
+        punkte.add(trx('{} hat {} keine Schonzeit.', [name, _in(land)]));
       }
 
       // Brittelmaß
@@ -571,13 +566,12 @@ class DarfIch {
       if (mm != null) {
         if (f.laengeCm != null) {
           if (f.laengeCm! < mm) {
-            nein('Zu klein: Brittelmaß ist $mm cm, dein Fisch hat ${_zahl(f.laengeCm!)} cm '
-                '– schonend zurücksetzen.');
+            nein(trx('Zu klein: Brittelmaß ist {} cm, dein Fisch hat {} cm – schonend zurücksetzen.', [mm, _zahl(f.laengeCm!)]));
           } else {
-            punkte.add('Länge passt: ${_zahl(f.laengeCm!)} cm ≥ Brittelmaß $mm cm.');
+            punkte.add(trx('Länge passt: {} cm ≥ Brittelmaß {} cm.', [_zahl(f.laengeCm!), mm]));
           }
         } else {
-          punkte.add('Mitnehmen erst ab $mm cm (Brittelmaß).');
+          punkte.add(trx('Mitnehmen erst ab {} cm (Brittelmaß).', [mm]));
         }
       } else if (f.mitnehmen || f.laengeCm != null) {
         punkte.add('Kein gesetzliches Brittelmaß.');
@@ -594,14 +588,13 @@ class DarfIch {
     final g = f.gewaesser;
     if (g != null && g.fischQuelle.sicher && g.fischarten.isNotEmpty &&
         !g.fischarten.contains(fisch.id)) {
-      achtung('$name ist für ${g.anzeigeName} nicht als Fischart eingetragen.');
+      achtung(trx('{} ist für {} nicht als Fischart eingetragen.', [name, g.anzeigeName]));
     }
     if (f.fische.length > 1) {
-      punkte.add('Du hast mehrere Fische genannt – die Antwort gilt für $name. '
-          'Tippe auf einen anderen Fisch, um ihn zu prüfen.');
+      punkte.add(trx('Du hast mehrere Fische genannt – die Antwort gilt für {}. Tippe auf einen anderen Fisch, um ihn zu prüfen.', [name]));
     }
     if (f.unsicher.isNotEmpty) {
-      punkte.add('Verstanden als: ${f.unsicher.join(', ')}.');
+      punkte.add(trx('Verstanden als: {}.', [f.unsicher.join(', ')]));
     }
     punkte.add('Du brauchst eine gültige Fischerkarte und eine Lizenz fürs Revier. '
         'Im Revier können strengere Regeln gelten.');
@@ -610,11 +603,11 @@ class DarfIch {
       Ampel.nein => f.laengeCm != null && !r.ganzjaehrigGeschont &&
               !_ganzGeschont(r, f.von, f.bis) && !fisch.ausgestorben
           ? 'Nein – zurücksetzen'
-          : 'Nein, $name ist ${f.datumText} geschont',
+          : trx('Nein, {} ist {} geschont', [name, f.datumText]),
       Ampel.achtung => 'Ja, aber mit Einschränkungen',
       Ampel.ja => f.mitnehmen || f.laengeCm != null
           ? 'Ja, du darfst ihn mitnehmen'
-          : 'Ja, $name ist ${f.datumText} offen',
+          : trx('Ja, {} ist {} offen', [name, f.datumText]),
       Ampel.info => '',
     };
 

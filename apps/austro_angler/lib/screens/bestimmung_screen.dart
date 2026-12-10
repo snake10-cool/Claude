@@ -170,9 +170,9 @@ class _BestimmungScreenState extends State<BestimmungScreen> {
               (v) => _muster = v),
           const Divider(),
           Text(
-            _beantwortet == 0
-                ? 'Alle ${passend.length} Arten'
-                : '${passend.length} passende Arten',
+            tr(_beantwortet == 0
+                ? trx('Alle {} Arten', [passend.length])
+                : trx('{} passende Arten', [passend.length])),
             style: text.titleMedium,
           ),
           const SizedBox(height: 4),

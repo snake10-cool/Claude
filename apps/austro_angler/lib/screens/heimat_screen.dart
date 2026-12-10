@@ -117,7 +117,7 @@ class _HeimatScreenState extends State<HeimatScreen> {
                           mitte.latitude,
                           mitte.longitude);
                       if (context.mounted) {
-                        meldung(context, '$_gemeinde ist jetzt dein Heimatort.');
+                        meldung(context, trx('{} ist jetzt dein Heimatort.', [_gemeinde]));
                         Navigator.pop(context);
                       }
                     },

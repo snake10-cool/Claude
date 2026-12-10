@@ -204,7 +204,7 @@ class _Kachel extends StatelessWidget {
           child: ListTile(
             leading: const Text('🏆', style: TextStyle(fontSize: 26)),
             title: T(w.titel),
-            subtitle: Text('$status · ${w.wertung.text} · ${w.fischText}'),
+            subtitle: Text('$status · ${tr(w.wertung.text)} · ${w.fischText}'),
             trailing: const Icon(Icons.chevron_right),
             onTap: () => Navigator.of(context).push(
                 MaterialPageRoute(builder: (_) => WettfischenDetail(w.id))),
@@ -290,7 +290,7 @@ class _AnlegenScreenState extends State<_AnlegenScreen> {
       Navigator.of(context).pushReplacement(
           MaterialPageRoute(builder: (_) => WettfischenDetail(id)));
     } catch (e) {
-      if (mounted) meldung(context, 'Anlegen fehlgeschlagen: $e');
+      if (mounted) meldung(context, trx('Anlegen fehlgeschlagen: {}', [e]));
     } finally {
       if (mounted) setState(() => _speichert = false);
     }
@@ -411,12 +411,7 @@ class _WettfischenDetailState extends State<WettfischenDetail> {
   }
 
   Future<void> _teilen(Wettfischen w) => SharePlus.instance.share(ShareParams(
-        text: '🏆 Mach mit beim Wettfischen „${w.titel}“!\n'
-            '${datumText(w.von)} – '
-            '${datumText(w.bis.subtract(const Duration(days: 1)))}, '
-            '${w.wertung.text} (${w.fischText}).\n'
-            'In Austro Angler unter Mehr → Eigene Wettfischen den Code '
-            '${w.code} eingeben.',
+        text: trx('🏆 Mach mit beim Wettfischen „{}“!\n{} – {}, {} ({}).\nIn Austro Angler unter Mehr → Eigene Wettfischen den Code {} eingeben.', [w.titel, datumText(w.von), datumText(w.bis.subtract(const Duration(days: 1))), w.wertung.text, w.fischText, w.code]),
       ));
 
   @override
@@ -485,19 +480,19 @@ class _WettfischenDetailState extends State<WettfischenDetail> {
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
                           Text(
-                              w.vorbei(jetzt)
+                              tr(w.vorbei(jetzt)
                                   ? '🏁 Vorbei'
                                   : w.laeuft(jetzt)
-                                      ? '🟢 Läuft – noch ${_rest(w.bis, jetzt)}'
-                                      : '⏳ Startet in ${_rest(w.von, jetzt)}',
+                                      ? trx('🟢 Läuft – noch {}', [_rest(w.bis, jetzt)])
+                                      : trx('⏳ Startet in {}', [_rest(w.von, jetzt)])),
                               style: text.titleMedium),
                           const SizedBox(height: 4),
                           Text('${datumText(w.von)} – '
                               '${datumText(w.bis.subtract(const Duration(days: 1)))}'),
-                          Text('Wertung: ${w.wertung.text} · ${w.fischText}'),
+                          Text(trx('Wertung: {} · {}', [w.wertung.text, w.fischText])),
                           if (w.gewaesser.isNotEmpty)
-                            Text('Gewässer: ${w.gewaesser}'),
-                          Text('Angelegt von ${at(w.erstellerName)}'),
+                            Text(trx('Gewässer: {}', [w.gewaesser])),
+                          Text(trx('Angelegt von {}', [at(w.erstellerName)])),
                           const SizedBox(height: 8),
                           Row(
                             children: [
@@ -528,7 +523,7 @@ class _WettfischenDetailState extends State<WettfischenDetail> {
                     ),
                   ),
                   const SizedBox(height: 8),
-                  Text('Rangliste (${liste.length})', style: text.titleMedium),
+                  Text(trx('Rangliste ({})', [liste.length]), style: text.titleMedium),
                   const SizedBox(height: 4),
                   for (var i = 0; i < liste.length; i++)
                     Card(
@@ -540,24 +535,24 @@ class _WettfischenDetailState extends State<WettfischenDetail> {
                           width: 36,
                           child: Center(
                             child: Text(
-                              switch (i) {
+                              tr(switch (i) {
                                 0 => '🥇',
                                 1 => '🥈',
                                 2 => '🥉',
                                 _ => '${i + 1}.',
-                              },
+                              }),
                               style: TextStyle(fontSize: i < 3 ? 26 : 16),
                             ),
                           ),
                         ),
-                        title: Text(at(liste[i].name)),
-                        subtitle: Text([
-                          '${liste[i].faenge} Fische',
-                          '${liste[i].arten} Arten',
+                        title: Text(tr(at(liste[i].name))),
+                        subtitle: Text(tr([
+                          trx('{} Fische', [liste[i].faenge]),
+                          trx('{} Arten', [liste[i].arten]),
                           if (liste[i].besterFisch.isNotEmpty)
-                            'größter: ${(fischById(liste[i].besterFisch)?.name ?? '').split(' (').first}',
-                        ].join(' · ')),
-                        trailing: Text(liste[i].wertText(w.wertung),
+                            trx('größter: {}', [(fischById(liste[i].besterFisch)?.name ?? '').split(' (').first]),
+                        ].join(' · '))),
+                        trailing: Text(tr(liste[i].wertText(w.wertung)),
                             style: text.titleMedium),
                         onTap: () => profilOeffnen(
                             context, liste[i].uid, liste[i].name),
@@ -596,8 +591,8 @@ class _WettfischenDetailState extends State<WettfischenDetail> {
 
 /// Urkunde mit Siegerpodest und allen Plätzen.
 Future<void> urkundePdf(Wettfischen w, List<Teilnehmer> liste) async {
-  final doc = pw.Document(title: 'Urkunde ${w.titel}');
-  String platz(int i) => '${i + 1}. Platz';
+  final doc = pw.Document(title: trx('Urkunde {}', [w.titel]));
+  String platz(int i) => trx('{}. Platz', [i + 1]);
   doc.addPage(pw.Page(
     pageFormat: PdfPageFormat.a4,
     margin: const pw.EdgeInsets.all(40),
@@ -619,7 +614,7 @@ Future<void> urkundePdf(Wettfischen w, List<Teilnehmer> liste) async {
           pw.Text('${datumText(w.von)} - '
               '${datumText(w.bis.subtract(const Duration(days: 1)))}'
               '${w.gewaesser.isEmpty ? '' : ' · ${w.gewaesser}'}'),
-          pw.Text('Wertung: ${w.wertung.text} (${w.fischText})'),
+          pw.Text(trx('Wertung: {} ({})', [w.wertung.text, w.fischText])),
           pw.SizedBox(height: 32),
           pw.Text('Sieger', style: const pw.TextStyle(fontSize: 18)),
           pw.Text('@${liste.first.name}',

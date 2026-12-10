@@ -74,7 +74,7 @@ class KalenderScreen extends StatelessWidget {
               for (var m = 1; m <= 12; m++)
                 Expanded(
                   child: Text(
-                    _monate[m - 1],
+                    tr(_monate[m - 1]),
                     textAlign: TextAlign.center,
                     style: TextStyle(
                       fontWeight: m == aktuell ? FontWeight.bold : null,
@@ -91,7 +91,7 @@ class KalenderScreen extends StatelessWidget {
                 children: [
                   SizedBox(
                     width: 110,
-                    child: Text(f.name.split(' (').first,
+                    child: Text(tr(f.name.split(' (').first),
                         overflow: TextOverflow.ellipsis),
                   ),
                   for (var m = 1; m <= 12; m++)
@@ -113,7 +113,7 @@ class KalenderScreen extends StatelessWidget {
               ),
             ),
           const SizedBox(height: 12),
-          Text('$schonzeitenStand. Genaue Daten im Fischlexikon.',
+          Text(trx('{}. Genaue Daten im Fischlexikon.', [schonzeitenStand]),
               style: text.bodySmall),
         ],
       ),

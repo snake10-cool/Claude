@@ -116,12 +116,12 @@ class KarriereChip extends StatelessWidget {
                     crossAxisAlignment: CrossAxisAlignment.start,
                     mainAxisSize: MainAxisSize.min,
                     children: [
-                      Text(neu ? 'LEVEL-UP!' : 'LEVEL ${k.level}',
+                      Text(tr(neu ? 'LEVEL-UP!' : 'LEVEL ${k.level}'),
                           style: Theme.of(context).textTheme.labelSmall?.copyWith(
                               color: neu ? akzent : schema.onSurfaceVariant,
                               letterSpacing: 1,
                               fontWeight: FontWeight.w700)),
-                      Text('${k.rang.symbol} ${k.rang.titel}',
+                      Text('${k.rang.symbol} ${tr(k.rang.titel)}',
                           style: Theme.of(context).textTheme.labelLarge),
                     ],
                   ),
@@ -269,11 +269,10 @@ class _KarriereTeilenScreenState extends State<KarriereTeilenScreen> {
       final k = widget.k;
       await SharePlus.instance.share(ShareParams(
         files: [XFile(datei.path, mimeType: 'image/png')],
-        text: 'Ich bin Level ${k.level} – ${k.rang.symbol} ${k.rang.titel} '
-            'in Austro Angler! 🎣 Wie weit bist du?',
+        text: trx('Ich bin Level {} – {} {} in Austro Angler! 🎣 Wie weit bist du?', [k.level, k.rang.symbol, k.rang.titel]),
       ));
     } catch (e) {
-      if (mounted) meldung(context, 'Teilen fehlgeschlagen: $e');
+      if (mounted) meldung(context, trx('Teilen fehlgeschlagen: {}', [e]));
     } finally {
       if (mounted) setState(() => _teilt = false);
     }
@@ -332,7 +331,7 @@ class _KarriereKarte extends StatelessWidget {
             children: [
               T(wert, style: _gross.copyWith(fontSize: 30)),
               const SizedBox(height: 2),
-              Text(was.toUpperCase(),
+              Text(tr(was.toUpperCase()),
                   style: _klein.copyWith(fontSize: 11, letterSpacing: 1)),
             ],
           ),
@@ -382,10 +381,10 @@ class _KarriereKarte extends StatelessWidget {
             ),
           ),
           const SizedBox(height: 12),
-          Text('${k.rang.symbol} ${k.rang.titel}',
+          Text('${k.rang.symbol} ${tr(k.rang.titel)}',
               style: _gross.copyWith(fontSize: 34)),
           const SizedBox(height: 4),
-          Text('${xpText(k.xp)} Punkte',
+          Text(trx('{} Punkte', [xpText(k.xp)]),
               style: _klein.copyWith(
                   color: akzent, fontSize: 16, fontWeight: FontWeight.w600)),
           const SizedBox(height: 18),
@@ -432,9 +431,9 @@ class _LevelUp extends StatelessWidget {
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  Text('Level $level erreicht!',
+                  Text(trx('Level {} erreicht!', [level]),
                       style: Theme.of(context).textTheme.titleLarge),
-                  Text('Du bist jetzt ${rang.symbol} ${rang.titel}.'),
+                  Text(trx('Du bist jetzt {} {}.', [rang.symbol, rang.titel])),
                 ],
               ),
             ),
@@ -489,10 +488,10 @@ class _Kopf extends StatelessWidget {
               ),
             ),
             const SizedBox(height: 10),
-            Text('${k.rang.symbol} ${k.rang.titel}',
+            Text('${k.rang.symbol} ${tr(k.rang.titel)}',
                 style: text.headlineSmall),
             const SizedBox(height: 4),
-            Text('${xpText(k.xp)} Punkte',
+            Text(trx('{} Punkte', [xpText(k.xp)]),
                 style: text.titleMedium?.copyWith(color: akzent)),
             const SizedBox(height: 12),
             ClipRRect(
@@ -506,13 +505,12 @@ class _Kopf extends StatelessWidget {
             ),
             const SizedBox(height: 6),
             Text(
-              'Noch ${xpText(k.xpBisNaechstes)} Punkte bis Level ${k.level + 1}',
+              trx('Noch {} Punkte bis Level {}', [xpText(k.xpBisNaechstes), k.level + 1]),
               style: text.bodyMedium,
             ),
             if (naechster != null)
               Text(
-                'Nächster Rang: ${naechster.symbol} ${naechster.titel} '
-                'ab Level ${naechster.abLevel}',
+                trx('Nächster Rang: {} {} ab Level {}', [naechster.symbol, naechster.titel, naechster.abLevel]),
                 style: text.bodySmall,
               ),
           ],
@@ -553,9 +551,9 @@ class _Punkte extends StatelessWidget {
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
                           Text(
-                              q.symbol == '🎓'
-                                  ? '${q.titel}: ${q.anzahl > 0 ? 'ja' : 'noch nicht'}'
-                                  : '${q.titel}: ${q.anzahl}',
+                              tr(q.symbol == '🎓'
+                                  ? '${tr(q.titel)}: ${q.anzahl > 0 ? 'ja' : 'noch nicht'}'
+                                  : '${tr(q.titel)}: ${q.anzahl}'),
                               style: text.titleSmall),
                           T(q.wie,
                               style: text.bodySmall?.copyWith(color: leise)),
@@ -617,11 +615,11 @@ class _Rangleiter extends StatelessWidget {
                         const SizedBox(width: 10),
                         Expanded(child: T(r.titel, style: text.titleSmall)),
                         Text(
-                          jetzt
+                          tr(jetzt
                               ? 'DU'
                               : erreicht
                                   ? '✓'
-                                  : 'ab Level ${r.abLevel}',
+                                  : trx('ab Level {}', [r.abLevel])),
                           style: text.labelMedium?.copyWith(
                               color: jetzt ? akzent : schema.onSurfaceVariant),
                         ),

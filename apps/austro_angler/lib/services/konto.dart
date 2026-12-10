@@ -5,6 +5,7 @@ import 'package:firebase_auth/firebase_auth.dart';
 import 'package:flutter/foundation.dart';
 
 import 'fang_dienst.dart';
+import '../i18n/sprache.dart';
 
 /// Administrator: sieht Wünsche und Meldungen und kann Fänge entfernen.
 /// Muss mit `firestore.rules` übereinstimmen. Gilt erst, wenn die E-Mail
@@ -104,7 +105,7 @@ class Konto extends ChangeNotifier {
     final n = handle(name);
     final schluessel = n;
     final vergeben = await _db.doc('namen/$schluessel').get();
-    if (vergeben.exists) throw KontoFehler('@$n ist schon vergeben.');
+    if (vergeben.exists) throw KontoFehler(trx('@{} ist schon vergeben.', [n]));
 
     final cred = await _fehlerUebersetzen(() =>
         _auth.createUserWithEmailAndPassword(email: email.trim(), password: passwort));
@@ -119,7 +120,7 @@ class Konto extends ChangeNotifier {
       await batch.commit();
     } catch (_) {
       await cred.user!.delete();
-      throw KontoFehler('@$n ist schon vergeben.');
+      throw KontoFehler(trx('@{} ist schon vergeben.', [n]));
     }
     this.name = n;
     notifyListeners();
@@ -160,7 +161,7 @@ class Konto extends ChangeNotifier {
     await u.delete();
   }
 
-  Future<T> _fehlerUebersetzen<T>(Future<T> Function() aktion) async {
+  Future<R> _fehlerUebersetzen<R>(Future<R> Function() aktion) async {
     try {
       return await aktion();
     } on FirebaseAuthException catch (e) {
@@ -174,7 +175,7 @@ class Konto extends ChangeNotifier {
           'E-Mail oder Passwort stimmt nicht.',
         'too-many-requests' => 'Zu viele Versuche – bitte später nochmal.',
         'network-request-failed' => 'Keine Internetverbindung.',
-        _ => 'Fehler: ${e.message ?? e.code}',
+        _ => trx('Fehler: {}', [e.message ?? e.code]),
       });
     }
   }

@@ -95,7 +95,7 @@ class JunganglerTipp extends StatelessWidget {
       child: InkWell(
         onTap: () => Navigator.of(context)
             .push(MaterialPageRoute(builder: (_) => const GlossarScreen())),
-        child: HinweisKarte('🧒 $text\n(Tippen für das Angel-Wörterbuch)',
+        child: HinweisKarte(trx('🧒 {}\n(Tippen für das Angel-Wörterbuch)', [text]),
             icon: Icons.lightbulb_outline),
       ),
     );

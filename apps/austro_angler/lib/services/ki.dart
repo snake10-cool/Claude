@@ -5,6 +5,7 @@ import 'package:flutter/foundation.dart';
 import 'package:http/http.dart' as http;
 import 'package:latlong2/latlong.dart';
 
+import '../i18n/sprache.dart';
 import '../data/fische.dart';
 import '../models/bundesland.dart';
 import '../models/fang.dart';
@@ -192,7 +193,7 @@ class PetriKi extends ChangeNotifier {
     denkt = true;
     notifyListeners();
     try {
-      _kontext ??= await kontext();
+      _kontext ??= '${_sprachHinweis()}${await kontext()}';
       // Der Server nimmt bis zu 20 Nachrichten; die erste muss eine Frage sein.
       var schicken = verlauf.length > 19
           ? verlauf.sublist(verlauf.length - 19)
@@ -249,6 +250,22 @@ class PetriKi extends ChangeNotifier {
 }
 
 final petriKi = PetriKi.instanz;
+
+const _sprachNamen = {
+  'en': 'Englisch', 'it': 'Italienisch', 'sl': 'Slowenisch', 'hr': 'Kroatisch',
+  'hu': 'Ungarisch', 'cs': 'Tschechisch', 'sk': 'Slowakisch', 'pl': 'Polnisch',
+  'ro': 'Rumänisch', 'fr': 'Französisch', 'es': 'Spanisch',
+  'nl': 'Niederländisch', 'tr': 'Türkisch', //
+};
+
+/// Sagt Petri, in welcher Sprache die App gerade läuft.
+String _sprachHinweis() {
+  final name = _sprachNamen[sprachCode];
+  return name == null
+      ? ''
+      : 'Die App ist auf $name eingestellt. Antworte auf $name, '
+          'außer der Nutzer schreibt in einer anderen Sprache.\n\n';
+}
 
 const _wochentage = [
   'Montag', 'Dienstag', 'Mittwoch', 'Donnerstag', 'Freitag', 'Samstag',

@@ -247,13 +247,13 @@ class _AntwortKarte extends StatelessWidget {
             if (a.offen.isNotEmpty || a.geschont.isNotEmpty) ...[
               const SizedBox(height: 6),
               if (a.offen.isNotEmpty) ...[
-                Text('✅ Offen (${a.offen.length})', style: text.titleSmall),
+                Text(trx('✅ Offen ({})', [a.offen.length]), style: text.titleSmall),
                 const SizedBox(height: 4),
                 _FischChips(a.offen, onFisch),
               ],
               if (a.geschont.isNotEmpty) ...[
                 const SizedBox(height: 8),
-                Text('⛔ Geschont (${a.geschont.length})', style: text.titleSmall),
+                Text(trx('⛔ Geschont ({})', [a.geschont.length]), style: text.titleSmall),
                 const SizedBox(height: 4),
                 _FischChips(a.geschont, onFisch),
               ],
@@ -270,7 +270,7 @@ class _AntwortKarte extends StatelessWidget {
                 onPressed: () => launchUrl(Uri.parse(a.quelle!.$2),
                     mode: LaunchMode.externalApplication),
                 icon: const Icon(Icons.gavel, size: 18),
-                label: Text('Quelle: ${a.quelle!.$1}',
+                label: Text(trx('Quelle: {}', [a.quelle!.$1]),
                     maxLines: 2, overflow: TextOverflow.ellipsis),
               ),
           ],
@@ -293,7 +293,7 @@ class _FischChips extends StatelessWidget {
         children: [
           for (final f in liste)
             ActionChip(
-              label: Text(f.name.split(' (').first),
+              label: Text(tr(f.name.split(' (').first)),
               onPressed: () => onFisch(f),
             ),
         ],

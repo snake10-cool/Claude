@@ -89,7 +89,7 @@ class _LexikonScreenState extends State<LexikonScreen> {
 
     return Scaffold(
       appBar: AppBar(
-        title: Text('Fischlexikon (${fische.length} Arten)'),
+        title: Text(trx('Fischlexikon ({} Arten)', [fische.length])),
         actions: [
           IconButton(
             tooltip: tr('Welcher Fisch ist das?'),
@@ -136,7 +136,7 @@ class _LexikonScreenState extends State<LexikonScreen> {
             ),
           ),
           Text(
-            '${liste.length} Arten',
+            trx('{} Arten', [liste.length]),
             style: Theme.of(context).textTheme.labelLarge,
           ),
           if (liste.isEmpty)
@@ -159,16 +159,15 @@ class _LexikonScreenState extends State<LexikonScreen> {
                         ),
                       ),
                 title: Text(
-                  [
+                  tr([
                     f.name,
                     if (f.geschuetzt) '🛡️',
                     if (f.eingeschleppt) '🌍',
                     if (f.ausgestorben) '✝',
-                  ].join(' '),
+                  ].join(' ')),
                 ),
                 subtitle: Text(
-                  'Schonzeit: ${f.regel(land).schonzeitText}\n'
-                  'Brittelmaß: ${f.regel(land).mindestmassText}',
+                  trx('Schonzeit: {}\nBrittelmaß: {}', [f.regel(land).schonzeitText, f.regel(land).mindestmassText]),
                 ),
                 isThreeLine: true,
                 trailing: _StatusPunkt(f.regel(land).istGeschont(heute)),
@@ -275,10 +274,10 @@ class FischDetail extends StatelessWidget {
                 child: ListTile(
                   dense: true,
                   title: Text(
-                    jahreszeitNamen[i] +
-                        (i == jahreszeit(DateTime.now()) ? '  (jetzt)' : ''),
+                    tr(jahreszeitNamen[i] +
+                        (i == jahreszeit(DateTime.now()) ? '  (jetzt)' : '')),
                   ),
-                  subtitle: Text(tipps[i]),
+                  subtitle: Text(tr(tipps[i])),
                 ),
               ),
             const SizedBox(height: 12),
@@ -311,7 +310,7 @@ class FischDetail extends StatelessWidget {
             if (e.value.hinweis != null)
               Padding(
                 padding: const EdgeInsets.only(top: 8),
-                child: Text('${e.key.kurz}: ${e.value.hinweis}'),
+                child: Text('${e.key.kurz}: ${tr(e.value.hinweis ?? '')}'),
               ),
           const SizedBox(height: 8),
           T(schonzeitenStand, style: text.bodySmall),
@@ -331,9 +330,9 @@ class FischDetail extends StatelessWidget {
                     style: const TextStyle(fontWeight: FontWeight.bold),
                   ),
                   title: Text(
-                    schonzeitQuellen[b]?.$1 ??
+                    tr(schonzeitQuellen[b]?.$1 ??
                         'Verordnung des Landesfischereiverbandes – nicht im RIS, '
-                            'Werte bitte beim Verband prüfen.',
+                            'Werte bitte beim Verband prüfen.'),
                   ),
                   trailing: schonzeitQuellen[b] == null
                       ? null
@@ -433,8 +432,7 @@ class _WeckerKnopfState extends State<_WeckerKnopf> {
           ],
         ),
         subtitle: Text(
-          'Erinnerung um 8 Uhr am Tag nach dem ${regel.bis}, wenn die '
-          'Schonzeit in ${land.name} endet',
+          trx('Erinnerung um 8 Uhr am Tag nach dem {}, wenn die Schonzeit in {} endet', [regel.bis, land.name]),
         ),
         value: _an ?? false,
         onChanged: _an == null
@@ -515,12 +513,12 @@ class _WoGibtEsIhnState extends State<WoGibtEsIhn> {
   /// Warum der Fisch hier vorkommen soll – oder null.
   (bool sicher, String grund)? _grund(Gewaesser g) {
     final fang = _gefangen[g.anzeigeName.toLowerCase()];
-    if (fang != null) return (true, '🎣 hier gefangen ($fang×)');
+    if (fang != null) return (true, trx('🎣 hier gefangen ({}×)', [fang]));
     if (_vonAnglern.contains(g.id)) return (true, '🙋 von Anglern (geprüft)');
     if (!g.fischarten.contains(widget.fisch.id)) return null;
     return (
       g.fischQuelle.sicher,
-      '${g.fischQuelle.zeichen} ${g.fischQuelle.text}',
+      '${g.fischQuelle.zeichen} ${tr(g.fischQuelle.text)}',
     );
   }
 
@@ -557,11 +555,9 @@ class _WoGibtEsIhnState extends State<WoGibtEsIhn> {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        Text('Wo gibt es ${widget.fisch.name}?', style: text.titleMedium),
+        Text(trx('Wo gibt es {}?', [widget.fisch.name]), style: text.titleMedium),
         Text(
-          '${speicher.bundesland.name}'
-          '${bezirk.isEmpty ? '' : ', Bezirk $bezirk'}: '
-          '$sicher sicher, $unsicher nicht sicher',
+          trx('{}{}: {} sicher, {} nicht sicher', [speicher.bundesland.name, bezirk.isEmpty ? '' : trx(', Bezirk {}', [bezirk]), sicher, unsicher]),
           style: text.bodySmall,
         ),
         const SizedBox(height: 8),
@@ -593,7 +589,7 @@ class _WoGibtEsIhnState extends State<WoGibtEsIhn> {
               ),
             if (speicher.bezirk.isNotEmpty)
               FilterChip(
-                label: Text('Nur Bezirk ${speicher.bezirk}'),
+                label: Text(trx('Nur Bezirk {}', [speicher.bezirk])),
                 selected: _nurBezirk,
                 onSelected: (v) => setState(() => _nurBezirk = v),
               ),
@@ -635,7 +631,7 @@ class _WoGibtEsIhnState extends State<WoGibtEsIhn> {
         if (treffer.length > _anzahl)
           TextButton(
             onPressed: () => setState(() => _anzahl += 50),
-            child: Text('Mehr anzeigen (${treffer.length - _anzahl} weitere)'),
+            child: Text(trx('Mehr anzeigen ({} weitere)', [treffer.length - _anzahl])),
           ),
         const SizedBox(height: 4),
         T(

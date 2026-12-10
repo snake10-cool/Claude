@@ -30,9 +30,9 @@ class _EinstellungenScreenState extends State<EinstellungenScreen> {
             child: ListTile(
               leading: const Icon(Icons.home_outlined),
               title: const T('Mein Heimatort'),
-              subtitle: Text(speicher.heimat.isEmpty
+              subtitle: Text(tr(speicher.heimat.isEmpty
                   ? 'Nicht gewählt'
-                  : speicher.heimatName),
+                  : speicher.heimatName)),
               trailing: const Icon(Icons.chevron_right),
               onTap: () => Navigator.of(context).push(
                   MaterialPageRoute(builder: (_) => const HeimatScreen())),

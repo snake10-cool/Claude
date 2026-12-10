@@ -191,14 +191,14 @@ class WochenChallengeKarte extends StatelessWidget {
                   WidgetsBinding.instance.addPostFrameCallback((_) {
                     speicher.challengeErledigt(schluessel);
                     if (context.mounted) {
-                      meldung(context, 'Challenge geschafft: ${c.titel} ⭐');
+                      meldung(context, trx('Challenge geschafft: {} ⭐', [c.titel]));
                     }
                   });
                 }
                 return Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    Text('${fertig ? '✅' : c.symbol} ${c.titel}'),
+                    Text('${fertig ? '✅' : c.symbol} ${tr(c.titel)}'),
                     const SizedBox(height: 4),
                     LinearProgressIndicator(
                         value: stand / c.ziel, minHeight: 6),
@@ -315,7 +315,7 @@ class FangKarte extends StatelessWidget {
     final details = [
       if (fang.laengeCm != null) '${fang.laengeCm!.toStringAsFixed(0)} cm',
       if (fang.gewichtG != null) _gewicht(fang.gewichtG!),
-      if (fang.koeder.isNotEmpty) 'Köder: ${fang.koeder}',
+      if (fang.koeder.isNotEmpty) trx('Köder: {}', [fang.koeder]),
       if (fang.ausruestung.isNotEmpty) '🧰 ${fang.ausruestung}',
     ].join(' · ');
     final ort = [
@@ -368,7 +368,7 @@ class FangKarte extends StatelessWidget {
                   Row(
                     children: [
                       Expanded(
-                        child: Text(fisch?.name ?? fang.fischId,
+                        child: Text(tr(fisch?.name ?? fang.fischId),
                             style: text.titleMedium),
                       ),
                       if (fang.zurueckgesetzt)
@@ -387,14 +387,14 @@ class FangKarte extends StatelessWidget {
                   if (fang.nutzerName.isNotEmpty)
                     NutzerLink(fang.uid, fang.nutzerName, vorsatz: 'von '),
                   Text(
-                    [
+                    tr([
                       '${datumText(fang.datum)} ${uhrText(fang.datum)}',
                       if (ort.isNotEmpty) ort,
-                    ].join(' · '),
+                    ].join(' · ')),
                     style: text.bodySmall,
                   ),
                   if (fang.wetter case final w?)
-                    Text(wetterKurz(w), style: text.bodySmall),
+                    Text(tr(wetterKurz(w)), style: text.bodySmall),
                   if (fang.notiz.isNotEmpty) ...[
                     const SizedBox(height: 4),
                     T(fang.notiz),
@@ -525,7 +525,7 @@ class _FangFormularState extends State<FangFormular> {
       if (e.erkannt && f != null) {
         setState(() => _fischId = f.id);
         meldung(context,
-            'Petri erkennt: ${f.name.split(' (').first} (${e.sicherheitText})');
+            trx('Petri erkennt: {} ({})', [f.name.split(' (').first, e.sicherheitText]));
       } else {
         meldung(
             context,
@@ -593,14 +593,12 @@ class _FangFormularState extends State<FangFormular> {
     if (_zurueck) return null;
     final regel = fischById(_fischId)!.regel(_land);
     if (regel.istGeschont(_datum) == true) {
-      return 'Achtung: Dieser Fisch hat am ${datumText(_datum)} Schonzeit in '
-          '${_land.name} – zurücksetzen!';
+      return trx('Achtung: Dieser Fisch hat am {} Schonzeit in {} – zurücksetzen!', [datumText(_datum), _land.name]);
     }
     final laenge = double.tryParse(_laenge.text.replaceAll(',', '.'));
     final mindest = regel.mindestmassCm;
     if (laenge != null && mindest != null && laenge < mindest) {
-      return 'Achtung: Unter dem Brittelmaß von $mindest cm in ${_land.name} '
-          '– zurücksetzen!';
+      return trx('Achtung: Unter dem Brittelmaß von {} cm in {} – zurücksetzen!', [mindest, _land.name]);
     }
     return null;
   }
@@ -700,7 +698,7 @@ class _FangFormularState extends State<FangFormular> {
     } catch (e) {
       if (mounted) {
         setState(() => _speichert = false);
-        meldung(context, 'Speichern fehlgeschlagen: $e');
+        meldung(context, trx('Speichern fehlgeschlagen: {}', [e]));
       }
     }
   }
@@ -738,7 +736,7 @@ class _FangFormularState extends State<FangFormular> {
     } catch (e) {
       if (mounted) {
         setState(() => _loescht = false);
-        meldung(context, 'Löschen hat nicht geklappt: $e');
+        meldung(context, trx('Löschen hat nicht geklappt: {}', [e]));
       }
     }
   }
@@ -752,7 +750,7 @@ class _FangFormularState extends State<FangFormular> {
 
     return Scaffold(
       appBar: AppBar(
-        title: Text(widget.fang == null ? 'Neuer Fang' : 'Fang bearbeiten'),
+        title: Text(tr(widget.fang == null ? 'Neuer Fang' : 'Fang bearbeiten')),
         actions: [
           if (widget.fang != null)
             IconButton(
@@ -827,9 +825,9 @@ class _FangFormularState extends State<FangFormular> {
                           dimension: 16,
                           child: CircularProgressIndicator(strokeWidth: 2))
                       : const Icon(Icons.auto_awesome_outlined),
-                  label: Text(_erkennt
+                  label: Text(tr(_erkennt
                       ? 'Petri schaut genau hin …'
-                      : 'Fischart per KI erkennen'),
+                      : 'Fischart per KI erkennen')),
                 ),
               ),
             if (videoMoeglich) ...[
@@ -984,7 +982,7 @@ class _FangFormularState extends State<FangFormular> {
                 child: ListTile(
                   contentPadding: EdgeInsets.zero,
                   leading: const Icon(Icons.calendar_today),
-                  title: Text(datumText(_datum)),
+                  title: Text(tr(datumText(_datum))),
                   subtitle: const T('Datum'),
                   onTap: () async {
                     final d = await showDatePicker(
@@ -1004,7 +1002,7 @@ class _FangFormularState extends State<FangFormular> {
                 child: ListTile(
                   contentPadding: EdgeInsets.zero,
                   leading: const Icon(Icons.schedule),
-                  title: Text(uhrText(_datum)),
+                  title: Text(tr(uhrText(_datum))),
                   subtitle: const T('Uhrzeit'),
                   onTap: () async {
                     final t = await showTimePicker(
@@ -1024,9 +1022,9 @@ class _FangFormularState extends State<FangFormular> {
             ListTile(
               contentPadding: EdgeInsets.zero,
               leading: const Icon(Icons.place_outlined),
-              title: Text(_ort == null
+              title: Text(tr(_ort == null
                   ? 'Fangort auf der Karte wählen (optional)'
-                  : 'Fangort gewählt ✓'),
+                  : 'Fangort gewählt ✓')),
               subtitle: const T('Bleibt privat – nur du siehst ihn'),
               trailing: _ort == null
                   ? const Icon(Icons.chevron_right)
@@ -1053,7 +1051,7 @@ class _FangFormularState extends State<FangFormular> {
           if (widget.fang?.wetter case final w?)
             Padding(
               padding: const EdgeInsets.only(bottom: 8),
-              child: Text('Wetter beim Fang: ${wetterKurz(w)}'),
+              child: Text(trx('Wetter beim Fang: {}', [wetterKurz(w)])),
             ),
           SwitchListTile(
             contentPadding: EdgeInsets.zero,
@@ -1157,8 +1155,7 @@ class _GewichtVorschlag extends StatelessWidget {
       child: TextButton.icon(
         onPressed: () => uebernehmen(g),
         icon: const Icon(Icons.scale_outlined, size: 18),
-        label: Text('≈ $text geschätzt'
-            '${gewichtGenau(fischId) ? '' : ' (grob)'} – übernehmen'),
+        label: Text(trx('≈ {} geschätzt{} – übernehmen', [text, gewichtGenau(fischId) ? '' : ' (grob)'])),
       ),
     );
   }

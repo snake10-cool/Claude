@@ -63,7 +63,7 @@ String fangLink(String fangId) => '$webseite/fang?id=$fangId';
 
 Future<void> fangLinkTeilen(String fangId, String fischName) =>
     SharePlus.instance.share(ShareParams(
-      text: 'Petri Heil! Mein $fischName 🎣 ${fangLink(fangId)}',
+      text: trx('Petri Heil! Mein {} 🎣 {}', [fischName, fangLink(fangId)]),
     ));
 
 Future<void> webseiteOeffnen(String seite) => launchUrl(
@@ -280,9 +280,9 @@ class PremiumMarke extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Tooltip(
-      message: premiumPflicht
+      message: tr(premiumPflicht
           ? 'Premium-Funktion'
-          : 'Premium-Funktion – zurzeit für alle gratis',
+          : 'Premium-Funktion – zurzeit für alle gratis'),
       child: Container(
         padding: const EdgeInsets.symmetric(horizontal: 6, vertical: 2),
         decoration: BoxDecoration(
@@ -352,7 +352,7 @@ class GewaesserFeld extends StatelessWidget {
                 for (final g in optionen)
                   ListTile(
                     dense: true,
-                    title: Text(g.ausOsm ? g.name : '✅ ${g.name}'),
+                    title: Text(tr(g.ausOsm ? g.name : '✅ ${g.name}')),
                     subtitle: Text(
                       '${g.typ.name} · ${g.ort}'
                       '${g.bezirk.isEmpty ? '' : ' · ${g.bezirk}'}',
@@ -371,7 +371,7 @@ class GewaesserFeld extends StatelessWidget {
         controller: controller,
         focusNode: focus,
         decoration: InputDecoration(
-          labelText: label,
+          labelText: tr(label),
           hintText: tr('Name eintippen, z. B. Mattig'),
         ),
         onChanged: (v) => geaendert(v.trim(), alleGewaesser.zuName(v)),

@@ -113,15 +113,15 @@ class _PremiumScreenState extends State<PremiumScreen> {
                 )
             else if (premiumPflicht)
               Text(
-                AboDienst.unterstuetzt
+                tr(AboDienst.unterstuetzt
                     ? 'Abos sind gerade nicht verfügbar. Bitte später nochmal '
                         'versuchen.'
                     : 'Premium kannst du in der Handy-App über Google Play '
-                        'abschließen.',
+                        'abschließen.'),
                 style: text.bodySmall,
               ),
             if (aboDienst.fehler != null)
-              Text(aboDienst.fehler!,
+              Text(tr(aboDienst.fehler!),
                   style: TextStyle(color: Theme.of(context).colorScheme.error)),
             if (AboDienst.unterstuetzt && aboDienst.verfuegbar)
               TextButton(

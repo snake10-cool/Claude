@@ -75,7 +75,7 @@ class _ChecklisteScreenState extends State<ChecklisteScreen> {
     );
     if (text == null || text.trim().isEmpty || !mounted) return;
     if (_punkte.contains(text.trim())) {
-      meldung(context, '„${text.trim()}“ steht schon auf der Liste.');
+      meldung(context, trx('„{}“ steht schon auf der Liste.', [text.trim()]));
       return;
     }
     setState(() => _punkte.add(text.trim()));

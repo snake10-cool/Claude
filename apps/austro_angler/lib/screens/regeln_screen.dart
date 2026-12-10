@@ -123,8 +123,7 @@ class _RegelnScreenState extends State<RegelnScreen> {
           ),
           const SizedBox(height: 8),
           Text(
-              '${offen.length} von ${liste.length} Arten sind heute in '
-              '${land.name} offen.',
+              trx('{} von {} Arten sind heute in {} offen.', [offen.length, liste.length, land.name]),
               style: text.bodyMedium),
           const SizedBox(height: 6),
           Wrap(
@@ -132,7 +131,7 @@ class _RegelnScreenState extends State<RegelnScreen> {
             children: [
               for (final s in [null, RegelStatus.offen, RegelStatus.geschont])
                 FilterChip(
-                  label: Text(s == null ? 'Alle' : 'Nur ${s.text}'),
+                  label: Text(tr(s == null ? 'Alle' : 'Nur ${tr(s.text)}')),
                   selected: _filter == s,
                   showCheckmark: false,
                   onSelected: (_) => setState(() => _filter = s),
@@ -186,9 +185,9 @@ class _RegelnScreenState extends State<RegelnScreen> {
                           SizedBox(
                             width: 60,
                             child: Text(
-                              f.regel(land).mindestmassCm == null
+                              tr(f.regel(land).mindestmassCm == null
                                   ? '–'
-                                  : '${f.regel(land).mindestmassCm} cm',
+                                  : '${f.regel(land).mindestmassCm} cm'),
                               textAlign: TextAlign.right,
                               style: text.titleSmall,
                             ),

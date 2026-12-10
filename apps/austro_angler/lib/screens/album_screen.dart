@@ -109,7 +109,7 @@ class _AlbumScreenState extends State<AlbumScreen> {
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
-                      Text('${album.length} von ${alle.length} Arten',
+                      Text(trx('{} von {} Arten', [album.length, alle.length]),
                           style: text.headlineSmall),
                       const SizedBox(height: 6),
                       LinearProgressIndicator(
@@ -229,11 +229,11 @@ class _Karte extends StatelessWidget {
                       overflow: TextOverflow.ellipsis,
                       style: Theme.of(context).textTheme.titleSmall),
                   Text(
-                    !hat
+                    tr(!hat
                         ? 'noch nicht gefangen'
                         : '${e!.anzahl}×'
                             '${e!.groesste == null ? '' : ' · '}'
-                            '${e!.groesste == null ? '' : '${e!.groesste!.round()} cm'}',
+                            '${e!.groesste == null ? '' : '${e!.groesste!.round()} cm'}'),
                     maxLines: 1,
                     overflow: TextOverflow.ellipsis,
                     style: Theme.of(context).textTheme.bodySmall,

@@ -61,12 +61,12 @@ class _Profil extends StatelessWidget {
         anzahl++;
       }
       if (context.mounted) {
-        meldung(context, '$anzahl Fänge hochgeladen (privat).');
+        meldung(context, trx('{} Fänge hochgeladen (privat).', [anzahl]));
       }
     } catch (_) {
       if (context.mounted) {
         meldung(context,
-            'Hochladen abgebrochen ($anzahl geschafft). Bitte nochmal tippen.');
+            trx('Hochladen abgebrochen ({} geschafft). Bitte nochmal tippen.', [anzahl]));
       }
     } finally {
       _laedtHoch = false;
@@ -128,18 +128,18 @@ class _Profil extends StatelessWidget {
         const Icon(Icons.account_circle, size: 72),
         const SizedBox(height: 8),
         Text(
-          at(konto.name ?? '…'),
+          tr(at(konto.name ?? '…')),
           style: Theme.of(context).textTheme.headlineSmall,
           textAlign: TextAlign.center,
         ),
-        Text(konto.nutzer?.email ?? '', textAlign: TextAlign.center),
+        Text(tr(konto.nutzer?.email ?? ''), textAlign: TextAlign.center),
         if (konto.istPremium)
           Padding(
             padding: const EdgeInsets.only(top: 8),
             child: Center(
               child: Chip(
                 avatar: const Text('⭐'),
-                label: Text('Premium bis ${datumText(konto.premiumBis!)}'),
+                label: Text(trx('Premium bis {}', [datumText(konto.premiumBis!)])),
               ),
             ),
           ),
@@ -200,7 +200,7 @@ class _Profil extends StatelessWidget {
           Card(
             child: ListTile(
               leading: const Icon(Icons.cloud_upload_outlined),
-              title: Text('$lokal Fänge nur auf diesem Handy'),
+              title: Text(trx('{} Fänge nur auf diesem Handy', [lokal])),
               subtitle: const T('Ins Konto hochladen (zuerst privat)'),
               onTap: () => _hochladen(context),
             ),
@@ -218,9 +218,9 @@ class _Profil extends StatelessWidget {
           child: ListTile(
             leading: const Icon(Icons.groups_2_outlined),
             title: const T('Mein Verein'),
-            subtitle: Text(konto.verein.isEmpty
+            subtitle: Text(tr(konto.verein.isEmpty
                 ? 'Freiwillig – für die Vereins-Rangliste'
-                : konto.verein),
+                : konto.verein)),
             trailing: const Icon(Icons.edit_outlined),
             onTap: () => _vereinWaehlen(context, konto),
           ),
@@ -228,11 +228,11 @@ class _Profil extends StatelessWidget {
         if (konto.blockiert.isNotEmpty)
           ExpansionTile(
             leading: const Icon(Icons.block),
-            title: Text('Blockierte Nutzer (${konto.blockiert.length})'),
+            title: Text(trx('Blockierte Nutzer ({})', [konto.blockiert.length])),
             children: [
               for (final e in konto.blockiert.entries)
                 ListTile(
-                  title: Text(at(e.value)),
+                  title: Text(tr(at(e.value))),
                   trailing: TextButton(
                     onPressed: () => fangDienst.entblocken(konto.uid!, e.key),
                     child: const T('Aufheben'),
@@ -287,7 +287,7 @@ class _AnmeldenState extends State<AnmeldeFormular> {
     final konto = KontoScope.of(context)!;
     if (_neu) {
       final problem = Konto.nameProblem(_name.text);
-      if (problem != null) return setState(() => _fehler = 'Name: $problem');
+      if (problem != null) return setState(() => _fehler = trx('Name: {}', [problem]));
       if (!_agb) {
         return setState(() => _fehler = 'Bitte die Regeln bestätigen.');
       }
@@ -306,7 +306,7 @@ class _AnmeldenState extends State<AnmeldeFormular> {
     } on KontoFehler catch (e) {
       if (mounted) setState(() => _fehler = e.text);
     } catch (e) {
-      if (mounted) setState(() => _fehler = 'Fehler: $e');
+      if (mounted) setState(() => _fehler = trx('Fehler: {}', [e]));
     } finally {
       if (mounted) setState(() => _laedt = false);
     }
@@ -390,7 +390,7 @@ class _AnmeldenState extends State<AnmeldeFormular> {
           ),
         if (_fehler != null) ...[
           const SizedBox(height: 12),
-          Text(_fehler!,
+          Text(tr(_fehler!),
               style: TextStyle(color: Theme.of(context).colorScheme.error)),
         ],
         const SizedBox(height: 16),
@@ -399,7 +399,7 @@ class _AnmeldenState extends State<AnmeldeFormular> {
           child: _laedt
               ? const SizedBox.square(
                   dimension: 20, child: CircularProgressIndicator())
-              : Text(_neu ? 'Konto erstellen' : 'Anmelden'),
+              : Text(tr(_neu ? 'Konto erstellen' : 'Anmelden')),
         ),
         if (!_neu)
           TextButton(
@@ -574,16 +574,14 @@ class _BestaetigenSeiteState extends State<BestaetigenSeite>
                     textAlign: TextAlign.center, style: text.headlineSmall),
                 const SizedBox(height: 12),
                 Text(
-                  'Wir haben einen Link an\n${konto.nutzer?.email ?? ''}\n'
-                  'geschickt. Tippe darauf und komm dann hierher zurück. '
-                  'Schau auch im Spam-Ordner nach.',
+                  trx('Wir haben einen Link an\n{}\ngeschickt. Tippe darauf und komm dann hierher zurück. Schau auch im Spam-Ordner nach.', [konto.nutzer?.email ?? '']),
                   textAlign: TextAlign.center,
                   style: text.bodyLarge,
                 ),
                 const SizedBox(height: 24),
                 FilledButton(
                   onPressed: _prueft ? null : _pruefen,
-                  child: Text(_prueft ? 'Prüfe …' : 'Ich habe bestätigt'),
+                  child: Text(tr(_prueft ? 'Prüfe …' : 'Ich habe bestätigt')),
                 ),
                 const SizedBox(height: 8),
                 OutlinedButton(

@@ -1,6 +1,7 @@
 import 'package:latlong2/latlong.dart';
 
 import 'bundesland.dart';
+import '../i18n/sprache.dart';
 
 enum GewaesserTyp {
   fluss('Fluss'),
@@ -97,13 +98,13 @@ class Gewaesser {
   static String _osmText(String name, GewaesserTyp typ, String bezirk,
       List<String> gemeinden, double groesse) {
     final wo = gemeinden.isEmpty
-        ? 'im Bezirk $bezirk'
+        ? trx('im Bezirk {}', [bezirk])
         : gemeinden.length == 1
-            ? 'in ${gemeinden.first} (Bezirk $bezirk)'
-            : 'durch ${gemeinden.length} Gemeinden im Bezirk $bezirk';
+            ? trx('in {} (Bezirk {})', [gemeinden.first, bezirk])
+            : trx('durch {} Gemeinden im Bezirk {}', [gemeinden.length, bezirk]);
     final mass = typ.fliesst
-        ? 'Rund ${_zahl(groesse)} km Lauf in diesem Bezirk.'
-        : 'Fläche rund ${_zahl(groesse)} ha.';
+        ? trx('Rund {} km Lauf in diesem Bezirk.', [_zahl(groesse)])
+        : trx('Fläche rund {} ha.', [_zahl(groesse)]);
     return '${typ.name} $wo. $mass';
   }
 
@@ -196,7 +197,7 @@ class Gewaesser {
   /// Eindeutiger Name für Fangbuch und Angeltage, z. B. "Mühlbach (Lochen)".
   String get anzeigeName {
     if (!ausOsm) return name;
-    if (gemeinden.isEmpty) return '$name (Bezirk $bezirk)';
+    if (gemeinden.isEmpty) return trx('{} (Bezirk {})', [name, bezirk]);
     return '$name (${gemeinden.first})';
   }
 

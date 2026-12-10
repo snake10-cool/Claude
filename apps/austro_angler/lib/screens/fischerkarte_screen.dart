@@ -16,7 +16,7 @@ class FischerkarteScreen extends StatelessWidget {
     final k = speicher.fischerkarte;
     final name = TextEditingController(text: k['name'] ?? '');
     final art = TextEditingController(
-        text: k['art'] ?? 'Amtliche Fischerkarte ${speicher.bundesland.name}');
+        text: k['art'] ?? trx('Amtliche Fischerkarte {}', [speicher.bundesland.name]));
     final nummer = TextEditingController(text: k['nummer'] ?? '');
     var bis = DateTime.tryParse(k['bis'] ?? '') ??
         DateTime(DateTime.now().year, 12, 31);
@@ -44,7 +44,7 @@ class FischerkarteScreen extends StatelessWidget {
                 ListTile(
                   contentPadding: EdgeInsets.zero,
                   leading: const Icon(Icons.event),
-                  title: Text('Gültig bis ${datumText(bis)}'),
+                  title: Text(trx('Gültig bis {}', [datumText(bis)])),
                   onTap: () async {
                     final d = await showDatePicker(
                       context: context,
@@ -151,10 +151,10 @@ class FischerkarteKarte extends StatelessWidget {
     final abgelaufen = bis != null && bis.isBefore(DateTime.now());
     final daten = [
       'Austro Angler – Fischerkarte',
-      if ((k['name'] ?? '').isNotEmpty) 'Name: ${k['name']}',
-      if ((k['art'] ?? '').isNotEmpty) 'Karte: ${k['art']}',
+      if ((k['name'] ?? '').isNotEmpty) trx('Name: {}', [k['name']]),
+      if ((k['art'] ?? '').isNotEmpty) trx('Karte: {}', [k['art']]),
       if ((k['nummer'] ?? '').isNotEmpty) 'Nr.: ${k['nummer']}',
-      if (bis != null) 'Gültig bis: ${datumText(bis)}',
+      if (bis != null) trx('Gültig bis: {}', [datumText(bis)]),
     ].join('\n');
     return Card(
       color: Theme.of(context).colorScheme.surfaceContainerHigh,
@@ -172,17 +172,17 @@ class FischerkarteKarte extends StatelessWidget {
                           color: DesignInfo.von(context).akzent,
                           letterSpacing: 1.2)),
                   const SizedBox(height: 6),
-                  Text(k['name'] ?? '', style: text.headlineSmall),
+                  Text(tr(k['name'] ?? ''), style: text.headlineSmall),
                   const SizedBox(height: 4),
-                  Text(k['art'] ?? '', style: text.bodyMedium),
+                  Text(tr(k['art'] ?? ''), style: text.bodyMedium),
                   if ((k['nummer'] ?? '').isNotEmpty)
                     Text('Nr. ${k['nummer']}', style: text.bodyMedium),
                   const SizedBox(height: 6),
                   if (bis != null)
                     Text(
-                      abgelaufen
-                          ? '⚠️ abgelaufen am ${datumText(bis)}'
-                          : 'gültig bis ${datumText(bis)}',
+                      tr(abgelaufen
+                          ? trx('⚠️ abgelaufen am {}', [datumText(bis)])
+                          : trx('gültig bis {}', [datumText(bis)])),
                       style: text.titleSmall?.copyWith(
                           color: abgelaufen
                               ? Theme.of(context).colorScheme.error

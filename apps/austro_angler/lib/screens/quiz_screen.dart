@@ -90,10 +90,10 @@ class _FischQuizScreenState extends State<FischQuizScreen> {
             child: Column(
               mainAxisSize: MainAxisSize.min,
               children: [
-                Text(_punkte >= 8 ? '🏆' : _punkte >= 5 ? '🐟' : '📚',
+                Text(tr(_punkte >= 8 ? '🏆' : _punkte >= 5 ? '🐟' : '📚'),
                     style: const TextStyle(fontSize: 64)),
-                Text('$_punkte von $_runden richtig', style: text.headlineSmall),
-                Text('Dein Rekord: $_rekord'),
+                Text(trx('{} von {} richtig', [_punkte, _runden]), style: text.headlineSmall),
+                Text(trx('Dein Rekord: {}', [_rekord])),
                 const SizedBox(height: 24),
                 FilledButton(
                   onPressed: () => setState(_neu),
@@ -144,14 +144,14 @@ class _FischQuizScreenState extends State<FischQuizScreen> {
             ),
           if (_gewaehlt != null) ...[
             const SizedBox(height: 8),
-            Text(_gewaehlt == richtig ? 'Richtig! 🎉' : 'Das war: ${richtig.name}',
+            Text(tr(_gewaehlt == richtig ? 'Richtig! 🎉' : trx('Das war: {}', [richtig.name])),
                 style: text.titleMedium, textAlign: TextAlign.center),
             T(richtig.merkmale, textAlign: TextAlign.center),
             const SizedBox(height: 12),
             FilledButton(onPressed: _weiter, child: const T('Weiter')),
           ],
           const SizedBox(height: 12),
-          Text('Punkte: $_punkte · Rekord: $_rekord',
+          Text(trx('Punkte: {} · Rekord: {}', [_punkte, _rekord]),
               textAlign: TextAlign.center),
         ],
       ),
