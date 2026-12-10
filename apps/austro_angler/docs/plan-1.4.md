@@ -51,3 +51,12 @@ Reihenfolge: **erst 6 neue Sprachen** (pt, da, sv, uk, bg, sr → 20 Sprachen),
 - **Köder-Tipps:** pro Fisch und Jahreszeit, plus Erfahrungen der Community.
 - **Lizenz-Erinnerung:** Ablaufdatum der Fischerkarte/Lizenz speichern und rechtzeitig erinnern.
 - **Fangverbot-Alarm:** Warnung beim Eintragen, wenn der Fisch gerade Schonzeit hat oder untermaßig ist.
+
+## Update Gewinne (Feedback)
+- Premium bleibt fester Teil der Gewinne, dazu kommen wechselnde Sammel-Gewinne
+  (Monats-Pokal, Saison-Design, Titel, Sammelkarte, Sponsorpreise).
+- Monatsthema passend zur Saison; die Stufe (Bronze/Silber/Gold) wird erst am
+  Monatsende nach Teilnehmern und Stärke der Fänge festgelegt; Mindestgröße pro Platz.
+- Keine Noten oder Bewertungen bei Fängen im Profil.
+- **Admin: Premium verschenken** – für 1 Monat, 1 Jahr oder **lebenslang**
+  (z. B. für Freunde), jederzeit widerrufbar. Läuft über das Konto, nicht über Google Play.
