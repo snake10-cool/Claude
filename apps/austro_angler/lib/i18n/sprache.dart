@@ -1,36 +1,59 @@
 import 'package:flutter/material.dart';
 
 import 'en.dart';
+import 'uebersetzungen.dart';
 
 /// Sprache der App. Deutsch ist die Ausgangssprache: Jeder Text steht im Code
-/// auf Deutsch, Übersetzungen liegen in `en.dart` (Deutsch → Englisch).
-/// Fehlt eine Übersetzung, erscheint einfach der deutsche Text.
+/// auf Deutsch, Übersetzungen liegen in `uebersetzungen.dart`
+/// (Deutsch → andere Sprache). Fehlt eine Übersetzung, kommt Englisch,
+/// sonst der deutsche Text.
 enum Sprache {
   system('Wie das Handy', null),
   de('Deutsch', Locale('de')),
-  en('English', Locale('en'));
+  en('English', Locale('en')),
+  it('Italiano', Locale('it')),
+  sl('Slovenščina', Locale('sl')),
+  hr('Hrvatski', Locale('hr')),
+  hu('Magyar', Locale('hu')),
+  cs('Čeština', Locale('cs')),
+  sk('Slovenčina', Locale('sk')),
+  pl('Polski', Locale('pl')),
+  ro('Română', Locale('ro')),
+  fr('Français', Locale('fr')),
+  es('Español', Locale('es')),
+  nl('Nederlands', Locale('nl')),
+  tr('Türkçe', Locale('tr'));
 
   const Sprache(this.titel, this.locale);
   final String titel;
 
-  /// `null` = Sprache des Handys (Deutsch, sonst Englisch).
+  /// `null` = Sprache des Handys (falls unterstützt, sonst Englisch).
   final Locale? locale;
 }
 
-const sprachLocales = [Locale('de'), Locale('en')];
+final sprachLocales = [
+  for (final s in Sprache.values)
+    if (s.locale != null) s.locale!,
+];
 
-/// Handy-Sprache → App-Sprache: Deutsch bleibt Deutsch, alles andere Englisch.
-Locale spracheAufloesen(Locale? handy, Iterable<Locale> _) =>
-    handy?.languageCode == 'de' ? const Locale('de') : const Locale('en');
+/// Handy-Sprache → App-Sprache: unterstützte Sprachen bleiben, sonst Englisch.
+Locale spracheAufloesen(Locale? handy, Iterable<Locale> _) {
+  final code = handy?.languageCode;
+  return sprachLocales.firstWhere((l) => l.languageCode == code,
+      orElse: () => const Locale('en'));
+}
 
-/// Aktuell angezeigte Sprache ('de' oder 'en'). Setzt die App beim Bauen.
+/// Aktuell angezeigte Sprache (z. B. 'de', 'en'). Setzt die App beim Bauen.
 String sprachCode = 'de';
 
 bool get englisch => sprachCode == 'en';
 
 /// Übersetzt einen deutschen Text in die aktuelle Sprache.
-String tr(String deutsch) =>
-    englisch ? (en[deutsch] ?? en[deutsch.trim()] ?? deutsch) : deutsch;
+String tr(String deutsch) {
+  if (sprachCode == 'de') return deutsch;
+  String? suche(Map<String, String>? m) => m?[deutsch] ?? m?[deutsch.trim()];
+  return suche(uebersetzungen[sprachCode]) ?? suche(en) ?? deutsch;
+}
 
 /// Übersetzt eine Vorlage mit `{}`-Platzhaltern, z. B.
 /// `trx('{} Fänge', [5])` → „5 Fänge“ / „5 catches“.

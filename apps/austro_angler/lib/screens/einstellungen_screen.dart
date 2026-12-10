@@ -73,14 +73,16 @@ class _EinstellungenScreenState extends State<EinstellungenScreen> {
                   const SizedBox(height: 12),
                   T('Sprache · Language', style: text.titleSmall),
                   const SizedBox(height: 4),
-                  SegmentedButton<Sprache>(
-                    showSelectedIcon: false,
-                    segments: [
+                  DropdownButton<Sprache>(
+                    isExpanded: true,
+                    value: speicher.sprache,
+                    items: [
                       for (final s in Sprache.values)
-                        ButtonSegment(value: s, label: T(s.titel)),
+                        DropdownMenuItem(value: s, child: T(s.titel)),
                     ],
-                    selected: {speicher.sprache},
-                    onSelectionChanged: (s) => speicher.spracheSetzen(s.first),
+                    onChanged: (s) {
+                      if (s != null) speicher.spracheSetzen(s);
+                    },
                   ),
                 ],
               ),
