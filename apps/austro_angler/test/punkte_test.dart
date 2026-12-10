@@ -1,3 +1,5 @@
+import 'package:austro_angler/data/haeufigkeit.dart';
+import 'package:austro_angler/models/bundesland.dart';
 import 'package:austro_angler/models/fang.dart';
 import 'package:austro_angler/services/punkte.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -45,5 +47,22 @@ void main() {
         lessThanOrEqualTo(10 * fangPunkte(_f('rotauge', 34), jetzt: jetzt)));
     expect(punkteSumme([_f('hecht', 70), _f('hecht', 70)], jetzt: jetzt),
         fangPunkte(_f('hecht', 70), jetzt: jetzt));
+  });
+  test('Seltenheit nach Gewässer: Huchen in der Donau selten, Brachse häufig', () {
+    double s(String art, String gew, Bundesland l) => seltenheitGeschaetzt(Fang(
+        id: art, fischId: art, datum: DateTime(2027), gewaesser: gew,
+        bundesland: l.name));
+    expect(s('huchen', 'Donau', Bundesland.noe), greaterThan(1.8));
+    expect(s('brachse', 'Donau', Bundesland.noe), lessThan(0.8));
+    expect(s('reinanke', 'Attersee', Bundesland.ooe), lessThan(0.8));
+    expect(s('zander', 'Attersee', Bundesland.ooe), greaterThan(1.5));
+    // Gleiche Art, anderes Gewässer: Hecht im Forellenbach ist selten.
+    expect(s('hecht', 'Lammer', Bundesland.sbg),
+        greaterThan(s('hecht', 'Irrsee', Bundesland.ooe)));
+  });
+  test('Community-Fänge verschieben die Schätzung', () {
+    expect(anteilGemischt(0.1, 0, 0), closeTo(0.1, 1e-9));
+    expect(anteilGemischt(0.1, 50, 100), greaterThan(0.3));
+    expect(seltenheitsFaktor(0.01, 10), 2.5);
   });
 }

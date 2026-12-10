@@ -8,6 +8,7 @@ import 'package:latlong2/latlong.dart';
 import '../models/fang.dart';
 import 'wettfischen.dart';
 import 'punkte.dart';
+import 'seltenheit.dart';
 import '../i18n/sprache.dart';
 
 /// Ein Wunsch oder eine Meldung.
@@ -767,6 +768,7 @@ class FangDienst {
     required String Function(DateTime monat) challengeFisch,
   }) async {
     final oeffentlich = alle.where((f) => f.oeffentlich).toList();
+    final faktoren = await seltenheit.fuer(oeffentlich);
     final jetzt = DateTime.now();
     final monate = [DateTime(jetzt.year, jetzt.month),
       DateTime(jetzt.year, jetzt.month - 1)];
@@ -781,8 +783,8 @@ class FangDienst {
       final monat = e.key == 'gesamt'
           ? null
           : monate.firstWhere((m) => monatsSchluessel(m) == e.key);
-      final eintrag = _rangEintrag(
-          e.value, name, verein, monat == null ? null : challengeFisch(monat));
+      final eintrag = _rangEintrag(e.value, name, verein,
+          monat == null ? null : challengeFisch(monat), faktoren);
       final json = jsonEncode(eintrag);
       final schluessel = '$uid/${e.key}';
       if (_zuletztGeschrieben[schluessel] == json) continue;
@@ -807,8 +809,8 @@ class FangDienst {
 
   final _altEntfernt = <String>{};
 
-  static Map<String, Object?> _rangEintrag(
-      List<Fang> f, String name, String verein, String? challengeFisch) {
+  static Map<String, Object?> _rangEintrag(List<Fang> f, String name,
+      String verein, String? challengeFisch, Map<String, double> faktoren) {
     var groesster = 0.0;
     var petri = 0;
     Fang? bester;
@@ -830,7 +832,7 @@ class FangDienst {
       'arten': f.map((x) => x.fischId).toSet().length,
       'groesster': groesster,
       'petri': petri,
-      'punkte': punkteSumme(f),
+      'punkte': punkteSumme(f, seltenheit: faktoren),
       'groesste': groesste,
       'challenge': bester == null
           ? null

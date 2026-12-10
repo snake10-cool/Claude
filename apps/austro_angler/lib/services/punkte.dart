@@ -3,8 +3,10 @@ import 'dart:math';
 import '../data/fische.dart';
 import '../data/gewicht.dart';
 import '../data/groessen.dart';
+import '../data/haeufigkeit.dart';
 import '../models/bundesland.dart';
 import '../models/fang.dart';
+import '../models/gewaesser.dart';
 
 /// Ergebnis der automatischen Fang-Prüfung.
 enum Pruefstufe {
@@ -66,6 +68,10 @@ Pruefung fangPruefen(Fang f, {DateTime? jetzt}) {
   if (fisch != null && fisch.ausgestorben) {
     auffaellig.add('Art gilt als ausgestorben');
   }
+  final land = Bundesland.ausName(f.bundesland);
+  if (land != null && !kommtVor(f.fischId, land)) {
+    auffaellig.add('Art kommt in ${land.name} sonst nicht vor');
+  }
   if (auffaellig.isNotEmpty && !f.hatFoto) {
     grob.add('Ungewöhnlicher Fang ohne Foto');
   }
@@ -83,12 +89,13 @@ const monatsStaerke = <int, double>{
 /// Punkte für einen Fang. Gleich fair für alle Länder: gerechnet wird
 /// relativ zur Art (Länge ÷ typische Länge), nicht in absoluten cm.
 ///
-/// [anteilImGewaesser]: Anteil dieser Art an allen Fängen im Gewässer
-/// (0–1), falls bekannt – seltene Arten im Gewässer zählen mehr.
+/// [seltenheit]: Seltenheits-Faktor der Art *in diesem Gewässer* (0,6–2,5,
+/// siehe `seltenheit.dart`, mit Community-Fängen). Fehlt er, wird er aus
+/// den Fachdaten geschätzt ([seltenheitGeschaetzt]).
 ///
 /// Punkte werden nie angezeigt als „Note“ für einen Fang – sie entscheiden
 /// nur im Hintergrund die Reihenfolge der Rangliste.
-int fangPunkte(Fang f, {double? anteilImGewaesser, DateTime? jetzt}) {
+int fangPunkte(Fang f, {double? seltenheit, DateTime? jetzt}) {
   final p = fangPruefen(f, jetzt: jetzt);
   if (!p.zaehlt) return 0;
   final g = fischGroessen[f.fischId] ?? (30, 100, 2);
@@ -96,22 +103,26 @@ int fangPunkte(Fang f, {double? anteilImGewaesser, DateTime? jetzt}) {
   // Geschont / untermaßig / geschützt zählt nur, wenn zurückgesetzt.
   if (!f.zurueckgesetzt && !_entnahmeErlaubt(f)) return 0;
 
-  final basis = 10.0 + 5 * (g.$3 - 1); // 10 … 30
+  const basis = 20.0;
   final l = f.laengeCm;
   final groesse = l == null
       ? 0.5
       : pow((l / g.$1).clamp(0.3, 2.2), 1.5).toDouble(); // typisch = 1
   final monat = monatsStaerke[f.datum.month] ?? 1.0;
-  final gewaesser = anteilImGewaesser == null
-      ? 1.0
-      : anteilImGewaesser < 0.05
-          ? 1.3
-          : anteilImGewaesser < 0.15
-              ? 1.15
-              : 1.0;
+  final selten = seltenheit ?? seltenheitGeschaetzt(f);
   final foto = f.hatFoto ? 1.0 : 0.5;
   final zurueck = f.zurueckgesetzt ? 1.1 : 1.0;
-  return max(1, (basis * groesse * monat * gewaesser * foto * zurueck).round());
+  return max(1, (basis * selten * groesse * monat * foto * zurueck).round());
+}
+
+/// Seltenheit nur aus Fachdaten (Gewässername + Bundesland), ohne
+/// Community-Fänge und ohne die Gewässerliste.
+double seltenheitGeschaetzt(Fang f, {GewaesserTyp? typ, List<String> fischarten = const []}) {
+  final land = Bundesland.ausName(f.bundesland);
+  final arten = artenImGewaesser(
+      land: land, typ: typ, name: f.gewaesser, fischarten: fischarten);
+  return seltenheitsFaktor(
+      anteilGeschaetzt(f.fischId, arten, land), arten.length);
 }
 
 bool _entnahmeErlaubt(Fang f) {
@@ -135,13 +146,16 @@ const maxFaengeProTag = 10;
 
 /// Summe der Punkte eines Anglers: doppelte Einträge (gleiche Art, Länge,
 /// Tag) zählen einmal, pro Tag nur die besten [maxFaengeProTag].
-int punkteSumme(Iterable<Fang> faenge, {DateTime? jetzt}) {
+int punkteSumme(Iterable<Fang> faenge,
+    {Map<String, double> seltenheit = const {}, DateTime? jetzt}) {
   final gesehen = <String>{};
   final proTag = <String, List<int>>{};
   for (final f in faenge) {
     final tag = '${f.datum.year}-${f.datum.month}-${f.datum.day}';
     if (!gesehen.add('$tag|${f.fischId}|${f.laengeCm}')) continue;
-    proTag.putIfAbsent(tag, () => []).add(fangPunkte(f, jetzt: jetzt));
+    proTag
+        .putIfAbsent(tag, () => [])
+        .add(fangPunkte(f, seltenheit: seltenheit[f.id], jetzt: jetzt));
   }
   var summe = 0;
   for (final l in proTag.values) {
