@@ -1351,7 +1351,7 @@ const itTexte = <String, String>{
   'niedrig': 'basso',
   'noch nicht': 'non ancora',
   'noch nicht gefangen': 'non ancora catturato',
-  'noch {} {} geschont': 'ancora {} protetto {}',
+  'noch {} {} geschont': 'protetto ancora per {} {}',
   'offen': 'aperto',
   'offen · Schonzeit in {} Tagen': 'aperto · divieto tra {} giorni',
   'prüfen': 'verifica',

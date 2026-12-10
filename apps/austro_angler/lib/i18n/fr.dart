@@ -1362,7 +1362,7 @@ const frTexte = <String, String>{
   'niedrig': 'bas',
   'noch nicht': 'pas encore',
   'noch nicht gefangen': 'pas encore pêché',
-  'noch {} {} geschont': 'encore {} protégé {}',
+  'noch {} {} geschont': 'protégé encore {} {}',
   'offen': 'ouvert',
   'offen · Schonzeit in {} Tagen': 'ouvert · fermeture dans {} jours',
   'prüfen': 'vérifier',

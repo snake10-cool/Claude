@@ -1362,7 +1362,7 @@ const esTexte = <String, String>{
   'niedrig': 'bajo',
   'noch nicht': 'aún no',
   'noch nicht gefangen': 'aún no capturado',
-  'noch {} {} geschont': 'aún {} protegido {}',
+  'noch {} {} geschont': 'protegido {} {} más',
   'offen': 'abierto',
   'offen · Schonzeit in {} Tagen': 'abierto · veda en {} días',
   'prüfen': 'comprobar',

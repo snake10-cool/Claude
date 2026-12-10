@@ -1332,7 +1332,7 @@ const en = <String, String>{
   'niedrig': 'low',
   'noch nicht': 'not yet',
   'noch nicht gefangen': 'not caught yet',
-  'noch {} {} geschont': 'protected {} for {} more',
+  'noch {} {} geschont': 'protected for {} more {}',
   'offen': 'open',
   'offen · Schonzeit in {} Tagen': 'open · closed season in {} days',
   'prüfen': 'check',
