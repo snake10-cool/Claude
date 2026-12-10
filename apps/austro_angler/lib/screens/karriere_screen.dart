@@ -226,7 +226,7 @@ class _KarriereScreenState extends State<KarriereScreen>
                   builder: (context, _) => _konfetti.isAnimating
                       ? CustomPaint(
                           size: Size.infinite,
-                          painter: _KonfettiMaler(_konfetti.value))
+                          painter: KonfettiMaler(_konfetti.value))
                       : const SizedBox.shrink(),
                 ),
               ),
@@ -666,8 +666,8 @@ class _RingMaler extends CustomPainter {
 }
 
 /// Konfetti in Rot-Weiß-Rot und Türkis, einmal beim Level-up.
-class _KonfettiMaler extends CustomPainter {
-  _KonfettiMaler(this.t);
+class KonfettiMaler extends CustomPainter {
+  KonfettiMaler(this.t);
 
   final double t;
   static final _teile = List.generate(70, (i) {
@@ -702,5 +702,5 @@ class _KonfettiMaler extends CustomPainter {
   }
 
   @override
-  bool shouldRepaint(_KonfettiMaler alt) => alt.t != t;
+  bool shouldRepaint(KonfettiMaler alt) => alt.t != t;
 }

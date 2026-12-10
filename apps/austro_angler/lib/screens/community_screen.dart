@@ -8,6 +8,8 @@ import '../services/fang_dienst.dart';
 import '../services/konto.dart';
 import 'fangbuch_screen.dart';
 import 'melden.dart';
+import 'monats_screen.dart';
+import '../services/monatswertung.dart';
 import 'profil_screen.dart';
 import 'aktivitaeten_screen.dart';
 import 'challenge_screen.dart';
@@ -510,6 +512,15 @@ class _RanglisteState extends State<_Rangliste> {
   bool _gesamt = false;
   final _cache = <String, Future<Map<String, RangEintrag>>>{};
 
+  @override
+  void initState() {
+    super.initState();
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      final uid = KontoScope.of(context)?.uid;
+      if (uid != null && mounted) gewinnFeiern(context, uid);
+    });
+  }
+
   String get _zeitraum =>
       _gesamt ? 'gesamt' : FangDienst.monatsSchluessel(DateTime.now());
 
@@ -584,6 +595,18 @@ class _RanglisteState extends State<_Rangliste> {
           return ListView(
             padding: const EdgeInsets.all(12),
             children: [
+              Card(
+                color: Theme.of(context).colorScheme.tertiaryContainer,
+                child: ListTile(
+                  leading: Text(monatsthemen[DateTime.now().month]!.emoji,
+                      style: const TextStyle(fontSize: 28)),
+                  title: const T('🏆 Monatsgewinne'),
+                  subtitle: const T('Top 50 gewinnen – Thema, Preise und Stand'),
+                  trailing: const Icon(Icons.chevron_right),
+                  onTap: () => Navigator.of(context).push(MaterialPageRoute(
+                      builder: (_) => const MonatsScreen())),
+                ),
+              ),
               Wrap(
                 spacing: 8,
                 runSpacing: 8,
