@@ -24,7 +24,7 @@ class Monatsthema {
 /// Eingebaute Themen pro Monat. Der Admin kann sie in `konfig/gewinne`
 /// (Feld `themen.{yyyy-mm}`) überschreiben.
 const monatsthemen = <int, Monatsthema>{
-  1: Monatsthema('❄️', 'Eis & Winterruhe', 'Wer im Jänner fängt, zählt doppelt – Wintermonate geben mehr Punkte.'),
+  1: Monatsthema('❄️', 'Eis & Winterruhe', 'Im Jänner zu fangen ist schwer – Wintermonate geben mehr Punkte.'),
   2: Monatsthema('🧊', 'Letzte Kälte', 'Aalrutte, Hecht im Winter, Forellen in offenen Gewässern.'),
   3: Monatsthema('🌱', 'Frühlingserwachen', 'Das Wasser wird wärmer – die ersten Raubfische werden aktiv.'),
   4: Monatsthema('🌸', 'Aprilwetter', 'Wechselhaftes Wetter, beißfreudige Friedfische.'),
@@ -90,21 +90,22 @@ int premiumTage(int platz, Stufe s) {
   return g < 0 ? 0 : _premiumTage[g][s.index];
 }
 
-/// Sammelstücke je Gruppe. Saison-Design ändert sich mit dem Monatsthema.
+/// Sammelstücke je Gruppe. Trophäe, Abzeichen und Saison-Design tragen
+/// das Emoji des Monatsthemas ([t]).
 List<String> sammelstuecke(int platz, Monatsthema t) => switch (gruppe(platz)) {
       0 => [
-          '🏆 Monats-Trophäe ${t.emoji}',
+          '🏆 Monats-Trophäe',
           '👑 Titel „Angler des Monats“ am Namen',
           '🎴 Sammelkarte des Fangs',
           '🖼️ Saison-Design: Rahmen, App-Symbol und Karten-Marker',
         ],
       1 => [
-          '🏅 Monats-Abzeichen ${t.emoji}',
+          '🏅 Monats-Abzeichen',
           '🎴 Sammelkarte des Fangs',
           '🖼️ Saison-Rahmen',
         ],
-      2 => ['🏅 Monats-Abzeichen ${t.emoji}', '🖼️ Saison-Rahmen'],
-      3 => ['🎖️ Teilnehmer-Abzeichen ${t.emoji}', '✨ Bonus-XP für die Angel-Karriere'],
+      2 => ['🏅 Monats-Abzeichen', '🖼️ Saison-Rahmen'],
+      3 => ['🎖️ Teilnehmer-Abzeichen', '✨ Bonus-XP für die Angel-Karriere'],
       _ => const [],
     };
 

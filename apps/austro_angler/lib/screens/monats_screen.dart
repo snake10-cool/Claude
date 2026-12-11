@@ -98,7 +98,7 @@ class _MonatsScreenState extends State<MonatsScreen> {
                         _premiumText(g),
                         for (final s in sammelstuecke(
                             const [1, 4, 6, 11][g], d.thema))
-                          tr(s),
+                          '${tr(s)} ${d.thema.emoji}',
                         if (d.sponsor[g] case final sp?) '🎁 $sp',
                       ].join('\n')),
                     ),
@@ -348,7 +348,8 @@ class _GewinnDialogState extends State<_GewinnDialog>
         content: Text([
           trx('Stufe: {} {}', [widget.stufe.emoji, tr(widget.stufe.name)]),
           if (tage > 0) trx('⭐ {} Tage Premium sind schon gutgeschrieben.', [tage]),
-          for (final s in sammelstuecke(widget.ich.platz, widget.thema)) tr(s),
+          for (final s in sammelstuecke(widget.ich.platz, widget.thema))
+            '${tr(s)} ${widget.thema.emoji}',
         ].join('\n')),
         actions: [
           FilledButton(
