@@ -1,5 +1,6 @@
 import '../i18n/sprache.dart';
 import 'bundesland.dart';
+import '../data/regeln_ausland.dart';
 
 /// Ein Tag im Jahr (ohne Jahreszahl), z. B. 16.9.
 class Tag {
@@ -166,7 +167,10 @@ class Fisch {
   final Map<Bundesland, Regel> regeln;
 
   Regel regel(Bundesland land) =>
-      regelKorrekturen[id]?[land] ?? regeln[land] ?? const Regel.unbekannt();
+      regelKorrekturen[id]?[land] ??
+      regeln[land] ??
+      regelnAusland[id]?[land] ??
+      const Regel.unbekannt();
 }
 
 /// Ganze Kalendertage von [a] bis [b] – in UTC gerechnet, sonst fehlt über

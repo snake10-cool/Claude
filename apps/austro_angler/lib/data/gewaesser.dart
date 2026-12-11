@@ -475,6 +475,37 @@ const _immer = 'Immer zwei Dinge: eine amtliche Fischerkarte (oder '
     'Gastkarte) UND eine Erlaubnis (Lizenz/Tageskarte) für das Gewässer.';
 
 const fischerkarten = <Fischerkarte>[
+  Fischerkarte(Bundesland.bayern, [
+    'Immer zwei Dinge: einen Fischereischein UND einen Erlaubnisschein '
+        '(Tageskarte/Lizenz) für das Gewässer.',
+    'Mit Prüfung: staatliche Fischerprüfung, dann Fischereischein bei der '
+        'Gemeinde. Jugendfischereischein ab 10 Jahren.',
+    'Gäste aus dem Ausland: Bei der Gemeinde (untere Fischereibehörde) nach '
+        'einem befristeten Fischereischein fragen – eigene Fischerkarte und '
+        'Prüfungsnachweis mitnehmen.',
+    'Schonzeiten: AVBayFiG (gesetze-bayern.de); Bezirk und Erlaubnisschein '
+        'können strenger sein.',
+    'Alle Angaben ohne Gewähr – vor der Reise prüfen.',
+  ]),
+  Fischerkarte(Bundesland.suedtirol, [
+    'Immer zwei Dinge: eine amtliche Fischereilizenz (bzw. die des '
+        'Heimatlands) UND eine Tages- oder Wochenkarte des Reviers.',
+    'Karten gibt es bei den Fischereivereinen, im Tourismusbüro und oft online.',
+    'Die Marmorierte Forelle ist ganzjährig geschützt.',
+    'Regeln (Fangzahl, Köder, Schonzeit) stehen auf der Revierkarte und '
+        'gehen vor.',
+    'Alle Angaben ohne Gewähr – vor der Reise prüfen.',
+  ]),
+  Fischerkarte(Bundesland.trentino, [
+    'Licenza di pesca (Provinz Trient) bzw. Fischereischein des '
+        'Heimatlands UND ein Tagesschein (permesso) des Vereins.',
+    'Tagesscheine bei den Fischereivereinen (Associazioni pescatori), oft '
+        'auch im Tourismusbüro.',
+    'Die Marmorierte Forelle ist geschützt.',
+    'Schonzeiten nach dem Calendario ittico der Provinz – auf dem '
+        'Tagesschein stehen die Regeln des Reviers.',
+    'Alle Angaben ohne Gewähr – vor der Reise prüfen.',
+  ]),
   Fischerkarte(Bundesland.wien, [
     _immer,
     'Mit Prüfung: Wiener Fischerkarte.',

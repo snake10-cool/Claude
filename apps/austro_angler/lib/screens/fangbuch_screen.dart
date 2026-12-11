@@ -320,7 +320,8 @@ class FangKarte extends StatelessWidget {
     ].join(' · ');
     final ort = [
       if (fang.gewaesser.isNotEmpty) fang.gewaesser,
-      if (fang.bundesland.isNotEmpty) fang.bundesland,
+      if (fang.bundesland.isNotEmpty)
+        '${Bundesland.ausName(fang.bundesland)?.flagge ?? ''} ${tr(fang.bundesland)}'.trim(),
     ].join(', ');
 
     final geschichte = fang.geschichte.isNotEmpty;

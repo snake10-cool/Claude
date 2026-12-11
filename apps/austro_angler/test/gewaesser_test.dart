@@ -26,7 +26,7 @@ void main() {
   test('Alle Gewässer Österreichs werden geladen und zugeordnet', () async {
     await alleGewaesser.laden();
     expect(alleGewaesser.liste.length, greaterThan(20000));
-    expect(alleGewaesser.bezirke.keys.length, Bundesland.values.length);
+    expect(alleGewaesser.bezirke.keys.length, Bundesland.mitOrtsdaten.length);
     expect(alleGewaesser.bezirke[Bundesland.ooe], contains('Braunau'));
     expect(alleGewaesser.gemeindenVon(Bundesland.ooe, 'Braunau'),
         contains('Mattighofen'));

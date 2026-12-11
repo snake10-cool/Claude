@@ -86,7 +86,7 @@ class BundeslandWahl extends StatelessWidget {
       expandedInsets: EdgeInsets.zero,
       dropdownMenuEntries: [
         for (final b in Bundesland.values)
-          DropdownMenuEntry(value: b, label: b.name),
+          DropdownMenuEntry(value: b, label: '${b.flagge} ${tr(b.name)}'),
       ],
       onSelected: (b) {
         if (b != null) speicher.bundeslandSetzen(b);

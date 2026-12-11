@@ -23,6 +23,7 @@ import 'groessen.dart';
 /// Zusammengestellt aus den Verbreitungsangaben der Roten Liste Österreich,
 /// Landesfischereiverbänden und Gewässerberichten (GZÜV). Ohne Gewähr.
 const landHaeufigkeit = <String, String>{
+  'marmorierte_forelle': '000000000',
   'bachforelle': '242455555',
   'regenbogenforelle': '343444444',
   'seeforelle': '010332233',
@@ -292,7 +293,8 @@ int imLand(String fischId, Bundesland? land) {
   if (land == null) return 6 - (fischGroessen[fischId]?.$3 ?? 3);
   final s = landHaeufigkeit[fischId];
   if (s == null) return 2;
-  return int.parse(s[land.index]);
+  if (land.index < s.length) return int.parse(s[land.index]);
+  return int.parse(ausland[fischId]?[land.index - s.length] ?? '${6 - (fischGroessen[fischId]?.$3 ?? 3)}');
 }
 
 /// Häufigkeiten (1–5) aller Arten, die im Gewässer zu erwarten sind.
@@ -362,3 +364,28 @@ double seltenheitsFaktor(double anteil, int artenZahl) {
 
 /// Ob eine Art im Bundesland überhaupt vorkommt (sonst: Prüfung auffällig).
 bool kommtVor(String fischId, Bundesland? land) => imLand(fischId, land) > 0;
+
+/// Häufigkeit in den Nachbarregionen: Bayern, Südtirol, Trentino.
+/// Fehlt eine Art, gilt die allgemeine Seltenheit (`groessen.dart`).
+const ausland = <String, String>{
+  'bachforelle': '444', 'regenbogenforelle': '444', 'seeforelle': '211',
+  'bachsaibling': '333', 'seesaibling': '211', 'aesche': '322',
+  'huchen': '100', 'reinanke': '412', 'hecht': '423', 'zander': '312',
+  'flussbarsch': '523', 'wels': '301', 'aalrutte': '312', 'karpfen': '523',
+  'schleie': '423', 'brachse': '412', 'barbe': '411', 'nase': '200',
+  'aitel': '523', 'rapfen': '200', 'rotauge': '523', 'rotfeder': '423',
+  'laube': '412', 'giebel': '312', 'karausche': '211', 'perlfisch': '100',
+  'kaulbarsch': '301', 'aal': '311', 'koppe': '444', 'elritze': '444',
+  'schmerle': '422', 'gruendling': '412', 'schwarzmundgrundel': '300',
+  'kesslergrundel': '200', 'zingel': '100', 'streber': '100',
+  'schraetzer': '100', 'sterlet': '100', 'hasel': '311', 'nerfling': '200',
+  'zobel': '100', 'zope': '100', 'guester': '301', 'russnase': '200',
+  'frauennerfling': '100', 'donaukaulbarsch': '100', 'bitterling': '201',
+  'moderlieschen': '211', 'schneider': '200', 'marmorgrundel': '100',
+  'stichling': '211', 'sonnenbarsch': '212', 'graskarpfen': '211',
+  'goldfisch': '222', 'seelaube': '000', 'sandfelchen': '100',
+  'kleine_maraene': '100', 'namaycush': '000', 'hausen': '000',
+  'sternhausen': '000', 'glattdick': '000', 'waxdick': '000',
+  'semling': '000', 'hundsfisch': '000', 'wolgazander': '000',
+  'marmorierte_forelle': '033',
+};

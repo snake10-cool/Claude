@@ -89,4 +89,5 @@ const fischGroessen = <String, (int, int, int)>{
   'flussgrundel': (11, 20, 3),
   'nackthalsgrundel': (10, 16, 3),
   'neunstachler': (5, 9, 4),
+  'marmorierte_forelle': (45, 125, 5),
 };

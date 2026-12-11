@@ -65,7 +65,7 @@ class _HeimatScreenState extends State<HeimatScreen> {
               label: const T('Bundesland'),
               menuHeight: 460,
               dropdownMenuEntries: [
-                for (final b in Bundesland.values)
+                for (final b in Bundesland.mitOrtsdaten)
                   DropdownMenuEntry(value: b, label: b.name),
               ],
               onSelected: (b) => setState(() {

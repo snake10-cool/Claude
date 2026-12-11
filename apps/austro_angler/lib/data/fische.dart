@@ -167,6 +167,23 @@ const fische = <Fisch>[
     },
   ),
   Fisch(
+    id: 'marmorierte_forelle',
+    name: 'Marmorierte Forelle',
+    familie: 'Lachsfische (Salmoniden)',
+    merkmale: 'Typisches Marmor-Muster aus olivgrünen und dunklen Wellenlinien '
+        'statt roter Punkte. Großer Kopf, wird über 1 m lang.',
+    lebensraum: 'Flüsse südlich der Alpen (Etsch, Eisack, Rienz, Sarca) – '
+        'in Österreich nicht heimisch.',
+    koeder: 'Ganzjährig geschützt in Südtirol und Trentino – nicht gezielt '
+        'befischen, sofort schonend zurücksetzen.',
+    raubfisch: true,
+    geschuetzt: true,
+    regeln: {
+      _ooe: Regel.ganzjaehrig(),
+      _sbg: Regel.ganzjaehrig(),
+    },
+  ),
+  Fisch(
     id: 'bachsaibling',
     name: 'Bachsaibling',
     familie: 'Lachsfische (Salmoniden)',
