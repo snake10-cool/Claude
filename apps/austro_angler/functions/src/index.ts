@@ -222,3 +222,68 @@ export const petri = onRequest(
     }
   },
 );
+
+// ---------------------------------------------------------------------------
+// Gewinner-E-Mail: Wenn der Admin einen Monat vergibt (konfig/gewinne →
+// ergebnisse.<monat>), bekommt jeder Sieger eine E-Mail an die Adresse seines
+// Kontos. Versand per SMTP; das Passwort liegt nur im Secret Manager.
+// Einrichtung: siehe functions/README.md.
+// ---------------------------------------------------------------------------
+import { onDocumentWritten } from "firebase-functions/v2/firestore";
+import nodemailer from "nodemailer";
+
+import { mailText, neueMonate, siegerLesen } from "./gewinner";
+
+const SMTP_PASSWORT = defineSecret("SMTP_PASSWORT");
+/** Absender-Adresse und Login, z. B. das App-Postfach (in .env: MAIL_ABSENDER=...). */
+const MAIL_ABSENDER = defineString("MAIL_ABSENDER");
+const SMTP_HOST = defineString("SMTP_HOST", { default: "mail.gmx.net" });
+const SMTP_PORT = defineInt("SMTP_PORT", { default: 587 });
+
+export const gewinnerMail = onDocumentWritten(
+  {
+    document: "konfig/gewinne",
+    region: "europe-west3",
+    secrets: [SMTP_PASSWORT],
+    maxInstances: 1,
+  },
+  async (event) => {
+    const vorher = event.data?.before.data()?.ergebnisse;
+    const nachher = event.data?.after.data()?.ergebnisse;
+    const monate = neueMonate(vorher, nachher);
+    if (monate.length === 0) return;
+
+    const transport = nodemailer.createTransport({
+      host: SMTP_HOST.value(),
+      port: SMTP_PORT.value(),
+      secure: SMTP_PORT.value() === 465,
+      auth: { user: MAIL_ABSENDER.value(), pass: SMTP_PASSWORT.value() },
+    });
+
+    for (const monat of monate) {
+      let gesendet = 0;
+      for (const s of siegerLesen(nachher[monat]?.sieger)) {
+        try {
+          const email = (await getAuth().getUser(s.uid)).email;
+          if (!email) continue;
+          const { betreff, text } = mailText(s, monat);
+          await transport.sendMail({
+            from: `Austro Angler <${MAIL_ABSENDER.value()}>`,
+            to: email,
+            subject: betreff,
+            text,
+          });
+          gesendet++;
+        } catch (e) {
+          logger.warn("Gewinner-Mail fehlgeschlagen", { monat, uid: s.uid, fehler: String(e) });
+        }
+      }
+      // Merken, damit spätere Änderungen am Dokument keine zweite Mail auslösen.
+      await event.data!.after.ref.set(
+        { ergebnisse: { [monat]: { mailGesendet: true, mailAnzahl: gesendet } } },
+        { merge: true },
+      );
+      logger.info("Gewinner-Mails verschickt", { monat, gesendet });
+    }
+  },
+);

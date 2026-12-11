@@ -58,3 +58,26 @@ Bei Ablehnungen durch die Sicherheitsfilter springt bei Opus und Sonnet automati
 - `src/petri.ts`: Prompts, JSON-Schema für die Foto-Antwort und Eingabeprüfung
 - `src/arten.ts`: Artenliste, automatisch erzeugt mit `dart run tool/arten_export.dart`. Nach Änderungen an `lib/data/fische.dart` neu erzeugen
 - Tests ohne Netz und ohne Kosten: `npm test`
+
+# Gewinner-E-Mail – Cloud Function `gewinnerMail`
+
+Wenn du als Admin einen Monat vergibst (Monatswertung → Vergeben), bekommt jeder Sieger eine E-Mail an die Adresse seines Kontos: Platz, Punkte und den Hinweis, dass der Gewinn in der App gutgeschrieben ist. Danach markiert die Funktion den Monat mit `mailGesendet`, damit niemand eine zweite Mail bekommt.
+
+Der Versand läuft über SMTP, standardmäßig über GMX (`mail.gmx.net`, Port 587).
+
+## Einrichten (einmalig, im Ordner `apps/austro_angler`)
+
+1. **SMTP bei GMX freischalten**: GMX-Webmail → Einstellungen → POP3/IMAP → „Senden und Empfangen via externes Programm“ erlauben.
+2. **Absender eintragen**: Lege die Datei `functions/.env` an und schreib diese Zeile hinein: `MAIL_ABSENDER=<App-Postfach>`. Die Datei kommt nicht ins Repo.
+3. **Passwort als Secret speichern**:
+   ```
+   firebase functions:secrets:set SMTP_PASSWORT
+   ```
+4. **Hochladen**:
+   ```
+   cd functions && npm ci && npm test && cd ..
+   firebase deploy --only functions:gewinnerMail,hosting
+   ```
+   `hosting` lädt gleichzeitig die Webseiten hoch, also Datenschutz, Impressum und Konto löschen.
+
+Ein anderer Mail-Dienst geht genauso: Trag in `.env` `SMTP_HOST` und `SMTP_PORT` ein.
