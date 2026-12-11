@@ -1,7 +1,12 @@
 Versionshinweise für Google Play – Update 1.1 (max. 500 Zeichen)
 (Beim Release: pubspec.yaml auf version: 1.1.0+<nächste Nummer> stellen.)
+(Vorher: Data safety um „Name, Adresse (optional, Gewinnversand)“ ergänzen
+und datenschutz.html deployen – siehe docs/play-store.md.)
 
 <de-DE>
-NEU: „Darf ich …?“ – frag einfach, wie du redest: „Darf ich morgen am Inn einen 45-cm-Zander mitnehmen?“ Antwort sofort aus Schonzeit & Brittelmaß, auch offline (Premium).
-Außerdem: Heute-Startseite, Zielfisch-Modus, Gewässer folgen, eigene Wettfischen mit Code, Arten-Sammelalbum, Gewicht schätzen, Benachrichtigungen, Fang-Link teilen, CSV-Export und Updates direkt in der App.
+NEU in 1.1: Monatsgewinne für die Top 50 mit Monatsthema! Faire Rangliste mit Punkten – Länge im Vergleich zur Art und Seltenheit im Gewässer – plus cm-Rekorde pro Fischart. Jetzt auch Bayern, Südtirol & Trentino mit Schonzeiten und Lizenz-Infos. 20 Sprachen. Außerdem: Urlaubsmodus, Fangverbot-Alarm, Köder-Tipp des Tages und Grenzgewässer-Hinweise.
 </de-DE>
+
+<en-US>
+NEW in 1.1: monthly prizes for the top 50 with a monthly theme! A fair points ranking – length compared to the species and rarity in the water – plus cm records per species. Now also Bavaria, South Tyrol & Trentino with closed seasons and licence info. 20 languages. Plus: holiday mode, fishing-ban alert, bait tip of the day and border-water hints.
+</en-US>

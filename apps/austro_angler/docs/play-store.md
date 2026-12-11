@@ -127,6 +127,7 @@ Alle Angaben ohne Gewähr – es gelten immer das Landesfischereigesetz und die 
 |----------|---------|----------|-------|
 | Persönliche Infos → E-Mail-Adresse | ja | Pflicht | Kontoverwaltung |
 | Persönliche Infos → Nutzer-IDs (@Name, ID) | ja | Pflicht | App-Funktionen, Kontoverwaltung |
+| Persönliche Infos → Name, Adresse (ab 1.1, nur Gewinner von Sachpreisen) | ja | optional | App-Funktionen (Gewinnversand) |
 | Fotos und Videos → Fotos | ja | optional | App-Funktionen |
 | Fotos und Videos → Videos (mit Ton) | ja | optional | App-Funktionen |
 | Nachrichten → andere Nachrichten in der App (Kommentare) | ja | optional | App-Funktionen |
