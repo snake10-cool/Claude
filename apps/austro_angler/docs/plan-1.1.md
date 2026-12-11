@@ -71,3 +71,34 @@ Reihenfolge: **erst 6 neue Sprachen** (pt, da, sv, uk, bg, sr → 20 Sprachen),
 - **Automatische Prüfung** der Fänge (Plausibilität: Länge/Gewicht passend zur Art,
   Foto vorhanden, Datum, Schonzeit/Brittelmaß, Doppel-Fänge). Nur Auffälliges
   landet beim Admin; der Rest wird automatisch gewertet.
+
+## Stand (11.12.2026, nachts)
+
+Erledigt (alles committet mit [skip ci], kein Build, kein Deploy):
+- 6 neue Sprachen (pt, da, sv, uk, bg, sr), insgesamt 20 Sprachen.
+- Rangliste nach Punkten, cm-Tab pro Fischart, automatische Fang-Prüfung
+  (`lib/services/punkte.dart`).
+- Seltenheit pro Gewässer: Häufigkeit je Bundesland, Fachwerte für ca. 60
+  große Gewässer, Gewässertyp als Fallback, echte Community-Fänge über
+  Firestore-`count()` (`lib/data/haeufigkeit.dart`, `lib/services/seltenheit.dart`).
+- Monatsgewinne: Thema, Stufe am Monatsende, Top-50-Preise, Admin-Vergabe,
+  Sponsor-Preise, Konfetti (`lib/screens/monats_screen.dart`).
+- Admin: Premium schenken (1 Monat/1 Jahr/lebenslang), widerrufen.
+- Fangverbot-Alarm, Köder-Tipp des Tages, Urlaubsmodus.
+- Regionen Bayern, Südtirol, Trentino: Regeln (Bayern nach AVBayFiG, Südtirol
+  teilweise und als „bitte prüfen“ markiert, Trentino offen), Lizenz-Infos,
+  Flagge pro Fang, Marmorierte Forelle, Grenzgewässer-Hinweis,
+  Prüfungsfragen Bayern.
+- Übersetzungen aller neuen Texte (UI in 19 Sprachen, Inhalte auf Englisch).
+
+Offen:
+- Gewässer und Orte für Bayern, Südtirol und Trentino aus OpenStreetMap.
+  Braucht einen Lauf des Gewässer-Workflows bzw. eine Netzwerk-Freigabe.
+- Regeln Südtirol/Trentino aus dem amtlichen Text prüfen. Braucht eine
+  Netzwerk-Freigabe für provinz.bz.it bzw. provincia.tn.it.
+- Ortsnamen DE/IT umschaltbar (sobald es Südtiroler Gewässer gibt).
+- Bild der Marmorierten Forelle (Wikimedia war gerade gesperrt).
+- E-Mail an Gewinner: braucht eine Cloud Function und einen Mail-Dienst, vorher fragen.
+- Store-Name „Austro Angler – AT & mehr“ in der Play Console eintragen
+  (macht Jasmin).
+- Datenschutz/Data safety: Adresse bei Sachpreisen ergänzen.
