@@ -6,6 +6,7 @@ import '../data/fische.dart';
 import '../data/gewaesser.dart';
 import '../main.dart';
 import '../models/fang.dart';
+import '../models/bundesland.dart';
 import '../models/gewaesser.dart';
 import '../services/alle_gewaesser.dart';
 import '../services/fang_dienst.dart';
@@ -468,6 +469,10 @@ class GewaesserDetail extends StatelessWidget {
           if (g.hinweis != null) ...[
             const SizedBox(height: 12),
             HinweisKarte(g.hinweis!, icon: Icons.warning_amber),
+          ],
+          if (grenzHinweis(g) case final h?) ...[
+            const SizedBox(height: 12),
+            HinweisKarte(h, icon: Icons.flag_outlined),
           ],
           const SizedBox(height: 12),
           if (funktionAn('wetter')) ...[
@@ -1750,3 +1755,30 @@ class _WassertempKarteState extends State<WassertempKarte> {
     );
   }
 }
+
+/// Grenzgewässer: Abschnitte, an denen auf der anderen Seite andere Regeln
+/// und eine andere Lizenz gelten. Schlüssel: Name → (Länder, Nachbar).
+const _grenzGewaesser = <String, (Set<Bundesland>, String)>{
+  'inn': ({Bundesland.ooe, Bundesland.tirol}, 'Bayern (Deutschland)'),
+  'salzach': ({Bundesland.sbg, Bundesland.ooe}, 'Bayern (Deutschland)'),
+  'saalach': ({Bundesland.sbg}, 'Bayern (Deutschland)'),
+  'donau': ({Bundesland.ooe}, 'Bayern (Deutschland)'),
+  'bodensee': ({Bundesland.vbg}, 'Deutschland und der Schweiz'),
+  'rhein': ({Bundesland.vbg}, 'der Schweiz'),
+  'march': ({Bundesland.noe}, 'der Slowakei bzw. Tschechien'),
+  'thaya': ({Bundesland.noe}, 'Tschechien'),
+  'mur': ({Bundesland.stmk}, 'Slowenien'),
+  'neusiedler see': ({Bundesland.bgld}, 'Ungarn'),
+};
+
+/// Hinweis für Grenzgewässer, sonst null.
+String? grenzHinweis(Gewaesser g) {
+  final e = _grenzGewaesser[g.name.trim().toLowerCase()];
+  if (e == null || !e.$1.contains(g.land)) return null;
+  return trx(
+      'Grenzgewässer: Teile davon grenzen an {}. Dort gelten andere '
+      'Schonzeiten, Mindestmaße und Lizenzen – nur auf der Seite fischen, '
+      'für die deine Karte gilt.',
+      [tr(e.$2)]);
+}
+
