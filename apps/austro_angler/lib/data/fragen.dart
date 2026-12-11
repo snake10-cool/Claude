@@ -354,3 +354,89 @@ const pruefungsfragen = <Frage>[
     'Fremde Fischarten aussetzen',
   ], 'Zur Hege gehören z. B. Besatz, Schonzeiten und Lebensraumschutz.'),
 ];
+
+/// Übungsfragen für die Fischerprüfung in Bayern (Recht nach BayFiG und
+/// AVBayFiG, Stand 1.6.2025). Ersetzen im Prüfungsmodus die
+/// österreichischen Rechtsfragen, wenn Bayern gewählt ist.
+const pruefungsfragenBayern = <Frage>[
+  Frage('Recht Bayern', 'Was brauchst du in Bayern zum Angeln?', [
+    'Einen Fischereischein und einen Erlaubnisschein für das Gewässer',
+    'Nur einen Erlaubnisschein',
+    'Nur einen Fischereischein',
+    'Nichts, wenn man den Fisch zurücksetzt',
+  ], 'Der Fischereischein erlaubt das Fischen allgemein, der Erlaubnisschein '
+      'des Berechtigten gilt für ein bestimmtes Gewässer.'),
+  Frage('Recht Bayern', 'Wo bekommst du in Bayern den Fischereischein?', [
+    'Bei der Gemeinde (Wohnsitzgemeinde)',
+    'Beim Angelgeschäft',
+    'Beim Fischereiverein',
+    'Bei der Polizei',
+  ], 'Nach bestandener Fischerprüfung stellt die Gemeinde den '
+      'Fischereischein aus.'),
+  Frage('Recht Bayern', 'Ab welchem Alter gibt es den Jugendfischereischein?', [
+    'Ab 10 Jahren',
+    'Ab 6 Jahren',
+    'Ab 14 Jahren',
+    'Ab 16 Jahren',
+  ], 'Kinder und Jugendliche ab 10 Jahren können ohne Prüfung einen '
+      'Jugendfischereischein bekommen und in Begleitung fischen.'),
+  Frage('Recht Bayern', 'Welches Schonmaß hat der Hecht in Bayern?', [
+    '50 cm',
+    '40 cm',
+    '45 cm',
+    '60 cm',
+  ], 'Hecht: Schonzeit 15. Februar bis 30. April, Schonmaß 50 cm '
+      '(AVBayFiG).'),
+  Frage('Recht Bayern', 'Wann ist die Äsche in Bayern geschont?', [
+    '1. Januar bis 30. April',
+    '1. Oktober bis 15. März',
+    '15. Februar bis 30. April',
+    'Gar nicht',
+  ], 'Äsche: Schonzeit 1. Januar bis 30. April, Schonmaß 35 cm.'),
+  Frage('Recht Bayern', 'Welches Schonmaß hat die Bachforelle in Bayern?', [
+    '26 cm',
+    '22 cm',
+    '30 cm',
+    '35 cm',
+  ], 'Bachforelle: Schonzeit 1. Oktober bis 15. März, Schonmaß 26 cm. '
+      'Bezirke können mehr verlangen, z. B. Mittelfranken 28 cm.'),
+  Frage('Recht Bayern', 'Welches Schonmaß hat der Huchen in Bayern?', [
+    '90 cm',
+    '70 cm',
+    '60 cm',
+    '50 cm',
+  ], 'Huchen: Schonzeit 15. Februar bis 30. Juni, Schonmaß 90 cm '
+      '(Donaugebiet).'),
+  Frage('Recht Bayern', 'Wann ist der Zander in Bayern geschont?', [
+    '15. Februar bis 30. April',
+    '1. Mai bis 30. Juni',
+    '1. Januar bis 30. April',
+    'Ganzjährig',
+  ], 'Zander: Schonzeit 15. Februar bis 30. April, Schonmaß 50 cm.'),
+  Frage('Recht Bayern', 'Welches Schonmaß hat der Karpfen in Bayern?', [
+    '35 cm',
+    '25 cm',
+    '40 cm',
+    'Keines',
+  ], 'Der Karpfen hat in Bayern keine Schonzeit, aber ein Schonmaß von 35 cm.'),
+  Frage('Recht Bayern', 'Wie wird das Schonmaß gemessen?', [
+    'Von der Kopfspitze bis zum Ende der zusammengelegten Schwanzflosse',
+    'Von der Kopfspitze bis zum Beginn der Schwanzflosse',
+    'Vom Auge bis zur Schwanzflosse',
+    'Nur der Rumpf ohne Kopf',
+  ], 'So steht es in § 11 AVBayFiG.'),
+  Frage('Recht Bayern', 'Was steht über den Regeln der AVBayFiG?', [
+    'Der Erlaubnisschein kann strengere Schonzeiten und -maße festlegen',
+    'Der Erlaubnisschein darf die Schonzeiten aufheben',
+    'Vereinsregeln gelten nie',
+    'Im Urlaub gelten keine Regeln',
+  ], 'Bezirksverordnungen und Erlaubnisschein dürfen strenger sein – '
+      'immer den Schein lesen.'),
+  Frage('Recht Bayern', 'Welches Schonmaß hat der Aal in Bayern?', [
+    '50 cm',
+    '35 cm',
+    '40 cm',
+    '60 cm',
+  ], 'Aal: Schonmaß 50 cm; im Elbe-, Rhein- und Wesergebiet zusätzlich '
+      'Schonzeit 1. Oktober bis 31. Dezember.'),
+];

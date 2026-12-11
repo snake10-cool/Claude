@@ -416,14 +416,23 @@ Map<String, List<FaqEintrag>> aktuelleFaq([List<FernFaq>? korrekturen]) {
 }
 
 /// Prüfungsfragen mit Fern-Korrekturen: Ersetzen, Ausblenden, Ergänzen.
-List<Frage> aktuelleFragen([List<FernFrage>? korrekturen]) {
+/// Mit [land] Bayern kommen die bayerischen Rechtsfragen statt der
+/// österreichischen.
+List<Frage> aktuelleFragen([List<FernFrage>? korrekturen, Bundesland? land]) {
   final k = korrekturen ?? fernKonfig.daten.quiz;
+  final basis = land == Bundesland.bayern
+      ? [
+          for (final f in pruefungsfragen)
+            if (f.thema != 'Recht') f,
+          ...pruefungsfragenBayern,
+        ]
+      : pruefungsfragen;
   final ersetzen = {
     for (final e in k)
       if (e.ersetzt != null) e.ersetzt!: e,
   };
   final ergebnis = <Frage>[];
-  for (final f in pruefungsfragen) {
+  for (final f in basis) {
     final x = ersetzen.remove(f.text);
     if (x == null) {
       ergebnis.add(f);

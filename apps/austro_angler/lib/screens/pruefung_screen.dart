@@ -28,7 +28,7 @@ class _PruefungScreenState extends State<PruefungScreen> {
 
   void _start() {
     setState(() {
-      _runde = (aktuelleFragen()..shuffle(_zufall))
+      _runde = (aktuelleFragen(null, SpeicherScope.of(context).bundesland)..shuffle(_zufall))
           .take(_fragenProRunde)
           .toList();
       _nummer = 0;
@@ -84,7 +84,7 @@ class _PruefungScreenState extends State<PruefungScreen> {
         const Icon(Icons.school, size: 72),
         const SizedBox(height: 16),
         Text(
-          trx('{} Übungsfragen zu Fischkunde, Gewässern, Geräten, Tierschutz und Recht.', [aktuelleFragen().length]),
+          trx('{} Übungsfragen zu Fischkunde, Gewässern, Geräten, Tierschutz und Recht.', [aktuelleFragen(null, SpeicherScope.of(context).bundesland).length]),
           textAlign: TextAlign.center,
         ),
         const SizedBox(height: 8),

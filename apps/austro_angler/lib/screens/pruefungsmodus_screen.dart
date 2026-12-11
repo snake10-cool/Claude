@@ -24,7 +24,7 @@ class PruefungsModusScreen extends StatefulWidget {
 class _PruefungsModusScreenState extends State<PruefungsModusScreen> {
   final _zufall = Random();
   late final List<Frage> _fragen =
-      (aktuelleFragen()..shuffle(_zufall)).take(_anzahl).toList();
+      (aktuelleFragen(null, SpeicherScope.of(context).bundesland)..shuffle(_zufall)).take(_anzahl).toList();
   late final List<List<String>> _antworten = [
     for (final f in _fragen) List.of(f.antworten)..shuffle(_zufall),
   ];
