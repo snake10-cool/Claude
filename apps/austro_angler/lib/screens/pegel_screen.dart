@@ -194,6 +194,7 @@ class _PegelScreenState extends State<PegelScreen> {
                       icon: const Icon(Icons.delete_outline),
                       onPressed: () async {
                         await pegelDienst.abbestellen(a);
+                        if (!mounted) return;
                         setState(() => _abos = pegelDienst.abos());
                       },
                     ),

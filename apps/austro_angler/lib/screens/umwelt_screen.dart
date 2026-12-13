@@ -161,6 +161,7 @@ class _UmweltScreenState extends State<UmweltScreen> {
           const SizedBox(height: 8),
           TextField(
             controller: _gewaesser,
+            maxLength: 200,
             decoration: InputDecoration(labelText: tr('Gewässer (optional)')),
           ),
           const SizedBox(height: 8),

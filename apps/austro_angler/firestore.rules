@@ -555,7 +555,11 @@ service cloud.firestore {
             && d.adminName is string && d.adminName.size() <= 30;
       }
       allow read: if angemeldet();
+      // Nur automatische IDs (20 Zeichen) – sonst könnte man ein Dokument
+      // mit der ID eines eingebauten Vereins (z. B. „sac-mattig“) anlegen
+      // und dessen Termine schreiben.
       allow create: if angemeldet() && !gesperrt()
+          && vereinId.matches('^[A-Za-z0-9]{20}$')
           && request.resource.data.admin == request.auth.uid
           && gueltigerVerein(request.resource.data);
       allow update: if angemeldet()

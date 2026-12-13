@@ -89,21 +89,33 @@ class _WiegelisteScreenState extends State<WiegelisteScreen> {
         ],
       ),
     );
-    if (aktion == 'loeschen') {
-      await wettfischenDienst.wiegungLoeschen(widget.w.id, e.id);
-    } else if (aktion == 'speichern') {
-      await wettfischenDienst.wiegungSetzen(
-        widget.w.id,
-        WiegeEintrag(
-          id: e.id,
-          name: e.name,
-          uid: e.uid,
-          gewichtG: int.tryParse(gewicht.text.trim()) ?? e.gewichtG,
-          stueck: int.tryParse(stueck.text.trim()) ?? e.stueck,
-          laengsterCm:
-              double.tryParse(laenge.text.trim().replaceAll(',', '.')) ?? 0,
-        ),
-      );
+    try {
+      if (aktion == 'loeschen') {
+        await wettfischenDienst.wiegungLoeschen(widget.w.id, e.id);
+      } else if (aktion == 'speichern') {
+        // Grenzen wie in den Firestore-Regeln, sonst wird abgelehnt.
+        final g = int.tryParse(gewicht.text.trim()) ?? e.gewichtG;
+        final s = int.tryParse(stueck.text.trim()) ?? e.stueck;
+        final l =
+            double.tryParse(laenge.text.trim().replaceAll(',', '.')) ?? 0;
+        if (g < 0 || g > 1000000 || s < 0 || s > 1000 || l < 0 || l > 300) {
+          if (mounted) meldung(context, 'Bitte gültige Werte eingeben.');
+          return;
+        }
+        await wettfischenDienst.wiegungSetzen(
+          widget.w.id,
+          WiegeEintrag(
+            id: e.id,
+            name: e.name,
+            uid: e.uid,
+            gewichtG: g,
+            stueck: s,
+            laengsterCm: l,
+          ),
+        );
+      }
+    } catch (err) {
+      if (mounted) meldung(context, trx('Hat nicht geklappt: {}', ['$err']));
     }
   }
 

@@ -82,6 +82,7 @@ Future<void> startbildschirmAktualisieren(Speicher speicher,
       await HomeWidget.saveWidgetData<String>('titel', '🎣 Austro Angler');
       await HomeWidget.saveWidgetData<String>(
           'text', tr('Das Widget kommt mit einem der nächsten Updates.'));
+      await HomeWidget.saveWidgetData<String>('stand', '');
       await HomeWidget.updateWidget(androidName: 'AnglerWidget');
       return;
     }
