@@ -21,6 +21,11 @@ service cloud.firestore {
           && request.auth.token.email_verified == true;
     }
 
+    // Vom Admin gesperrt: darf nichts mehr posten oder kommentieren.
+    function gesperrt() {
+      return exists(/databases/$(database)/documents/gesperrt/$(request.auth.uid));
+    }
+
     // Felder, die ein Fang haben darf.
     function gueltigerFang(d) {
       return d.keys().hasOnly(['fischId', 'laengeCm', 'gewichtG', 'gewaesser',
@@ -50,6 +55,10 @@ service cloud.firestore {
           && request.resource.data.name is string
           && request.resource.data.name.matches('^[a-z0-9_.]{3,20}$');
       allow delete: if ich(uid);
+      // Admin setzt anstößige Namen zurück.
+      allow update: if istAdmin()
+          && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['name'])
+          && request.resource.data.name.matches('^[a-z0-9_.]{3,20}$');
 
       // Freundesliste: nur der Besitzer.
       // Beim Annehmen einer Anfrage darf der Annehmende auch beim
@@ -159,16 +168,38 @@ service cloud.firestore {
           && name.matches('^[a-z0-9_.]{3,20}$')
           && request.resource.data.keys().hasOnly(['uid'])
           && request.resource.data.uid == request.auth.uid;
-      allow delete: if angemeldet() && resource.data.uid == request.auth.uid;
+      allow delete: if (angemeldet() && resource.data.uid == request.auth.uid)
+          || istAdmin();
+      allow create: if istAdmin()
+          && name.matches('^[a-z0-9_.]{3,20}$')
+          && request.resource.data.keys().hasOnly(['uid']);
+    }
+
+    // Gesperrte Konten: alle lesen (die App zeigt es an), nur der Admin setzt.
+    match /gesperrt/{uid} {
+      allow read: if true;
+      allow write: if istAdmin()
+          && (request.resource == null
+              || request.resource.data.keys().hasOnly(['grund', 'seit']));
     }
 
     // Öffentliche Fänge: alle dürfen lesen.
     match /faenge/{fangId} {
       allow read: if true;
 
-      allow create: if angemeldet()
+      allow create: if angemeldet() && !gesperrt()
           && gueltigerFang(request.resource.data)
           && request.resource.data.petriHeil.size() == 0;
+
+      // Admin korrigiert einen Fang (nur diese Angaben).
+      allow update: if istAdmin()
+          && request.resource.data.diff(resource.data).affectedKeys()
+               .hasOnly(['fischId', 'laengeCm', 'gewichtG', 'gewaesser', 'notiz'])
+          && request.resource.data.fischId is string
+          && request.resource.data.gewaesser is string
+          && request.resource.data.gewaesser.size() <= 100
+          && request.resource.data.notiz is string
+          && request.resource.data.notiz.size() <= 500;
 
       // Besitzer bearbeitet seinen Fang (ohne die Petri-Heil-Liste).
       allow update: if ich(resource.data.uid)
@@ -194,7 +225,7 @@ service cloud.firestore {
       // Kommentare unter öffentlichen Fängen.
       match /kommentare/{kommentarId} {
         allow read: if true;
-        allow create: if angemeldet()
+        allow create: if angemeldet() && !gesperrt()
             && request.resource.data.keys()
                  .hasOnly(['uid', 'nutzerName', 'text', 'erstellt'])
             && request.resource.data.uid == request.auth.uid

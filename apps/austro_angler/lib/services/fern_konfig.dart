@@ -35,7 +35,42 @@ const fernFunktionen = <String, String>{
   'album': 'Arten-Sammelalbum',
   'fang_link': 'Fang-Link teilen',
   'csv': 'CSV-Export',
+  'punkte': 'Rangliste nach Punkten + cm pro Art',
+  'monatsgewinne': 'Monatsgewinne Top 50',
+  'urlaub': 'Urlaubsmodus',
+  'koeder_tipp': 'Köder-Tipp des Tages',
+  'fangverbot': 'Fangverbot-Alarm',
+  'ausland': 'Bayern, Südtirol, Trentino',
+  'grenzgewaesser': 'Grenzgewässer-Hinweis',
+  'neue_sprachen': '6 neue Sprachen (pt, da, sv, uk, bg, sr)',
 };
+
+/// Ab welcher App-Version eine Funktion für alle sichtbar ist. Bis der Admin
+/// diese Version freigibt (`freigabe` in `konfig/app`), ist sie aus –
+/// außer er schaltet sie einzeln ein. Fehlt der Eintrag: immer freigegeben.
+/// Die Zuordnung kommt aus dem Sortierspiel und lässt sich aus der Ferne
+/// über `versionen: {punkte: '1.5'}` ändern.
+const fernFunktionVersion = <String, String>{
+  'punkte': '1.4',
+  'monatsgewinne': '1.4',
+  'urlaub': '1.4',
+  'koeder_tipp': '1.4',
+  'fangverbot': '1.4',
+  'ausland': '1.4',
+  'grenzgewaesser': '1.4',
+  'neue_sprachen': '1.4',
+};
+
+/// Vergleicht Versionen wie „1.10“ > „1.9“.
+int versionVergleich(String a, String b) {
+  final x = a.split('.'), y = b.split('.');
+  for (var i = 0; i < x.length || i < y.length; i++) {
+    final m = i < x.length ? int.tryParse(x[i]) ?? 0 : 0;
+    final n = i < y.length ? int.tryParse(y[i]) ?? 0 : 0;
+    if (m != n) return m.compareTo(n);
+  }
+  return 0;
+}
 
 typedef FernBanner = ({String id, String text, bool warnung});
 typedef GewaesserKorrektur = ({LatLng? position, String? hinweis});
@@ -81,7 +116,25 @@ class FernDaten {
     this.faq = const [],
     this.quiz = const [],
     this.koeder = const {},
+    this.freigabe,
+    this.versionen = const {},
   });
+
+  /// Höchste freigegebene Version (z. B. „1.4“); `null` = nur bis 1.3.
+  final String? freigabe;
+
+  /// Aus der Ferne geänderte Zuordnung Funktion → Version.
+  final Map<String, String> versionen;
+
+  String? versionVon(String funktion) =>
+      versionen[funktion] ?? fernFunktionVersion[funktion];
+
+  /// Ist die Version der Funktion schon freigegeben?
+  bool freigegeben(String funktion) {
+    final v = versionVon(funktion);
+    if (v == null) return true;
+    return versionVergleich(v, freigabe ?? '1.3') <= 0;
+  }
 
   final Set<String> aus;
 
@@ -170,6 +223,13 @@ class FernDaten {
       faq: _faq(d['faq']),
       quiz: _quiz(d['quiz']),
       koeder: _koeder(d['koeder']),
+      freigabe: d['freigabe'] is String ? d['freigabe'] as String : null,
+      versionen: {
+        if (d['versionen'] is Map)
+          for (final e in (d['versionen'] as Map).entries)
+            if (e.key is String && e.value is String)
+              e.key as String: e.value as String,
+      },
     );
   }
 
@@ -322,24 +382,38 @@ class FernKonfig extends ChangeNotifier {
     notifyListeners();
   }
 
-  bool an(String funktion) => fernOptIn.contains(funktion)
-      ? daten.ein.contains(funktion) && !daten.aus.contains(funktion)
-      : !daten.aus.contains(funktion);
+  bool an(String funktion) {
+    if (daten.aus.contains(funktion)) return false;
+    if (daten.ein.contains(funktion)) return true;
+    if (fernOptIn.contains(funktion)) return false;
+    return daten.freigegeben(funktion);
+  }
 
   // ── Nur Admin (siehe Regeln) ──
 
-  Future<void> funktionSetzen(String funktion, {required bool an}) =>
-      fernOptIn.contains(funktion)
-          ? _doc.set({
-              'an': an
-                  ? FieldValue.arrayUnion([funktion])
-                  : FieldValue.arrayRemove([funktion]),
-              'aus': FieldValue.arrayRemove([funktion]),
-            }, SetOptions(merge: true))
-          : _doc.set({
+  /// Schaltet eine Funktion ausdrücklich ein oder aus (gilt vor der Version).
+  Future<void> funktionSetzen(String funktion, {required bool an}) => _doc.set({
+        'an': an
+            ? FieldValue.arrayUnion([funktion])
+            : FieldValue.arrayRemove([funktion]),
         'aus': an
             ? FieldValue.arrayRemove([funktion])
             : FieldValue.arrayUnion([funktion]),
+      }, SetOptions(merge: true));
+
+  /// Schalter zurück auf „nach Version“.
+  Future<void> funktionNachVersion(String funktion) => _doc.set({
+        'an': FieldValue.arrayRemove([funktion]),
+        'aus': FieldValue.arrayRemove([funktion]),
+      }, SetOptions(merge: true));
+
+  /// Gibt alle Funktionen bis einschließlich [version] frei.
+  Future<void> freigabeSetzen(String version) =>
+      _doc.set({'freigabe': version}, SetOptions(merge: true));
+
+  /// Ordnet eine Funktion einer anderen Version zu.
+  Future<void> versionSetzen(String funktion, String version) => _doc.set({
+        'versionen': {funktion: version},
       }, SetOptions(merge: true));
 
   Future<void> bannerSetzen(String text, {required bool warnung}) =>
@@ -455,3 +529,10 @@ List<String>? koederTippsFuer(String fischId) =>
 
 /// Kurzform für Widgets: ob eine Funktion gerade an ist.
 bool funktionAn(String funktion) => fernKonfig.an(funktion);
+
+/// Länder/Regionen zur Auswahl: Bayern, Südtirol, Trentino erst, wenn
+/// „ausland“ freigegeben ist. Das gewählte Land bleibt immer dabei.
+List<Bundesland> sichtbareLaender([Bundesland? gewaehlt]) => [
+      for (final b in Bundesland.values)
+        if (b.oesterreich || b == gewaehlt || funktionAn('ausland')) b,
+    ];

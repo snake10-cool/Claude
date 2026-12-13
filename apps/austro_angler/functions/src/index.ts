@@ -287,3 +287,94 @@ export const gewinnerMail = onDocumentWritten(
     }
   },
 );
+
+// ── Konten verwalten (nur Admin) ──
+// POST {aktion: 'liste'} → alle Konten mit E-Mail und letzter Anmeldung.
+// POST {aktion: 'loeschen', uid} → Konto mit allen Daten endgültig löschen.
+
+const ADMIN_EMAIL = "snakejoni10@yahoo.com";
+
+export const kontoAdmin = onRequest(
+  { region: "europe-west3", timeoutSeconds: 300, memory: "512MiB", maxInstances: 2 },
+  async (req, res) => {
+    if (req.method !== "POST") {
+      res.status(405).json({ fehler: "nur POST" });
+      return;
+    }
+    const token = (req.get("Authorization") ?? "").replace(/^Bearer\s+/i, "");
+    try {
+      const t = await getAuth().verifyIdToken(token);
+      if (t.email?.toLowerCase() !== ADMIN_EMAIL || t.email_verified !== true) {
+        res.status(403).json({ fehler: "nur Admin" });
+        return;
+      }
+    } catch {
+      res.status(401).json({ fehler: "anmelden" });
+      return;
+    }
+    const db = getFirestore();
+    const aktion = (req.body ?? {})["aktion"];
+
+    if (aktion === "liste") {
+      const konten: Record<string, unknown>[] = [];
+      let seite: string | undefined;
+      do {
+        const r = await getAuth().listUsers(1000, seite);
+        for (const u of r.users) {
+          konten.push({
+            uid: u.uid,
+            email: u.email ?? null,
+            erstellt: u.metadata.creationTime
+              ? new Date(u.metadata.creationTime).toISOString() : null,
+            letzteAnmeldung: u.metadata.lastSignInTime
+              ? new Date(u.metadata.lastSignInTime).toISOString() : null,
+          });
+        }
+        seite = r.pageToken;
+      } while (seite && konten.length < 20000);
+      const profile = await db.collection("nutzer").get();
+      const p = new Map(profile.docs.map((d) => [d.id, d.data()]));
+      for (const k of konten) {
+        const d = p.get(k.uid as string);
+        k.name = (d?.name as string) ?? "";
+        k.verein = (d?.verein as string) ?? "";
+      }
+      res.json({ konten });
+      return;
+    }
+
+    if (aktion === "loeschen") {
+      const uid = (req.body ?? {})["uid"];
+      if (typeof uid !== "string" || uid.length < 5 || uid.length > 128) {
+        res.status(400).json({ fehler: "uid" });
+        return;
+      }
+      const nutzer = await db.doc(`nutzer/${uid}`).get();
+      const name = nutzer.data()?.name;
+      const faenge = await db.collection("faenge").where("uid", "==", uid).get();
+      for (const f of faenge.docs) {
+        await db.recursiveDelete(f.ref);
+        await db.doc(`fotos/${f.id}`).delete().catch(() => undefined);
+        await db.recursiveDelete(db.doc(`videos/${f.id}`)).catch(() => undefined);
+      }
+      await db.recursiveDelete(db.doc(`nutzer/${uid}`));
+      if (typeof name === "string" && name) {
+        await db.doc(`namen/${name}`).delete().catch(() => undefined);
+      }
+      for (const z of await db.collection("rangliste").listDocuments()) {
+        await z.collection("eintraege").doc(uid).delete().catch(() => undefined);
+      }
+      for (const pfad of [`premium/${uid}`, `gesperrt/${uid}`]) {
+        await db.doc(pfad).delete().catch(() => undefined);
+      }
+      await getAuth().deleteUser(uid).catch((e) => {
+        if (e?.code !== "auth/user-not-found") throw e;
+      });
+      logger.info("Konto gelöscht", { uid, faenge: faenge.size });
+      res.json({ ok: true, faenge: faenge.size });
+      return;
+    }
+
+    res.status(400).json({ fehler: "aktion" });
+  },
+);

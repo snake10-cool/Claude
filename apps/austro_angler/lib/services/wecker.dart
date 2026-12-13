@@ -6,6 +6,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 import 'package:timezone/data/latest.dart' as tz_daten;
 import 'package:timezone/timezone.dart' as tz;
 
+import '../services/fern_konfig.dart';
 import '../data/fische.dart';
 import '../models/bundesland.dart';
 import '../models/fisch.dart';
@@ -219,7 +220,7 @@ class Wecker {
     }
     // Fangverbot-Alarm: am Vortag, bevor die Schonzeit beginnt.
     id = 500;
-    for (final fischId in await fische()) {
+    for (final fischId in funktionAn('fangverbot') ? await fische() : const <String>[]) {
       final fisch = fischById(fischId);
       final regel = fisch?.regel(land);
       if (regel == null || regel.von == null || regel.istGeschont(jetzt) != false) {

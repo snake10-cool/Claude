@@ -4,6 +4,7 @@ import 'package:flutter/material.dart';
 import 'package:share_plus/share_plus.dart';
 import 'package:url_launcher/url_launcher.dart';
 
+import '../services/fern_konfig.dart';
 import '../main.dart';
 import '../data/bilder.dart';
 import '../models/bundesland.dart';
@@ -85,7 +86,7 @@ class BundeslandWahl extends StatelessWidget {
       leadingIcon: const Icon(Icons.place_outlined),
       expandedInsets: EdgeInsets.zero,
       dropdownMenuEntries: [
-        for (final b in Bundesland.values)
+        for (final b in sichtbareLaender(speicher.bundesland))
           DropdownMenuEntry(value: b, label: '${b.flagge} ${tr(b.name)}'),
       ],
       onSelected: (b) {

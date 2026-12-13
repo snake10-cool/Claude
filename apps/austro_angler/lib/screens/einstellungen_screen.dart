@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 
+import '../services/fern_konfig.dart';
 import '../i18n/sprache.dart';
 
 import '../data/fische.dart';
@@ -25,7 +26,7 @@ class _EinstellungenScreenState extends State<EinstellungenScreen> {
       builder: (context) => SimpleDialog(
         title: const T('Wohin geht der Urlaub?'),
         children: [
-          for (final b in Bundesland.values)
+          for (final b in sichtbareLaender())
             if (b != speicher.heimatLand)
               SimpleDialogOption(
                 onPressed: () => Navigator.pop(context, b),
@@ -108,6 +109,9 @@ class _EinstellungenScreenState extends State<EinstellungenScreen> {
                     value: speicher.sprache,
                     items: [
                       for (final s in Sprache.values)
+                        if (s.index <= Sprache.tr.index ||
+                            s == speicher.sprache ||
+                            funktionAn('neue_sprachen'))
                         DropdownMenuItem(value: s, child: T(s.titel)),
                     ],
                     onChanged: (s) {
@@ -118,6 +122,7 @@ class _EinstellungenScreenState extends State<EinstellungenScreen> {
               ),
             ),
           ),
+          if (funktionAn('urlaub') || speicher.imUrlaub)
           Card(
             child: ListTile(
               leading: const Icon(Icons.luggage_outlined),

@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 
+import '../services/fern_konfig.dart';
 import '../data/fische.dart';
 import '../design.dart';
 import '../main.dart';
@@ -109,7 +110,7 @@ class _RegelnScreenState extends State<RegelnScreen> {
             scrollDirection: Axis.horizontal,
             child: Row(
               children: [
-                for (final b in Bundesland.values)
+                for (final b in sichtbareLaender())
                   Padding(
                     padding: const EdgeInsets.only(right: 6),
                     child: ChoiceChip(

@@ -506,7 +506,10 @@ class _Rangliste extends StatefulWidget {
 }
 
 class _RanglisteState extends State<_Rangliste> {
-  _Wertung _wertung = _Wertung.punkte;
+  _Wertung _gewaehlt = _Wertung.punkte;
+  _Wertung get _wertung => _gewaehlt == _Wertung.punkte && !funktionAn('punkte')
+      ? _Wertung.faenge
+      : _gewaehlt;
   String _art = 'hecht';
   bool _vereine = false;
   bool _gesamt = false;
@@ -517,7 +520,9 @@ class _RanglisteState extends State<_Rangliste> {
     super.initState();
     WidgetsBinding.instance.addPostFrameCallback((_) {
       final uid = KontoScope.of(context)?.uid;
-      if (uid != null && mounted) gewinnFeiern(context, uid);
+      if (uid != null && mounted && funktionAn('monatsgewinne')) {
+        gewinnFeiern(context, uid);
+      }
     });
   }
 
@@ -595,6 +600,7 @@ class _RanglisteState extends State<_Rangliste> {
           return ListView(
             padding: const EdgeInsets.all(12),
             children: [
+              if (funktionAn('monatsgewinne'))
               Card(
                 color: Theme.of(context).colorScheme.tertiaryContainer,
                 child: ListTile(
@@ -642,15 +648,16 @@ class _RanglisteState extends State<_Rangliste> {
               const SizedBox(height: 8),
               SegmentedButton<_Wertung>(
                 showSelectedIcon: false,
-                segments: const [
-                  ButtonSegment(value: _Wertung.punkte, label: T('Punkte')),
-                  ButtonSegment(value: _Wertung.faenge, label: T('Fänge')),
-                  ButtonSegment(
+                segments: [
+                  if (funktionAn('punkte'))
+                    const ButtonSegment(value: _Wertung.punkte, label: T('Punkte')),
+                  const ButtonSegment(value: _Wertung.faenge, label: T('Fänge')),
+                  const ButtonSegment(
                       value: _Wertung.petriHeil, label: T('Petri Heil')),
-                  ButtonSegment(value: _Wertung.groesster, label: T('cm')),
+                  const ButtonSegment(value: _Wertung.groesster, label: T('cm')),
                 ],
                 selected: {_wertung},
-                onSelectionChanged: (s) => setState(() => _wertung = s.first),
+                onSelectionChanged: (s) => setState(() => _gewaehlt = s.first),
               ),
               if (_wertung == _Wertung.groesster) ...[
                 const SizedBox(height: 8),

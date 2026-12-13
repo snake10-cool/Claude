@@ -1,3 +1,4 @@
+import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:flutter/material.dart';
 
 import '../main.dart';
@@ -144,6 +145,16 @@ class _Profil extends StatelessWidget {
                     : trx('Premium bis {}', [datumText(konto.premiumBis!)])),
               ),
             ),
+          ),
+        if (konto.uid case final uid?)
+          StreamBuilder(
+            stream: FirebaseFirestore.instance.doc('gesperrt/$uid').snapshots(),
+            builder: (context, g) => g.data?.exists == true
+                ? const HinweisKarte(
+                    'Dein Konto wurde gesperrt. Du kannst nichts mehr posten '
+                    'oder kommentieren. Bei Fragen schreib uns unter Wünsche.',
+                    icon: Icons.block)
+                : const SizedBox.shrink(),
           ),
         if (konto.istAdmin)
           const Padding(

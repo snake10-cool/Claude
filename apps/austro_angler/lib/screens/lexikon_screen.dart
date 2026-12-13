@@ -5,7 +5,6 @@ import '../data/koeder.dart';
 import '../data/bilder.dart';
 import '../data/fische.dart';
 import '../data/gewaesser.dart';
-import '../models/bundesland.dart';
 import '../services/alle_gewaesser.dart';
 import '../services/fang_dienst.dart';
 import '../services/wecker.dart';
@@ -296,7 +295,7 @@ class FischDetail extends StatelessWidget {
                   _Zelle('Brittelmaß', fett: true),
                 ],
               ),
-              for (final b in Bundesland.values)
+              for (final b in sichtbareLaender())
                 TableRow(
                   children: [
                     _Zelle(b.kurz, fett: true),
@@ -321,7 +320,7 @@ class FischDetail extends StatelessWidget {
               'Landesgesetze im RIS (Rechtsinformationssystem)',
             ),
             children: [
-              for (final b in Bundesland.values)
+              for (final b in sichtbareLaender())
                 ListTile(
                   dense: true,
                   contentPadding: EdgeInsets.zero,
@@ -432,8 +431,8 @@ class _WeckerKnopfState extends State<_WeckerKnopf> {
           ],
         ),
         subtitle: Text(
-          '${trx('Erinnerung um 8 Uhr am Tag nach dem {}, wenn die Schonzeit in {} endet', [regel.bis, land.name])}\n'
-          '${tr('Dazu ein Fangverbot-Alarm am Vortag, wenn die Schonzeit beginnt.')}',
+          '${trx('Erinnerung um 8 Uhr am Tag nach dem {}, wenn die Schonzeit in {} endet', [regel.bis, land.name])}'
+          '${funktionAn('fangverbot') ? '\n${tr('Dazu ein Fangverbot-Alarm am Vortag, wenn die Schonzeit beginnt.')}' : ''}',
         ),
         value: _an ?? false,
         onChanged: _an == null

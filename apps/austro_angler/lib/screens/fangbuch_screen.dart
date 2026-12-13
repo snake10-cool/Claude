@@ -950,7 +950,7 @@ class _FangFormularState extends State<FangFormular> {
             initialValue: _land,
             decoration: InputDecoration(labelText: tr('Bundesland')),
             items: [
-              for (final b in Bundesland.values)
+              for (final b in sichtbareLaender(_land))
                 DropdownMenuItem(value: b, child: T(b.name)),
             ],
             onChanged: (v) => setState(() => _land = v!),

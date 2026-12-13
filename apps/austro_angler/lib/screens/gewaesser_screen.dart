@@ -470,7 +470,7 @@ class GewaesserDetail extends StatelessWidget {
             const SizedBox(height: 12),
             HinweisKarte(g.hinweis!, icon: Icons.warning_amber),
           ],
-          if (grenzHinweis(g) case final h?) ...[
+          if (funktionAn('grenzgewaesser') ? grenzHinweis(g) : null case final h?) ...[
             const SizedBox(height: 12),
             HinweisKarte(h, icon: Icons.flag_outlined),
           ],

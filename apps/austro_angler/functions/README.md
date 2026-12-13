@@ -81,3 +81,17 @@ Der Versand läuft über SMTP, standardmäßig über GMX (`mail.gmx.net`, Port 5
    `hosting` lädt gleichzeitig die Webseiten hoch, also Datenschutz, Impressum und Konto löschen.
 
 Ein anderer Mail-Dienst geht genauso: Trag in `.env` `SMTP_HOST` und `SMTP_PORT` ein.
+
+## Konten verwalten – Cloud Function `kontoAdmin`
+
+Damit zeigt „Admin-Panel → Konten verwalten“ auch E-Mail-Adressen und die
+letzte Anmeldung, und „Konto löschen“ funktioniert. Sperren, Premium,
+Name zurücksetzen und Fänge bearbeiten gehen schon ohne die Function,
+brauchen aber die neuen Firestore-Regeln.
+
+```bash
+cd functions && npm ci && npm test && cd ..
+firebase deploy --only functions:kontoAdmin,firestore:rules
+```
+
+Nur das Konto mit der Admin-E-Mail (bestätigt) darf die Function aufrufen.

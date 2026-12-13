@@ -117,8 +117,10 @@ class _HeuteScreenState extends State<HeuteScreen> {
             const SizedBox(height: 4),
             const _Lieblingsfische(),
             const SizedBox(height: 4),
-            const _KoederTipp(),
-            const SizedBox(height: 4),
+            if (funktionAn('koeder_tipp')) ...[
+              const _KoederTipp(),
+              const SizedBox(height: 4),
+            ],
             if (konto?.angemeldet == true && konto?.uid != null)
               StreamBuilder<List<Fang>>(
                 stream: _streamFuer(konto!.uid!),
