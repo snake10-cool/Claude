@@ -105,7 +105,7 @@ const fernFunktionVersion = <String, String>{
   'btn_kommentare': '1.0',
   'btn_petri_heil': '1.0',
   'rampenlicht': '1.0',
-  'profilrahmen': '1.0',
+  'profilrahmen': '1.1',
   'tab_heute': '1.1',
   'darf_ich': '1.1',
   'favoriten': '1.1',

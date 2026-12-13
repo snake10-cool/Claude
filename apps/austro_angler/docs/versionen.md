@@ -25,13 +25,13 @@ Fern-Steuerung, Design Hell/Dunkel, Mehrsprachig (14 Sprachen, alle
 Inhaltstexte), Inhalte-Editor, Rangliste nach Punkten, Seltenheit pro
 Gewässer, automatische Fang-Prüfung, Flagge pro Fang, Admin: Premium
 verschenken, Fangverbot-Alarm, Köder-Tipp des Tages, Marmorierte Forelle,
-Grenzgewässer-Hinweis, Profilrahmen/Titel/goldenes Symbol, Rampenlicht im
-Feed, Konten verwalten, Fixes.
+Grenzgewässer-Hinweis, Rampenlicht im Feed, Konten verwalten, Fixes.
 
 **1.1 Gewinner-Update** Premium-Abo (ab hier), Darf-ich-Check, Favoriten,
 Heute-Startseite, Monatsgewinne komplett (Thema/Stufe, Sponsorpreise,
 Konfetti, Gewinner-E-Mail, Adresse für Sachpreise + Teilnahmebedingungen),
-Urlaubsmodus, cm-Tab pro Art, Saison-Events mit Abzeichen, Bild Marmorierte
+Urlaubsmodus, cm-Tab pro Art, Profilrahmen/Titel/goldenes Symbol für die
+Top 10, Saison-Events mit Abzeichen, Bild Marmorierte
 Forelle, öffentliches Premium-Abzeichen ⭐ (Profil, Feed, Rangliste,
 Kommentare).
 
