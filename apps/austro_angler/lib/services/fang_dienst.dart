@@ -3,6 +3,7 @@ import 'dart:convert';
 import 'dart:typed_data';
 
 import 'package:cloud_firestore/cloud_firestore.dart';
+import 'gewaesser_tipps.dart';
 import 'package:latlong2/latlong.dart';
 
 import '../models/fang.dart';
@@ -1513,6 +1514,7 @@ class FangDienst {
       await weg(_db.doc('namen/${name.toLowerCase()}').delete());
     }
     await weg(_db.doc('adressen/$uid').delete());
+    await weg(gewaesserTipps.alleLoeschen(uid));
     await weg(_db.doc('nutzer/$uid').delete());
   }
 }

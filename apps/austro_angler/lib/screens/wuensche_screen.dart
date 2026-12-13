@@ -4,6 +4,7 @@ import '../main.dart';
 import '../data/fische.dart';
 import '../services/fang_dienst.dart';
 import '../services/konto.dart';
+import 'gewaesser_tipps_screen.dart';
 import 'widgets.dart';
 import '../services/abo.dart';
 import '../services/premium_abzeichen.dart';
@@ -683,6 +684,18 @@ class _SteuerungState extends State<_Steuerung> {
                     builder: (_) => const InhalteAdminScreen())),
               ),
             ),
+            if (funktionAn('gewaesser_tipps'))
+              Card(
+                child: ListTile(
+                  leading: const Icon(Icons.rate_review_outlined),
+                  title: const T('Gewässer-Tipps prüfen'),
+                  subtitle: const T('Offen, freigegeben, abgelehnt'),
+                  trailing: const Icon(Icons.chevron_right),
+                  onTap: () => Navigator.of(context).push(
+                      MaterialPageRoute<void>(
+                          builder: (_) => const GewaesserTippsAdminScreen())),
+                ),
+              ),
             Card(
               child: ListTile(
                 leading: const Icon(Icons.dataset_outlined),

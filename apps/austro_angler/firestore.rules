@@ -424,6 +424,32 @@ service cloud.firestore {
       allow read, delete: if istAdmin();
     }
 
+    // Tipps von Anglern zu Gewässern (ab 1.3): erst prüft der Admin, sichtbar
+    // sind nur freigegebene. Eigene sieht man immer (mit Status).
+    match /gewaesser_tipps/{id} {
+      allow read: if resource.data.status == 'freigegeben'
+          || ich(resource.data.uid) || istAdmin();
+      allow create: if angemeldet() && !gesperrt()
+          && request.resource.data.keys().hasOnly(['uid', 'nutzerName',
+               'gewaesserId', 'gewaesserName', 'text', 'status', 'erstellt'])
+          && request.resource.data.uid == request.auth.uid
+          && request.resource.data.status == 'offen'
+          && request.resource.data.nutzerName is string
+          && request.resource.data.nutzerName.size() <= 30
+          && request.resource.data.gewaesserId is string
+          && request.resource.data.gewaesserId.size() <= 100
+          && request.resource.data.gewaesserName is string
+          && request.resource.data.gewaesserName.size() <= 200
+          && request.resource.data.text is string
+          && request.resource.data.text.size() > 0
+          && request.resource.data.text.size() <= 300;
+      allow update: if istAdmin()
+          && request.resource.data.diff(resource.data).affectedKeys()
+               .hasOnly(['status'])
+          && request.resource.data.status in ['offen', 'freigegeben', 'abgelehnt'];
+      allow delete: if ich(resource.data.uid) || istAdmin();
+    }
+
     match /gepruefte_infos/{gewaesserId} {
       allow read: if true;
       allow write: if istAdmin();

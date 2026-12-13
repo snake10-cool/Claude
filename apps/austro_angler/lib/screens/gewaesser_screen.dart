@@ -19,6 +19,7 @@ import 'heimat_screen.dart';
 import 'konto_screen.dart';
 import 'melden.dart';
 import 'petri_screen.dart';
+import 'gewaesser_tipps_screen.dart';
 import 'widgets.dart';
 import '../services/fern_konfig.dart';
 import 'karte_screen.dart';
@@ -595,6 +596,8 @@ class GewaesserDetail extends StatelessWidget {
           ),
           const SizedBox(height: 16),
           if (KontoScope.of(context) != null) BewertungenKarte(g),
+          if (KontoScope.of(context) != null && funktionAn('gewaesser_tipps'))
+            GewaesserTippsKarte(g),
           const SizedBox(height: 16),
           Text(trx('Quelle: {} · Stand: {}', [g.quelle, g.stand]), style: text.bodySmall),
         ],
