@@ -1,12 +1,14 @@
 # Versionsplan (aus dem Sortierspiel, Stand 13.12.2026)
 
 1.0 ist die erste öffentliche Version. Alles, was einer späteren Version
-zugeordnet ist, bleibt versteckt, bis die Version freigegeben wird – entweder
-automatisch am Termin oder von Hand im Admin-Panel. Jede Funktion und
+zugeordnet ist, bleibt versteckt, bis das Google-Play-Update mit dieser
+Version kommt (`appVersion` in lib/services/fern_konfig.dart) – oder der Admin
+gibt sie aus der Ferne früher frei. Veröffentlicht wird per „Verwaltete
+Veröffentlichung“ in der Play Console am geplanten Tag. Jede Funktion und
 wichtige Knöpfe haben einen eigenen Schalter (Admin-Panel → Funktionen und
 Versionen), der die Version überstimmt.
 
-| Version | Name | Termin |
+| Version | Name | geplant |
 |---|---|---|
 | 1.0 | – | sobald der geschlossene Test durch ist |
 | 1.1 | Gewinner-Update | 19.1.2027 |

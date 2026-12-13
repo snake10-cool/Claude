@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../services/fern_konfig.dart';
 
-/// Admin: alle Schalter nach Version, Termine, Freigabe, eigene Schalter.
+/// Admin: alle Schalter nach Version, Freigabe, eigene Schalter.
 class FunktionenAdminScreen extends StatefulWidget {
   const FunktionenAdminScreen({super.key});
 
@@ -39,13 +39,10 @@ class _FunktionenAdminScreenState extends State<FunktionenAdminScreen> {
   }
 
   List<String> _versionen(FernDaten d) => {
-        '1.0', ...versionTermine.keys, ?d.freigabe,
+        '1.0', ...versionNamen.keys, ?d.freigabe,
         ...fernFunktionVersion.values, ...d.versionen.values,
-        ...d.termine.keys,
       }.toList()
         ..sort(versionVergleich);
-
-  String _datum(DateTime t) => '${t.day}.${t.month}.${t.year}';
 
   Widget _schalter(FernDaten d, String key, String name) {
     final versionen = _versionen(d);
@@ -107,8 +104,9 @@ class _FunktionenAdminScreenState extends State<FunktionenAdminScreen> {
               padding: const EdgeInsets.all(12),
               children: [
                 Text(
-                  'Funktionen späterer Versionen sind aus, bis die Version '
-                  'freigegeben ist – automatisch am Termin oder von Hand. '
+                  'Diese App ist Version $appVersion. Funktionen späterer '
+                  'Versionen kommen mit dem Google-Play-Update – oder du '
+                  'gibst sie hier früher frei. '
                   'Der Schalter rechts überstimmt das einzeln. Gilt sofort '
                   'für alle, ohne App-Update.',
                   style: text.bodySmall,
@@ -118,7 +116,7 @@ class _FunktionenAdminScreenState extends State<FunktionenAdminScreen> {
                   children: [
                     const Expanded(child: Text('Freigegeben bis Version')),
                     DropdownButton<String>(
-                      value: d.freigabe ?? '1.0',
+                      value: d.freigegebenBis,
                       items: [
                         for (final v in versionen)
                           DropdownMenuItem(value: v, child: Text(v)),
@@ -143,36 +141,12 @@ class _FunktionenAdminScreenState extends State<FunktionenAdminScreen> {
                           style: text.titleMedium,
                         ),
                       ),
-                      if (v != '1.0')
-                        TextButton.icon(
-                          icon: const Icon(Icons.event, size: 18),
-                          label: Text(d.terminVon(v) == null
-                              ? 'Termin'
-                              : _datum(d.terminVon(v)!)),
-                          onPressed: () async {
-                            final t = await showDatePicker(
-                              context: context,
-                              initialDate: d.terminVon(v) ?? DateTime.now(),
-                              firstDate: DateTime(2026),
-                              lastDate: DateTime(2030),
-                              helpText: 'Automatische Freigabe von $v',
-                            );
-                            if (t == null) return;
-                            final s =
-                                '${t.year}-${t.month.toString().padLeft(2, '0')}-${t.day.toString().padLeft(2, '0')}';
-                            await _tun(() => fernKonfig.terminSetzen(v, s),
-                                '$v am ${_datum(t)}');
-                          },
-                        ),
                     ],
                   ),
                   Text(
-                    versionVergleich(v, d.freigabe ?? '1.0') <= 0
-                        ? 'freigegeben'
-                        : (d.terminVon(v) != null &&
-                                !DateTime.now().isBefore(d.terminVon(v)!))
-                            ? 'freigegeben (Termin erreicht)'
-                            : 'noch nicht freigegeben',
+                    versionVergleich(v, d.freigegebenBis) <= 0
+                        ? 'an'
+                        : 'kommt mit Update $v',
                     style: text.bodySmall,
                   ),
                   for (final f in fernFunktionen.entries)

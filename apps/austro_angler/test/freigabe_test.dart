@@ -20,12 +20,4 @@ void main() {
     expect(d.freigegeben('urlaub'), isFalse);
     expect(d.freigegeben('darf_ich'), isTrue);
   });
-
-  test('Freigabe am Termin', () {
-    final d = FernDaten.aus({});
-    expect(d.freigegeben('darf_ich', DateTime(2027, 1, 18)), isFalse);
-    expect(d.freigegeben('darf_ich', DateTime(2027, 1, 19)), isTrue);
-    final v = FernDaten.aus({'termine': {'1.1': '2027-02-01'}});
-    expect(v.freigegeben('darf_ich', DateTime(2027, 1, 20)), isFalse);
-  });
 }

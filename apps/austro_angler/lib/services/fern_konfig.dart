@@ -84,9 +84,9 @@ const fernFunktionen = <String, String>{
 };
 
 /// Ab welcher Version eine Funktion für alle sichtbar ist (aus dem
-/// Sortierspiel, siehe docs/versionen.md). Bis die Version freigegeben ist –
-/// am Termin automatisch oder von Hand – ist sie aus, außer der Admin
-/// schaltet sie einzeln ein. Fehlt der Eintrag: immer an.
+/// Sortierspiel, siehe docs/versionen.md). Funktionen bis [appVersion] sind
+/// an; spätere aus, außer der Admin gibt sie aus der Ferne frei oder schaltet
+/// sie einzeln ein. Fehlt der Eintrag: immer an.
 const fernFunktionVersion = <String, String>{
   'karte': '1.0',
   'tab_karte': '1.0',
@@ -153,7 +153,11 @@ const fernFunktionVersion = <String, String>{
   'kinder': '1.6',
 };
 
-/// Update-Namen und Termine (automatische Freigabe um 0 Uhr).
+/// Version dieses App-Builds. Bei jedem Release mit pubspec.yaml erhöhen –
+/// alle Funktionen bis zu dieser Version sind dann an (Google-Play-Update).
+const appVersion = '1.0';
+
+/// Update-Namen.
 const versionNamen = <String, String>{
   '1.1': 'Gewinner-Update',
   '1.2': 'Grenzenlos',
@@ -163,14 +167,6 @@ const versionNamen = <String, String>{
   '1.6': 'Nachwuchs-Update',
 };
 
-const versionTermine = <String, String>{
-  '1.1': '2027-01-19',
-  '1.2': '2027-02-19',
-  '1.3': '2027-03-19',
-  '1.4': '2027-04-19',
-  '1.5': '2027-05-19',
-  '1.6': '2027-06-19',
-};
 
 /// Vergleicht Versionen wie „1.10“ > „1.9“.
 int versionVergleich(String a, String b) {
@@ -229,33 +225,30 @@ class FernDaten {
     this.koeder = const {},
     this.freigabe,
     this.versionen = const {},
-    this.termine = const {},
   });
 
-  /// Höchste freigegebene Version (z. B. „1.1“); `null` = nur 1.0.
+  /// Aus der Ferne vorgezogene Freigabe (z. B. „1.2“); `null` = nur [appVersion].
   final String? freigabe;
 
   /// Aus der Ferne geänderte Zuordnung Funktion → Version.
   final Map<String, String> versionen;
 
-  /// Aus der Ferne geänderte Termine (Version → 'JJJJ-MM-TT').
-  final Map<String, String> termine;
 
   String? versionVon(String funktion) =>
       versionen[funktion] ?? fernFunktionVersion[funktion];
 
   /// Ist die Version der Funktion schon freigegeben?
-  bool freigegeben(String funktion, [DateTime? jetzt]) {
+  bool freigegeben(String funktion) {
     final v = versionVon(funktion);
     if (v == null) return true;
-    if (versionVergleich(v, freigabe ?? '1.0') <= 0) return true;
-    final t = DateTime.tryParse(termine[v] ?? versionTermine[v] ?? '');
-    return t != null && !(jetzt ?? DateTime.now()).isBefore(t);
+    return versionVergleich(v, freigegebenBis) <= 0;
   }
 
-  /// Termin einer Version (aus der Ferne änderbar).
-  DateTime? terminVon(String version) =>
-      DateTime.tryParse(termine[version] ?? versionTermine[version] ?? '');
+  /// Höhere von App-Version und Fern-Freigabe.
+  String get freigegebenBis {
+    final f = freigabe;
+    return f != null && versionVergleich(f, appVersion) > 0 ? f : appVersion;
+  }
 
   final Set<String> aus;
 
@@ -345,12 +338,6 @@ class FernDaten {
       quiz: _quiz(d['quiz']),
       koeder: _koeder(d['koeder']),
       freigabe: d['freigabe'] is String ? d['freigabe'] as String : null,
-      termine: {
-        if (d['termine'] is Map)
-          for (final e in (d['termine'] as Map).entries)
-            if (e.key is String && e.value is String)
-              e.key as String: e.value as String,
-      },
       versionen: {
         if (d['versionen'] is Map)
           for (final e in (d['versionen'] as Map).entries)
@@ -537,11 +524,6 @@ class FernKonfig extends ChangeNotifier {
   /// Gibt alle Funktionen bis einschließlich [version] frei.
   Future<void> freigabeSetzen(String version) =>
       _doc.set({'freigabe': version}, SetOptions(merge: true));
-
-  /// Verschiebt den Termin einer Version ('JJJJ-MM-TT').
-  Future<void> terminSetzen(String version, String datum) => _doc.set({
-        'termine': {version: datum},
-      }, SetOptions(merge: true));
 
   /// Ordnet eine Funktion einer anderen Version zu.
   Future<void> versionSetzen(String funktion, String version) => _doc.set({

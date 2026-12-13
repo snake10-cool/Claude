@@ -628,7 +628,7 @@ class _SteuerungState extends State<_Steuerung> {
               child: ListTile(
                 leading: const Icon(Icons.toggle_on_outlined),
                 title: const T('Funktionen und Versionen'),
-                subtitle: Text('Freigegeben bis ${d.freigabe ?? '1.0'} · '
+                subtitle: Text('App $appVersion · an bis ${d.freigegebenBis} · '
                     '${fernFunktionen.length} Schalter'),
                 trailing: const Icon(Icons.chevron_right),
                 onTap: () => Navigator.of(context).push(MaterialPageRoute<void>(
