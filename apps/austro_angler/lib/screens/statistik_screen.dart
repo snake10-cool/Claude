@@ -11,6 +11,7 @@ import 'angeljahr_screen.dart';
 import 'premium_screen.dart';
 import 'karriere_screen.dart';
 import 'petri_screen.dart';
+import 'vereins_fangliste_karte.dart';
 import 'widgets.dart';
 import 'zuruecksetzen_screen.dart';
 import '../services/fern_konfig.dart';
@@ -124,6 +125,9 @@ class _StatistikScreenState extends State<StatistikScreen> {
                 titel: 'Fangstatistik fürs Revier',
                 kind: _RevierStatistik(f, konto?.name ?? ''),
               ),
+              if (funktionAn('vereins_fangliste'))
+                VereinsFanglisteKarte(f,
+                    name: konto?.name ?? '', verein: konto?.verein ?? ''),
             ],
           );
         },
