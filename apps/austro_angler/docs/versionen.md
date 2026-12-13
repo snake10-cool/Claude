@@ -1,0 +1,69 @@
+# Versionsplan (aus dem Sortierspiel, Stand 13.12.2026)
+
+1.0 ist die erste öffentliche Version. Alles, was einer späteren Version
+zugeordnet ist, bleibt versteckt, bis die Version freigegeben wird – entweder
+automatisch am Termin oder von Hand im Admin-Panel. Jede Funktion und
+wichtige Knöpfe haben einen eigenen Schalter (Admin-Panel → Funktionen und
+Versionen), der die Version überstimmt.
+
+| Version | Name | Termin |
+|---|---|---|
+| 1.0 | – | sobald der geschlossene Test durch ist |
+| 1.1 | Gewinner-Update | 19.1.2027 |
+| 1.2 | Grenzenlos | 19.2.2027 |
+| 1.3 | Datei-Update | 19.3.2027 |
+| 1.4 | Petri-Update | 19.4.2027 |
+| 1.5 | Gemeinschafts-Update | 19.5.2027 |
+| 1.6 | Nachwuchs-Update | 19.6.2027 |
+
+Der Name steht auf der „Was ist neu?“-Seite und im Play-Store-Text.
+
+## Inhalt
+
+**1.0** Google-Karte (Fix „Karte nur weiß“), Glocke, eigene Wettfischen,
+Fern-Steuerung, Design Hell/Dunkel, Mehrsprachig (14 Sprachen, alle
+Inhaltstexte), Inhalte-Editor, Rangliste nach Punkten, Seltenheit pro
+Gewässer, automatische Fang-Prüfung, Flagge pro Fang, Admin: Premium
+verschenken, Fangverbot-Alarm, Köder-Tipp des Tages, Marmorierte Forelle,
+Grenzgewässer-Hinweis, Profilrahmen/Titel/goldenes Symbol, Rampenlicht im
+Feed, Konten verwalten, Fixes.
+
+**1.1 Gewinner-Update** Premium-Abo (ab hier), Darf-ich-Check, Favoriten,
+Heute-Startseite, Monatsgewinne komplett (Thema/Stufe, Sponsorpreise,
+Konfetti, Gewinner-E-Mail, Adresse für Sachpreise + Teilnahmebedingungen),
+Urlaubsmodus, cm-Tab pro Art, Saison-Events mit Abzeichen, Bild Marmorierte
+Forelle, öffentliches Premium-Abzeichen ⭐ (Profil, Feed, Rangliste,
+Kommentare).
+
+**1.2 Grenzenlos** Bayern (Regeln, Gewässer, Prüfungsfragen), Südtirol und
+Trentino (Regeln, Gewässer), Lizenz-Infos pro Land, Land automatisch +
+Filter, Zielfisch, Gewicht schätzen, Was-ist-neu-Seite, Beißindex,
+Angel-Karriere, Store-Name.
+
+**1.3 Datei-Update** Live-Angeln + Tageslimit, Regeln heute, digitale
+Fischerkarte + Lizenz-Erinnerung, Fangbuch-CSV, Fangliste für Vereine
+(PDF/CSV), Sammelalbum, Fang-Link, Statistik-Auswertung, Karriere teilen,
+Angeltage mit Freunden, 6 neue Sprachen, Gewässer-Tipps von Nutzern, mehr
+Urlaubsländer (SI, CZ, HR), Südtirol/Trentino amtlich prüfen, Ortsnamen
+DE/IT.
+
+**1.4 Petri-Update** Petri-KI (Chat, Foto-Erkennung, kennt Fänge, App-Sprache,
+Gewässer fragen, Kostenbremse, Artenerkennung im Formular), Angelplaner,
+Widget, Länge per Foto.
+
+**1.5 Gemeinschafts-Update** Vereins-Konto, Offline-Modus, Pegel- und
+Temperatur-Alarm, Tageskarte kaufen (braucht Partner), Live-Wiegeliste,
+Umwelt-Meldungen.
+
+**1.6 Nachwuchs-Update** Prüfungstrainer alle Bundesländer, Kinder-Modus.
+
+**Gestrichen** „Premium nur für sich lesbar“ (ersetzt durch öffentliches
+Abzeichen), „Premium bis Abo aus“, iOS (kommt, wenn die Apps 3 Monate lang
+mindestens 200 €/Monat bringen).
+
+## Weitere Entscheidungen
+
+- Admin-Panel zeigt Premium-Nutzer und geschätzte Einnahmen.
+- Fremdes (Tageskarte-Partner, Netz-Freigabe für Pegel/OSM) wird als
+  vorbereiteter Baustein hinter einem Schalter gebaut.
+- Nach den Schaltern: Build für 1.0 zum Testen.
