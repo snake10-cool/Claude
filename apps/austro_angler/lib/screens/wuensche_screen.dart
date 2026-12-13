@@ -636,7 +636,7 @@ class _SteuerungState extends State<_Steuerung> {
                       children: [
                         const Expanded(child: T('Freigegeben bis Version')),
                         DropdownButton<String>(
-                          value: d.freigabe ?? '1.3',
+                          value: d.freigabe ?? '1.0',
                           items: [
                             for (final v in _versionen(d))
                               DropdownMenuItem(value: v, child: Text(v)),
@@ -739,7 +739,7 @@ class _SteuerungState extends State<_Steuerung> {
 /// Versionen zur Auswahl im Admin-Panel.
 List<String> _versionen(FernDaten d) {
   final alle = {
-    '1.3', '1.4', '1.5', '1.6', '1.7', '1.8', '1.9', '2.0',
+    '1.0', '1.1', '1.2', '1.3', '1.4', '1.5', '1.6', '1.7', '1.8', '2.0',
     ?d.freigabe,
     ...fernFunktionVersion.values,
     ...d.versionen.values,

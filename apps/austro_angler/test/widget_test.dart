@@ -224,7 +224,7 @@ void main() {
     expect(hecht.regel(Bundesland.ooe).mindestmassCm, 55);
     expect(hecht.regel(Bundesland.ooe).istGeschont(DateTime(2026, 3, 15)),
         isTrue);
-    fernKonfig.uebernehmen(FernDaten.aus(null));
+    fernKonfig.uebernehmen(FernDaten.aus({'freigabe': '9.9'}));
     expect(funktionAn('darf_ich'), isTrue);
     expect(hecht.regel(Bundesland.ooe).mindestmassCm, isNot(55));
   });
@@ -613,6 +613,7 @@ void main() {
 
   testWidgets('Angel-Karriere: Level-up wird gefeiert und gemerkt',
       (tester) async {
+    fernKonfig.uebernehmen(FernDaten.aus({'freigabe': '9.9'}));
     SharedPreferences.setMockInitialValues({'sprache': 'de', 
       'einfuehrung': true,
       'wasIstNeu': 99,

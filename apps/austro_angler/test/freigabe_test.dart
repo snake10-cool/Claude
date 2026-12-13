@@ -9,14 +9,15 @@ void main() {
   });
 
   test('neue Funktionen erst nach Freigabe', () {
-    expect(FernDaten.aus({}).freigegeben('punkte'), isFalse);
     expect(FernDaten.aus({}).freigegeben('karte'), isTrue);
-    expect(FernDaten.aus({'freigabe': '1.4'}).freigegeben('punkte'), isTrue);
+    expect(FernDaten.aus({}).freigegeben('urlaub'), isFalse);
+    expect(FernDaten.aus({}).freigegeben('feed'), isTrue);
+    expect(FernDaten.aus({'freigabe': '1.1'}).freigegeben('urlaub'), isTrue);
     final d = FernDaten.aus({
-      'freigabe': '1.4',
-      'versionen': {'punkte': '1.5'},
+      'freigabe': '1.1',
+      'versionen': {'urlaub': '1.5'},
     });
-    expect(d.freigegeben('punkte'), isFalse);
-    expect(d.freigegeben('urlaub'), isTrue);
+    expect(d.freigegeben('urlaub'), isFalse);
+    expect(d.freigegeben('darf_ich'), isTrue);
   });
 }

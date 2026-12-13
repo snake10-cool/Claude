@@ -51,14 +51,29 @@ const fernFunktionen = <String, String>{
 /// Die Zuordnung kommt aus dem Sortierspiel und lässt sich aus der Ferne
 /// über `versionen: {punkte: '1.5'}` ändern.
 const fernFunktionVersion = <String, String>{
-  'punkte': '1.4',
-  'monatsgewinne': '1.4',
-  'urlaub': '1.4',
-  'koeder_tipp': '1.4',
-  'fangverbot': '1.4',
-  'ausland': '1.4',
-  'grenzgewaesser': '1.4',
-  'neue_sprachen': '1.4',
+  // Zuordnung aus dem Sortierspiel (13.12.2026).
+  'karte': '1.0',
+  'wettfischen': '1.0',
+  'punkte': '1.0',
+  'monatsgewinne': '1.1',
+  'koeder_tipp': '1.0',
+  'fangverbot': '1.0',
+  'grenzgewaesser': '1.0',
+  'darf_ich': '1.1',
+  'urlaub': '1.1',
+  'zielfisch': '1.2',
+  'karriere': '1.2',
+  'beissindex': '1.2',
+  'ausland': '1.2',
+  'live_angeln': '1.3',
+  'regeln': '1.3',
+  'fischerkarte': '1.3',
+  'album': '1.3',
+  'fang_link': '1.3',
+  'csv': '1.3',
+  'neue_sprachen': '1.3',
+  'ki': '1.4',
+  'planer': '1.4',
 };
 
 /// Vergleicht Versionen wie „1.10“ > „1.9“.
@@ -120,7 +135,7 @@ class FernDaten {
     this.versionen = const {},
   });
 
-  /// Höchste freigegebene Version (z. B. „1.4“); `null` = nur bis 1.3.
+  /// Höchste freigegebene Version (z. B. „1.1“); `null` = nur 1.0.
   final String? freigabe;
 
   /// Aus der Ferne geänderte Zuordnung Funktion → Version.
@@ -133,7 +148,7 @@ class FernDaten {
   bool freigegeben(String funktion) {
     final v = versionVon(funktion);
     if (v == null) return true;
-    return versionVergleich(v, freigabe ?? '1.3') <= 0;
+    return versionVergleich(v, freigabe ?? '1.0') <= 0;
   }
 
   final Set<String> aus;
