@@ -1,6 +1,10 @@
+import 'dart:io';
 import 'dart:typed_data';
+import 'dart:ui' as ui;
 
 import 'package:flutter/material.dart';
+import 'package:flutter/rendering.dart';
+import 'package:path_provider/path_provider.dart';
 import 'package:share_plus/share_plus.dart';
 import 'package:url_launcher/url_launcher.dart';
 
@@ -66,6 +70,22 @@ Future<void> fangLinkTeilen(String fangId, String fischName) =>
     SharePlus.instance.share(ShareParams(
       text: trx('Petri Heil! Mein {} 🎣 {}', [fischName, fangLink(fangId)]),
     ));
+
+/// Teilt das Bild unter [schluessel] (ein [RepaintBoundary]) als PNG mit
+/// [text] und dem Download-Link der App.
+Future<void> bildTeilen(GlobalKey schluessel, String dateiname, String text) async {
+  final grenze =
+      schluessel.currentContext!.findRenderObject()! as RenderRepaintBoundary;
+  final bild = await grenze.toImage(pixelRatio: 3);
+  final daten = await bild.toByteData(format: ui.ImageByteFormat.png);
+  final ordner = await getTemporaryDirectory();
+  final datei = File('${ordner.path}/$dateiname.png');
+  await datei.writeAsBytes(daten!.buffer.asUint8List());
+  await SharePlus.instance.share(ShareParams(
+    files: [XFile(datei.path, mimeType: 'image/png')],
+    text: '$text\n$storeLink',
+  ));
+}
 
 Future<void> webseiteOeffnen(String seite) => launchUrl(
     Uri.parse('$webseite/$seite'),
