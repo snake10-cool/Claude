@@ -521,30 +521,6 @@ service cloud.firestore {
           || istAdmin();
     }
 
-    // Adresse für Sachpreise (Monatsgewinne): nur der Besitzer, lesen und
-    // löschen auch der Admin. Wird nach dem Versand gelöscht.
-    match /adressen/{uid} {
-      allow read: if ich(uid) || istAdmin();
-      allow delete: if ich(uid) || istAdmin();
-      allow create, update: if ich(uid)
-          && request.resource.data.keys().hasOnly(['name', 'strasse', 'plz',
-               'ort', 'land', 'monat', 'preis', 'erstellt'])
-          && request.resource.data.name is string
-          && request.resource.data.name.size() <= 100
-          && request.resource.data.strasse is string
-          && request.resource.data.strasse.size() <= 100
-          && request.resource.data.plz is string
-          && request.resource.data.plz.size() <= 10
-          && request.resource.data.ort is string
-          && request.resource.data.ort.size() <= 100
-          && request.resource.data.land is string
-          && request.resource.data.land.size() <= 100
-          && request.resource.data.monat is string
-          && request.resource.data.monat.size() <= 7
-          && request.resource.data.preis is string
-          && request.resource.data.preis.size() <= 200;
-    }
-
     // Wünsche: jeder sieht seine eigenen, der Admin sieht alle und antwortet.
     match /wuensche/{id} {
       allow create: if angemeldet()

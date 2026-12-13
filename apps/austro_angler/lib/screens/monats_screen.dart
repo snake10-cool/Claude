@@ -9,7 +9,7 @@ import '../services/fang_dienst.dart';
 import '../services/monatswertung.dart';
 import 'karriere_screen.dart';
 import 'profil_screen.dart';
-import 'sachpreis_screen.dart';
+import 'teilnahme_screen.dart';
 import 'widgets.dart';
 
 const _monate = ['Jänner', 'Februar', 'März', 'April', 'Mai', 'Juni', 'Juli',
@@ -38,7 +38,6 @@ class _MonatsScreenState extends State<MonatsScreen> {
       fangDienst.rangliste(FangDienst.monatsSchluessel(_monat),
           feld: 'punkte', max: 100),
       monatsDienst.ergebnis(_vormonat, neu: true),
-      monatsDienst.sponsorPreise(_vormonat),
     ]);
     final eintraege = r[2] as Map<String, RangEintrag>;
     return _Daten(
@@ -47,7 +46,6 @@ class _MonatsScreenState extends State<MonatsScreen> {
       MonatsDienst.plaetze(eintraege.values),
       eintraege.values.where((e) => e.punkte > 0).length,
       r[3] as Monatsergebnis?,
-      r[4] as Map<int, String>,
     );
   }
 
@@ -110,10 +108,6 @@ class _MonatsScreenState extends State<MonatsScreen> {
                   ),
                 const SizedBox(height: 8),
                 if (d.vorher != null) ...[
-                  if (_meinSachpreis(d.vorher!, d.sponsorVorher, konto?.uid)
-                      case final preis?)
-                    _SachpreisKarte(
-                        FangDienst.monatsSchluessel(_vormonat), preis),
                   Titel(trx('🏆 Sieger {}', [_monatName(_vormonat)])),
                   Text(trx('Stufe: {} {}', [d.vorher!.stufe.emoji, tr(d.vorher!.stufe.name)])),
                   for (final s in d.vorher!.sieger.take(10))
@@ -159,20 +153,17 @@ class _MonatsScreenState extends State<MonatsScreen> {
                   'Verdächtige Fänge kannst du melden.\n'
                   '• Geschonte, geschützte oder untermaßige Fische zählen nur, '
                   'wenn sie zurückgesetzt wurden.\n'
-                  '• Sachpreise: Wir fragen Gewinner nach einer Adresse, nur '
-                  'für den Versand. Danach wird sie gelöscht.\n'
                   '• Google ist kein Sponsor und steht in keiner Verbindung '
                   'mit diesem Gewinnspiel.',
                   style: text.bodySmall,
                 ),
-                if (funktionAn('sachpreis_adresse'))
-                  TextButton.icon(
-                    icon: const Icon(Icons.article_outlined),
-                    label: const T('Teilnahmebedingungen'),
-                    onPressed: () => Navigator.of(context).push(
-                        MaterialPageRoute(
-                            builder: (_) => const TeilnahmeScreen())),
-                  ),
+                TextButton.icon(
+                  icon: const Icon(Icons.article_outlined),
+                  label: const T('Teilnahmebedingungen'),
+                  onPressed: () => Navigator.of(context).push(
+                      MaterialPageRoute(
+                          builder: (_) => const TeilnahmeScreen())),
+                ),
                 if (konto?.istAdmin ?? false) ...[
                   const SizedBox(height: 16),
                   const Titel('🛠️ Admin'),
@@ -187,16 +178,6 @@ class _MonatsScreenState extends State<MonatsScreen> {
                     label: const Text('Sponsor-Preis für diesen Monat eintragen'),
                     onPressed: () => _sponsor(context),
                   ),
-                  if (funktionAn('sachpreis_adresse')) ...[
-                    const SizedBox(height: 8),
-                    OutlinedButton.icon(
-                      icon: const Icon(Icons.local_shipping_outlined),
-                      label: const Text('Adressen für Sachpreise'),
-                      onPressed: () => Navigator.of(context).push(
-                          MaterialPageRoute(
-                              builder: (_) => const AdressenAdminScreen())),
-                    ),
-                  ],
                   if (funktionAn('profilrahmen')) ...[
                     const SizedBox(height: 8),
                     OutlinedButton.icon(
@@ -361,9 +342,7 @@ String _platzText(int platz) => switch (platz) {
     };
 
 class _Daten {
-  _Daten(this.thema, this.sponsor, this.plaetze, this.teilnehmer, this.vorher,
-      this.sponsorVorher);
-  final Map<int, String> sponsorVorher;
+  _Daten(this.thema, this.sponsor, this.plaetze, this.teilnehmer, this.vorher);
   final Monatsthema thema;
   final Map<int, String> sponsor;
   final List<Sieger> plaetze;
@@ -384,21 +363,15 @@ Future<void> gewinnFeiern(BuildContext context, String uid) async {
   await prefs.setBool(schluessel, true);
   if (!context.mounted) return;
   final thema = await monatsDienst.thema(vormonat);
-  final sponsor = await monatsDienst.sponsorPreise(vormonat);
   if (!context.mounted) return;
   await showDialog<void>(
     context: context,
-    builder: (_) => _GewinnDialog(ich, e.stufe, thema, _monatName(vormonat),
-        sachpreis: _meinSachpreis(e, sponsor, uid),
-        monatsSchluessel: FangDienst.monatsSchluessel(vormonat)),
+    builder: (_) => _GewinnDialog(ich, e.stufe, thema, _monatName(vormonat)),
   );
 }
 
 class _GewinnDialog extends StatefulWidget {
-  const _GewinnDialog(this.ich, this.stufe, this.thema, this.monat,
-      {this.sachpreis, this.monatsSchluessel = ''});
-  final String? sachpreis;
-  final String monatsSchluessel;
+  const _GewinnDialog(this.ich, this.stufe, this.thema, this.monat);
   final Sieger ich;
   final Stufe stufe;
   final Monatsthema thema;
@@ -429,21 +402,10 @@ class _GewinnDialogState extends State<_GewinnDialog>
         content: Text([
           trx('Stufe: {} {}', [widget.stufe.emoji, tr(widget.stufe.name)]),
           if (tage > 0) trx('⭐ {} Tage Premium sind schon gutgeschrieben.', [tage]),
-          if (widget.sachpreis case final preis?) '🎁 $preis',
           for (final s in sammelstuecke(widget.ich.platz, widget.thema))
             '${tr(s)} ${widget.thema.emoji}',
         ].join('\n')),
         actions: [
-          if (widget.sachpreis case final preis?)
-            TextButton(
-              onPressed: () {
-                Navigator.pop(context);
-                Navigator.of(context).push(MaterialPageRoute(
-                    builder: (_) => AdresseScreen(
-                        monat: widget.monatsSchluessel, preis: preis)));
-              },
-              child: const T('🎁 Adresse für Sachpreis'),
-            ),
           FilledButton(
               onPressed: () => Navigator.pop(context),
               child: const T('Petri Heil!')),
@@ -460,34 +422,4 @@ class _GewinnDialogState extends State<_GewinnDialog>
       ),
     ]);
   }
-}
-
-/// Sachpreis (Sponsor) für meinen Platz – nur mit Schalter
-/// „sachpreis_adresse“.
-String? _meinSachpreis(
-    Monatsergebnis e, Map<int, String> sponsor, String? uid) {
-  if (uid == null || !funktionAn('sachpreis_adresse')) return null;
-  final ich = e.sieger.where((s) => s.uid == uid).firstOrNull;
-  if (ich == null) return null;
-  return sponsor[gruppe(ich.platz)];
-}
-
-/// Hinweis für Gewinner eines Sachpreises mit Knopf zur Adresse.
-class _SachpreisKarte extends StatelessWidget {
-  const _SachpreisKarte(this.monat, this.preis);
-  final String monat;
-  final String preis;
-
-  @override
-  Widget build(BuildContext context) => Card(
-        color: Theme.of(context).colorScheme.tertiaryContainer,
-        child: ListTile(
-          leading: const Text('🎁', style: TextStyle(fontSize: 28)),
-          title: Text(trx('Du hast gewonnen: {}', [preis])),
-          subtitle: const T('Adresse für den Versand eingeben'),
-          trailing: const Icon(Icons.chevron_right),
-          onTap: () => Navigator.of(context).push(MaterialPageRoute(
-              builder: (_) => AdresseScreen(monat: monat, preis: preis))),
-        ),
-      );
 }

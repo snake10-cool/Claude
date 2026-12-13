@@ -1,6 +1,6 @@
 // Übersetzungen Deutsch → sv. Fehlt ein Eintrag, kommt Englisch.
 const svTexte = <String, String>{
-  '3,99 € im Monat oder 29,99 € im Jahr – vorher 7 Tage gratis testen. Das Abo kommt mit dem Start im Google Play Store. Bis dahin sind alle ⭐-Funktionen für alle freigeschaltet.': '3,99 € i månaden eller 29,99 € om året – prova gratis i 7 dagar först. Prenumerationen kommer med lanseringen i Google Play Store. Fram till dess är alla ⭐-funktioner upplåsta för alla.',
+  '2,99 € im Monat oder 19,99 € im Jahr – vorher 7 Tage gratis testen. Das Abo kommt mit dem Start im Google Play Store. Bis dahin sind alle ⭐-Funktionen für alle freigeschaltet.': '2,99 € i månaden eller 19,99 € om året – prova gratis i 7 dagar först. Prenumerationen kommer med lanseringen i Google Play Store. Fram till dess är alla ⭐-funktioner upplåsta för alla.',
   'Aal': 'Ål',
   'Aale': 'Ålar',
   'Aalrutte (Quappe, Trüsche)': 'Lake',
@@ -95,7 +95,7 @@ const svTexte = <String, String>{
   'Bezirk': 'Distrikt',
   'Bild teilen': 'Dela bild',
   'Bin dabei! 🙋': 'Jag är med! 🙋',
-  'Bis zum Start im Google Play Store sind alle ⭐-Funktionen für alle gratis. Danach: 3,99 € im Monat oder 29,99 € im Jahr, vorher 7 Tage gratis testen.': 'Fram till lanseringen i Google Play Store är alla ⭐-funktioner gratis för alla. Därefter: 3,99 € i månaden eller 29,99 € om året, prova gratis i 7 dagar först.',
+  'Bis zum Start im Google Play Store sind alle ⭐-Funktionen für alle gratis. Danach: 2,99 € im Monat oder 19,99 € im Jahr, vorher 7 Tage gratis testen.': 'Fram till lanseringen i Google Play Store är alla ⭐-funktioner gratis för alla. Därefter: 2,99 € i månaden eller 19,99 € om året, prova gratis i 7 dagar först.',
   'Biss': 'Hugg',
   'Bitte anmelden.': 'Logga in.',
   'Bitte bestätige deine E-Mail': 'Bekräfta din e-post',

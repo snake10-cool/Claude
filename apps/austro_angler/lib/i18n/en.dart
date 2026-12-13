@@ -1,6 +1,6 @@
 // Englische Übersetzungen (Deutsch → Englisch). Fehlt ein Eintrag, bleibt der deutsche Text.
 const en = <String, String>{
-  '3,99 € im Monat oder 29,99 € im Jahr – vorher 7 Tage gratis testen. Das Abo kommt mit dem Start im Google Play Store. Bis dahin sind alle ⭐-Funktionen für alle freigeschaltet.': '€3.99 a month or €29.99 a year – try it free for 7 days first. The subscription comes with the launch in the Google Play Store. Until then, all ⭐ features are unlocked for everyone.',
+  '2,99 € im Monat oder 19,99 € im Jahr – vorher 7 Tage gratis testen. Das Abo kommt mit dem Start im Google Play Store. Bis dahin sind alle ⭐-Funktionen für alle freigeschaltet.': '€2.99 a month or €19.99 a year – try it free for 7 days first. The subscription comes with the launch in the Google Play Store. Until then, all ⭐ features are unlocked for everyone.',
   'ART': 'SPECIES',
   'Aal': 'Eel',
   'Aale': 'Eels',
@@ -95,7 +95,7 @@ const en = <String, String>{
   'Bezirk': 'District',
   'Bild teilen': 'Share image',
   'Bin dabei! 🙋': 'I\'m in! 🙋',
-  'Bis zum Start im Google Play Store sind alle ⭐-Funktionen für alle gratis. Danach: 3,99 € im Monat oder 29,99 € im Jahr, vorher 7 Tage gratis testen.': 'Until the launch in the Google Play Store, all ⭐ features are free for everyone. After that: €3.99 a month or €29.99 a year, with a 7-day free trial.',
+  'Bis zum Start im Google Play Store sind alle ⭐-Funktionen für alle gratis. Danach: 2,99 € im Monat oder 19,99 € im Jahr, vorher 7 Tage gratis testen.': 'Until the launch in the Google Play Store, all ⭐ features are free for everyone. After that: €2.99 a month or €19.99 a year, with a 7-day free trial.',
   'Biss': 'Bite',
   'Bitte anmelden.': 'Please sign in.',
   'Bitte bestätige deine E-Mail': 'Please confirm your email',

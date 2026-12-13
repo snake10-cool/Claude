@@ -1513,7 +1513,6 @@ class FangDienst {
     if (name != null) {
       await weg(_db.doc('namen/${name.toLowerCase()}').delete());
     }
-    await weg(_db.doc('adressen/$uid').delete());
     await weg(gewaesserTipps.alleLoeschen(uid));
     await weg(_db.doc('nutzer/$uid').delete());
   }

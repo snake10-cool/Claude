@@ -1,6 +1,6 @@
 // Übersetzungen Deutsch → fr. Fehlt ein Eintrag, kommt Englisch.
 const frTexte = <String, String>{
-  '3,99 € im Monat oder 29,99 € im Jahr – vorher 7 Tage gratis testen. Das Abo kommt mit dem Start im Google Play Store. Bis dahin sind alle ⭐-Funktionen für alle freigeschaltet.': '3,99 € par mois ou 29,99 € par an – avec 7 jours d\'essai gratuit. L\'abonnement arrive avec le lancement sur le Google Play Store. D\'ici là, toutes les fonctions ⭐ sont débloquées pour tous.',
+  '2,99 € im Monat oder 19,99 € im Jahr – vorher 7 Tage gratis testen. Das Abo kommt mit dem Start im Google Play Store. Bis dahin sind alle ⭐-Funktionen für alle freigeschaltet.': '2,99 € par mois ou 19,99 € par an – avec 7 jours d\'essai gratuit. L\'abonnement arrive avec le lancement sur le Google Play Store. D\'ici là, toutes les fonctions ⭐ sont débloquées pour tous.',
   'ART': 'ESPÈCE',
   'Aal': 'Anguille',
   'Aale': 'Anguilles',
@@ -97,7 +97,7 @@ const frTexte = <String, String>{
   'Bezirk': 'District',
   'Bild teilen': 'Partager l\'image',
   'Bin dabei! 🙋': 'J\'en suis ! 🙋',
-  'Bis zum Start im Google Play Store sind alle ⭐-Funktionen für alle gratis. Danach: 3,99 € im Monat oder 29,99 € im Jahr, vorher 7 Tage gratis testen.': 'Jusqu\'au lancement sur le Google Play Store, toutes les fonctions ⭐ sont gratuites pour tous. Ensuite : 3,99 € par mois ou 29,99 € par an, avec 7 jours d\'essai gratuit.',
+  'Bis zum Start im Google Play Store sind alle ⭐-Funktionen für alle gratis. Danach: 2,99 € im Monat oder 19,99 € im Jahr, vorher 7 Tage gratis testen.': 'Jusqu\'au lancement sur le Google Play Store, toutes les fonctions ⭐ sont gratuites pour tous. Ensuite : 2,99 € par mois ou 19,99 € par an, avec 7 jours d\'essai gratuit.',
   'Biss': 'Touche',
   'Bitte anmelden.': 'Merci de te connecter.',
   'Bitte bestätige deine E-Mail': 'Merci de confirmer ton e-mail',

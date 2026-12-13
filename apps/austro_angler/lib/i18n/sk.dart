@@ -1,6 +1,6 @@
 // Übersetzungen Deutsch → sk. Fehlt ein Eintrag, kommt Englisch.
 const skTexte = <String, String>{
-  '3,99 € im Monat oder 29,99 € im Jahr – vorher 7 Tage gratis testen. Das Abo kommt mit dem Start im Google Play Store. Bis dahin sind alle ⭐-Funktionen für alle freigeschaltet.': '3,99 € mesačne alebo 29,99 € ročne – predtým 7 dní zadarmo na skúšku. Predplatné príde so spustením v Obchode Google Play. Dovtedy sú všetky funkcie ⭐ odomknuté pre všetkých.',
+  '2,99 € im Monat oder 19,99 € im Jahr – vorher 7 Tage gratis testen. Das Abo kommt mit dem Start im Google Play Store. Bis dahin sind alle ⭐-Funktionen für alle freigeschaltet.': '2,99 € mesačne alebo 19,99 € ročne – predtým 7 dní zadarmo na skúšku. Predplatné príde so spustením v Obchode Google Play. Dovtedy sú všetky funkcie ⭐ odomknuté pre všetkých.',
   'ART': 'DRUH',
   'Aal': 'Úhor',
   'Aale': 'Úhory',
@@ -97,7 +97,7 @@ const skTexte = <String, String>{
   'Bezirk': 'Okres',
   'Bild teilen': 'Zdieľať obrázok',
   'Bin dabei! 🙋': 'Idem aj ja! 🙋',
-  'Bis zum Start im Google Play Store sind alle ⭐-Funktionen für alle gratis. Danach: 3,99 € im Monat oder 29,99 € im Jahr, vorher 7 Tage gratis testen.': 'Do spustenia v Obchode Google Play sú všetky funkcie ⭐ zadarmo pre všetkých. Potom: 3,99 € mesačne alebo 29,99 € ročne, predtým 7 dní zadarmo na skúšku.',
+  'Bis zum Start im Google Play Store sind alle ⭐-Funktionen für alle gratis. Danach: 2,99 € im Monat oder 19,99 € im Jahr, vorher 7 Tage gratis testen.': 'Do spustenia v Obchode Google Play sú všetky funkcie ⭐ zadarmo pre všetkých. Potom: 2,99 € mesačne alebo 19,99 € ročne, predtým 7 dní zadarmo na skúšku.',
   'Biss': 'Záber',
   'Bitte anmelden.': 'Prihlás sa, prosím.',
   'Bitte bestätige deine E-Mail': 'Potvrď, prosím, svoj e-mail',

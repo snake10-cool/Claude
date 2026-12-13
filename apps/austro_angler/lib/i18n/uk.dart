@@ -1,6 +1,6 @@
 // Übersetzungen Deutsch → uk. Fehlt ein Eintrag, kommt Englisch.
 const ukTexte = <String, String>{
-  '3,99 € im Monat oder 29,99 € im Jahr – vorher 7 Tage gratis testen. Das Abo kommt mit dem Start im Google Play Store. Bis dahin sind alle ⭐-Funktionen für alle freigeschaltet.': '3,99 € на місяць або 29,99 € на рік – спершу 7 днів безкоштовно. Підписка з’явиться із запуском у Google Play Store. До того часу всі ⭐-функції відкриті для всіх.',
+  '2,99 € im Monat oder 19,99 € im Jahr – vorher 7 Tage gratis testen. Das Abo kommt mit dem Start im Google Play Store. Bis dahin sind alle ⭐-Funktionen für alle freigeschaltet.': '2,99 € на місяць або 19,99 € на рік – спершу 7 днів безкоштовно. Підписка з’явиться із запуском у Google Play Store. До того часу всі ⭐-функції відкриті для всіх.',
   'ART': 'ВИД',
   'Aal': 'Вугор',
   'Aale': 'Вугри',
@@ -97,7 +97,7 @@ const ukTexte = <String, String>{
   'Bezirk': 'Округ',
   'Bild teilen': 'Поділитися зображенням',
   'Bin dabei! 🙋': 'Я з вами! 🙋',
-  'Bis zum Start im Google Play Store sind alle ⭐-Funktionen für alle gratis. Danach: 3,99 € im Monat oder 29,99 € im Jahr, vorher 7 Tage gratis testen.': 'До запуску в Google Play Store усі ⭐-функції безкоштовні для всіх. Потім: 3,99 € на місяць або 29,99 € на рік, спершу 7 днів безкоштовно.',
+  'Bis zum Start im Google Play Store sind alle ⭐-Funktionen für alle gratis. Danach: 2,99 € im Monat oder 19,99 € im Jahr, vorher 7 Tage gratis testen.': 'До запуску в Google Play Store усі ⭐-функції безкоштовні для всіх. Потім: 2,99 € на місяць або 19,99 € на рік, спершу 7 днів безкоштовно.',
   'Biss': 'Клювання',
   'Bitte anmelden.': 'Будь ласка, увійди.',
   'Bitte bestätige deine E-Mail': 'Підтвердь свою e-mail',

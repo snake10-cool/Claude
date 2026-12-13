@@ -41,6 +41,8 @@ class PremiumSperre extends StatelessWidget {
 }
 
 const _vorteile = [
+  ('🤔', 'Darf-ich-Check: Schonzeit und Brittelmaß sofort'),
+  ('📸', 'Unbegrenzt Fotos zu deinen Fängen'),
   ('🎣', 'Beißzeit für die nächsten Tage'),
   ('📊', 'Statistik mit Wetter-, Köder- und Uhrzeit-Auswertung'),
   ('📈', 'Wasserführungs-Verlauf der letzten 14 Tage'),

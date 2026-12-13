@@ -69,13 +69,9 @@ const neuigkeiten = <String, List<Neuigkeit>>{
         'Stern antippen – deine Gewässer stehen immer oben.',
         funktion: 'favoriten'),
     Neuigkeit('🎁', 'Monatsgewinne',
-        'Jeden Monat ein Thema, Premium und Sponsorpreise für die Top 50 – '
+        'Jeden Monat ein Thema, Premium-Tage für die Top 50 – für alle, '
             'mit Konfetti für die Gewinner.',
         funktion: 'monatsgewinne', ziel: 'monatsgewinne'),
-    Neuigkeit('📮', 'Adresse für Sachpreise',
-        'Gewinner geben ihre Adresse sicher in der App an – mit '
-            'Teilnahmebedingungen.',
-        funktion: 'sachpreis_adresse'),
     Neuigkeit('🖼️', 'Profilrahmen und Titel',
         'Die Top 10 des Monats bekommen einen Rahmen und einen Titel wie '
             '„Hecht-König März“.',
@@ -91,8 +87,8 @@ const neuigkeiten = <String, List<Neuigkeit>>{
         'Wer hat den längsten Hecht, Zander, Karpfen …?',
         funktion: 'cm_tab'),
     Neuigkeit('⭐', 'Premium',
-        'Mehr Funktionen und die App unterstützen – mit öffentlichem '
-            '⭐-Abzeichen.',
+        'Darf-ich-Check, Statistik und PDF, unbegrenzt Fotos – 2,99 € im '
+            'Monat oder 19,99 € im Jahr, mit öffentlichem ⭐-Abzeichen.',
         funktion: 'premium', ziel: 'premium'),
   ],
   '1.2': [

@@ -101,7 +101,7 @@ Austro Angler ist die Angel-App für ganz Österreich – mit Schwerpunkt Bezirk
 • Beißzeit und Wetter an deinem Heimatort direkt am Startbildschirm
 
 ⭐ PREMIUM
-Die Grundfunktionen sind gratis. Mit Premium (3,99 € im Monat oder 29,99 € im Jahr, 7 Tage gratis testen) bekommst du Extras wie die Beißzeit für die nächsten Tage, Statistik mit Wetter-Auswertung, Wasserführungs-Verlauf, PDF-Export und den Prüfungsmodus.
+Die Grundfunktionen sind gratis. Mit Premium (2,99 € im Monat oder 19,99 € im Jahr, 7 Tage gratis testen) bekommst du Extras wie die Beißzeit für die nächsten Tage, Statistik mit Wetter-Auswertung, Wasserführungs-Verlauf, PDF-Export und den Prüfungsmodus.
 
 Alle Angaben ohne Gewähr – es gelten immer das Landesfischereigesetz und die Lizenzbedingungen des Reviers.
 ```
@@ -176,8 +176,8 @@ In der Play Console unter **Monetarisieren → Abos** anlegen:
 
 | Produkt-ID | Name | Basis-Abo | Preis | Angebot |
 |------------|------|-----------|-------|---------|
-| `premium_monat` | Premium Monat | monatlich, verlängert sich automatisch | 3,99 € | 7 Tage kostenloser Test |
-| `premium_jahr` | Premium Jahr | jährlich, verlängert sich automatisch | 29,99 € | 7 Tage kostenloser Test |
+| `premium_monat` | Premium Monat | monatlich, verlängert sich automatisch | 2,99 € | 7 Tage kostenloser Test |
+| `premium_jahr` | Premium Jahr | jährlich, verlängert sich automatisch | 19,99 € | 7 Tage kostenloser Test |
 
 Die IDs müssen genau so heißen. Danach testen mit „Lizenztestern“
 (Play Console → Einstellungen → Lizenztests), dann zahlt man nichts.

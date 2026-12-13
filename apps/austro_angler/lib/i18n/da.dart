@@ -1,6 +1,6 @@
 // Übersetzungen Deutsch → da. Fehlt ein Eintrag, kommt Englisch.
 const daTexte = <String, String>{
-  '3,99 € im Monat oder 29,99 € im Jahr – vorher 7 Tage gratis testen. Das Abo kommt mit dem Start im Google Play Store. Bis dahin sind alle ⭐-Funktionen für alle freigeschaltet.': '3,99 € om måneden eller 29,99 € om året – prøv gratis i 7 dage først. Abonnementet kommer med lanceringen i Google Play Store. Indtil da er alle ⭐-funktioner låst op for alle.',
+  '2,99 € im Monat oder 19,99 € im Jahr – vorher 7 Tage gratis testen. Das Abo kommt mit dem Start im Google Play Store. Bis dahin sind alle ⭐-Funktionen für alle freigeschaltet.': '2,99 € om måneden eller 19,99 € om året – prøv gratis i 7 dage først. Abonnementet kommer med lanceringen i Google Play Store. Indtil da er alle ⭐-funktioner låst op for alle.',
   'Aal': 'Ål',
   'Aale': 'Ål',
   'Aalrutte (Quappe, Trüsche)': 'Knude (ferskvandskvabbe)',
@@ -93,7 +93,7 @@ const daTexte = <String, String>{
   'Bezirk': 'Distrikt',
   'Bild teilen': 'Del billede',
   'Bin dabei! 🙋': 'Jeg er med! 🙋',
-  'Bis zum Start im Google Play Store sind alle ⭐-Funktionen für alle gratis. Danach: 3,99 € im Monat oder 29,99 € im Jahr, vorher 7 Tage gratis testen.': 'Indtil lanceringen i Google Play Store er alle ⭐-funktioner gratis for alle. Derefter: 3,99 € om måneden eller 29,99 € om året, prøv gratis i 7 dage først.',
+  'Bis zum Start im Google Play Store sind alle ⭐-Funktionen für alle gratis. Danach: 2,99 € im Monat oder 19,99 € im Jahr, vorher 7 Tage gratis testen.': 'Indtil lanceringen i Google Play Store er alle ⭐-funktioner gratis for alle. Derefter: 2,99 € om måneden eller 19,99 € om året, prøv gratis i 7 dage først.',
   'Biss': 'Bid',
   'Bitte anmelden.': 'Log venligst ind.',
   'Bitte bestätige deine E-Mail': 'Bekræft venligst din e-mail',
