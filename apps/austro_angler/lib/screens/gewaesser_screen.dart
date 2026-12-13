@@ -20,6 +20,7 @@ import 'konto_screen.dart';
 import 'melden.dart';
 import 'petri_screen.dart';
 import 'pegel_screen.dart';
+import 'umwelt_screen.dart';
 import '../services/tageskarte.dart';
 import 'widgets.dart';
 import '../services/fern_konfig.dart';
@@ -589,6 +590,16 @@ class GewaesserDetail extends StatelessWidget {
               label: const T('Petri zu diesem Gewässer fragen'),
             ),
           ],
+          Fern('umwelt', child: Padding(
+            padding: const EdgeInsets.only(top: 8),
+            child: OutlinedButton.icon(
+              onPressed: () => Navigator.of(context).push(MaterialPageRoute(
+                  builder: (_) => UmweltScreen(
+                      gewaesser: g.name, ort: g.position, land: g.land))),
+              icon: const Icon(Icons.eco_outlined),
+              label: const T('Umwelt-Problem melden'),
+            ),
+          )),
           Fern('pegel', child: Padding(
             padding: const EdgeInsets.only(top: 8),
             child: PegelAlarmKnopf(g),

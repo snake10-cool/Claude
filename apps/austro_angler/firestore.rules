@@ -271,6 +271,27 @@ service cloud.firestore {
       allow read, delete: if istAdmin();
     }
 
+    // Umwelt-Meldungen (ab 1.5): alle Angemeldeten melden, nur der Admin
+    // liest.
+    match /umwelt_meldungen/{id} {
+      allow create: if angemeldet() && !gesperrt()
+          && request.resource.data.keys().hasOnly(['uid', 'nutzerName', 'art',
+               'text', 'bundesland', 'gewaesser', 'lat', 'lon', 'foto',
+               'erstellt'])
+          && request.resource.data.uid == request.auth.uid
+          && request.resource.data.art in ['fischsterben', 'verschmutzung',
+               'invasiv', 'sonstiges']
+          && request.resource.data.text is string
+          && request.resource.data.text.size() > 0
+          && request.resource.data.text.size() <= 2000
+          && request.resource.data.gewaesser is string
+          && request.resource.data.gewaesser.size() <= 200
+          && (!('foto' in request.resource.data)
+              || (request.resource.data.foto is string
+                  && request.resource.data.foto.size() < 400000));
+      allow read, delete: if istAdmin();
+    }
+
     // Preisvorschläge: Nutzer schlagen vor, der Admin prüft.
     match /preisvorschlaege/{id} {
       allow create: if angemeldet()
