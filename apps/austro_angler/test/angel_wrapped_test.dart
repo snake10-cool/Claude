@@ -1,5 +1,8 @@
 import 'package:austro_angler/models/fang.dart';
+import 'package:austro_angler/screens/wrapped_screen.dart';
+import 'package:flutter/material.dart';
 import 'package:austro_angler/services/angel_wrapped.dart';
+import 'package:austro_angler/services/fern_konfig.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 Fang _f(String fisch, DateTime d,
@@ -64,5 +67,28 @@ void main() {
     expect(wrappedStandardJahr(DateTime(2027, 1, 10)), 2026);
     expect(wrappedStandardJahr(DateTime(2026, 12, 10)), 2026);
     expect(wrappedJahre(faenge, 2027), [2027, 2026, 2025]);
+  });
+
+  wrappedWidgetTests(faenge);
+}
+
+void wrappedWidgetTests(List<Fang> faenge) {
+  testWidgets('Wrapped zeigt Stories und leeren Zustand', (tester) async {
+    fernKonfig.uebernehmen(FernDaten.aus({'freigabe': '9.9'}));
+    addTearDown(() => fernKonfig.uebernehmen(FernDaten()));
+    await tester.pumpWidget(MaterialApp(
+        home: WrappedScreen(jahr: 2026, faenge: faenge)));
+    await tester.pumpAndSettle();
+    expect(find.text('Dein Angeljahr 2026'), findsOneWidget);
+    for (var i = 0; i < 9; i++) {
+      await tester.drag(find.byType(PageView), const Offset(-700, 0));
+      await tester.pumpAndSettle();
+    }
+    expect(find.text('Als Bild teilen'), findsOneWidget);
+    expect(find.text('Du bist ein Hecht-Typ'), findsOneWidget);
+    await tester.pumpWidget(MaterialApp(
+        home: WrappedScreen(jahr: 2025, faenge: faenge, key: UniqueKey())));
+    await tester.pumpAndSettle();
+    expect(find.text('Noch zu wenig Fänge'), findsOneWidget);
   });
 }

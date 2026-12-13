@@ -164,6 +164,10 @@ const neuigkeiten = <String, List<Neuigkeit>>{
         'In Südtirol Orts- und Gewässernamen auf Deutsch, Italienisch oder '
             'beides.',
         funktion: 'ortsnamen', ziel: 'einstellungen'),
+    Neuigkeit('🎁', 'Angel-Wrapped',
+        'Dein Angeljahr als Story: Top-Fisch, größter Fang, Lieblingsgewässer '
+            '– und ein Bild zum Teilen.',
+        funktion: 'wrapped', ziel: 'wrapped'),
   ],
   '1.4': [
     Neuigkeit('🎣', 'Petri-KI – dein KI-Angelguide',

@@ -26,6 +26,7 @@ import 'heimat_screen.dart';
 import 'lexikon_screen.dart';
 import 'saison_events_screen.dart';
 import 'widgets.dart';
+import 'wrapped_screen.dart';
 import 'zielfisch_screen.dart';
 import '../services/fern_konfig.dart';
 import 'beissindex_karte.dart';
@@ -109,6 +110,7 @@ class _HeuteScreenState extends State<HeuteScreen> {
             if (fernText('heute.hinweis') case final h when h.isNotEmpty)
               HinweisKarte(h, icon: Icons.campaign_outlined),
             const SaisonEventKarte(),
+            const WrappedKarte(),
             if (funktionAn('darf_ich')) const DarfIchFeld(),
             const SizedBox(height: 4),
             const _Schnellzugriff(),

@@ -37,6 +37,7 @@ import 'lexikon_screen.dart';
 import 'pruefung_screen.dart';
 import 'wettfischen_screen.dart';
 import 'widgets.dart';
+import 'wrapped_screen.dart';
 import 'wuensche_screen.dart';
 import '../services/fern_konfig.dart';
 import '../i18n/sprache.dart';
@@ -88,6 +89,10 @@ class MehrScreen extends StatelessWidget {
           _Eintrag(Icons.auto_awesome_outlined, 'Petri-KI ✨',
               'KI-Angelguide und Fischerkennung per Foto', () => _oeffnen(context,
                   const PetriScreen())),
+          if (funktionAn('wrapped'))
+          _Eintrag(Icons.auto_stories_outlined, 'Angel-Wrapped 🎁',
+              'Dein Angeljahr als Story – mit Bild zum Teilen', () => _oeffnen(context,
+                  const WrappedScreen())),
           if (funktionAn('live_angeln'))
           _Eintrag(Icons.timer_outlined, 'Live-Angeln',
               'Angeltag am Wasser live mitschreiben', () => _oeffnen(context,

@@ -19,6 +19,7 @@ import 'regeln_screen.dart';
 import 'premium_screen.dart';
 import 'wettfischen_screen.dart';
 import 'zielfisch_screen.dart';
+import 'wrapped_screen.dart';
 import '../i18n/sprache.dart';
 
 /// Stand der Neuigkeiten für eine Version: 13 (so weit war die Seite schon
@@ -82,6 +83,7 @@ class NeuScreen extends StatelessWidget {
         'petri' => const PetriScreen(),
         'petri_foto' => const PetriFotoScreen(),
         'planer' => const AngelplanerScreen(),
+        'wrapped' => const WrappedScreen(),
         _ => null,
       };
 
