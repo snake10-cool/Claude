@@ -12,7 +12,11 @@ const _runden = 10;
 
 /// Fische anhand von Bildern erkennen – für Anfänger und Kinder.
 class FischQuizScreen extends StatefulWidget {
-  const FischQuizScreen({super.key});
+  const FischQuizScreen({super.key, this.fertig});
+
+  /// Wird am Ende einer Runde mit Punkten und Fragenzahl aufgerufen
+  /// (z. B. Sticker im Kinder-Modus).
+  final void Function(int punkte, int von)? fertig;
 
   @override
   State<FischQuizScreen> createState() => _FischQuizScreenState();
@@ -68,6 +72,7 @@ class _FischQuizScreenState extends State<FischQuizScreen> {
         await p.setInt('quiz_rekord', _punkte);
         _rekord = _punkte;
       }
+      widget.fertig?.call(_punkte, _runden);
       if (!mounted) return;
       setState(() => _runde++);
       return;

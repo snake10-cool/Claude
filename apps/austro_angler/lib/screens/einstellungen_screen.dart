@@ -7,6 +7,7 @@ import '../data/fische.dart';
 import '../models/bundesland.dart';
 import '../main.dart';
 import '../services/hintergrund.dart';
+import 'kinder_screen.dart';
 import 'glossar_screen.dart';
 import 'heimat_screen.dart';
 import 'widgets.dart';
@@ -145,6 +146,19 @@ class _EinstellungenScreenState extends State<EinstellungenScreen> {
                     )
                   : const Icon(Icons.chevron_right),
               onTap: () => _urlaubWaehlen(context),
+            ),
+          ),
+          Fern(
+            'kinder',
+            child: Card(
+              child: ListTile(
+                leading: const Text('🧒', style: TextStyle(fontSize: 26)),
+                title: const T('Kinder-Modus'),
+                subtitle: const T('Große Knöpfe, Sticker statt Punkte, kein '
+                    'Feed. Verlassen nur mit Eltern-PIN.'),
+                trailing: const Icon(Icons.chevron_right),
+                onTap: () => kinderModusEinschalten(context),
+              ),
             ),
           ),
           Fern(

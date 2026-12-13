@@ -447,7 +447,15 @@ class FangKarte extends StatelessWidget {
 
 class FangFormular extends StatefulWidget {
   const FangFormular(
-      {super.key, this.fang, this.vorGewaesser, this.vorKoeder, this.vorFischId});
+      {super.key,
+      this.fang,
+      this.vorGewaesser,
+      this.vorKoeder,
+      this.vorFischId,
+      this.nurPrivat = false});
+
+  /// Kinder-Modus: Fang bleibt privat, kein Schalter „Öffentlich teilen“.
+  final bool nurPrivat;
 
   final Fang? fang;
 
@@ -469,7 +477,8 @@ class _FangFormularState extends State<FangFormular> {
           : fische.first.id);
   late DateTime _datum = widget.fang?.datum ?? DateTime.now();
   late bool _zurueck = widget.fang?.zurueckgesetzt ?? false;
-  late bool _oeffentlich = widget.fang?.oeffentlich ?? true;
+  late bool _oeffentlich =
+      widget.nurPrivat ? false : widget.fang?.oeffentlich ?? true;
   late Bundesland _land = Bundesland.ausName(widget.fang?.bundesland) ??
       SpeicherScope.of(context).bundesland;
   late final _laenge = TextEditingController(
@@ -1065,7 +1074,7 @@ class _FangFormularState extends State<FangFormular> {
             value: _zurueck,
             onChanged: (v) => setState(() => _zurueck = v),
           ),
-          if (online)
+          if (online && !widget.nurPrivat)
             SwitchListTile(
               contentPadding: EdgeInsets.zero,
               title: const T('Öffentlich teilen'),
