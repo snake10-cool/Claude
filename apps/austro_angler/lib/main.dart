@@ -24,6 +24,7 @@ import 'design.dart';
 import 'services/abo.dart';
 import 'services/alle_gewaesser.dart';
 import 'services/hintergrund.dart';
+import 'services/pegel.dart';
 import 'services/konto.dart';
 import 'services/live_angeln.dart';
 import 'services/speicher.dart';
@@ -180,6 +181,7 @@ class _StartseiteState extends State<Startseite> {
       if (!mounted) return;
       final konto = KontoScope.of(context);
       angeltageWarnen(konto);
+      pegelDienst.pruefen();
       aboDienst.starten();
       final speicher = SpeicherScope.of(context);
       startbildschirmAktualisieren(speicher);

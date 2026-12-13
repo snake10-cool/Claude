@@ -19,6 +19,7 @@ import 'heimat_screen.dart';
 import 'konto_screen.dart';
 import 'melden.dart';
 import 'petri_screen.dart';
+import 'pegel_screen.dart';
 import 'widgets.dart';
 import '../services/fern_konfig.dart';
 import 'karte_screen.dart';
@@ -574,6 +575,10 @@ class GewaesserDetail extends StatelessWidget {
               label: const T('Petri zu diesem Gewässer fragen'),
             ),
           ],
+          Fern('pegel', child: Padding(
+            padding: const EdgeInsets.only(top: 8),
+            child: PegelAlarmKnopf(g),
+          )),
           const SizedBox(height: 16),
           FilledButton.icon(
             onPressed: () => inGoogleMapsOeffnen(
