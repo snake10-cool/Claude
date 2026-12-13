@@ -12,6 +12,7 @@ import '../services/wettfischen.dart';
 import 'konto_screen.dart';
 import 'profil_screen.dart';
 import 'widgets.dart';
+import 'wiegeliste_screen.dart';
 import '../services/fern_konfig.dart';
 import '../i18n/sprache.dart';
 
@@ -522,6 +523,22 @@ class _WettfischenDetailState extends State<WettfischenDetail> {
                       ),
                     ),
                   ),
+                  if (funktionAn('wiegeliste'))
+                    Card(
+                      child: ListTile(
+                        leading: const Text('⚖️',
+                            style: TextStyle(fontSize: 26)),
+                        title: const T('Live-Wiegeliste'),
+                        subtitle: T(ichErsteller
+                            ? 'Fische am Wiegetisch eintragen – alle sehen '
+                                'die Rangliste sofort.'
+                            : 'Offizielle Gewichte vom Veranstalter, live.'),
+                        trailing: const Icon(Icons.chevron_right),
+                        onTap: () => Navigator.of(context).push(
+                            MaterialPageRoute(
+                                builder: (_) => WiegelisteScreen(w))),
+                      ),
+                    ),
                   const SizedBox(height: 8),
                   Text(trx('Rangliste ({})', [liste.length]), style: text.titleMedium),
                   const SizedBox(height: 4),

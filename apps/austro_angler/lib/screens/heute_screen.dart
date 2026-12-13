@@ -10,6 +10,7 @@ import '../models/gewaesser.dart';
 import '../services/alle_gewaesser.dart';
 import '../services/beisszeit.dart';
 import '../services/fang_dienst.dart';
+import '../services/hintergrund.dart';
 import '../services/live_angeln.dart';
 import '../services/wetter.dart';
 import 'aktivitaeten_screen.dart';
@@ -239,6 +240,10 @@ class _WetterKarteState extends State<_WetterKarte> {
   @override
   Widget build(BuildContext context) {
     final speicher = SpeicherScope.of(context);
+    // Neuer Heimatort: Widget „Beißzeit heute“ nachziehen.
+    if (funktionAn('widget')) {
+      startbildschirmAktualisieren(speicher, erzwingen: false);
+    }
     if (speicher.heimatLat == null || speicher.heimatLon == null) {
       return Card(
         child: ListTile(

@@ -227,10 +227,16 @@ class FernDaten {
     this.freigabe,
     this.versionen = const {},
     this.events = const [],
+    this.roh = const {},
   });
 
   /// Saison-Events (siehe [SaisonEvent]).
   final List<SaisonEvent> events;
+
+  /// Das ganze Dokument – für Bausteine mit eigenen Feldern (z. B.
+  /// `pegelQuelle`, `tageskarten`, `umweltKontakte`, `offlineKacheln`),
+  /// die ihre Werte selbst prüfen.
+  final Map<String, dynamic> roh;
 
   /// Aus der Ferne vorgezogene Freigabe (z. B. „1.2“); `null` = nur [appVersion].
   final String? freigabe;
@@ -344,6 +350,7 @@ class FernDaten {
       koeder: _koeder(d['koeder']),
       events: SaisonEvent.liste(d['events']),
       freigabe: d['freigabe'] is String ? d['freigabe'] as String : null,
+      roh: d,
       versionen: {
         if (d['versionen'] is Map)
           for (final e in (d['versionen'] as Map).entries)

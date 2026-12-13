@@ -5,6 +5,7 @@ import '../data/gewaesser.dart';
 import '../main.dart';
 import '../services/fang_dienst.dart';
 import 'gewaesser_screen.dart';
+import 'vereins_konto_screen.dart';
 import 'widgets.dart';
 import '../i18n/sprache.dart';
 
@@ -81,6 +82,7 @@ class VereineScreen extends StatelessWidget {
       body: ListView(
         padding: const EdgeInsets.all(12),
         children: [
+          const Fern('vereins_konto', child: MeineVereineKarte()),
           for (final v in vereine)
             Card(
               child: ListTile(

@@ -8,6 +8,7 @@ import 'package:latlong2/latlong.dart';
 
 import '../models/fang.dart';
 import 'wettfischen.dart';
+import 'vereine.dart';
 import 'punkte.dart';
 import 'seltenheit.dart';
 import '../i18n/sprache.dart';
@@ -1447,6 +1448,7 @@ class FangDienst {
     }
     await weg(_ranglisteEntfernen(uid));
     await weg(wettfischenDienst.allesLoeschen(uid));
+    await weg(vereinsDienst.allesLoeschen(uid));
 
     // Freundschaften auf beiden Seiten
     for (final f in await holen(_freunde(uid))) {

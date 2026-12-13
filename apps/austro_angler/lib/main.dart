@@ -18,12 +18,16 @@ import 'screens/aktivitaeten_screen.dart';
 import 'screens/heute_screen.dart';
 import 'screens/karte_screen.dart';
 import 'screens/neu_screen.dart';
+import 'screens/kinder_screen.dart';
+import 'screens/offline_screen.dart';
 import 'screens/konto_screen.dart';
 import 'screens/mehr_screen.dart';
 import 'design.dart';
 import 'services/abo.dart';
 import 'services/alle_gewaesser.dart';
 import 'services/hintergrund.dart';
+import 'services/kinder.dart';
+import 'services/pegel.dart';
 import 'services/konto.dart';
 import 'services/live_angeln.dart';
 import 'services/speicher.dart';
@@ -34,6 +38,7 @@ Future<void> main() async {
   schriftLizenzenEintragen();
   liveAngeln.laden();
   final speicher = await Speicher.oeffnen();
+  await kinderModus.laden();
   // Schonzeit-Wecker für das nächste Jahr neu planen (im Hintergrund).
   Wecker.instanz.alleEinplanen(speicher.bundesland).catchError((_) {});
   // Alle Gewässer Österreichs im Hintergrund laden.
@@ -159,12 +164,18 @@ class _StartseiteState extends State<Startseite> {
   String _tab = 'heute';
 
   void _fernGeaendert() {
-    if (mounted) setState(() {});
+    if (!mounted) return;
+    setState(() {});
+    // Widget sofort füllen, wenn es aus der Ferne freigegeben wurde.
+    if (funktionAn('widget')) {
+      startbildschirmAktualisieren(SpeicherScope.of(context), erzwingen: false);
+    }
   }
 
   @override
   void dispose() {
     fernKonfig.removeListener(_fernGeaendert);
+    kinderModus.removeListener(_fernGeaendert);
     super.dispose();
   }
 
@@ -172,10 +183,12 @@ class _StartseiteState extends State<Startseite> {
   void initState() {
     super.initState();
     fernKonfig.addListener(_fernGeaendert);
+    kinderModus.addListener(_fernGeaendert);
     WidgetsBinding.instance.addPostFrameCallback((_) {
       if (!mounted) return;
       final konto = KontoScope.of(context);
       angeltageWarnen(konto);
+      pegelDienst.pruefen();
       aboDienst.starten();
       final speicher = SpeicherScope.of(context);
       startbildschirmAktualisieren(speicher);
@@ -234,6 +247,10 @@ class _StartseiteState extends State<Startseite> {
 
   @override
   Widget build(BuildContext context) {
+    // Kinder-Modus: eigene einfache Startseite, kein Feed (ab 1.6).
+    if (kinderModus.an && funktionAn('kinder')) {
+      return const KinderStartseite();
+    }
     // Gewässer, Fangbuch und Mehr sind immer da.
     final tabs = [
       for (final t in _alleTabs)
@@ -327,7 +344,13 @@ class _OfflineHinweis extends StatelessWidget {
         if (!offline) return const SizedBox.shrink();
         return Material(
           color: Colors.orange.shade700,
-          child: SafeArea(
+          // Antippen zeigt, was offline alles geht (ab 1.5).
+          child: InkWell(
+            onTap: funktionAn('offline')
+                ? () => Navigator.of(context).push(MaterialPageRoute(
+                    builder: (_) => const OfflineScreen()))
+                : null,
+            child: SafeArea(
             bottom: false,
             child: Padding(
               padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 6),
@@ -345,6 +368,7 @@ class _OfflineHinweis extends StatelessWidget {
                 ],
               ),
             ),
+          ),
           ),
         );
       },

@@ -116,6 +116,70 @@ List<Teilnehmer> sortiert(List<Teilnehmer> t, Wertung w) => [...t]
     return c != 0 ? c : b.faenge.compareTo(a.faenge);
   });
 
+/// Eintrag der Live-Wiegeliste (ab 1.5, Schalter `wiegeliste`): Der
+/// Veranstalter wiegt und trägt ein, alle sehen die Rangliste live.
+class WiegeEintrag {
+  const WiegeEintrag({
+    required this.id,
+    required this.name,
+    this.uid = '',
+    this.gewichtG = 0,
+    this.stueck = 0,
+    this.laengsterCm = 0,
+  });
+
+  WiegeEintrag.ausDaten(this.id, Map<String, dynamic> d)
+      : name = d['name'] as String? ?? '',
+        uid = d['uid'] as String? ?? '',
+        gewichtG = (d['gewichtG'] as num?)?.toInt() ?? 0,
+        stueck = (d['stueck'] as num?)?.toInt() ?? 0,
+        laengsterCm = (d['laengsterCm'] as num?)?.toDouble() ?? 0;
+
+  final String id;
+  final String name;
+
+  /// Teilnehmer mit App-Konto; leer = Gast ohne Konto.
+  final String uid;
+
+  /// Gesamtgewicht in Gramm.
+  final int gewichtG;
+  final int stueck;
+  final double laengsterCm;
+
+  /// Nach dem Wiegen eines weiteren Fisches.
+  WiegeEintrag mitFisch({required int gramm, double? cm}) => WiegeEintrag(
+        id: id,
+        name: name,
+        uid: uid,
+        gewichtG: gewichtG + gramm,
+        stueck: stueck + 1,
+        laengsterCm: max(laengsterCm, cm ?? 0),
+      );
+
+  Map<String, Object> daten() => {
+        'name': name,
+        'uid': uid,
+        'gewichtG': gewichtG,
+        'stueck': stueck,
+        'laengsterCm': laengsterCm,
+        'aktualisiert': FieldValue.serverTimestamp(),
+      };
+}
+
+/// Wiegeliste nach Gesamtgewicht, bei Gleichstand längster Fisch, dann
+/// weniger Fische (schwerere Durchschnittsfische) zuerst.
+List<WiegeEintrag> wiegeRangliste(List<WiegeEintrag> e) => [...e]
+  ..sort((a, b) {
+    final g = b.gewichtG.compareTo(a.gewichtG);
+    if (g != 0) return g;
+    final l = b.laengsterCm.compareTo(a.laengsterCm);
+    return l != 0 ? l : a.stueck.compareTo(b.stueck);
+  });
+
+String gewichtText(int g) => g >= 1000
+    ? '${(g / 1000).toStringAsFixed(2).replaceAll('.', ',')} kg'
+    : '$g g';
+
 class WettfischenDienst {
   final _db = FirebaseFirestore.instance;
 
@@ -229,9 +293,31 @@ class WettfischenDienst {
     await batch.commit();
   }
 
+  // ── Live-Wiegeliste (nur der Veranstalter schreibt) ──
+
+  CollectionReference<Map<String, dynamic>> _wiegung(String id) =>
+      _db.collection('wettfischen/$id/wiegung');
+
+  Stream<List<WiegeEintrag>> wiegeliste(String id) => _wiegung(id)
+      .limit(300)
+      .snapshots()
+      .map((s) => wiegeRangliste(
+          [for (final d in s.docs) WiegeEintrag.ausDaten(d.id, d.data())]));
+
+  /// Neuer Eintrag (Teilnehmer mit [uid] oder Gast) oder Korrektur.
+  Future<void> wiegungSetzen(String id, WiegeEintrag e) =>
+      (e.id.isEmpty ? _wiegung(id).doc() : _wiegung(id).doc(e.id))
+          .set(e.daten());
+
+  Future<void> wiegungLoeschen(String id, String eintragId) =>
+      _wiegung(id).doc(eintragId).delete();
+
   /// Nur der Ersteller: Wettfischen ganz löschen.
   Future<void> loeschen(String id, String uid) async {
-    for (final d in (await _teilnehmer(id).get()).docs) {
+    for (final d in [
+      ...(await _teilnehmer(id).get()).docs,
+      ...(await _wiegung(id).get()).docs,
+    ]) {
       await d.reference.delete();
     }
     await _wf.doc(id).delete();

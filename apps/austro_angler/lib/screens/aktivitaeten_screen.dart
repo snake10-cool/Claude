@@ -95,6 +95,7 @@ class _AktivitaetenScreenState extends State<AktivitaetenScreen> {
         'freund' => ('🎉', trx('{} hat deine Anfrage angenommen', [at(a.nutzerName)])),
         'wettfischen' => ('🏆', trx('{}: Wettfischen', [at(a.nutzerName)])),
         'treffen' => ('🎣', trx('{} lädt dich zum Angeln ein', [at(a.nutzerName)])),
+        'verein' => ('🏠', trx('{} ist deinem Verein beigetreten', [at(a.nutzerName)])),
         _ => ('🔔', at(a.nutzerName)),
       };
 

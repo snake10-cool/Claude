@@ -17,6 +17,9 @@ import 'heimat_screen.dart';
 import 'koeder_screen.dart';
 import 'neu_screen.dart';
 import 'lizenzen_screen.dart';
+import 'offline_screen.dart';
+import 'pegel_screen.dart';
+import 'umwelt_screen.dart';
 import 'fischerkarte_screen.dart';
 import 'angelplaner_screen.dart';
 import 'karriere_screen.dart';
@@ -146,6 +149,18 @@ class MehrScreen extends StatelessWidget {
           _Eintrag(Icons.badge, 'Meine Lizenzen',
               'Ablaufdatum und Erinnerung', () => _oeffnen(context,
                   const LizenzenScreen())),
+          if (funktionAn('pegel'))
+          _Eintrag(Icons.water_drop_outlined, 'Pegel- & Temperatur-Alarm',
+              'Meldung bei Hochwasser oder Wunschtemperatur', () => _oeffnen(context,
+                  const PegelScreen())),
+          if (funktionAn('umwelt'))
+          _Eintrag(Icons.eco_outlined, 'Umwelt-Meldung',
+              'Fischsterben, Verschmutzung, invasive Art melden', () => _oeffnen(context,
+                  const UmweltScreen())),
+          if (funktionAn('offline'))
+          _Eintrag(Icons.cloud_off, 'Offline-Modus',
+              'Was ohne Netz geht, Karte speichern', () => _oeffnen(context,
+                  const OfflineScreen())),
           _Eintrag(Icons.home_outlined, 'Mein Heimatort',
               SpeicherScope.of(context).heimat.isEmpty
                   ? 'Selbst wählen – ohne GPS'

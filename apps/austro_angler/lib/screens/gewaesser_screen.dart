@@ -21,6 +21,9 @@ import 'melden.dart';
 import 'petri_screen.dart';
 import '../data/ortsnamen.dart';
 import 'gewaesser_tipps_screen.dart';
+import 'pegel_screen.dart';
+import 'umwelt_screen.dart';
+import '../services/tageskarte.dart';
 import 'widgets.dart';
 import '../services/fern_konfig.dart';
 import 'karte_screen.dart';
@@ -533,6 +536,19 @@ class GewaesserDetail extends StatelessWidget {
                 label: const T('Lizenz kaufen / Infos (Website)'),
               ),
             ),
+          if (funktionAn('tageskarte') && tageskartenLink(g.id) != null)
+            Padding(
+              padding: const EdgeInsets.only(top: 8),
+              child: FilledButton.icon(
+                onPressed: () => launchUrl(tageskartenLink(g.id)!.url,
+                    mode: LaunchMode.externalApplication),
+                icon: const Icon(Icons.confirmation_number_outlined),
+                label: Text(tageskartenLink(g.id)!.partner == null
+                    ? tr('Tageskarte kaufen')
+                    : trx('Tageskarte kaufen ({})',
+                        [tageskartenLink(g.id)!.partner])),
+              ),
+            ),
           const SizedBox(height: 16),
           Text(trx('Fischarten ({})', [g.land.name]), style: text.titleMedium),
           Text('${g.fischQuelle.zeichen} ${tr(g.fischQuelle.text)}'
@@ -576,6 +592,20 @@ class GewaesserDetail extends StatelessWidget {
               label: const T('Petri zu diesem Gewässer fragen'),
             ),
           ],
+          Fern('umwelt', child: Padding(
+            padding: const EdgeInsets.only(top: 8),
+            child: OutlinedButton.icon(
+              onPressed: () => Navigator.of(context).push(MaterialPageRoute(
+                  builder: (_) => UmweltScreen(
+                      gewaesser: g.name, ort: g.position, land: g.land))),
+              icon: const Icon(Icons.eco_outlined),
+              label: const T('Umwelt-Problem melden'),
+            ),
+          )),
+          Fern('pegel', child: Padding(
+            padding: const EdgeInsets.only(top: 8),
+            child: PegelAlarmKnopf(g),
+          )),
           const SizedBox(height: 16),
           FilledButton.icon(
             onPressed: () => inGoogleMapsOeffnen(

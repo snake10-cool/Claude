@@ -4,6 +4,8 @@ import 'package:flutter/material.dart';
 
 import '../data/fragen.dart';
 import '../main.dart';
+import '../models/bundesland.dart';
+import '../services/pruefungstrainer.dart';
 import 'pruefungsmodus_screen.dart';
 import 'widgets.dart';
 import '../services/fern_konfig.dart';
@@ -26,9 +28,30 @@ class _PruefungScreenState extends State<PruefungScreen> {
   int _richtig = 0;
   String? _gewaehlt;
 
+  /// Prüfungstrainer: gewähltes Land und Thema (null = alle).
+  Bundesland? _land;
+  String? _thema;
+
+  bool get _trainer => funktionAn('pruefungstrainer');
+
+  Bundesland get _landJetzt => _land ?? SpeicherScope.of(context).bundesland;
+
+  /// Fragen für die Runde: mit Trainer je Land (und Thema), sonst wie bisher.
+  List<Frage> get _katalog {
+    if (!_trainer) return aktuelleFragen(null, _landJetzt);
+    return [
+      for (final f in trainerFragen(_landJetzt))
+        if (_thema == null || _themaVon(f) == _thema) f,
+    ];
+  }
+
+  /// „Recht Bayern“ usw. zählt als „Recht“.
+  static String _themaVon(Frage f) =>
+      f.thema.startsWith('Recht') ? 'Recht' : f.thema;
+
   void _start() {
     setState(() {
-      _runde = (aktuelleFragen(null, SpeicherScope.of(context).bundesland)..shuffle(_zufall))
+      _runde = (_katalog..shuffle(_zufall))
           .take(_fragenProRunde)
           .toList();
       _nummer = 0;
@@ -76,15 +99,63 @@ class _PruefungScreenState extends State<PruefungScreen> {
     );
   }
 
-  Widget _startAnsicht(BuildContext context) {
-    final beste = SpeicherScope.of(context).besteQuizPunkte;
+  Widget _trainerAuswahl(BuildContext context) {
+    final land = _landJetzt;
+    final themen = {
+      for (final f in trainerFragen(land)) _themaVon(f),
+    }.toList();
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        const Icon(Icons.school, size: 72),
+        DropdownButtonFormField<Bundesland>(
+          initialValue: land,
+          isExpanded: true,
+          decoration: InputDecoration(labelText: tr('Prüfung in')),
+          items: [
+            for (final b in sichtbareLaender(land))
+              DropdownMenuItem(value: b, child: Text('${b.flagge} ${tr(b.name)}')),
+          ],
+          onChanged: (b) => setState(() {
+            _land = b;
+            _thema = null;
+          }),
+        ),
+        const SizedBox(height: 8),
+        Wrap(
+          spacing: 6,
+          runSpacing: 4,
+          alignment: WrapAlignment.center,
+          children: [
+            ChoiceChip(
+              label: const T('Alle Themen'),
+              selected: _thema == null,
+              onSelected: (_) => setState(() => _thema = null),
+            ),
+            for (final t in themen)
+              ChoiceChip(
+                label: T(t),
+                selected: _thema == t,
+                onSelected: (_) => setState(() => _thema = t),
+              ),
+          ],
+        ),
+      ],
+    );
+  }
+
+  Widget _startAnsicht(BuildContext context) {
+    final beste = SpeicherScope.of(context).besteQuizPunkte;
+    final regel = pruefungsRegel(_landJetzt);
+    return ListView(
+      children: [
+        Icon(Icons.school, size: _trainer ? 48 : 72),
         const SizedBox(height: 16),
+        if (_trainer) ...[
+          _trainerAuswahl(context),
+          const SizedBox(height: 12),
+        ],
         Text(
-          trx('{} Übungsfragen zu Fischkunde, Gewässern, Geräten, Tierschutz und Recht.', [aktuelleFragen(null, SpeicherScope.of(context).bundesland).length]),
+          trx('{} Übungsfragen zu Fischkunde, Gewässern, Geräten, Tierschutz und Recht.', [_katalog.length]),
           textAlign: TextAlign.center,
         ),
         const SizedBox(height: 8),
@@ -102,14 +173,23 @@ class _PruefungScreenState extends State<PruefungScreen> {
         const SizedBox(height: 8),
         OutlinedButton.icon(
           onPressed: () => Navigator.of(context).push(MaterialPageRoute(
-              builder: (_) => const PruefungsModusScreen())),
+              builder: (_) => _trainer
+                  ? PruefungsModusScreen(land: _landJetzt)
+                  : const PruefungsModusScreen())),
           icon: const Icon(Icons.timer_outlined),
-          label: const T('⭐ Prüfungsmodus (25 Fragen, 15 Minuten)'),
+          label: Text(_trainer
+              ? trx('⭐ Prüfungs-Simulation ({} Fragen, {} Minuten, {} %)', [
+                  regel.fragen,
+                  regel.zeit.inMinutes,
+                  (regel.grenze * 100).round(),
+                ])
+              : tr('⭐ Prüfungsmodus (25 Fragen, 15 Minuten)')),
         ),
-        const Spacer(),
+        const SizedBox(height: 24),
         const HinweisKarte(
           'Eigene Übungsfragen – kein offizieller Prüfungskatalog. Für die '
-          'echte Prüfung brauchst du den Fischerkurs.',
+          'echte Prüfung brauchst du den Fischerkurs. Fragen zu Schonzeiten '
+          'und Brittelmaßen kommen aus den Regeln der App.',
         ),
       ],
     );
