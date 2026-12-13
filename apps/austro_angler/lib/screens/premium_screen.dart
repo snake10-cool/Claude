@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../main.dart';
 import '../services/abo.dart';
+import '../services/nutzungs_limit.dart';
 import 'widgets.dart';
 import '../services/fern_konfig.dart';
 import '../i18n/sprache.dart';
@@ -37,6 +38,46 @@ Future<void> gratisGrenzeDialog(
         .push(MaterialPageRoute(builder: (_) => const PremiumScreen()));
   }
 }
+
+/// Gratis-Grenze prüfen und die Nutzung mitzählen (nur mit Schalter
+/// `premium` und ohne Premium). Gibt false zurück und zeigt
+/// [gratisGrenzeDialog], wenn die Grenze erreicht ist.
+Future<bool> gratisNutzen(
+  BuildContext context, {
+  required String schluessel,
+  required bool Function(List<DateTime> nutzungen, DateTime jetzt) erlaubt,
+  required String titel,
+  required String text,
+}) async {
+  if (!funktionAn('premium') || hatPremium(context)) return true;
+  final speicher = SpeicherScope.of(context);
+  final jetzt = DateTime.now();
+  if (erlaubt(speicher.nutzungen(schluessel), jetzt)) {
+    await speicher.nutzungMerken(schluessel, jetzt);
+    return true;
+  }
+  if (context.mounted) await gratisGrenzeDialog(context, titel, text);
+  return false;
+}
+
+/// KI-Fotoerkennung: gratis [gratisKiFotoProMonat]× pro Monat.
+Future<bool> kiFotoGratis(BuildContext context) => gratisNutzen(context,
+    schluessel: 'kiFotoNutzungen',
+    erlaubt: (n, j) => kiFotoErlaubt(
+        nutzungen: n, jetzt: j, premiumSchalter: true, premium: false),
+    titel: '📷 KI-Grenze erreicht',
+    text: trx('Gratis erkennt Petri {}× pro Monat eine Fischart auf dem '
+        'Foto. Mit Premium unbegrenzt.', [gratisKiFotoProMonat]));
+
+/// KI-Gewässerberater: gratis [gratisKiBeraterProWoche]× pro Woche.
+Future<bool> kiBeraterGratis(BuildContext context) => gratisNutzen(context,
+    schluessel: 'kiBeraterNutzungen',
+    erlaubt: (n, j) => kiBeraterErlaubt(
+        nutzungen: n, jetzt: j, premiumSchalter: true, premium: false),
+    titel: '🤖 KI-Grenze erreicht',
+    text: trx('Gratis kannst du Petri {}× pro Woche zu einem Gewässer '
+        'fragen. Mit Premium unbegrenzt – ab Montag geht es gratis weiter.',
+        [gratisKiBeraterProWoche]));
 
 /// Zeigt [kind] mit Premium – sonst einen Hinweis zum Freischalten.
 class PremiumSperre extends StatelessWidget {

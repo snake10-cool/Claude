@@ -41,3 +41,29 @@ bool csvErlaubt({
     !premiumSchalter ||
     premium ||
     nutzungenImMonat(nutzungen, jetzt) < gratisCsvProMonat;
+
+/// KI-Fotoerkennung gratis 5× pro Monat, KI-Gewässerberater 3× pro Woche.
+const gratisKiFotoProMonat = 5;
+const gratisKiBeraterProWoche = 3;
+
+/// Darf die KI noch einmal eine Fischart auf einem Foto bestimmen?
+bool kiFotoErlaubt({
+  required Iterable<DateTime> nutzungen,
+  required DateTime jetzt,
+  required bool premiumSchalter,
+  required bool premium,
+}) =>
+    !premiumSchalter ||
+    premium ||
+    nutzungenImMonat(nutzungen, jetzt) < gratisKiFotoProMonat;
+
+/// Darf der KI-Gewässerberater noch einmal gefragt werden?
+bool kiBeraterErlaubt({
+  required Iterable<DateTime> nutzungen,
+  required DateTime jetzt,
+  required bool premiumSchalter,
+  required bool premium,
+}) =>
+    !premiumSchalter ||
+    premium ||
+    nutzungenInWoche(nutzungen, jetzt) < gratisKiBeraterProWoche;

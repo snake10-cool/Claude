@@ -528,6 +528,7 @@ class _FangFormularState extends State<FangFormular> {
   Future<void> _artErkennen() async {
     final bild = _neuesFoto;
     if (bild == null || _erkennt) return;
+    if (!await kiFotoGratis(context) || !mounted) return;
     final konto = KontoScope.of(context);
     setState(() => _erkennt = true);
     try {

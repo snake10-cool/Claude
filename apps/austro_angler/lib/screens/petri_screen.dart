@@ -6,6 +6,7 @@ import 'package:latlong2/latlong.dart';
 import '../data/fische.dart';
 import '../design.dart';
 import '../main.dart';
+import 'premium_screen.dart';
 import '../services/fang_dienst.dart';
 import '../services/fern_konfig.dart';
 import '../services/ki.dart';
@@ -469,7 +470,7 @@ class _PetriFotoScreenState extends State<PetriFotoScreen> {
   }
 
   Future<void> _bestimmen(Uint8List bild) async {
-    if (!mounted) return;
+    if (!mounted || !await kiFotoGratis(context) || !mounted) return;
     final konto = KontoScope.of(context);
     setState(() {
       _bild = bild;

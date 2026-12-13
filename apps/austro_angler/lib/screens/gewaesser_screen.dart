@@ -5,6 +5,7 @@ import 'package:url_launcher/url_launcher.dart';
 import '../data/fische.dart';
 import '../data/gewaesser.dart';
 import '../main.dart';
+import 'premium_screen.dart';
 import '../models/fang.dart';
 import '../models/bundesland.dart';
 import '../models/gewaesser.dart';
@@ -583,7 +584,10 @@ class GewaesserDetail extends StatelessWidget {
           if (funktionAn('ki') && funktionAn('ki_gewaesser')) ...[
             const SizedBox(height: 16),
             OutlinedButton.icon(
-              onPressed: () {
+              onPressed: () async {
+                if (!await kiBeraterGratis(context) || !context.mounted) {
+                  return;
+                }
                 final arten = [
                   for (final id in g.fischarten.take(12))
                     fischById(id)?.name.split(' (').first ?? id,

@@ -169,6 +169,13 @@ class Speicher extends ChangeNotifier {
     return neu;
   }
 
+  /// Gespeicherte Nutzungen unter [key] (z. B. 'kiFotoNutzungen').
+  List<DateTime> nutzungen(String key) => _zeiten(key);
+
+  /// Merkt eine Nutzung unter [key] (für Gratis-Grenzen).
+  Future<void> nutzungMerken(String key, [DateTime? jetzt]) =>
+      _zeitMerken(key, _zeiten(key), jetzt ?? DateTime.now());
+
   Future<void> zielfischGenutzt([DateTime? jetzt]) async {
     zielfischNutzungen = await _zeitMerken(
         'zielfischNutzungen', zielfischNutzungen, jetzt ?? DateTime.now());
