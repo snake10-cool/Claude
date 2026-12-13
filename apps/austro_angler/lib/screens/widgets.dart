@@ -380,3 +380,18 @@ class GewaesserFeld extends StatelessWidget {
     );
   }
 }
+
+/// Zeigt [child] nur, wenn der Fern-Schalter [id] an ist (Admin-Panel).
+class Fern extends StatelessWidget {
+  const Fern(this.id, {super.key, required this.child});
+
+  final String id;
+  final Widget child;
+
+  @override
+  Widget build(BuildContext context) => ListenableBuilder(
+        listenable: fernKonfig,
+        builder: (context, _) =>
+            funktionAn(id) ? child : const SizedBox.shrink(),
+      );
+}

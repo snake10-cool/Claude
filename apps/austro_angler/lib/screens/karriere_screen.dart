@@ -187,6 +187,7 @@ class _KarriereScreenState extends State<KarriereScreen>
           appBar: AppBar(
             title: const T('Angel-Karriere'),
             actions: [
+              if (funktionAn('karriere_teilen'))
               IconButton(
                 tooltip: tr('Karriere teilen'),
                 icon: const Icon(Icons.share_outlined),

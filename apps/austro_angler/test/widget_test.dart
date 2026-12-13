@@ -42,6 +42,9 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 void main() {
+  // Alle Versionen freigegeben, damit jeder Bildschirm testbar ist.
+  setUp(() => fernKonfig.uebernehmen(FernDaten.aus({'freigabe': '9.9'})));
+
   group('Schonzeit', () {
     const ueberJahreswechsel = Regel(von: Tag(16, 9), bis: Tag(15, 3));
     const imSommer = Regel(von: Tag(1, 6), bis: Tag(30, 6));

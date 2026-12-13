@@ -46,7 +46,7 @@ class CommunityScreen extends StatelessWidget {
         appBar: AppBar(
           title: const T('Community'),
           actions: [
-            const NeuigkeitenGlocke(),
+            const Fern('glocke', child: NeuigkeitenGlocke()),
           ],
           bottom: const TabBar(
             isScrollable: true,
@@ -388,6 +388,7 @@ class _Aktionen extends StatelessWidget {
 
     return Row(
       children: [
+        if (funktionAn('btn_petri_heil'))
         TextButton.icon(
           onPressed: uid == null || eigener
               ? null
@@ -396,6 +397,7 @@ class _Aktionen extends StatelessWidget {
           icon: Icon(gegeben ? Icons.thumb_up : Icons.thumb_up_outlined),
           label: Text(trx('Petri Heil! {}', [fang.petriHeil.length])),
         ),
+        if (funktionAn('btn_teilen'))
         IconButton(
           tooltip: tr('Als Bild teilen'),
           icon: const Icon(Icons.share_outlined, size: 20),
@@ -409,6 +411,7 @@ class _Aktionen extends StatelessWidget {
           onPressed: () => fangLinkTeilen(fang.id,
               (fischById(fang.fischId)?.name ?? 'Fang').split(' (').first),
         ),
+        if (funktionAn('btn_kommentare'))
         IconButton(
           tooltip: tr('Kommentare'),
           icon: const Icon(Icons.chat_bubble_outline, size: 20),
@@ -507,9 +510,11 @@ class _Rangliste extends StatefulWidget {
 
 class _RanglisteState extends State<_Rangliste> {
   _Wertung _gewaehlt = _Wertung.punkte;
-  _Wertung get _wertung => _gewaehlt == _Wertung.punkte && !funktionAn('punkte')
-      ? _Wertung.faenge
-      : _gewaehlt;
+  _Wertung get _wertung =>
+      (_gewaehlt == _Wertung.punkte && !funktionAn('punkte')) ||
+              (_gewaehlt == _Wertung.groesster && !funktionAn('cm_tab'))
+          ? _Wertung.faenge
+          : _gewaehlt;
   String _art = 'hecht';
   bool _vereine = false;
   bool _gesamt = false;
@@ -654,7 +659,8 @@ class _RanglisteState extends State<_Rangliste> {
                   const ButtonSegment(value: _Wertung.faenge, label: T('Fänge')),
                   const ButtonSegment(
                       value: _Wertung.petriHeil, label: T('Petri Heil')),
-                  const ButtonSegment(value: _Wertung.groesster, label: T('cm')),
+                  if (funktionAn('cm_tab'))
+                    const ButtonSegment(value: _Wertung.groesster, label: T('cm')),
                 ],
                 selected: {_wertung},
                 onSelectionChanged: (s) => setState(() => _gewaehlt = s.first),

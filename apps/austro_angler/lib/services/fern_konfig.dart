@@ -16,64 +16,160 @@ import 'alle_gewaesser.dart';
 /// z. B. weil sie erst am Server eingerichtet werden.
 const fernOptIn = {'ki'};
 
-/// Funktionen, die der Admin aus der Ferne abschalten kann (Schlüssel → Name).
+/// Alle Schalter (Schlüssel → Name). Reihenfolge = Anzeige im Admin-Panel.
 const fernFunktionen = <String, String>{
-  'darf_ich': 'Darf ich …?',
-  'zielfisch': 'Zielfisch',
-  'ki': 'Petri-KI (Chat + Foto-Erkennung)',
-  'karriere': 'Angel-Karriere',
-  'planer': 'Angelplaner (7 Tage)',
-  'live_angeln': 'Live-Angeln',
-  'regeln': 'Regeln heute',
-  'fischerkarte': 'Fischerkarte',
-  'wetter': 'Wetter & Beißzeit',
-  'beissindex': 'Beißindex (statt Wetter-Karte)',
-  'karte': 'Karte',
+  'karte': 'Karte (in Gewässern)',
+  'tab_karte': 'Tab: Karte',
+  'tab_feed': 'Tab: Feed',
   'feed': 'Community-Feed',
-  'angeltage': 'Angeltage',
   'wettfischen': 'Eigene Wettfischen',
+  'punkte': 'Rangliste nach Punkten',
+  'koeder_tipp': 'Köder-Tipp des Tages',
+  'fangverbot': 'Fangverbot-Alarm',
+  'grenzgewaesser': 'Grenzgewässer-Hinweis',
+  'glocke': 'Glocke (Neuigkeiten)',
+  'flagge': 'Flagge pro Fang',
+  'wetter': 'Wetter & Beißzeit',
+  'angeltage': 'Angeltage',
+  'btn_teilen': 'Knopf: Teilen',
+  'btn_kommentare': 'Knopf: Kommentare',
+  'btn_petri_heil': 'Knopf: Petri Heil',
+  'rampenlicht': 'Bester Fang im Rampenlicht',
+  'profilrahmen': 'Profilrahmen, Titel, goldenes Symbol',
+  'tab_heute': 'Tab: Heute (Startseite)',
+  'darf_ich': 'Darf ich …?',
+  'favoriten': 'Gewässer folgen (⭐)',
+  'monatsgewinne': 'Monatsgewinne Top 50',
+  'urlaub': 'Urlaubsmodus',
+  'cm_tab': 'Rangliste: cm pro Art',
+  'premium': 'Premium-Abo',
+  'premium_abzeichen': 'Premium-Abzeichen ⭐ öffentlich',
+  'saison_events': 'Saison-Events mit Abzeichen',
+  'sachpreis_adresse': 'Adresse für Sachpreise',
+  'zielfisch': 'Zielfisch',
+  'karriere': 'Angel-Karriere',
+  'beissindex': 'Beißindex',
+  'ausland': 'Bayern, Südtirol, Trentino',
+  'gewicht_schaetzen': 'Gewicht aus Länge schätzen',
+  'was_ist_neu': 'Was-ist-neu-Seite',
+  'live_angeln': 'Live-Angeln',
+  'tageslimit': 'Live-Angeln: Tageslimit',
+  'regeln': 'Regeln heute',
+  'fischerkarte': 'Digitale Fischerkarte',
+  'lizenz_erinnerung': 'Lizenzen mit Erinnerung',
   'album': 'Arten-Sammelalbum',
   'fang_link': 'Fang-Link teilen',
   'csv': 'CSV-Export',
-  'punkte': 'Rangliste nach Punkten + cm pro Art',
-  'monatsgewinne': 'Monatsgewinne Top 50',
-  'urlaub': 'Urlaubsmodus',
-  'koeder_tipp': 'Köder-Tipp des Tages',
-  'fangverbot': 'Fangverbot-Alarm',
-  'ausland': 'Bayern, Südtirol, Trentino',
-  'grenzgewaesser': 'Grenzgewässer-Hinweis',
+  'statistik_auswertung': 'Statistik-Auswertung',
+  'karriere_teilen': 'Karriere als Bild teilen',
   'neue_sprachen': '6 neue Sprachen (pt, da, sv, uk, bg, sr)',
+  'vereins_fangliste': 'Fangliste für Vereine',
+  'gewaesser_tipps': 'Gewässer-Tipps von Nutzern',
+  'mehr_laender': 'Mehr Urlaubsländer (SI, CZ, HR)',
+  'ortsnamen': 'Ortsnamen DE/IT umschaltbar',
+  'ki': 'Petri-KI (Chat + Foto)',
+  'ki_gewaesser': 'Knopf: Petri zu Gewässer fragen',
+  'ki_formular': 'KI-Artenerkennung im Fang-Formular',
+  'planer': 'Angelplaner (7 Tage)',
+  'widget': 'Widget am Startbildschirm',
+  'laenge_foto': 'Länge per Foto',
+  'vereins_konto': 'Vereins-Konto',
+  'offline': 'Offline-Modus',
+  'pegel': 'Pegel- und Temperatur-Alarm',
+  'tageskarte': 'Tageskarte kaufen',
+  'wiegeliste': 'Wettfischen: Live-Wiegeliste',
+  'umwelt': 'Umwelt-Meldungen',
+  'pruefungstrainer': 'Prüfungstrainer alle Bundesländer',
+  'kinder': 'Kinder-Modus',
 };
 
-/// Ab welcher App-Version eine Funktion für alle sichtbar ist. Bis der Admin
-/// diese Version freigibt (`freigabe` in `konfig/app`), ist sie aus –
-/// außer er schaltet sie einzeln ein. Fehlt der Eintrag: immer freigegeben.
-/// Die Zuordnung kommt aus dem Sortierspiel und lässt sich aus der Ferne
-/// über `versionen: {punkte: '1.5'}` ändern.
+/// Ab welcher Version eine Funktion für alle sichtbar ist (aus dem
+/// Sortierspiel, siehe docs/versionen.md). Bis die Version freigegeben ist –
+/// am Termin automatisch oder von Hand – ist sie aus, außer der Admin
+/// schaltet sie einzeln ein. Fehlt der Eintrag: immer an.
 const fernFunktionVersion = <String, String>{
-  // Zuordnung aus dem Sortierspiel (13.12.2026).
   'karte': '1.0',
+  'tab_karte': '1.0',
+  'tab_feed': '1.0',
+  'feed': '1.0',
   'wettfischen': '1.0',
   'punkte': '1.0',
-  'monatsgewinne': '1.1',
   'koeder_tipp': '1.0',
   'fangverbot': '1.0',
   'grenzgewaesser': '1.0',
+  'glocke': '1.0',
+  'flagge': '1.0',
+  'wetter': '1.0',
+  'angeltage': '1.0',
+  'btn_teilen': '1.0',
+  'btn_kommentare': '1.0',
+  'btn_petri_heil': '1.0',
+  'rampenlicht': '1.0',
+  'profilrahmen': '1.0',
+  'tab_heute': '1.1',
   'darf_ich': '1.1',
+  'favoriten': '1.1',
+  'monatsgewinne': '1.1',
   'urlaub': '1.1',
+  'cm_tab': '1.1',
+  'premium': '1.1',
+  'premium_abzeichen': '1.1',
+  'saison_events': '1.1',
+  'sachpreis_adresse': '1.1',
   'zielfisch': '1.2',
   'karriere': '1.2',
   'beissindex': '1.2',
   'ausland': '1.2',
+  'gewicht_schaetzen': '1.2',
+  'was_ist_neu': '1.2',
   'live_angeln': '1.3',
+  'tageslimit': '1.3',
   'regeln': '1.3',
   'fischerkarte': '1.3',
+  'lizenz_erinnerung': '1.3',
   'album': '1.3',
   'fang_link': '1.3',
   'csv': '1.3',
+  'statistik_auswertung': '1.3',
+  'karriere_teilen': '1.3',
   'neue_sprachen': '1.3',
+  'vereins_fangliste': '1.3',
+  'gewaesser_tipps': '1.3',
+  'mehr_laender': '1.3',
+  'ortsnamen': '1.3',
   'ki': '1.4',
+  'ki_gewaesser': '1.4',
+  'ki_formular': '1.4',
   'planer': '1.4',
+  'widget': '1.4',
+  'laenge_foto': '1.4',
+  'vereins_konto': '1.5',
+  'offline': '1.5',
+  'pegel': '1.5',
+  'tageskarte': '1.5',
+  'wiegeliste': '1.5',
+  'umwelt': '1.5',
+  'pruefungstrainer': '1.6',
+  'kinder': '1.6',
+};
+
+/// Update-Namen und Termine (automatische Freigabe um 0 Uhr).
+const versionNamen = <String, String>{
+  '1.1': 'Gewinner-Update',
+  '1.2': 'Grenzenlos',
+  '1.3': 'Datei-Update',
+  '1.4': 'Petri-Update',
+  '1.5': 'Gemeinschafts-Update',
+  '1.6': 'Nachwuchs-Update',
+};
+
+const versionTermine = <String, String>{
+  '1.1': '2027-01-19',
+  '1.2': '2027-02-19',
+  '1.3': '2027-03-19',
+  '1.4': '2027-04-19',
+  '1.5': '2027-05-19',
+  '1.6': '2027-06-19',
 };
 
 /// Vergleicht Versionen wie „1.10“ > „1.9“.
@@ -133,6 +229,7 @@ class FernDaten {
     this.koeder = const {},
     this.freigabe,
     this.versionen = const {},
+    this.termine = const {},
   });
 
   /// Höchste freigegebene Version (z. B. „1.1“); `null` = nur 1.0.
@@ -141,15 +238,24 @@ class FernDaten {
   /// Aus der Ferne geänderte Zuordnung Funktion → Version.
   final Map<String, String> versionen;
 
+  /// Aus der Ferne geänderte Termine (Version → 'JJJJ-MM-TT').
+  final Map<String, String> termine;
+
   String? versionVon(String funktion) =>
       versionen[funktion] ?? fernFunktionVersion[funktion];
 
   /// Ist die Version der Funktion schon freigegeben?
-  bool freigegeben(String funktion) {
+  bool freigegeben(String funktion, [DateTime? jetzt]) {
     final v = versionVon(funktion);
     if (v == null) return true;
-    return versionVergleich(v, freigabe ?? '1.0') <= 0;
+    if (versionVergleich(v, freigabe ?? '1.0') <= 0) return true;
+    final t = DateTime.tryParse(termine[v] ?? versionTermine[v] ?? '');
+    return t != null && !(jetzt ?? DateTime.now()).isBefore(t);
   }
+
+  /// Termin einer Version (aus der Ferne änderbar).
+  DateTime? terminVon(String version) =>
+      DateTime.tryParse(termine[version] ?? versionTermine[version] ?? '');
 
   final Set<String> aus;
 
@@ -239,6 +345,12 @@ class FernDaten {
       quiz: _quiz(d['quiz']),
       koeder: _koeder(d['koeder']),
       freigabe: d['freigabe'] is String ? d['freigabe'] as String : null,
+      termine: {
+        if (d['termine'] is Map)
+          for (final e in (d['termine'] as Map).entries)
+            if (e.key is String && e.value is String)
+              e.key as String: e.value as String,
+      },
       versionen: {
         if (d['versionen'] is Map)
           for (final e in (d['versionen'] as Map).entries)
@@ -425,6 +537,11 @@ class FernKonfig extends ChangeNotifier {
   /// Gibt alle Funktionen bis einschließlich [version] frei.
   Future<void> freigabeSetzen(String version) =>
       _doc.set({'freigabe': version}, SetOptions(merge: true));
+
+  /// Verschiebt den Termin einer Version ('JJJJ-MM-TT').
+  Future<void> terminSetzen(String version, String datum) => _doc.set({
+        'termine': {version: datum},
+      }, SetOptions(merge: true));
 
   /// Ordnet eine Funktion einer anderen Version zu.
   Future<void> versionSetzen(String funktion, String version) => _doc.set({

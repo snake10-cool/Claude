@@ -186,6 +186,7 @@ class _LiveAngelnScreenState extends State<LiveAngelnScreen> {
           ),
         ),
         const SizedBox(height: 12),
+        if (funktionAn('tageslimit'))
         TextField(
           controller: _limit,
           keyboardType: TextInputType.number,

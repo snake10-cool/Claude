@@ -321,7 +321,7 @@ class FangKarte extends StatelessWidget {
     final ort = [
       if (fang.gewaesser.isNotEmpty) fang.gewaesser,
       if (fang.bundesland.isNotEmpty)
-        '${Bundesland.ausName(fang.bundesland)?.flagge ?? ''} ${tr(fang.bundesland)}'.trim(),
+        '${funktionAn('flagge') ? Bundesland.ausName(fang.bundesland)?.flagge ?? '' : ''} ${tr(fang.bundesland)}'.trim(),
     ].join(', ');
 
     final geschichte = fang.geschichte.isNotEmpty;
@@ -816,7 +816,7 @@ class _FangFormularState extends State<FangFormular> {
                   ),
               ],
             ),
-            if (_neuesFoto != null && funktionAn('ki'))
+            if (_neuesFoto != null && funktionAn('ki') && funktionAn('ki_formular'))
               Align(
                 alignment: Alignment.centerLeft,
                 child: FilledButton.tonalIcon(
@@ -1147,7 +1147,9 @@ class _GewichtVorschlag extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final g = laenge == null ? null : gewichtSchaetzen(fischId, laenge!);
-    if (!sichtbar || g == null) return const SizedBox.shrink();
+    if (!sichtbar || g == null || !funktionAn('gewicht_schaetzen')) {
+      return const SizedBox.shrink();
+    }
     final text = g >= 1000
         ? '${(g / 1000).toStringAsFixed(1).replaceAll('.', ',')} kg'
         : '$g g';

@@ -79,7 +79,7 @@ class _HeuteScreenState extends State<HeuteScreen> {
     return Scaffold(
       appBar: AppBar(
         title: const T('Heute'),
-        actions: const [NeuigkeitenGlocke()],
+        actions: const [Fern('glocke', child: NeuigkeitenGlocke())],
       ),
       body: ListenableBuilder(
         listenable: alleGewaesser,

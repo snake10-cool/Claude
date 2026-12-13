@@ -439,6 +439,7 @@ class GewaesserDetail extends StatelessWidget {
             builder: (context, _) {
               final speicher = SpeicherScope.of(context);
               final an = speicher.istFavorit(g.id);
+              if (!funktionAn('favoriten')) return const SizedBox.shrink();
               return IconButton(
                 tooltip: tr(an ? 'Nicht mehr folgen' : 'Gewässer folgen'),
                 icon: Icon(an ? Icons.star : Icons.star_border,
@@ -557,7 +558,7 @@ class GewaesserDetail extends StatelessWidget {
             GepruefteInfosKarte(g),
             InfoKnoepfe(g),
           ],
-          if (funktionAn('ki')) ...[
+          if (funktionAn('ki') && funktionAn('ki_gewaesser')) ...[
             const SizedBox(height: 16),
             OutlinedButton.icon(
               onPressed: () {

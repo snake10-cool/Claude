@@ -151,11 +151,23 @@ class Startseite extends StatefulWidget {
 }
 
 class _StartseiteState extends State<Startseite> {
-  int _index = 0;
+  /// Gewählter Tab (Schlüssel), damit ein ausgeblendeter Tab nichts verschiebt.
+  String _tab = 'heute';
+
+  void _fernGeaendert() {
+    if (mounted) setState(() {});
+  }
+
+  @override
+  void dispose() {
+    fernKonfig.removeListener(_fernGeaendert);
+    super.dispose();
+  }
 
   @override
   void initState() {
     super.initState();
+    fernKonfig.addListener(_fernGeaendert);
     WidgetsBinding.instance.addPostFrameCallback((_) {
       if (!mounted) return;
       final konto = KontoScope.of(context);
@@ -172,7 +184,8 @@ class _StartseiteState extends State<Startseite> {
             builder: (_) => const EinfuehrungScreen(),
           ),
         );
-      } else if (speicher.wasIstNeuGesehen < neuigkeitenStand) {
+      } else if (speicher.wasIstNeuGesehen < neuigkeitenStand &&
+          funktionAn('was_ist_neu')) {
         speicher.wasIstNeuErledigt(neuigkeitenStand);
         Navigator.of(context).push(
           MaterialPageRoute(
@@ -185,23 +198,54 @@ class _StartseiteState extends State<Startseite> {
     });
   }
 
-  static const _seiten = [
-    HeuteScreen(),
-    GewaesserScreen(),
-    KarteScreen(),
-    FangbuchScreen(),
-    CommunityScreen(),
-    MehrScreen(),
+  /// Tabs: Schlüssel (Fern-Schalter), Seite, Symbol.
+  static final _alleTabs = <(String, Widget, NavigationDestination Function())>[
+    ('heute', const HeuteScreen(), () => NavigationDestination(
+        icon: const Icon(Icons.wb_sunny_outlined),
+        selectedIcon: const Icon(Icons.wb_sunny),
+        label: tr('Heute'))),
+    ('gewaesser', const GewaesserScreen(), () => NavigationDestination(
+        icon: const Icon(Icons.water), label: tr('Gewässer'))),
+    ('karte', const KarteScreen(), () => NavigationDestination(
+        icon: const Icon(Icons.place_outlined),
+        selectedIcon: const Icon(Icons.place),
+        label: tr('Karte'))),
+    ('fangbuch', const FangbuchScreen(), () => NavigationDestination(
+        icon: const Icon(Icons.book_outlined),
+        selectedIcon: const Icon(Icons.book),
+        label: tr('Fangbuch'))),
+    ('feed', const CommunityScreen(), () => NavigationDestination(
+          icon: NeuigkeitenZaehler(
+            builder: (context, n) => Badge(
+              isLabelVisible: n > 0,
+              label: Text('$n'),
+              child: const Icon(Icons.groups_outlined),
+            ),
+          ),
+          label: tr('Feed'),
+        )),
+    ('mehr', const MehrScreen(), () => NavigationDestination(
+        icon: const Icon(Icons.menu), label: tr('Mehr'))),
   ];
 
   @override
   Widget build(BuildContext context) {
+    // Gewässer, Fangbuch und Mehr sind immer da.
+    final tabs = [
+      for (final t in _alleTabs)
+        if (const {'gewaesser', 'fangbuch', 'mehr'}.contains(t.$1) ||
+            funktionAn('tab_${t.$1}'))
+          t,
+    ];
+    var index = tabs.indexWhere((t) => t.$1 == _tab);
+    if (index < 0) index = 0;
     return Scaffold(
       body: Column(
         children: [
           const _OfflineHinweis(),
           Expanded(
-            child: IndexedStack(index: _index, children: _seiten),
+            child: IndexedStack(
+                index: index, children: [for (final t in tabs) t.$2]),
           ),
           const _FernBanner(),
         ],
@@ -212,34 +256,9 @@ class _StartseiteState extends State<Startseite> {
         maxScaleFactor: 1.1,
         child: NavigationBar(
           labelBehavior: NavigationDestinationLabelBehavior.onlyShowSelected,
-          selectedIndex: _index,
-          onDestinationSelected: (i) => setState(() => _index = i),
-          destinations: [
-            NavigationDestination(
-                icon: Icon(Icons.wb_sunny_outlined),
-                selectedIcon: Icon(Icons.wb_sunny),
-                label: tr('Heute')),
-            NavigationDestination(icon: Icon(Icons.water), label: tr('Gewässer')),
-            NavigationDestination(
-                icon: Icon(Icons.place_outlined),
-                selectedIcon: Icon(Icons.place),
-                label: tr('Karte')),
-            NavigationDestination(
-                icon: Icon(Icons.book_outlined),
-                selectedIcon: Icon(Icons.book),
-                label: tr('Fangbuch')),
-            NavigationDestination(
-              icon: NeuigkeitenZaehler(
-                builder: (context, n) => Badge(
-                  isLabelVisible: n > 0,
-                  label: Text('$n'),
-                  child: const Icon(Icons.groups_outlined),
-                ),
-              ),
-              label: tr('Feed'),
-            ),
-            NavigationDestination(icon: Icon(Icons.menu), label: tr('Mehr')),
-          ],
+          selectedIndex: index,
+          onDestinationSelected: (i) => setState(() => _tab = tabs[i].$1),
+          destinations: [for (final t in tabs) t.$3()],
         ),
       ),
     );

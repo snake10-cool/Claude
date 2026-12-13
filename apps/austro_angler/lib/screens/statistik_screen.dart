@@ -48,7 +48,7 @@ class _StatistikScreenState extends State<StatistikScreen> {
           return ListView(
             padding: const EdgeInsets.all(12),
             children: [
-              if (funktionAn('ki') && f.length >= 3)
+              if (funktionAn('ki') && funktionAn('statistik_auswertung') && f.length >= 3)
                 Card(
                   child: ListTile(
                     leading: const Text('🎣', style: TextStyle(fontSize: 28)),

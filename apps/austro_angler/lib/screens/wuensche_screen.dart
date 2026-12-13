@@ -7,6 +7,7 @@ import '../services/konto.dart';
 import 'widgets.dart';
 import '../services/fern_konfig.dart';
 import 'inhalte_admin_screen.dart';
+import 'funktionen_admin_screen.dart';
 import 'konten_admin_screen.dart';
 import '../i18n/sprache.dart';
 
@@ -622,82 +623,14 @@ class _SteuerungState extends State<_Steuerung> {
               ),
             ),
             Card(
-              child: Padding(
-                padding: const EdgeInsets.all(12),
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    const Titel('🔌 Funktionen und Versionen'),
-                    T('Neue Funktionen sind aus, bis ihre Version freigegeben '
-                        'ist. Mit dem Schalter überstimmst du das einzeln.',
-                        style: text.bodySmall),
-                    const SizedBox(height: 8),
-                    Row(
-                      children: [
-                        const Expanded(child: T('Freigegeben bis Version')),
-                        DropdownButton<String>(
-                          value: d.freigabe ?? '1.0',
-                          items: [
-                            for (final v in _versionen(d))
-                              DropdownMenuItem(value: v, child: Text(v)),
-                          ],
-                          onChanged: _sendet
-                              ? null
-                              : (v) => v == null
-                                  ? null
-                                  : _ausfuehren(
-                                      () => fernKonfig.freigabeSetzen(v),
-                                      'Freigegeben bis $v'),
-                        ),
-                      ],
-                    ),
-                    const Divider(),
-                    for (final f in fernFunktionen.entries)
-                      ListTile(
-                        contentPadding: EdgeInsets.zero,
-                        title: T(f.value),
-                        subtitle: Text([
-                          if (d.versionVon(f.key) case final v?) 'Version $v',
-                          if (d.aus.contains(f.key))
-                            'von dir ausgeschaltet'
-                          else if (d.ein.contains(f.key))
-                            'von dir eingeschaltet'
-                          else if (fernOptIn.contains(f.key))
-                            'erst einschalten'
-                          else
-                            'nach Version',
-                        ].join(' · ')),
-                        leading: PopupMenuButton<String>(
-                          tooltip: 'Version ändern',
-                          icon: const Icon(Icons.more_vert),
-                          enabled: !_sendet,
-                          onSelected: (w) => _ausfuehren(
-                              () => w == '_auto'
-                                  ? fernKonfig.funktionNachVersion(f.key)
-                                  : fernKonfig.versionSetzen(f.key, w),
-                              w == '_auto'
-                                  ? '${f.value}: nach Version'
-                                  : '${f.value} → $w'),
-                          itemBuilder: (_) => [
-                            const PopupMenuItem(
-                                value: '_auto',
-                                child: Text('Schalter zurück: nach Version')),
-                            for (final v in _versionen(d))
-                              PopupMenuItem(
-                                  value: v, child: Text('In Version $v')),
-                          ],
-                        ),
-                        trailing: Switch(
-                          value: fernKonfig.an(f.key),
-                          onChanged: _sendet
-                              ? null
-                              : (an) => _ausfuehren(
-                                  () => fernKonfig.funktionSetzen(f.key, an: an),
-                                  '${f.value} ${an ? 'an' : 'aus'}'),
-                        ),
-                      ),
-                  ],
-                ),
+              child: ListTile(
+                leading: const Icon(Icons.toggle_on_outlined),
+                title: const T('Funktionen und Versionen'),
+                subtitle: Text('Freigegeben bis ${d.freigabe ?? '1.0'} · '
+                    '${fernFunktionen.length} Schalter'),
+                trailing: const Icon(Icons.chevron_right),
+                onTap: () => Navigator.of(context).push(MaterialPageRoute<void>(
+                    builder: (_) => const FunktionenAdminScreen())),
               ),
             ),
             Card(
@@ -734,16 +667,4 @@ class _SteuerungState extends State<_Steuerung> {
       },
     );
   }
-}
-
-/// Versionen zur Auswahl im Admin-Panel.
-List<String> _versionen(FernDaten d) {
-  final alle = {
-    '1.0', '1.1', '1.2', '1.3', '1.4', '1.5', '1.6', '1.7', '1.8', '2.0',
-    ?d.freigabe,
-    ...fernFunktionVersion.values,
-    ...d.versionen.values,
-  }.toList()
-    ..sort(versionVergleich);
-  return alle;
 }

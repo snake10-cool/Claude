@@ -70,6 +70,7 @@ class MehrScreen extends StatelessWidget {
           const SizedBox(height: 8),
           const BundeslandWahl(),
           const SizedBox(height: 8),
+          if (funktionAn('premium'))
           _Eintrag(Icons.workspace_premium_outlined, '⭐ Premium',
               'Was Premium bringt', () => _oeffnen(context,
                   const PremiumScreen())),
@@ -103,6 +104,7 @@ class MehrScreen extends StatelessWidget {
           _Eintrag(Icons.lightbulb_outline, 'Wünsche & Ideen',
               'Was soll die App noch können?', () => _oeffnen(context,
                   const WuenscheScreen())),
+          if (funktionAn('was_ist_neu'))
           _Eintrag(Icons.new_releases_outlined, 'Was ist neu?',
               'Alle Neuerungen von Update 1.3', () => _oeffnen(context,
                   const NeuScreen())),
@@ -140,6 +142,7 @@ class MehrScreen extends StatelessWidget {
           _Eintrag(Icons.qr_code_2, 'Fischerkarte',
               'Deine Karte digital mit QR-Code', () => _oeffnen(context,
                   const FischerkarteScreen())),
+          if (funktionAn('lizenz_erinnerung'))
           _Eintrag(Icons.badge, 'Meine Lizenzen',
               'Ablaufdatum und Erinnerung', () => _oeffnen(context,
                   const LizenzenScreen())),
