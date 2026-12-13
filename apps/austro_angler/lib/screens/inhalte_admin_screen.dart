@@ -7,6 +7,7 @@ import '../data/koeder.dart';
 import '../data/texte.dart';
 import '../models/fisch.dart';
 import '../services/fern_konfig.dart';
+import 'saison_events_screen.dart';
 import 'widgets.dart';
 import '../i18n/sprache.dart';
 
@@ -49,6 +50,8 @@ class InhalteAdminScreen extends StatelessWidget {
                   '${d.quiz.length} Änderungen · '
                       '${aktuelleFragen().length} Fragen aktiv',
                   () => oeffnen(const _QuizSeite())),
+              _Kachel('📅', 'Saison-Events', '${d.events.length} Events',
+                  () => oeffnen(const SaisonEventsAdminScreen())),
             ],
           );
         },

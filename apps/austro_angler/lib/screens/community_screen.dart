@@ -16,6 +16,7 @@ import 'challenge_screen.dart';
 import 'kommentare_screen.dart';
 import 'story_screen.dart';
 import 'treffen_screen.dart';
+import 'saison_events_screen.dart';
 import 'widgets.dart';
 import '../services/fern_konfig.dart';
 import '../i18n/sprache.dart';
@@ -113,6 +114,7 @@ class _FeedState extends State<_Feed> with AutomaticKeepAliveClientMixin {
                   textAlign: TextAlign.center,
                 ),
               ),
+            const SaisonEventKarte(),
             if (funktionAn('rampenlicht'))
               if (_rampenlicht(faenge, konto) case final f?) ...[
                 Padding(

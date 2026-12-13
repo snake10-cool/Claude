@@ -11,6 +11,7 @@ import '../data/texte.dart';
 import '../models/bundesland.dart';
 import '../models/fisch.dart';
 import 'alle_gewaesser.dart';
+import 'saison_events.dart';
 
 /// Funktionen, die erst eingeschaltet werden müssen (Standard: aus) –
 /// z. B. weil sie erst am Server eingerichtet werden.
@@ -225,7 +226,11 @@ class FernDaten {
     this.koeder = const {},
     this.freigabe,
     this.versionen = const {},
+    this.events = const [],
   });
+
+  /// Saison-Events (siehe [SaisonEvent]).
+  final List<SaisonEvent> events;
 
   /// Aus der Ferne vorgezogene Freigabe (z. B. „1.2“); `null` = nur [appVersion].
   final String? freigabe;
@@ -337,6 +342,7 @@ class FernDaten {
       faq: _faq(d['faq']),
       quiz: _quiz(d['quiz']),
       koeder: _koeder(d['koeder']),
+      events: SaisonEvent.liste(d['events']),
       freigabe: d['freigabe'] is String ? d['freigabe'] as String : null,
       versionen: {
         if (d['versionen'] is Map)

@@ -8,6 +8,7 @@ import '../models/fang.dart';
 import '../services/abzeichen.dart';
 import '../services/premium_abzeichen.dart';
 import '../services/profilrahmen.dart';
+import '../services/saison_events.dart';
 import '../services/fang_dienst.dart';
 import 'fangbuch_screen.dart';
 import 'kommentare_screen.dart';
@@ -428,7 +429,14 @@ class _ProfilStatistik extends StatelessWidget {
     final lieblingsfisch = top(arten);
     final lieblingsgewaesser = top(gewaesser);
     final zurueck = faenge.where((f) => f.zurueckgesetzt).length;
-    final abzeichen = alleAbzeichen.where((a) => a.erreicht(faenge)).toList();
+    final abzeichen = [
+      ...alleAbzeichen.where((a) => a.erreicht(faenge)),
+      if (funktionAn('saison_events'))
+        for (final e in eventAbzeichen(fernKonfig.daten.events, faenge))
+          Abzeichen(e.abzeichen, e.titel,
+              'Saison-Event ${datumText(e.von)} – ${datumText(e.bis)}',
+              (_) => true),
+    ];
 
     Widget zahl(String wert, String label) => Expanded(
       child: Column(
