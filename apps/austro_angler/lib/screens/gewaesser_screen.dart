@@ -20,6 +20,7 @@ import 'konto_screen.dart';
 import 'melden.dart';
 import 'petri_screen.dart';
 import 'pegel_screen.dart';
+import '../services/tageskarte.dart';
 import 'widgets.dart';
 import '../services/fern_konfig.dart';
 import 'karte_screen.dart';
@@ -530,6 +531,19 @@ class GewaesserDetail extends StatelessWidget {
                     mode: LaunchMode.externalApplication),
                 icon: const Icon(Icons.shopping_cart_outlined),
                 label: const T('Lizenz kaufen / Infos (Website)'),
+              ),
+            ),
+          if (funktionAn('tageskarte') && tageskartenLink(g.id) != null)
+            Padding(
+              padding: const EdgeInsets.only(top: 8),
+              child: FilledButton.icon(
+                onPressed: () => launchUrl(tageskartenLink(g.id)!.url,
+                    mode: LaunchMode.externalApplication),
+                icon: const Icon(Icons.confirmation_number_outlined),
+                label: Text(tageskartenLink(g.id)!.partner == null
+                    ? tr('Tageskarte kaufen')
+                    : trx('Tageskarte kaufen ({})',
+                        [tageskartenLink(g.id)!.partner])),
               ),
             ),
           const SizedBox(height: 16),
