@@ -192,6 +192,7 @@ class _StartseiteState extends State<Startseite> {
       aboDienst.starten();
       final speicher = SpeicherScope.of(context);
       startbildschirmAktualisieren(speicher);
+      beissindexMorgenMelden(speicher);
       if (!speicher.einfuehrungGesehen) {
         // Neu installiert: Einführung statt „Was ist neu?“.
         speicher.wasIstNeuErledigt(neuigkeitenStand);

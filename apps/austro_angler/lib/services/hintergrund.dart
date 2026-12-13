@@ -43,6 +43,60 @@ Future<void> angeltageWarnen(Konto? konto) async {
   }
 }
 
+/// Ab diesem Beißindex für morgen kommt der Beißindex-Push.
+const beissPushSchwelle = 80;
+
+/// Text des Beißindex-Push, z. B. „Morgen top Beißzeit am Attersee“.
+String beissPushText(String gewaesser) => gewaesser.isEmpty
+    ? tr('Morgen top Beißzeit am Wasser')
+    : trx('Morgen top Beißzeit am {}', [gewaesser]);
+
+/// Soll für den Beißindex morgen gemeldet werden?
+bool beissPushFaellig(Beissindex? morgen) =>
+    morgen != null && morgen.wert >= beissPushSchwelle;
+
+/// Beißindex-Push (ab 1.2, Schalter `beissindex`): Ist der Beißindex morgen
+/// am ersten Lieblingsgewässer (sonst am Heimatort) ≥ [beissPushSchwelle],
+/// einmal pro Tag eine Benachrichtigung. In den Einstellungen abschaltbar.
+Future<void> beissindexMorgenMelden(Speicher speicher) async {
+  if (!Wecker.unterstuetzt || !speicher.beissPush || !funktionAn('beissindex')) {
+    return;
+  }
+  try {
+    await alleGewaesser.laden();
+    final favorit = [
+      for (final id in speicher.favoriten)
+        alleGewaesser.liste.where((g) => g.id == id).firstOrNull,
+    ].nonNulls.firstOrNull;
+    final ort = favorit?.position ??
+        (speicher.heimatLat == null
+            ? null
+            : LatLng(speicher.heimatLat!, speicher.heimatLon!));
+    if (ort == null) return;
+    final jetzt = DateTime.now();
+    final morgen = DateTime(jetzt.year, jetzt.month, jetzt.day + 1);
+    final stunden = await stundenWetter(ort);
+    final sonne = sonnenZeiten(morgen, ort.latitude, ort.longitude);
+    final index = beissindex(stunden, morgen,
+        aufgang: sonne.aufgang, untergang: sonne.untergang);
+    if (!beissPushFaellig(index)) return;
+    final name = favorit?.anzeigeName ?? speicher.heimatName;
+    await Wecker.instanz.hinweisEinmal(
+      'beiss-${morgen.year}-${morgen.month}-${morgen.day}',
+      '🎣 ${beissPushText(name)}',
+      [
+        trx('Beißindex {} – {}', [index!.wert, tr(index.wort)]),
+        if (index.fenster.isNotEmpty) trx('Beste Zeit: {}', [index.fensterText]),
+      ].join(' · '),
+      kanal: 'beissindex',
+      kanalName: tr('Beißindex-Push'),
+      kanalText: tr('Meldet, wenn morgen top Beißzeit ist'),
+    );
+  } catch (e) {
+    debugPrint('Beißindex-Push: $e');
+  }
+}
+
 /// Zeilen für das Widget „Beißzeit heute“ (ohne Plattform, für Tests).
 List<String> widgetZeilen({
   required Wetter wetter,

@@ -6,6 +6,7 @@ import '../models/fang.dart';
 import '../services/abzeichen.dart';
 import '../services/fang_dienst.dart';
 import '../services/csv_export.dart';
+import '../services/nutzungs_limit.dart';
 import '../services/pdf_export.dart';
 import 'angeljahr_screen.dart';
 import 'premium_screen.dart';
@@ -420,8 +421,26 @@ class _Export extends StatelessWidget {
               onPressed: faenge.isEmpty
                   ? null
                   : () async {
+                      final speicher = SpeicherScope.of(context);
+                      final ohneLimit =
+                          !funktionAn('premium') || hatPremium(context);
+                      final jetzt = DateTime.now();
+                      if (!ohneLimit &&
+                          !csvErlaubt(
+                              nutzungen: speicher.csvExporte,
+                              jetzt: jetzt,
+                              premiumSchalter: true,
+                              premium: false)) {
+                        return gratisGrenzeDialog(
+                            context,
+                            '📊 CSV-Grenze erreicht',
+                            trx('Gratis kannst du dein Fangbuch {}× pro Monat '
+                                'als CSV exportieren. Mit Premium unbegrenzt.',
+                                [gratisCsvProMonat]));
+                      }
                       try {
                         await fangbuchCsvTeilen(faenge);
+                        if (!ohneLimit) await speicher.csvExportiert(jetzt);
                       } catch (e) {
                         if (context.mounted) {
                           meldung(context, trx('Export fehlgeschlagen: {}', [e]));

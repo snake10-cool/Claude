@@ -96,6 +96,66 @@ class BundeslandWahl extends StatelessWidget {
   }
 }
 
+/// Google-Play-Seite der App (für geteilte Bilder).
+const storeLink =
+    'https://play.google.com/store/apps/details?id=com.snake10.austroangler';
+
+/// Kurzform des Download-Links für Bilder.
+const storeLinkKurz = 'Google Play: „Austro Angler“';
+
+/// Hinweis zu Daten aus Südtirol und Trentino (nicht amtlich geprüft).
+const italienHinweis = 'Angaben ohne Gewähr – bitte vor Ort prüfen';
+
+/// Zeigt [italienHinweis], wenn [land] Südtirol oder Trentino ist.
+class OhneGewaehrHinweis extends StatelessWidget {
+  const OhneGewaehrHinweis(this.land, {super.key});
+
+  final Bundesland land;
+
+  @override
+  Widget build(BuildContext context) => land.staat == 'IT'
+      ? const HinweisKarte(italienHinweis, icon: Icons.warning_amber)
+      : const SizedBox.shrink();
+}
+
+/// Fußzeile für geteilte Bilder: App-Logo, Name und Download-Link.
+class MarkenFuss extends StatelessWidget {
+  const MarkenFuss({super.key, this.farbe = Colors.white});
+
+  final Color farbe;
+
+  @override
+  Widget build(BuildContext context) => Row(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          ClipRRect(
+            borderRadius: BorderRadius.circular(8),
+            child: Image.asset('assets/icon/app.png', width: 34, height: 34),
+          ),
+          const SizedBox(width: 10),
+          Flexible(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              mainAxisSize: MainAxisSize.min,
+              children: [
+                Text('Austro Angler',
+                    style: TextStyle(
+                        fontFamily: 'Barlow',
+                        color: farbe,
+                        fontWeight: FontWeight.w700,
+                        fontSize: 14)),
+                Text(trx('Gratis laden – {}', [storeLinkKurz]),
+                    style: TextStyle(
+                        fontFamily: 'Barlow',
+                        color: farbe.withValues(alpha: 0.8),
+                        fontSize: 11)),
+              ],
+            ),
+          ),
+        ],
+      );
+}
+
 class HinweisKarte extends StatelessWidget {
   const HinweisKarte(this.text, {super.key, this.icon = Icons.info_outline});
 

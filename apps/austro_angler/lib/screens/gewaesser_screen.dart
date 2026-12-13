@@ -472,6 +472,10 @@ class GewaesserDetail extends StatelessWidget {
               style: text.labelLarge),
           const SizedBox(height: 8),
           T(g.beschreibung),
+          if (g.land.staat == 'IT') ...[
+            const SizedBox(height: 12),
+            OhneGewaehrHinweis(g.land),
+          ],
           if (g.hinweis != null) ...[
             const SizedBox(height: 12),
             HinweisKarte(g.hinweis!, icon: Icons.warning_amber),

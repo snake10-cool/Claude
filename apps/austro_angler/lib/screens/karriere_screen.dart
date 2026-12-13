@@ -270,7 +270,7 @@ class _KarriereTeilenScreenState extends State<KarriereTeilenScreen> {
       final k = widget.k;
       await SharePlus.instance.share(ShareParams(
         files: [XFile(datei.path, mimeType: 'image/png')],
-        text: trx('Ich bin Level {} – {} {} in Austro Angler! 🎣 Wie weit bist du?', [k.level, k.rang.symbol, k.rang.titel]),
+        text: '${trx('Ich bin Level {} – {} {} in Austro Angler! 🎣 Wie weit bist du?', [k.level, k.rang.symbol, k.rang.titel])}\n$storeLink',
       ));
     } catch (e) {
       if (mounted) meldung(context, trx('Teilen fehlgeschlagen: {}', [e]));
@@ -398,8 +398,7 @@ class _KarriereKarte extends StatelessWidget {
             ],
           ),
           const SizedBox(height: 18),
-          T('Austro Angler · Die Angel-App für Österreich',
-              style: _klein.copyWith(fontSize: 12)),
+          const MarkenFuss(),
         ],
       ),
     );

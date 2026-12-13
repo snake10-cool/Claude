@@ -282,8 +282,13 @@ class _VereinsKontoScreenState extends State<VereinsKontoScreen> {
   Future<VereinsStatistik> _statistikLaden(List<VereinsMitglied> m) async {
     final faenge = await vereinsDienst.faenge(m);
     final jahr = DateTime(DateTime.now().year);
-    return vereinsStatistik(faenge, {for (final x in m) x.uid: x.name},
+    final st = vereinsStatistik(faenge, {for (final x in m) x.uid: x.name},
         ab: jahr);
+    // Zusammenfassung ablegen – sichtbar je nach Einstellung des Admins.
+    vereinsDienst
+        .fanglisteVeroeffentlichen(widget.id, jahr.year, st)
+        .catchError((Object _) {});
+    return st;
   }
 
   Future<void> _verlassen(VereinsKonto v, String uid) async {
@@ -489,7 +494,7 @@ class _VereinsKontoScreenState extends State<VereinsKontoScreen> {
                           ),
                         ),
                       ),
-                      if (m.isNotEmpty) _statistikKarte(m),
+                      if (m.isNotEmpty) _statistikKarte(m, v, admin),
                     ],
                   );
                 },
@@ -508,7 +513,7 @@ class _VereinsKontoScreenState extends State<VereinsKontoScreen> {
     );
   }
 
-  Widget _statistikKarte(List<VereinsMitglied> m) {
+  Widget _statistikKarte(List<VereinsMitglied> m, VereinsKonto v, bool admin) {
     final text = Theme.of(context).textTheme;
     return Card(
       child: Padding(
@@ -519,6 +524,28 @@ class _VereinsKontoScreenState extends State<VereinsKontoScreen> {
             Titel(trx('📊 Fangstatistik {}', [DateTime.now().year])),
             T('Aus den öffentlichen Fängen der Mitglieder.',
                 style: text.bodySmall),
+            if (admin)
+              SwitchListTile(
+                contentPadding: EdgeInsets.zero,
+                title: const T('Fangliste öffentlich'),
+                subtitle: T(v.fanglisteOeffentlich
+                    ? 'Alle können die Fangliste des Vereins sehen.'
+                    : 'Nur Mitglieder sehen die Fangliste.'),
+                value: v.fanglisteOeffentlich,
+                onChanged: (an) => vereinsDienst
+                    .fanglisteSichtbarkeitSetzen(v.id, an)
+                    .catchError((Object e) {
+                  if (mounted) {
+                    meldung(context, trx('Hat nicht geklappt: {}', ['$e']));
+                  }
+                }),
+              )
+            else
+              T(
+                  v.fanglisteOeffentlich
+                      ? 'Sichtbarkeit: öffentlich'
+                      : 'Sichtbarkeit: nur Mitglieder',
+                  style: text.bodySmall),
             const SizedBox(height: 6),
             if (_statistik == null)
               FilledButton.tonalIcon(

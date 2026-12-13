@@ -15,7 +15,8 @@ class VereinsKonto {
         ort = d['ort'] as String? ?? '',
         regeln = d['regeln'] as String? ?? '',
         admin = d['admin'] as String? ?? '',
-        adminName = d['adminName'] as String? ?? '';
+        adminName = d['adminName'] as String? ?? '',
+        fanglisteOeffentlich = d['fanglisteOeffentlich'] as bool? ?? false;
 
   final String id;
   final String name;
@@ -27,6 +28,10 @@ class VereinsKonto {
   /// uid des Erstellers = Vereins-Admin.
   final String admin;
   final String adminName;
+
+  /// Wer die Vereins-Fangliste (Fangstatistik) sehen darf – entscheidet der
+  /// Vereins-Admin: false = nur Mitglieder (Standard), true = öffentlich.
+  final bool fanglisteOeffentlich;
 }
 
 class VereinsMitglied {
@@ -206,6 +211,25 @@ class VereinsDienst {
   Future<void> bearbeiten(String id, {required String name, required String ort}) =>
       _vereine.doc(id).update({'name': name.trim(), 'ort': ort.trim()});
 
+  /// Vereins-Admin: Fangliste öffentlich oder nur für Mitglieder.
+  Future<void> fanglisteSichtbarkeitSetzen(String id, bool oeffentlich) =>
+      _vereine.doc(id).update({'fanglisteOeffentlich': oeffentlich});
+
+  /// Legt die Fangliste des Jahres als Zusammenfassung ab
+  /// (`vereine/{id}/fangliste/{jahr}`). Wer sie lesen darf, regeln die
+  /// Firestore-Regeln nach [VereinsKonto.fanglisteOeffentlich].
+  Future<void> fanglisteVeroeffentlichen(
+          String id, int jahr, VereinsStatistik st) =>
+      _db.doc('vereine/$id/fangliste/$jahr').set({
+        'faenge': st.faenge,
+        'arten': {for (final a in st.arten.take(40)) a.key: a.value},
+        'angler': [
+          for (final a in st.anglerFaenge.take(5))
+            {'name': a.key, 'anzahl': a.value},
+        ],
+        'stand': FieldValue.serverTimestamp(),
+      });
+
   Future<void> verlassen(String id, String uid) async {
     final batch = _db.batch()
       ..delete(_mitglieder(id).doc(uid))
@@ -223,8 +247,12 @@ class VereinsDienst {
     final code = await this.code(id, adminUid);
     final mitglieder = await _mitglieder(id).get();
     final termine = await _db.collection('vereine/$id/termine').get();
+    var fangliste = const <QueryDocumentSnapshot<Map<String, dynamic>>>[];
+    try {
+      fangliste = (await _db.collection('vereine/$id/fangliste').get()).docs;
+    } catch (_) {}
     final batch = _db.batch();
-    for (final m in [...mitglieder.docs, ...termine.docs]) {
+    for (final m in [...mitglieder.docs, ...termine.docs, ...fangliste]) {
       batch.delete(m.reference);
     }
     if (code != null) batch.delete(_codes.doc(code));

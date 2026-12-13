@@ -10,11 +10,13 @@ import '../models/gewaesser.dart';
 import '../services/alle_gewaesser.dart';
 import '../services/beisszeit.dart';
 import '../services/darf_ich.dart';
+import '../services/nutzungs_limit.dart';
 import '../services/wetter.dart';
 import 'darf_ich_screen.dart';
 import 'gewaesser_screen.dart';
 import '../services/fern_konfig.dart';
 import 'petri_screen.dart';
+import 'premium_screen.dart';
 import 'widgets.dart';
 import '../i18n/sprache.dart';
 
@@ -37,16 +39,49 @@ class _ZielfischScreenState extends State<ZielfischScreen> {
   void initState() {
     super.initState();
     alleGewaesser.laden();
-    if (widget.fischId != null) {
-      _fisch = fische.where((f) => f.id == widget.fischId).firstOrNull;
+    final start = widget.fischId == null
+        ? null
+        : fische.where((f) => f.id == widget.fischId).firstOrNull;
+    if (start != null) {
+      WidgetsBinding.instance.addPostFrameCallback((_) {
+        if (mounted) _waehlen(start);
+      });
     }
   }
 
-  void _waehlen(Fisch f) => setState(() {
-        _fisch = f;
-        _beiss = null;
-        _beissOrt = null;
-      });
+  Future<void> _waehlen(Fisch f) async {
+    if (f == _fisch || !await _limitPruefen()) return;
+    if (!mounted) return;
+    setState(() {
+      _fisch = f;
+      _beiss = null;
+      _beissOrt = null;
+    });
+  }
+
+  /// Gratis-Grenze (nur mit Schalter `premium` und ohne Premium): jede
+  /// Fischwahl zählt als eine Nutzung.
+  Future<bool> _limitPruefen() async {
+    if (!funktionAn('premium') || hatPremium(context)) return true;
+    final speicher = SpeicherScope.of(context);
+    final jetzt = DateTime.now();
+    if (zielfischErlaubt(
+        nutzungen: speicher.zielfischNutzungen,
+        jetzt: jetzt,
+        premiumSchalter: true,
+        premium: false)) {
+      await speicher.zielfischGenutzt(jetzt);
+      return true;
+    }
+    if (!mounted) return false;
+    await gratisGrenzeDialog(
+        context,
+        '🎯 Zielfisch-Grenze erreicht',
+        trx('Gratis kannst du Zielfisch {}× pro Woche nutzen. Mit Premium '
+            'unbegrenzt – ab Montag geht es gratis weiter.',
+            [gratisZielfischProWoche]));
+    return false;
+  }
 
   @override
   Widget build(BuildContext context) {

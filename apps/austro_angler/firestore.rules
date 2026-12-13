@@ -548,7 +548,8 @@ service cloud.firestore {
     match /vereine/{vereinId} {
       function gueltigerVerein(d) {
         return d.keys().hasOnly(['name', 'ort', 'regeln', 'admin',
-                 'adminName', 'erstellt'])
+                 'adminName', 'erstellt', 'fanglisteOeffentlich'])
+            && d.get('fanglisteOeffentlich', false) is bool
             && d.name is string && d.name.size() >= 3 && d.name.size() <= 60
             && d.ort is string && d.ort.size() <= 60
             && d.regeln is string && d.regeln.size() <= 3000
@@ -581,6 +582,24 @@ service cloud.firestore {
             && getAfter(/databases/$(database)/documents/vereinscodes/$(request.resource.data.code))
                  .data.vereinId == vereinId;
         allow delete: if ich(uid) || vereinsAdmin(vereinId) || istAdmin();
+      }
+
+      // Vereins-Fangliste (Zusammenfassung pro Jahr): Der Vereins-Admin
+      // entscheidet mit `fanglisteOeffentlich`, ob sie alle sehen dürfen –
+      // Standard: nur Mitglieder.
+      match /fangliste/{jahr} {
+        allow read: if get(/databases/$(database)/documents/vereine/$(vereinId))
+                .data.get('fanglisteOeffentlich', false) == true
+            || vereinsMitglied(vereinId) || vereinsAdmin(vereinId) || istAdmin();
+        allow create, update: if (vereinsMitglied(vereinId) || vereinsAdmin(vereinId))
+            && jahr.matches('^20[0-9]{2}$')
+            && request.resource.data.keys().hasOnly(['faenge', 'arten', 'angler', 'stand'])
+            && request.resource.data.faenge is int
+            && request.resource.data.arten is map
+            && request.resource.data.arten.size() <= 40
+            && request.resource.data.angler is list
+            && request.resource.data.angler.size() <= 5;
+        allow delete: if vereinsAdmin(vereinId) || istAdmin();
       }
     }
 

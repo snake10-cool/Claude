@@ -39,7 +39,10 @@ class Wecker {
 
   /// Sofort-Hinweis (z. B. Unwetter am geplanten Angeltag). Jeder
   /// [schluessel] wird nur einmal gemeldet.
-  Future<void> hinweisEinmal(String schluessel, String titel, String text) async {
+  Future<void> hinweisEinmal(String schluessel, String titel, String text,
+      {String kanal = 'warnungen',
+      String kanalName = 'Wetter-Warnungen',
+      String kanalText = 'Unwetter an geplanten Angeltagen'}) async {
     if (!unterstuetzt) return;
     final p = await SharedPreferences.getInstance();
     final gemeldet = p.getStringList('gemeldet') ?? const [];
@@ -49,11 +52,11 @@ class Wecker {
       id: 5000 + schluessel.hashCode % 1000,
       title: titel,
       body: text,
-      notificationDetails: const NotificationDetails(
+      notificationDetails: NotificationDetails(
         android: AndroidNotificationDetails(
-          'warnungen',
-          'Wetter-Warnungen',
-          channelDescription: 'Unwetter an geplanten Angeltagen',
+          kanal,
+          kanalName,
+          channelDescription: kanalText,
           importance: Importance.high,
           priority: Priority.high,
         ),
@@ -171,15 +174,15 @@ class Wecker {
     var id = 0;
     for (final l in await lizenzen()) {
       for (final (tageVorher, text) in [
-        (14, 'läuft in 2 Wochen ab'),
-        (1, 'läuft morgen ab'),
+        (30, 'läuft in 30 Tagen ab'),
+        (7, 'läuft in 7 Tagen ab'),
       ]) {
         final tag = l.ablauf.subtract(Duration(days: tageVorher));
         final termin = tz.TZDateTime(tz.local, tag.year, tag.month, tag.day, 9);
         if (termin.isBefore(tz.TZDateTime.now(tz.local))) continue;
         await _plugin.zonedSchedule(
           id: 1000 + id++,
-          title: '🪪 ${l.name} $text',
+          title: '🪪 ${l.name} ${tr(text)}',
           body: trx('Gültig bis {}.{}.{} – rechtzeitig verlängern!', [l.ablauf.day, l.ablauf.month, l.ablauf.year]),
           scheduledDate: termin,
           notificationDetails: const NotificationDetails(

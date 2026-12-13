@@ -7,6 +7,7 @@ import '../main.dart';
 import '../models/bundesland.dart';
 import '../models/fisch.dart';
 import 'lexikon_screen.dart';
+import 'widgets.dart';
 import '../i18n/sprache.dart';
 
 /// Status einer Fischart an einem Tag – für die Ampel-Pille.
@@ -123,6 +124,7 @@ class _RegelnScreenState extends State<RegelnScreen> {
             ),
           ),
           const SizedBox(height: 8),
+          OhneGewaehrHinweis(land),
           Text(
               trx('{} von {} Arten sind heute in {} offen.', [offen.length, liste.length, land.name]),
               style: text.bodyMedium),

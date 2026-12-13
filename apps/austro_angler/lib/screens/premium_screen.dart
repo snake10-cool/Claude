@@ -14,6 +14,30 @@ bool hatPremium(BuildContext context) =>
     aboDienst.aktiv ||
     (KontoScope.of(context)?.istPremium ?? false);
 
+/// Hinweis, dass eine Gratis-Grenze erreicht ist – mit Weg zu Premium.
+Future<void> gratisGrenzeDialog(
+    BuildContext context, String titel, String text) async {
+  final premium = await showDialog<bool>(
+    context: context,
+    builder: (context) => AlertDialog(
+      title: T(titel),
+      content: Text(text),
+      actions: [
+        TextButton(
+            onPressed: () => Navigator.pop(context, false),
+            child: const T('Später')),
+        FilledButton(
+            onPressed: () => Navigator.pop(context, true),
+            child: const T('⭐ Premium ansehen')),
+      ],
+    ),
+  );
+  if (premium == true && context.mounted) {
+    await Navigator.of(context)
+        .push(MaterialPageRoute(builder: (_) => const PremiumScreen()));
+  }
+}
+
 /// Zeigt [kind] mit Premium – sonst einen Hinweis zum Freischalten.
 class PremiumSperre extends StatelessWidget {
   const PremiumSperre({super.key, required this.titel, required this.kind});

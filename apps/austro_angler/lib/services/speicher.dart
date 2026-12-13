@@ -82,6 +82,14 @@ class Speicher extends ChangeNotifier {
   /// Erledigte Wochen-Challenges, z. B. "2026-40".
   List<String> erledigteChallenges = const [];
 
+  /// Beißindex-Push: melden, wenn der Beißindex morgen top ist (ab 1.2).
+  bool beissPush = true;
+
+  /// Wann Zielfisch bzw. der CSV-Export benutzt wurde (für die
+  /// Gratis-Grenzen in `nutzungs_limit.dart`).
+  List<DateTime> zielfischNutzungen = const [];
+  List<DateTime> csvExporte = const [];
+
   String get heimatName => heimat.isEmpty ? '' : heimat.split('|').last;
 
   void _laden() {
@@ -140,6 +148,41 @@ class Speicher extends ChangeNotifier {
     lieblingsfische =
         _prefs.getStringList('lieblingsfische') ?? lieblingsfische;
     erledigteChallenges = _prefs.getStringList('challenges') ?? const [];
+    beissPush = _prefs.getBool('beissPush') ?? true;
+    zielfischNutzungen = _zeiten('zielfischNutzungen');
+    csvExporte = _zeiten('csvExporte');
+  }
+
+  List<DateTime> _zeiten(String key) => [
+        for (final t in _prefs.getStringList(key) ?? const <String>[])
+          if (int.tryParse(t) case final ms?)
+            DateTime.fromMillisecondsSinceEpoch(ms),
+      ];
+
+  /// Hängt [jetzt] an und behält nur die letzten 40 Tage.
+  Future<List<DateTime>> _zeitMerken(
+      String key, List<DateTime> alt, DateTime jetzt) async {
+    final grenze = jetzt.subtract(const Duration(days: 40));
+    final neu = [...alt.where((d) => d.isAfter(grenze)), jetzt];
+    await _prefs.setStringList(
+        key, [for (final d in neu) '${d.millisecondsSinceEpoch}']);
+    return neu;
+  }
+
+  Future<void> zielfischGenutzt([DateTime? jetzt]) async {
+    zielfischNutzungen = await _zeitMerken(
+        'zielfischNutzungen', zielfischNutzungen, jetzt ?? DateTime.now());
+  }
+
+  Future<void> csvExportiert([DateTime? jetzt]) async {
+    csvExporte =
+        await _zeitMerken('csvExporte', csvExporte, jetzt ?? DateTime.now());
+  }
+
+  Future<void> beissPushSetzen(bool an) async {
+    beissPush = an;
+    notifyListeners();
+    await _prefs.setBool('beissPush', an);
   }
 
   Future<void> heimatSetzen(String wert, double lat, double lon) async {

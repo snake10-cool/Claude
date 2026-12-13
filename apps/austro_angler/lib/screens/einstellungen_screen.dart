@@ -205,6 +205,19 @@ class _EinstellungenScreenState extends State<EinstellungenScreen> {
               ),
             ),
           ),
+          Fern(
+            'beissindex',
+            child: Card(
+              child: SwitchListTile(
+                secondary: const Icon(Icons.notifications_active_outlined),
+                title: const T('Beißindex-Push'),
+                subtitle: const T('Meldung, wenn morgen top Beißzeit '
+                    '(Beißindex ab 80) an deinem Lieblingsgewässer ist.'),
+                value: speicher.beissPush,
+                onChanged: speicher.beissPushSetzen,
+              ),
+            ),
+          ),
           Card(
             child: SwitchListTile(
               secondary: const Icon(Icons.child_care),

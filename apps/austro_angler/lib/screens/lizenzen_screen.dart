@@ -103,7 +103,7 @@ class _LizenzenScreenState extends State<LizenzenScreen> {
               padding: const EdgeInsets.fromLTRB(12, 12, 12, 88),
               children: [
                 HinweisKarte(Wecker.unterstuetzt
-                    ? 'Du bekommst 2 Wochen und 1 Tag vor dem Ablauf eine '
+                    ? 'Du bekommst 30 und 7 Tage vor dem Ablauf eine '
                         'Erinnerung.'
                     : 'Erinnerungen gibt es nur am Handy – am PC siehst du '
                         'hier die Übersicht.'),

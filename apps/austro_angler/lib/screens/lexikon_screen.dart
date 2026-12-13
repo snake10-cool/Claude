@@ -103,6 +103,7 @@ class _LexikonScreenState extends State<LexikonScreen> {
         padding: const EdgeInsets.all(12),
         children: [
           const BundeslandWahl(),
+          OhneGewaehrHinweis(land),
           const JunganglerTipp(
             'Schonzeit = in dieser Zeit darf der Fisch nicht gefangen werden. '
             'Brittelmaß = so lang muss er mindestens sein.',
@@ -313,6 +314,8 @@ class FischDetail extends StatelessWidget {
               ),
           const SizedBox(height: 8),
           T(schonzeitenStand, style: text.bodySmall),
+          if (sichtbareLaender().any((b) => b.staat == 'IT'))
+            T('Südtirol/Trentino: $italienHinweis', style: text.bodySmall),
           ExpansionTile(
             tilePadding: EdgeInsets.zero,
             title: T('Rechtsquellen', style: text.titleSmall),
