@@ -5,6 +5,8 @@ import '../data/fische.dart';
 import '../services/fang_dienst.dart';
 import '../services/konto.dart';
 import 'widgets.dart';
+import '../services/abo.dart';
+import '../services/premium_abzeichen.dart';
 import '../services/fern_konfig.dart';
 import 'inhalte_admin_screen.dart';
 import 'funktionen_admin_screen.dart';
@@ -632,6 +634,33 @@ class _SteuerungState extends State<_Steuerung> {
                 onTap: () => Navigator.of(context).push(MaterialPageRoute<void>(
                     builder: (_) => const FunktionenAdminScreen())),
               ),
+            ),
+            ListenableBuilder(
+              listenable: premiumAbzeichen,
+              builder: (context, _) {
+                final z = premiumAbzeichen.zahlen();
+                double? preis(String id) {
+                  for (final p in aboDienst.produkte) {
+                    if (p.id == id) return p.rawPrice;
+                  }
+                  return null;
+                }
+                final m = preis('premium_monat'), j = preis('premium_jahr');
+                final schaetzung = m == null || j == null
+                    ? null
+                    : z.abosMonat * m + z.abosJahr * j / 12;
+                return Card(
+                  child: ListTile(
+                    leading: const Icon(Icons.euro),
+                    title: const T('Premium und Einnahmen'),
+                    subtitle: Text(
+                        'Abos: ${z.abosMonat} Monat · ${z.abosJahr} Jahr\n'
+                        'Geschenkt/gewonnen: ${z.geschenkt} · lebenslang: ${z.lebenslang}\n'
+                        '${schaetzung == null ? 'Einnahmen: Preise noch nicht geladen' : 'Geschätzt ≈ ${schaetzung.toStringAsFixed(2)} € pro Monat (vor Google-Gebühr)'}\n'
+                        'iOS-Ziel: 3 Monate lang mindestens 200 € pro Monat'),
+                  ),
+                );
+              },
             ),
             Card(
               child: ListTile(

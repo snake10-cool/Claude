@@ -480,9 +480,19 @@ service cloud.firestore {
     }
 
     match /premium/{uid} {
-      // Nur der eigene Premium-Status (Gewinn, Gutschrift) – und der Admin.
-      allow read: if ich(uid) || istAdmin();
+      // Öffentlich lesbar (⭐-Abzeichen), nur der Admin vergibt.
+      allow read: if true;
       allow write: if istAdmin();
+    }
+
+    // Über Google Play gekauftes Abo – für das ⭐-Abzeichen und die
+    // Admin-Zahlen. Jeder meldet nur sein eigenes.
+    match /abo/{uid} {
+      allow read: if true;
+      allow write: if (ich(uid)
+          && request.resource.data.keys().hasOnly(['produkt', 'seit'])
+          && request.resource.data.produkt in ['premium_monat', 'premium_jahr'])
+          || istAdmin();
     }
 
     // Wünsche: jeder sieht seine eigenen, der Admin sieht alle und antwortet.

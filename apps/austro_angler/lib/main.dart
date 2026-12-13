@@ -1,3 +1,4 @@
+import 'services/premium_abzeichen.dart';
 import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:connectivity_plus/connectivity_plus.dart';
 import 'package:firebase_core/firebase_core.dart';
@@ -48,6 +49,7 @@ Future<void> main() async {
       konto = Konto();
       // Schalter, Hinweis-Banner und Daten-Korrekturen aus der Ferne.
       fernKonfig.starten();
+      premiumAbzeichen.starten();
     } catch (e) {
       debugPrint('Firebase nicht verfügbar: $e');
     }

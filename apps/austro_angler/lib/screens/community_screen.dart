@@ -723,7 +723,7 @@ class _RanglisteState extends State<_Rangliste> {
                         ),
                       ),
                     ),
-                    title: Text(tr(top[i].value.name)),
+                    title: Text('${tr(top[i].value.name)}${!_vereine && premiumSichtbar(top[i].key) ? ' ⭐' : ''}'),
                     subtitle: Text(trx('{} Fänge · {} × Petri Heil{}', [top[i].value.faenge, top[i].value.petriHeil, _vereine ? trx(' · {} Angler', [top[i].value.mitglieder.length]) : ''])),
                     trailing: Text(
                       tr(switch (_wertung) {

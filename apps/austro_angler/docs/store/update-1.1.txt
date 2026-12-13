@@ -4,9 +4,9 @@ Versionshinweise für Google Play – Update 1.1 (max. 500 Zeichen)
 und datenschutz.html deployen – siehe docs/play-store.md.)
 
 <de-DE>
-NEU in 1.1: Monatsgewinne für die Top 50 mit Monatsthema! Faire Rangliste mit Punkten – Länge im Vergleich zur Art und Seltenheit im Gewässer – plus cm-Rekorde pro Fischart. Jetzt auch Bayern, Südtirol & Trentino mit Schonzeiten und Lizenz-Infos. 20 Sprachen. Außerdem: Urlaubsmodus, Fangverbot-Alarm, Köder-Tipp des Tages und Grenzgewässer-Hinweise.
+Update 1.1 – Gewinner-Update 🏆 Jeden Monat gewinnen die Top 50: Premium, Pokale, Abzeichen und Sachpreise – mit Monatsthema, Konfetti und Gewinner-E-Mail. Neu: Premium-Abo mit ⭐-Abzeichen, Darf-ich-Check („Hecht Attersee 60 cm – darf ich?“), Heute-Startseite, Gewässer folgen, Urlaubsmodus, cm-Rekorde pro Fischart und Saison-Events.
 </de-DE>
 
 <en-US>
-NEW in 1.1: monthly prizes for the top 50 with a monthly theme! A fair points ranking – length compared to the species and rarity in the water – plus cm records per species. Now also Bavaria, South Tyrol & Trentino with closed seasons and licence info. 20 languages. Plus: holiday mode, fishing-ban alert, bait tip of the day and border-water hints.
+Update 1.1 – Winners Update 🏆 Every month the top 50 win: Premium, trophies, badges and prizes – with a monthly theme, confetti and a winner e-mail. New: Premium subscription with ⭐ badge, "Am I allowed?" check ("pike Attersee 60 cm – may I keep it?"), Today home screen, follow waters, holiday mode, cm records per species and seasonal events.
 </en-US>

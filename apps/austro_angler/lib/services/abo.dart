@@ -1,3 +1,5 @@
+import 'package:firebase_auth/firebase_auth.dart';
+import 'package:cloud_firestore/cloud_firestore.dart';
 import 'dart:async';
 
 import 'package:flutter/foundation.dart';
@@ -58,6 +60,7 @@ class AboDienst extends ChangeNotifier {
         case PurchaseStatus.restored:
           aktiv = true;
           fehler = null;
+          _oeffentlichMelden(k.productID);
         case PurchaseStatus.error:
           fehler = k.error?.message ?? 'Kauf fehlgeschlagen';
         case PurchaseStatus.canceled:
@@ -87,6 +90,16 @@ class AboDienst extends ChangeNotifier {
   Future<void> wiederherstellen() async {
     if (!verfuegbar) return;
     await _iap.restorePurchases();
+  }
+
+  /// Für das öffentliche ⭐-Abzeichen und die Admin-Zahlen.
+  void _oeffentlichMelden(String produkt) {
+    final uid = FirebaseAuth.instance.currentUser?.uid;
+    if (uid == null) return;
+    FirebaseFirestore.instance.doc('abo/$uid').set({
+      'produkt': produkt,
+      'seit': FieldValue.serverTimestamp(),
+    }).catchError((Object e) => debugPrint('Abo melden: $e'));
   }
 }
 
