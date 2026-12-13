@@ -6,6 +6,7 @@ import '../i18n/sprache.dart';
 import '../data/fische.dart';
 import '../models/bundesland.dart';
 import '../main.dart';
+import '../services/hintergrund.dart';
 import 'glossar_screen.dart';
 import 'heimat_screen.dart';
 import 'widgets.dart';
@@ -144,6 +145,22 @@ class _EinstellungenScreenState extends State<EinstellungenScreen> {
                     )
                   : const Icon(Icons.chevron_right),
               onTap: () => _urlaubWaehlen(context),
+            ),
+          ),
+          Fern(
+            'widget',
+            child: Card(
+              child: ListTile(
+                leading: const Icon(Icons.widgets_outlined),
+                title: const T('Widget „Beißzeit heute“'),
+                subtitle: const T('Startbildschirm lange drücken → Widgets → '
+                    'Austro Angler. Zeigt Beißindex und Wetter am Heimatort.'),
+                trailing: IconButton(
+                  tooltip: tr('Jetzt aktualisieren'),
+                  icon: const Icon(Icons.refresh),
+                  onPressed: () => startbildschirmAktualisieren(speicher),
+                ),
+              ),
             ),
           ),
           Card(

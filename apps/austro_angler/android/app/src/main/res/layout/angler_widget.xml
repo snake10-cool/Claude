@@ -24,4 +24,13 @@
         android:text="App öffnen, um Beißzeit und Wetter zu laden."
         android:textColor="#E6F2EE"
         android:textSize="13sp" />
+
+    <TextView
+        android:id="@+id/widget_stand"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="2dp"
+        android:text=""
+        android:textColor="#B3E6F2EE"
+        android:textSize="10sp" />
 </LinearLayout>

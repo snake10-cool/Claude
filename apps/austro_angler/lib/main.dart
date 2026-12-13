@@ -157,7 +157,12 @@ class _StartseiteState extends State<Startseite> {
   String _tab = 'heute';
 
   void _fernGeaendert() {
-    if (mounted) setState(() {});
+    if (!mounted) return;
+    setState(() {});
+    // Widget sofort füllen, wenn es aus der Ferne freigegeben wurde.
+    if (funktionAn('widget')) {
+      startbildschirmAktualisieren(SpeicherScope.of(context), erzwingen: false);
+    }
   }
 
   @override
