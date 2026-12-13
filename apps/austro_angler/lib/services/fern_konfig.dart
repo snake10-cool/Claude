@@ -651,8 +651,12 @@ List<String>? koederTippsFuer(String fischId) =>
 bool funktionAn(String funktion) => fernKonfig.an(funktion);
 
 /// Länder/Regionen zur Auswahl: Bayern, Südtirol, Trentino erst, wenn
-/// „ausland“ freigegeben ist. Das gewählte Land bleibt immer dabei.
+/// „ausland“ freigegeben ist, Slowenien, Tschechien, Kroatien mit
+/// „mehr_laender“. Das gewählte Land bleibt immer dabei.
 List<Bundesland> sichtbareLaender([Bundesland? gewaehlt]) => [
       for (final b in Bundesland.values)
-        if (b.oesterreich || b == gewaehlt || funktionAn('ausland')) b,
+        if (b.oesterreich ||
+            b == gewaehlt ||
+            (b.urlaubsland ? funktionAn('mehr_laender') : funktionAn('ausland')))
+          b,
     ];

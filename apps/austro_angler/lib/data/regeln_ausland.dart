@@ -13,10 +13,20 @@ import '../models/fisch.dart';
 /// Trentino: Legge provinciale 60/1978 und Calendario ittico. Noch keine
 ///   geprüften Werte, deshalb „unbekannt“ (die App zeigt „bitte prüfen“).
 ///
+/// Tschechien (ab 1.3): Vyhláška 197/2004 Sb. (Mindestmaße, Schonzeiten in
+///   Nicht-Salmonidenrevieren). Aus dem Gedächtnis, nicht amtlich geprüft –
+///   deshalb „bitte prüfen“. Die Revierordnung (ČRS/MRS) kann abweichen.
+/// Slowenien, Kroatien (ab 1.3): noch keine geprüften Werte – die App zeigt
+///   „unbekannt – bitte prüfen“. Regeln stehen auf der Tageskarte.
+///
 /// Werte ohne amtliche Prüfung haben immer einen Hinweis. Korrekturen gehen
 /// ohne Update über die Fern-Konfig (`regelKorrekturen`).
 const _by = Bundesland.bayern;
 const _bz = Bundesland.suedtirol;
+
+const _cz = Bundesland.tschechien;
+const _czPruefen = 'Noch nicht amtlich geprüft (Vyhláška 197/2004) – '
+    'Revierordnung auf der Povolenka beachten.';
 
 const _bayernQuelle = 'AVBayFiG Anlage (ab 1.6.2025). Erlaubnisschein und '
     'Bezirksverordnung können strenger sein.';
@@ -31,6 +41,7 @@ const regelnAusland = <String, Map<Bundesland, Regel>>{
         hinweis: 'Schonzeit bis zum 2. Samstag im Februar. $_bzPruefen'),
   },
   'regenbogenforelle': {
+    _cz: Regel(mindestmassCm: 25, hinweis: _czPruefen),
     _by: Regel(von: Tag(15, 12), bis: Tag(15, 3), mindestmassCm: 26,
         hinweis: _bayernQuelle),
   },
@@ -51,15 +62,24 @@ const regelnAusland = <String, Map<Bundesland, Regel>>{
   'hecht': {
     _by: Regel(von: Tag(15, 2), bis: Tag(30, 4), mindestmassCm: 50,
         hinweis: _bayernQuelle),
+    _cz: Regel(von: Tag(1, 1), bis: Tag(15, 6), mindestmassCm: 50,
+        hinweis: _czPruefen),
     _bz: Regel(von: Tag(15, 2), bis: Tag(5, 4), mindestmassCm: 45,
         hinweis: 'Schonzeit bis zum 1. Samstag im April. $_bzPruefen'),
   },
   'zander': {
     _by: Regel(von: Tag(15, 2), bis: Tag(30, 4), mindestmassCm: 50,
         hinweis: _bayernQuelle),
+    _cz: Regel(von: Tag(1, 1), bis: Tag(15, 6), mindestmassCm: 45,
+        hinweis: _czPruefen),
   },
   'karpfen': {
     _by: Regel(mindestmassCm: 35, hinweis: _bayernQuelle),
+    _cz: Regel(mindestmassCm: 40, hinweis: _czPruefen),
+  },
+  'wels': {
+    _cz: Regel(von: Tag(1, 1), bis: Tag(15, 6), mindestmassCm: 70,
+        hinweis: _czPruefen),
   },
   'schleie': {
     _by: Regel(von: Tag(1, 5), bis: Tag(30, 6), mindestmassCm: 26,

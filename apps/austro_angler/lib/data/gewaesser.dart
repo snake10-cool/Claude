@@ -506,6 +506,41 @@ const fischerkarten = <Fischerkarte>[
         'Tagesschein stehen die Regeln des Reviers.',
     'Alle Angaben ohne Gewähr – vor der Reise prüfen.',
   ]),
+  Fischerkarte(Bundesland.slowenien, [
+    'Gäste brauchen keine Prüfung: Man kauft eine Tageskarte '
+        '(ribolovna dovolilnica) für das Revier.',
+    'Karten bei den Fischereivereinen (ribiške družine), beim Fischerei-'
+        'institut (Zavod za ribištvo Slovenije), oft online oder im '
+        'Tourismusbüro.',
+    'Regeln (Fangzahl, Köder, Mindestmaß, oft nur Fliege oder C&R) stehen '
+        'auf der Karte und gehen vor. Die Marmorierte Forelle ist streng '
+        'geregelt.',
+    'Schonzeiten und Mindestmaße in der App: noch nicht geprüft – bitte '
+        'prüfen.',
+    'Alle Angaben ohne Gewähr – vor der Reise prüfen.',
+  ]),
+  Fischerkarte(Bundesland.tschechien, [
+    'Immer zwei Dinge: einen Fischereischein (rybářský lístek, bei der '
+        'Gemeinde) UND eine Erlaubnis (povolenka) für das Revier.',
+    'Povolenky gibt es beim Tschechischen (ČRS) bzw. Mährischen '
+        'Anglerverband (MRS), bei Ortsgruppen und Angelgeschäften – für '
+        'Gäste auch als Kurzzeit-Karte.',
+    'Mindestmaße und Schonzeiten in der App nach Vyhláška 197/2004, aber '
+        'noch nicht amtlich geprüft – Revierordnung beachten.',
+    'Fangbuch (Záznam o docházce a úlovcích) gehört zur Povolenka und muss '
+        'ausgefüllt werden.',
+    'Alle Angaben ohne Gewähr – vor der Reise prüfen.',
+  ]),
+  Fischerkarte(Bundesland.kroatien, [
+    'Süßwasser: Erlaubnis für das Sportfischen (dozvola) beim Sportfischer-'
+        'verband des Gebiets bzw. Vereins kaufen, oft auch als Tageskarte.',
+    'Meer: Eigene Lizenz für das Freizeitfischen im Meer (online beim '
+        'Landwirtschaftsministerium) – gilt nicht im Süßwasser.',
+    'Regeln (Mindestmaß, Schonzeit, Fangzahl) stehen auf der Erlaubnis und '
+        'gehen vor. Schonzeiten in der App: noch nicht geprüft – bitte '
+        'prüfen.',
+    'Alle Angaben ohne Gewähr – vor der Reise prüfen.',
+  ]),
   Fischerkarte(Bundesland.wien, [
     _immer,
     'Mit Prüfung: Wiener Fischerkarte.',
