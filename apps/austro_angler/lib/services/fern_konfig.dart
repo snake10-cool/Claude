@@ -225,7 +225,13 @@ class FernDaten {
     this.koeder = const {},
     this.freigabe,
     this.versionen = const {},
+    this.roh = const {},
   });
+
+  /// Das ganze Dokument – für Bausteine mit eigenen Feldern (z. B.
+  /// `pegelQuelle`, `tageskarten`, `umweltKontakte`, `offlineKacheln`),
+  /// die ihre Werte selbst prüfen.
+  final Map<String, dynamic> roh;
 
   /// Aus der Ferne vorgezogene Freigabe (z. B. „1.2“); `null` = nur [appVersion].
   final String? freigabe;
@@ -338,6 +344,7 @@ class FernDaten {
       quiz: _quiz(d['quiz']),
       koeder: _koeder(d['koeder']),
       freigabe: d['freigabe'] is String ? d['freigabe'] as String : null,
+      roh: d,
       versionen: {
         if (d['versionen'] is Map)
           for (final e in (d['versionen'] as Map).entries)

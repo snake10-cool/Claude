@@ -17,6 +17,7 @@ import 'screens/aktivitaeten_screen.dart';
 import 'screens/heute_screen.dart';
 import 'screens/karte_screen.dart';
 import 'screens/neu_screen.dart';
+import 'screens/offline_screen.dart';
 import 'screens/konto_screen.dart';
 import 'screens/mehr_screen.dart';
 import 'design.dart';
@@ -330,7 +331,13 @@ class _OfflineHinweis extends StatelessWidget {
         if (!offline) return const SizedBox.shrink();
         return Material(
           color: Colors.orange.shade700,
-          child: SafeArea(
+          // Antippen zeigt, was offline alles geht (ab 1.5).
+          child: InkWell(
+            onTap: funktionAn('offline')
+                ? () => Navigator.of(context).push(MaterialPageRoute(
+                    builder: (_) => const OfflineScreen()))
+                : null,
+            child: SafeArea(
             bottom: false,
             child: Padding(
               padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 6),
@@ -348,6 +355,7 @@ class _OfflineHinweis extends StatelessWidget {
                 ],
               ),
             ),
+          ),
           ),
         );
       },
