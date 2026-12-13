@@ -667,11 +667,25 @@ class _RingMaler extends CustomPainter {
 }
 
 /// Konfetti in Rot-Weiß-Rot und Türkis, einmal beim Level-up.
+/// Für Monatsgewinner gestaffelt: mehr Teilchen ([anzahl]), goldene
+/// Teilchen ([gold]) und Feuerwerk-Kreise ([feuerwerk]).
 class KonfettiMaler extends CustomPainter {
-  KonfettiMaler(this.t);
+  KonfettiMaler(this.t,
+      {this.anzahl = 70, this.gold = false, this.feuerwerk = false});
 
   final double t;
-  static final _teile = List.generate(70, (i) {
+  final int anzahl;
+  final bool gold;
+  final bool feuerwerk;
+
+  static const _goldFarben = [
+    Color(0xFFFFD700),
+    Color(0xFFFFC94A),
+    Color(0xFFD4A017),
+    Colors.white,
+  ];
+
+  static final _teile = List.generate(300, (i) {
     final z = Random(i * 7919);
     return (
       x: z.nextDouble(),
@@ -690,18 +704,52 @@ class KonfettiMaler extends CustomPainter {
   void paint(Canvas canvas, Size size) {
     final p = Paint();
     final ausblenden = t < 0.75 ? 1.0 : (1 - t) / 0.25;
-    for (final k in _teile) {
+    for (final (i, k) in _teile.take(anzahl.clamp(0, _teile.length)).indexed) {
       final y = (t * k.tempo * 1.4 - 0.15) * size.height;
       final x = k.x * size.width + sin(t * 8 + k.dreh) * 18;
-      p.color = k.farbe.withValues(alpha: ausblenden.clamp(0, 1));
+      // Bei „gold“ ist jedes zweite Teilchen golden.
+      final farbe = gold && i.isEven ? _goldFarben[i ~/ 2 % 4] : k.farbe;
+      p.color = farbe.withValues(alpha: ausblenden.clamp(0, 1));
       canvas.save();
       canvas.translate(x, y);
       canvas.rotate(k.dreh + t * 10);
       canvas.drawRect(const Rect.fromLTWH(-4, -2.5, 8, 5), p);
       canvas.restore();
     }
+    if (feuerwerk) _feuerwerk(canvas, size, p);
+  }
+
+  /// Fünf Raketen nacheinander, jede platzt in einen Kreis aus Funken.
+  void _feuerwerk(Canvas canvas, Size size, Paint p) {
+    for (var r = 0; r < 5; r++) {
+      final start = r * 0.15;
+      final lokal = (t - start) / 0.35;
+      if (lokal <= 0 || lokal >= 1) continue;
+      final mitte = Offset(size.width * (0.2 + 0.15 * r),
+          size.height * (0.2 + 0.1 * (r % 3)));
+      final farbe = const [
+        Color(0xFFFFD700),
+        Color(0xFFED2939),
+        Color(0xFF3FD0C9),
+        Colors.white,
+        Color(0xFFFFC94A),
+      ][r];
+      p.color = farbe.withValues(alpha: (1 - lokal).clamp(0, 1));
+      for (var f = 0; f < 24; f++) {
+        final w = f / 24 * 2 * pi;
+        final weite = 20 + 110 * lokal;
+        canvas.drawCircle(
+            mitte + Offset(cos(w) * weite, sin(w) * weite + 30 * lokal * lokal),
+            3,
+            p);
+      }
+    }
   }
 
   @override
-  bool shouldRepaint(KonfettiMaler alt) => alt.t != t;
+  bool shouldRepaint(KonfettiMaler alt) =>
+      alt.t != t ||
+      alt.anzahl != anzahl ||
+      alt.gold != gold ||
+      alt.feuerwerk != feuerwerk;
 }

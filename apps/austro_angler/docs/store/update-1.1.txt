@@ -1,12 +1,11 @@
 Versionshinweise für Google Play – Update 1.1 (max. 500 Zeichen)
 (Beim Release: pubspec.yaml auf version: 1.1.0+<nächste Nummer> stellen.)
-(Vorher: Data safety um „Name, Adresse (optional, Gewinnversand)“ ergänzen
-und datenschutz.html deployen – siehe docs/play-store.md.)
+(Vorher: datenschutz.html deployen – siehe docs/play-store.md.)
 
 <de-DE>
-Update 1.1 – Gewinner-Update 🏆 Jeden Monat gewinnen die Top 50: Premium, Pokale, Abzeichen und Sachpreise – mit Monatsthema, Konfetti und Gewinner-E-Mail. Neu: Premium-Abo mit ⭐-Abzeichen, Darf-ich-Check („Hecht Attersee 60 cm – darf ich?“), Heute-Startseite, Gewässer folgen, Urlaubsmodus, cm-Rekorde pro Fischart und Saison-Events.
+Update 1.1 – Gewinner-Update 🏆 Jeden Monat gewinnen die Top 50: Premium, Pokale, Abzeichen, Profilrahmen und Titel – mit Monatsthema, Konfetti und Gewinner-E-Mail. Neu: Premium-Abo mit ⭐-Abzeichen, Darf-ich-Check („Hecht Attersee 60 cm – darf ich?“), Heute-Startseite, Gewässer folgen, Urlaubsmodus, cm-Rekorde pro Fischart und Saison-Events.
 </de-DE>
 
 <en-US>
-Update 1.1 – Winners Update 🏆 Every month the top 50 win: Premium, trophies, badges and prizes – with a monthly theme, confetti and a winner e-mail. New: Premium subscription with ⭐ badge, "Am I allowed?" check ("pike Attersee 60 cm – may I keep it?"), Today home screen, follow waters, holiday mode, cm records per species and seasonal events.
+Update 1.1 – Winners Update 🏆 Every month the top 50 win: Premium, trophies, badges, profile frames and titles – with a monthly theme, confetti and a winner e-mail. New: Premium subscription with ⭐ badge, "Am I allowed?" check ("pike Attersee 60 cm – may I keep it?"), Today home screen, follow waters, holiday mode, cm records per species and seasonal events.
 </en-US>

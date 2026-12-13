@@ -46,7 +46,6 @@ const fernFunktionen = <String, String>{
   'premium': 'Premium-Abo',
   'premium_abzeichen': 'Premium-Abzeichen ⭐ öffentlich',
   'saison_events': 'Saison-Events mit Abzeichen',
-  'sachpreis_adresse': 'Adresse für Sachpreise',
   'zielfisch': 'Zielfisch',
   'karriere': 'Angel-Karriere',
   'beissindex': 'Beißindex',
@@ -116,7 +115,6 @@ const fernFunktionVersion = <String, String>{
   'premium': '1.1',
   'premium_abzeichen': '1.1',
   'saison_events': '1.1',
-  'sachpreis_adresse': '1.1',
   'zielfisch': '1.2',
   'karriere': '1.2',
   'beissindex': '1.2',
@@ -226,12 +224,20 @@ class FernDaten {
     this.koeder = const {},
     this.freigabe,
     this.versionen = const {},
-    this.events = const [],
+    this.eventsFern,
     this.roh = const {},
   });
 
-  /// Saison-Events (siehe [SaisonEvent]).
-  final List<SaisonEvent> events;
+  /// Saison-Events aus der Fern-Konfig; `null` = Feld fehlt.
+  final List<SaisonEvent>? eventsFern;
+
+  /// Saison-Events (siehe [SaisonEvent]). Hat die Fern-Konfig kein Feld
+  /// `events`, gelten die eingebauten [standardEvents] des aktuellen Jahres.
+  List<SaisonEvent> get events =>
+      eventsFern ?? standardEvents(DateTime.now());
+
+  /// Kommen die Events aus [standardEvents] (nicht aus der Fern-Konfig)?
+  bool get eventsStandard => eventsFern == null;
 
   /// Das ganze Dokument – für Bausteine mit eigenen Feldern (z. B.
   /// `pegelQuelle`, `tageskarten`, `umweltKontakte`, `offlineKacheln`),
@@ -348,7 +354,8 @@ class FernDaten {
       faq: _faq(d['faq']),
       quiz: _quiz(d['quiz']),
       koeder: _koeder(d['koeder']),
-      events: SaisonEvent.liste(d['events']),
+      eventsFern:
+          d.containsKey('events') ? SaisonEvent.liste(d['events']) : null,
       freigabe: d['freigabe'] is String ? d['freigabe'] as String : null,
       roh: d,
       versionen: {

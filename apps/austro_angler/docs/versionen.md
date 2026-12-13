@@ -31,7 +31,7 @@ Grenzgewässer-Hinweis, Rampenlicht im Feed, Konten verwalten, Fixes.
 
 **1.1 Gewinner-Update** Premium-Abo (ab hier), Darf-ich-Check, Favoriten,
 Heute-Startseite, Monatsgewinne komplett (Thema/Stufe, Sponsorpreise,
-Konfetti, Gewinner-E-Mail, Adresse für Sachpreise + Teilnahmebedingungen),
+Konfetti, Gewinner-E-Mail, Teilnahmebedingungen; keine Sachpreise),
 Urlaubsmodus, cm-Tab pro Art, Profilrahmen/Titel/goldenes Symbol für die
 Top 10, Saison-Events mit Abzeichen, Bild Marmorierte
 Forelle, öffentliches Premium-Abzeichen ⭐ (Profil, Feed, Rangliste,
@@ -64,6 +64,18 @@ Abzeichen), „Premium bis Abo aus“, iOS (kommt, wenn die Apps 3 Monate lang
 mindestens 200 €/Monat bringen).
 
 ## Weitere Entscheidungen
+
+- **Keine Sachpreise** vorerst: keine Adress-Eingabe, Sponsorpreise nur
+  digital (z. B. Rabattcode).
+- **Premium** 2,99 €/Monat oder 19,99 €/Jahr (Preise kommen aus Google
+  Play). Premium schaltet frei: Darf-ich-Check, Statistik/PDF, unbegrenzt
+  Fotos. Gratis: 10 Fänge mit Foto pro Kalendermonat, danach Hinweis mit
+  Premium-Angebot (nur wenn der Schalter `premium` an ist; aus = kein Limit).
+- **Monatsgewinne**: alle dürfen mitmachen. Top 1–10: mehr Premium, Pokal,
+  Profilrahmen und Titel. Platz 11–50: Abzeichen und 1 Woche Premium.
+- **Saison-Events** als Standard (solange die Fern-Konfig kein Feld
+  `events` hat): Neujahrs-Fang (1.–31.1., jeder Fang), Huchen-Saison
+  (1.12.–28.2.), Hecht-Start (Mai), Karpfen-Sommer (Juli/August).
 
 - Admin-Panel zeigt Premium-Nutzer und geschätzte Einnahmen.
 - Fremdes (Tageskarte-Partner, Netz-Freigabe für Pegel/OSM) wird als

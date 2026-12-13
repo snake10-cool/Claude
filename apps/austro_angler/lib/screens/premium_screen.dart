@@ -6,9 +6,11 @@ import 'widgets.dart';
 import '../services/fern_konfig.dart';
 import '../i18n/sprache.dart';
 
-/// Ob ⭐-Funktionen gerade frei sind (vor dem Start für alle).
+/// Ob ⭐-Funktionen gerade frei sind (vor dem Start für alle, und solange
+/// der Schalter `premium` aus ist).
 bool hatPremium(BuildContext context) =>
     !premiumPflicht ||
+    !funktionAn('premium') ||
     aboDienst.aktiv ||
     (KontoScope.of(context)?.istPremium ?? false);
 

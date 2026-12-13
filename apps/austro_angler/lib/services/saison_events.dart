@@ -120,3 +120,49 @@ List<SaisonEvent> laufendeEvents(List<SaisonEvent> events, DateTime jetzt) =>
 /// Abzeichen aus Events, für die es einen passenden Fang gibt.
 List<SaisonEvent> eventAbzeichen(List<SaisonEvent> events, List<Fang> faenge) =>
     [for (final e in events) if (faenge.any(e.passt)) e];
+
+/// Eingebaute Saison-Events, solange die Fern-Konfig kein Feld `events` hat.
+/// Jahr ist jeweils das aktuelle; die Huchen-Saison läuft über den
+/// Jahreswechsel (im Dezember bis Ende Februar des nächsten Jahres, sonst
+/// die Saison, die im Dezember des Vorjahres begonnen hat).
+List<SaisonEvent> standardEvents(DateTime jetzt) {
+  final j = jetzt.year;
+  final huchenJahr = jetzt.month == 12 ? j : j - 1;
+  return [
+    SaisonEvent(
+      id: 'neujahr-$j',
+      titel: 'Neujahrs-Fang',
+      von: DateTime(j, 1, 1),
+      bis: DateTime(j, 1, 31),
+      abzeichen: '🎆',
+      text: 'Starte das Angeljahr mit einem Fang!',
+    ),
+    SaisonEvent(
+      id: 'huchen-$huchenJahr',
+      titel: 'Huchen-Saison',
+      fischId: 'huchen',
+      von: DateTime(huchenJahr, 12, 1),
+      bis: DateTime(huchenJahr + 1, 2, 28),
+      abzeichen: '🐉',
+      text: 'Der König der Donau – wer fängt einen Huchen?',
+    ),
+    SaisonEvent(
+      id: 'hecht-$j',
+      titel: 'Hecht-Start',
+      fischId: 'hecht',
+      von: DateTime(j, 5, 1),
+      bis: DateTime(j, 5, 31),
+      abzeichen: '🐊',
+      text: 'Die Hecht-Schonzeit ist vielerorts vorbei.',
+    ),
+    SaisonEvent(
+      id: 'karpfen-$j',
+      titel: 'Karpfen-Sommer',
+      fischId: 'karpfen',
+      von: DateTime(j, 7, 1),
+      bis: DateTime(j, 8, 31),
+      abzeichen: '☀️',
+      text: 'Warme Nächte, dicke Karpfen.',
+    ),
+  ]..sort((a, b) => a.von.compareTo(b.von));
+}

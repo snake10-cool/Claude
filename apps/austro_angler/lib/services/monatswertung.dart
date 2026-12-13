@@ -8,7 +8,10 @@ import 'fang_dienst.dart';
 /// * Jeden Monat ein Thema passend zur Jahreszeit.
 /// * Die Stufe (Bronze/Silber/Gold) wird erst am Monatsende festgelegt –
 ///   nach Zahl der Teilnehmer und Stärke der Fänge.
-/// * Gewinne für Platz 1–3, 4–5, 6–10 und 11–50, jeden Monat anders.
+/// * Alle mit Konto dürfen mitmachen (kostenlos).
+/// * Gewinne für Platz 1–3, 4–5, 6–10 und 11–50: Die Top 10 bekommen mehr
+///   Premium, einen Pokal sowie Profilrahmen und Titel; Platz 11–50 ein
+///   Abzeichen und 1 Woche Premium. Nur digitale Gewinne, keine Sachpreise.
 /// * Der Admin prüft die Top 10 (Foto) und vergibt dann mit einem Knopf.
 ///
 /// Gespeichert wird nur in `konfig/…` (lesen: alle, schreiben: Admin) –
@@ -77,12 +80,13 @@ int gruppe(int platz) => switch (platz) {
 
 const gruppenNamen = ['Platz 1–3', 'Platz 4–5', 'Platz 6–10', 'Platz 11–50'];
 
-/// Premium-Tage je Gruppe und Stufe (Bronze, Silber, Gold).
+/// Premium-Tage je Gruppe und Stufe (Bronze, Silber, Gold). Platz 11–50
+/// bekommt immer 1 Woche.
 const _premiumTage = [
   [90, 180, 365],
   [31, 62, 93],
   [7, 14, 31],
-  [0, 3, 7],
+  [7, 7, 7],
 ];
 
 int premiumTage(int platz, Stufe s) {
@@ -90,23 +94,71 @@ int premiumTage(int platz, Stufe s) {
   return g < 0 ? 0 : _premiumTage[g][s.index];
 }
 
-/// Sammelstücke je Gruppe. Trophäe, Abzeichen und Saison-Design tragen
-/// das Emoji des Monatsthemas ([t]).
+/// Sammelstücke je Gruppe. Pokal und Abzeichen tragen das Emoji des
+/// Monatsthemas ([t]). Die Top 10 bekommen Pokal, Profilrahmen und Titel
+/// (siehe `profilrahmen.dart`), Platz 11–50 ein Abzeichen.
 List<String> sammelstuecke(int platz, Monatsthema t) => switch (gruppe(platz)) {
       0 => [
-          '🏆 Monats-Trophäe',
+          '🏆 Monats-Pokal',
           '👑 Titel „Angler des Monats“ am Namen',
+          '🖼️ Goldener Profilrahmen und goldenes Abzeichen',
           '🎴 Sammelkarte des Fangs',
-          '🖼️ Saison-Design: Rahmen, App-Symbol und Karten-Marker',
         ],
       1 => [
-          '🏅 Monats-Abzeichen',
+          '🏆 Monats-Pokal',
+          '🏷️ Titel am Namen',
+          '🖼️ Silberner Profilrahmen',
           '🎴 Sammelkarte des Fangs',
-          '🖼️ Saison-Rahmen',
         ],
-      2 => ['🏅 Monats-Abzeichen', '🖼️ Saison-Rahmen'],
-      3 => ['🎖️ Teilnehmer-Abzeichen', '✨ Bonus-XP für die Angel-Karriere'],
+      2 => [
+          '🏆 Monats-Pokal',
+          '🏷️ Titel am Namen',
+          '🖼️ Bronzener Profilrahmen',
+        ],
+      3 => ['🏅 Top-50-Abzeichen'],
       _ => const [],
+    };
+
+/// Wie groß die Gewinner-Feier ausfällt (Konfetti beim Öffnen der App).
+/// Platz 11–50 normal, Top 10 mit goldenen Teilchen, Top 3 länger mit
+/// Pokal, Platz 1 die größte Feier mit Krone und Feuerwerk.
+typedef Feier = ({
+  Duration dauer,
+  int teilchen,
+  bool gold,
+  bool feuerwerk,
+  String symbol,
+});
+
+Feier feierFuer(int platz) => switch (platz) {
+      1 => (
+          dauer: const Duration(milliseconds: 6000),
+          teilchen: 300,
+          gold: true,
+          feuerwerk: true,
+          symbol: '👑',
+        ),
+      2 || 3 => (
+          dauer: const Duration(milliseconds: 4500),
+          teilchen: 200,
+          gold: true,
+          feuerwerk: false,
+          symbol: '🏆',
+        ),
+      >= 4 && <= 10 => (
+          dauer: const Duration(milliseconds: 3500),
+          teilchen: 140,
+          gold: true,
+          feuerwerk: false,
+          symbol: '🏅',
+        ),
+      _ => (
+          dauer: const Duration(milliseconds: 2600),
+          teilchen: 70,
+          gold: false,
+          feuerwerk: false,
+          symbol: '🎉',
+        ),
     };
 
 class Sieger {
@@ -158,7 +210,8 @@ class MonatsDienst {
   }
 
   /// Sponsor-Preise, die der Admin für einen Monat eingetragen hat
-  /// (Gruppe 0–3 → Text), z. B. „Gutschein Angelgeschäft XY“.
+  /// (Gruppe 0–3 → Text), z. B. „Rabattcode bei Partner XY“. Nur digitale
+  /// Preise – Sachpreise mit Versand gibt es vorerst nicht.
   Future<Map<int, String>> sponsorPreise(DateTime monat) async {
     final m = FangDienst.monatsSchluessel(monat);
     final p = ((await _daten())['sponsor'] as Map?)?[m] as Map?;

@@ -37,16 +37,15 @@ Reihenfolge: **erst 6 neue Sprachen** (pt, da, sv, uk, bg, sr → 20 Sprachen),
 | 1–3 | Hauptpreis (Admin legt fest), 3/2/1 Monate Premium, Pokal Gold/Silber/Bronze dauerhaft im Profil, Beitrag „Sieger des Monats“ |
 | 4–5 | 1 Monat Premium, goldener Profilrahmen (1 Monat), eigenes Abzeichen |
 | 6–10 | 2 Wochen Premium, silberner Profilrahmen, Abzeichen „Top 10“ |
-| 11–50 | 1 Woche Premium, Abzeichen „Top 50“, Bonus-XP, Verlosung eines Sachpreises |
+| 11–50 | 1 Woche Premium, Abzeichen „Top 50“ |
 
 - Top-10-Extras: Profilrahmen, Titel beim Namen (z. B. „Hecht-König März“),
   eigenes goldenes App-Symbol, bester Fang im Rampenlicht oben im Feed.
 - Gegen Schummeln: Foto-Pflicht für die Wertung, Admin prüft die Top 10 vor der Vergabe, Melden-Knopf.
 - Benachrichtigung: in der App (Konfetti) **und** per E-Mail. E-Mail braucht eine
   Cloud Function mit Mail-Dienst; vor dem Deploy fragen.
-- Sachpreise: Adresse wird in der App abgefragt. Danach den Datensicherheits-Fragebogen
-  anpassen (Adresse, optional). Dazu kommen Teilnahmebedingungen und der Hinweis
-  „Google ist kein Sponsor“.
+- Keine Sachpreise (Entscheidung 13.12.2026): keine Adresse in der App.
+  Teilnahmebedingungen und der Hinweis „Google ist kein Sponsor“ bleiben.
 
 ## Weitere Neuerungen 1.4
 - **Urlaubsmodus:** Reiseziel wählen und sehen, welche Lizenz du brauchst, welche Schonzeiten gelten und welche Gewässer in der Nähe sind.
@@ -101,4 +100,5 @@ Offen:
 - E-Mail an Gewinner: braucht eine Cloud Function und einen Mail-Dienst, vorher fragen.
 - Store-Name „Austro Angler – AT & mehr“ in der Play Console eintragen
   (macht Jasmin).
-- Datenschutz/Data safety: Adresse bei Sachpreisen ergänzen.
+- ~~Datenschutz/Data safety: Adresse bei Sachpreisen ergänzen.~~ Entfällt –
+  keine Sachpreise.

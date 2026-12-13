@@ -11,6 +11,7 @@ import '../main.dart';
 import '../models/bundesland.dart';
 import '../models/fang.dart';
 import '../services/fang_dienst.dart';
+import '../services/foto_limit.dart';
 import '../services/wetter.dart';
 import '../services/wochen_challenges.dart';
 import '../services/konto.dart';
@@ -21,6 +22,7 @@ import 'profil_screen.dart';
 import 'video.dart';
 import 'koeder_screen.dart';
 import 'ort_waehlen.dart';
+import 'premium_screen.dart';
 import 'statistik_screen.dart';
 import 'story_screen.dart';
 import 'widgets.dart';
@@ -668,12 +670,69 @@ class _FangFormularState extends State<FangFormular> {
     return null;
   }
 
+  /// Gratis-Grenze für Fotos (nur mit Schalter `premium` und ohne
+  /// Premium). Gibt false zurück, wenn nicht gespeichert werden soll.
+  Future<bool> _fotoLimitPruefen() async {
+    if (!_online || _neuesFoto == null) return true;
+    if (!funktionAn('premium') || hatPremium(context)) return true;
+    final uid = KontoScope.of(context)?.uid;
+    if (uid == null) return true;
+    List<Fang> meine;
+    try {
+      meine = await fangDienst
+          .meineFaenge(uid)
+          .first
+          .timeout(const Duration(seconds: 10));
+    } catch (_) {
+      return true; // Im Zweifel nicht blockieren.
+    }
+    if (!mounted) return false;
+    if (fotoErlaubt(
+        faenge: meine,
+        datum: _datum,
+        fangId: widget.fang?.id,
+        premiumSchalter: true,
+        premium: false)) {
+      return true;
+    }
+    final wahl = await showDialog<String>(
+      context: context,
+      builder: (context) => AlertDialog(
+        title: const T('📸 Foto-Grenze erreicht'),
+        content: Text(trx(
+            'Gratis kannst du {} Fänge pro Monat mit Foto speichern. Mit '
+            'Premium sind es unbegrenzt viele – dazu Darf-ich-Check und '
+            'Statistik mit PDF.',
+            [gratisFotosProMonat])),
+        actions: [
+          TextButton(
+              onPressed: () => Navigator.pop(context, 'ohne'),
+              child: const T('Ohne Foto speichern')),
+          FilledButton(
+              onPressed: () => Navigator.pop(context, 'premium'),
+              child: const T('⭐ Premium ansehen')),
+        ],
+      ),
+    );
+    if (!mounted) return false;
+    if (wahl == 'ohne') {
+      setState(() => _neuesFoto = null);
+      return true;
+    }
+    if (wahl == 'premium') {
+      await Navigator.of(context)
+          .push(MaterialPageRoute(builder: (_) => const PremiumScreen()));
+    }
+    return false;
+  }
+
   Future<void> _speichern() async {
     final fehler = _zahlenFehler();
     if (fehler != null) {
       meldung(context, fehler);
       return;
     }
+    if (!await _fotoLimitPruefen() || !mounted) return;
     setState(() => _speichert = true);
     try {
       final Fang gespeichert;

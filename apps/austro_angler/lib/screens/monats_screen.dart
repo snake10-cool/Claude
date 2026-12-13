@@ -196,11 +196,11 @@ class _MonatsScreenState extends State<MonatsScreen> {
   }
 
   String _premiumText(int g) {
+    if (g == 3) return tr('⭐ 1 Woche Premium');
     const tage = [
       ['3 Monate', '6 Monate', '1 Jahr'],
       ['1 Monat', '2 Monate', '3 Monate'],
       ['1 Woche', '2 Wochen', '1 Monat'],
-      ['–', '3 Tage', '1 Woche'],
     ];
     return trx('⭐ Premium: {} / {} / {} (Bronze/Silber/Gold)',
         [tr(tage[g][0]), tr(tage[g][1]), tr(tage[g][2])]);
@@ -314,8 +314,10 @@ class _MonatsScreenState extends State<MonatsScreen> {
             TextField(
               controller: feld,
               decoration: const InputDecoration(
-                  labelText: 'z. B. Gutschein 30 € Angelgeschäft XY'),
+                  labelText: 'z. B. Rabattcode 10 % bei Partner XY'),
             ),
+            const Text('Nur digitale Preise (Code, Gutschein per App) – '
+                'keine Sachpreise, keine Adressen.'),
           ]),
           actions: [
             TextButton(
@@ -383,9 +385,9 @@ class _GewinnDialog extends StatefulWidget {
 
 class _GewinnDialogState extends State<_GewinnDialog>
     with SingleTickerProviderStateMixin {
-  late final _konfetti = AnimationController(
-      vsync: this, duration: const Duration(milliseconds: 2600))
-    ..forward();
+  late final _feier = feierFuer(widget.ich.platz);
+  late final _konfetti =
+      AnimationController(vsync: this, duration: _feier.dauer)..forward();
 
   @override
   void dispose() {
@@ -398,7 +400,8 @@ class _GewinnDialogState extends State<_GewinnDialog>
     final tage = premiumTage(widget.ich.platz, widget.stufe);
     return Stack(children: [
       AlertDialog(
-        title: Text(trx('🎉 Platz {} im {}!', [widget.ich.platz, widget.monat])),
+        title: Text(trx('{} Platz {} im {}!',
+            [_feier.symbol, widget.ich.platz, widget.monat])),
         content: Text([
           trx('Stufe: {} {}', [widget.stufe.emoji, tr(widget.stufe.name)]),
           if (tage > 0) trx('⭐ {} Tage Premium sind schon gutgeschrieben.', [tage]),
@@ -416,7 +419,11 @@ class _GewinnDialogState extends State<_GewinnDialog>
           animation: _konfetti,
           builder: (context, _) => _konfetti.isAnimating
               ? CustomPaint(
-                  size: Size.infinite, painter: KonfettiMaler(_konfetti.value))
+                  size: Size.infinite,
+                  painter: KonfettiMaler(_konfetti.value,
+                      anzahl: _feier.teilchen,
+                      gold: _feier.gold,
+                      feuerwerk: _feier.feuerwerk))
               : const SizedBox.shrink(),
         ),
       ),

@@ -53,8 +53,9 @@ class SaisonEventsAdminScreen extends StatelessWidget {
 
   Future<void> _speichern(BuildContext context, List<SaisonEvent> liste) async {
     try {
-      await fernKonfig.wertSetzen(
-          'events', liste.isEmpty ? null : [for (final e in liste) e.json]);
+      // Leere Liste speichern (nicht löschen) – sonst kämen die
+      // eingebauten Standard-Events zurück.
+      await fernKonfig.wertSetzen('events', [for (final e in liste) e.json]);
       if (context.mounted) meldung(context, 'Gespeichert');
     } catch (e) {
       if (context.mounted) meldung(context, 'Fehlgeschlagen: $e');
@@ -97,6 +98,14 @@ class SaisonEventsAdminScreen extends StatelessWidget {
                 'lassen – sonst verschwinden die Abzeichen.',
                 icon: Icons.event,
               ),
+              if (fernKonfig.daten.eventsStandard)
+                const HinweisKarte(
+                  'Eingebaute Standard-Events (Neujahrs-Fang, Huchen-Saison, '
+                  'Hecht-Start, Karpfen-Sommer) für das aktuelle Jahr. Wer '
+                  'eines ändert oder löscht, speichert die Liste in der '
+                  'Fern-Konfig – dann gilt nur noch diese.',
+                  icon: Icons.info_outline,
+                ),
               if (events.isEmpty)
                 const Padding(
                   padding: EdgeInsets.all(24),
