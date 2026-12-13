@@ -4,6 +4,8 @@ import 'dart:math';
 import 'package:flutter/material.dart';
 
 import '../main.dart';
+import '../models/bundesland.dart';
+import '../services/pruefungstrainer.dart';
 
 import '../data/fragen.dart';
 import 'widgets.dart';
@@ -14,8 +16,11 @@ const _anzahl = 25;
 const _zeit = Duration(minutes: 15);
 
 /// Wie eine echte Prüfung: 25 Fragen, 15 Minuten, Auswertung erst am Ende.
+/// Mit [land] (Prüfungstrainer): Fragen, Zeit und Bestehensgrenze des Landes.
 class PruefungsModusScreen extends StatefulWidget {
-  const PruefungsModusScreen({super.key});
+  const PruefungsModusScreen({super.key, this.land});
+
+  final Bundesland? land;
 
   @override
   State<PruefungsModusScreen> createState() => _PruefungsModusScreenState();
@@ -23,15 +28,21 @@ class PruefungsModusScreen extends StatefulWidget {
 
 class _PruefungsModusScreenState extends State<PruefungsModusScreen> {
   final _zufall = Random();
-  late final List<Frage> _fragen =
-      (aktuelleFragen(null, SpeicherScope.of(context).bundesland)..shuffle(_zufall)).take(_anzahl).toList();
+  late final PruefungsRegel _regel = widget.land == null
+      ? (fragen: _anzahl, zeit: _zeit, grenze: 0.8)
+      : pruefungsRegel(widget.land!);
+  late final List<Frage> _fragen = (widget.land == null
+          ? aktuelleFragen(null, SpeicherScope.of(context).bundesland)
+          : trainerFragen(widget.land!))
+    ..shuffle(_zufall);
+  late final List<Frage> _auswahl = _fragen.take(_regel.fragen).toList();
   late final List<List<String>> _antworten = [
-    for (final f in _fragen) List.of(f.antworten)..shuffle(_zufall),
+    for (final f in _auswahl) List.of(f.antworten)..shuffle(_zufall),
   ];
-  late final List<String?> _gewaehlt = List.filled(_fragen.length, null);
+  late final List<String?> _gewaehlt = List.filled(_auswahl.length, null);
   int _nummer = 0;
   bool _fertig = false;
-  late final DateTime _ende = DateTime.now().add(_zeit);
+  late final DateTime _ende = DateTime.now().add(_regel.zeit);
   Timer? _timer;
 
   @override
@@ -52,14 +63,14 @@ class _PruefungsModusScreenState extends State<PruefungsModusScreen> {
   void _abgeben() {
     _timer?.cancel();
     setState(() => _fertig = true);
-    if (_richtig >= (_fragen.length * 0.8).ceil()) {
+    if (_richtig >= (_auswahl.length * _regel.grenze).ceil()) {
       SpeicherScope.of(context).pruefungBestandenSetzen();
     }
   }
 
   int get _richtig => [
-        for (var i = 0; i < _fragen.length; i++)
-          if (_gewaehlt[i] == _fragen[i].antworten.first) 1,
+        for (var i = 0; i < _auswahl.length; i++)
+          if (_gewaehlt[i] == _auswahl[i].antworten.first) 1,
       ].length;
 
   @override
@@ -88,13 +99,13 @@ class _PruefungsModusScreenState extends State<PruefungsModusScreen> {
   }
 
   Widget _frage(BuildContext context) {
-    final f = _fragen[_nummer];
+    final f = _auswahl[_nummer];
     return ListView(
       padding: const EdgeInsets.all(16),
       children: [
-        LinearProgressIndicator(value: (_nummer + 1) / _fragen.length),
+        LinearProgressIndicator(value: (_nummer + 1) / _auswahl.length),
         const SizedBox(height: 8),
-        Text(trx('Frage {} von {} · {}', [_nummer + 1, _fragen.length, f.thema])),
+        Text(trx('Frage {} von {} · {}', [_nummer + 1, _auswahl.length, f.thema])),
         const SizedBox(height: 16),
         T(f.text, style: Theme.of(context).textTheme.titleLarge),
         const SizedBox(height: 16),
@@ -124,7 +135,7 @@ class _PruefungsModusScreenState extends State<PruefungsModusScreen> {
                 child: const T('Zurück'),
               ),
             const Spacer(),
-            if (_nummer < _fragen.length - 1)
+            if (_nummer < _auswahl.length - 1)
               FilledButton(
                 onPressed: () => setState(() => _nummer++),
                 child: const T('Weiter'),
@@ -137,13 +148,13 @@ class _PruefungsModusScreenState extends State<PruefungsModusScreen> {
           ],
         ),
         const SizedBox(height: 16),
-        Text(trx('Beantwortet: {} von {}', [_gewaehlt.where((g) => g != null).length, _fragen.length])),
+        Text(trx('Beantwortet: {} von {}', [_gewaehlt.where((g) => g != null).length, _auswahl.length])),
       ],
     );
   }
 
   Widget _ergebnis(BuildContext context) {
-    final bestanden = _richtig >= (_fragen.length * 0.8).ceil();
+    final bestanden = _richtig >= (_auswahl.length * _regel.grenze).ceil();
     final text = Theme.of(context).textTheme;
     return ListView(
       padding: const EdgeInsets.all(16),
@@ -152,20 +163,22 @@ class _PruefungsModusScreenState extends State<PruefungsModusScreen> {
             style: const TextStyle(fontSize: 64), textAlign: TextAlign.center),
         Text(tr(bestanden ? 'Bestanden!' : 'Noch nicht bestanden'),
             style: text.headlineSmall, textAlign: TextAlign.center),
-        Text(trx('{} von {} richtig (80 % nötig)', [_richtig, _fragen.length]),
+        Text(widget.land == null
+            ? trx('{} von {} richtig (80 % nötig)', [_richtig, _auswahl.length])
+            : trx('{} von {} richtig ({} % nötig)', [_richtig, _auswahl.length, (_regel.grenze * 100).round()]),
             textAlign: TextAlign.center),
         const SizedBox(height: 16),
         const HinweisKarte('Übungsprüfung mit eigenen Fragen – die echte '
             'Fischerprüfung kann anders aufgebaut sein.'),
         const SizedBox(height: 8),
         T('Deine Fehler', style: text.titleMedium),
-        for (var i = 0; i < _fragen.length; i++)
-          if (_gewaehlt[i] != _fragen[i].antworten.first)
+        for (var i = 0; i < _auswahl.length; i++)
+          if (_gewaehlt[i] != _auswahl[i].antworten.first)
             Card(
               child: ListTile(
-                title: Text(tr(_fragen[i].text)),
+                title: Text(tr(_auswahl[i].text)),
                 subtitle: Text(
-                  trx('Deine Antwort: {}\nRichtig: {}\n{}', [_gewaehlt[i] ?? '–', _fragen[i].antworten.first, _fragen[i].erklaerung]),
+                  trx('Deine Antwort: {}\nRichtig: {}\n{}', [_gewaehlt[i] ?? '–', _auswahl[i].antworten.first, _auswahl[i].erklaerung]),
                 ),
               ),
             ),

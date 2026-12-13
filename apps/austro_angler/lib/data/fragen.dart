@@ -440,3 +440,75 @@ const pruefungsfragenBayern = <Frage>[
   ], 'Aal: Schonmaß 50 cm; im Elbe-, Rhein- und Wesergebiet zusätzlich '
       'Schonzeit 1. Oktober bis 31. Dezember.'),
 ];
+
+/// Weitere allgemeine Übungsfragen für den Prüfungstrainer (ab 1.6), gültig
+/// in allen Ländern.
+const pruefungsfragenAllgemein = <Frage>[
+  Frage('Fischkunde', 'Wie nennt man einen männlichen Fisch?', [
+    'Milchner',
+    'Rogner',
+    'Setzling',
+    'Brütling',
+  ], 'Der Milchner gibt die Milch (Samen) ab, der Rogner (Weibchen) den Rogen.'),
+  Frage('Fischkunde', 'Wo laicht der Europäische Aal?', [
+    'In der Sargassosee im Atlantik',
+    'Im Oberlauf der Donau',
+    'In jedem See, in dem er lebt',
+    'Im Schwarzen Meer',
+  ], 'Die Larven treiben mit der Meeresströmung nach Europa und wachsen in '
+      'Flüssen und Seen heran.'),
+  Frage('Fischkunde', 'Welcher dieser Fische hat Barteln am Maul?', [
+    'Barbe',
+    'Hecht',
+    'Zander',
+    'Äsche',
+  ], 'Die Barbe hat vier Barteln an der Oberlippe, mit denen sie am Grund '
+      'nach Nahrung tastet.'),
+  Frage('Fischkunde', 'Zu welcher Familie gehört der Zander?', [
+    'Barsche',
+    'Hechte',
+    'Lachsfische',
+    'Karpfenfische',
+  ], 'Zander und Flussbarsch sind Barsche – beide haben eine stachelige '
+      'vordere Rückenflosse.'),
+  Frage('Gewässerkunde', 'Was ist die Sprungschicht in einem See im Sommer?', [
+    'Die Schicht, in der die Temperatur mit der Tiefe schnell abnimmt',
+    'Die Uferzone mit Schilf',
+    'Der schlammige Seeboden',
+    'Die Eisdecke im Winter',
+  ], 'Darüber liegt warmes Oberflächenwasser, darunter kaltes Tiefenwasser.'),
+  Frage('Gewässerkunde',
+      'Warum kommt es in warmen Sommernächten in Teichen leicht zu Fischsterben?', [
+    'Weil der Sauerstoff knapp wird',
+    'Weil das Wasser zu salzig wird',
+    'Wegen zu starker Strömung',
+    'Weil die Fische zu viel fressen',
+  ], 'Warmes Wasser speichert wenig Sauerstoff, und nachts verbrauchen '
+      'Pflanzen und Algen Sauerstoff, statt ihn zu bilden.'),
+  Frage('Gerätekunde', 'Was gibt das Wurfgewicht einer Rute an?', [
+    'Mit welchem Ködergewicht die Rute am besten wirft',
+    'Wie schwer die Rute selbst ist',
+    'Wie schwer der Fisch höchstens sein darf',
+    'Wie viel Schnur auf die Rolle passt',
+  ], 'Zu leichte Köder fliegen schlecht, zu schwere überlasten die Rute.'),
+  Frage('Gerätekunde', 'Warum fischen viele mit Haken ohne Widerhaken?', [
+    'Fische lassen sich schonender abhaken',
+    'Die Fische hängen besser',
+    'Sie sind billiger',
+    'Man fängt damit größere Fische',
+  ], 'Ohne Widerhaken gleitet der Haken leichter heraus – gut für Fische, '
+      'die zurückgesetzt werden.'),
+  Frage('Tierschutz',
+      'Wie lange darf ein Fisch, der zurückgesetzt wird, außerhalb des Wassers bleiben?', [
+    'So kurz wie möglich',
+    'Etwa 10 Minuten, bis er sich beruhigt hat',
+    'Egal, Fische halten das aus',
+    'Bis das Foto perfekt ist',
+  ], 'Jede Sekunde an der Luft schadet Kiemen und Schleimhaut.'),
+  Frage('Tierschutz', 'Warum legt man einen Fisch zum Abhaken auf eine nasse, weiche Unterlage?', [
+    'Damit Schleimhaut und Körper nicht verletzt werden',
+    'Damit er schneller trocknet',
+    'Damit er leichter zu wiegen ist',
+    'Damit er nicht mehr zappelt',
+  ], 'Die Schleimhaut schützt den Fisch vor Pilzen und Krankheiten.'),
+];
