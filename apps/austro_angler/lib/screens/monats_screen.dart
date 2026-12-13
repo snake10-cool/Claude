@@ -1,7 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
+import '../data/fische.dart';
 import '../i18n/sprache.dart';
+import '../services/fern_konfig.dart';
 import '../main.dart';
 import '../services/fang_dienst.dart';
 import '../services/monatswertung.dart';
@@ -170,6 +172,14 @@ class _MonatsScreenState extends State<MonatsScreen> {
                     label: const Text('Sponsor-Preis für diesen Monat eintragen'),
                     onPressed: () => _sponsor(context),
                   ),
+                  if (funktionAn('profilrahmen')) ...[
+                    const SizedBox(height: 8),
+                    OutlinedButton.icon(
+                      icon: const Icon(Icons.workspace_premium),
+                      label: Text('Titel-Fischart (${_monatName(_vormonat)})'),
+                      onPressed: () => _titelFisch(context),
+                    ),
+                  ],
                 ],
               ],
             ),
@@ -237,6 +247,44 @@ class _MonatsScreenState extends State<MonatsScreen> {
     } catch (e) {
       if (context.mounted) meldung(context, trx('Fehler: {}', [e]));
     }
+  }
+
+  /// Admin: Fischart für den Titel der Top 10 des Vormonats.
+  Future<void> _titelFisch(BuildContext context) async {
+    var fisch = '';
+    final ok = await showDialog<bool>(
+      context: context,
+      builder: (context) => StatefulBuilder(
+        builder: (context, setDialog) => AlertDialog(
+          title: const Text('Titel-Fischart'),
+          content: Column(mainAxisSize: MainAxisSize.min, children: [
+            const Text('Ergibt z. B. „Hecht-König März“. Ohne Fischart: '
+                '„Top 10 März“.'),
+            DropdownButton<String>(
+              value: fisch,
+              isExpanded: true,
+              items: [
+                const DropdownMenuItem(value: '', child: Text('– keine –')),
+                for (final f in fische)
+                  DropdownMenuItem(value: f.id, child: Text(f.name)),
+              ],
+              onChanged: (v) => setDialog(() => fisch = v ?? ''),
+            ),
+          ]),
+          actions: [
+            TextButton(
+                onPressed: () => Navigator.pop(context, false),
+                child: const T('Abbrechen')),
+            FilledButton(
+                onPressed: () => Navigator.pop(context, true),
+                child: const T('Speichern')),
+          ],
+        ),
+      ),
+    );
+    if (ok != true) return;
+    await monatsDienst.titelFischSetzen(_vormonat, fisch);
+    if (context.mounted) meldung(context, 'Gespeichert');
   }
 
   Future<void> _sponsor(BuildContext context) async {

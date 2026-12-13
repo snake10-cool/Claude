@@ -7,6 +7,7 @@ import '../main.dart';
 import '../models/fang.dart';
 import '../services/abzeichen.dart';
 import '../services/premium_abzeichen.dart';
+import '../services/profilrahmen.dart';
 import '../services/fang_dienst.dart';
 import 'fangbuch_screen.dart';
 import 'kommentare_screen.dart';
@@ -43,7 +44,7 @@ class NutzerLink extends StatelessWidget {
   Widget build(BuildContext context) {
     final farbe = Theme.of(context).colorScheme.primary;
     return ListenableBuilder(
-      listenable: premiumAbzeichen,
+      listenable: Listenable.merge([premiumAbzeichen, profilRahmen]),
       builder: (context, _) => InkWell(
         onTap: uid.isEmpty ? null : () => profilOeffnen(context, uid, name),
         child: Text.rich(
@@ -55,6 +56,14 @@ class NutzerLink extends StatelessWidget {
                 style: TextStyle(color: farbe, fontWeight: FontWeight.w600),
               ),
               if (premiumSichtbar(uid)) const TextSpan(text: ' ⭐'),
+              if (rahmenSichtbar(uid) case final r?)
+                TextSpan(
+                  text: ' ${rahmenEmoji(r)} ${tr(r.titel)}',
+                  style: TextStyle(
+                      color: rahmenFarbe(r.art),
+                      fontStyle: FontStyle.italic,
+                      fontWeight: FontWeight.w600),
+                ),
             ],
           ),
           style: stil ?? Theme.of(context).textTheme.bodySmall,
@@ -212,7 +221,11 @@ class _ProfilScreenState extends State<ProfilScreen> {
           return ListView(
             padding: const EdgeInsets.all(12),
             children: [
-              const Icon(Icons.account_circle, size: 80),
+              ListenableBuilder(
+                listenable: profilRahmen,
+                builder: (context, _) =>
+                    RahmenProfilbild(widget.uid, eigenes: ich == widget.uid),
+              ),
               Text(
                 '${tr(at(widget.name))}${premiumSichtbar(widget.uid) ? ' ⭐' : ''}',
                 style: text.headlineSmall,
@@ -486,6 +499,105 @@ class _ProfilStatistik extends StatelessWidget {
           ],
         ),
       ),
+    );
+  }
+}
+
+/// Titel der Top 10 (nur mit Schalter „profilrahmen“).
+RahmenTitel? rahmenSichtbar(String uid) =>
+    uid.isEmpty || !funktionAn('profilrahmen') ? null : profilRahmen.von(uid);
+
+String rahmenEmoji(RahmenTitel r) => switch (r.platz) {
+      1 => '👑',
+      _ when r.emoji.isNotEmpty => r.emoji,
+      _ => '🏅',
+    };
+
+Color rahmenFarbe(RahmenArt a) => switch (a) {
+      RahmenArt.gold => const Color(0xFFD4A017),
+      RahmenArt.silber => const Color(0xFF9EA7B0),
+      RahmenArt.bronze => const Color(0xFFB87333),
+    };
+
+/// Profilbild – für die Top 10 des letzten Monats mit Rahmen und Titel,
+/// für Platz 1–3 zusätzlich mit goldenem Abzeichen.
+class RahmenProfilbild extends StatelessWidget {
+  const RahmenProfilbild(this.uid, {super.key, this.eigenes = false});
+
+  final String uid;
+  final bool eigenes;
+
+  @override
+  Widget build(BuildContext context) {
+    final r = rahmenSichtbar(uid);
+    if (r == null) return const Icon(Icons.account_circle, size: 80);
+    final farbe = rahmenFarbe(r.art);
+    final text = Theme.of(context).textTheme;
+    return Column(
+      children: [
+        Stack(
+          alignment: Alignment.bottomRight,
+          children: [
+            Container(
+              padding: const EdgeInsets.all(3),
+              decoration: BoxDecoration(
+                shape: BoxShape.circle,
+                gradient: SweepGradient(colors: [
+                  farbe,
+                  Color.lerp(farbe, Colors.white, 0.6)!,
+                  farbe,
+                  Color.lerp(farbe, Colors.black, 0.2)!,
+                  farbe,
+                ]),
+                boxShadow: [
+                  BoxShadow(color: farbe.withValues(alpha: 0.5), blurRadius: 10),
+                ],
+              ),
+              child: CircleAvatar(
+                radius: 38,
+                backgroundColor: Theme.of(context).colorScheme.surface,
+                child: const Icon(Icons.person, size: 56),
+              ),
+            ),
+            Text(rahmenEmoji(r), style: const TextStyle(fontSize: 26)),
+          ],
+        ),
+        const SizedBox(height: 4),
+        Chip(
+          visualDensity: VisualDensity.compact,
+          side: BorderSide(color: farbe, width: 1.5),
+          label: Text('${rahmenEmoji(r)} ${tr(r.titel)} · '
+              '${trx('Platz {}', [r.platz])}'),
+        ),
+        if (r.golden)
+          Container(
+            margin: const EdgeInsets.only(top: 4),
+            padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 4),
+            decoration: BoxDecoration(
+              borderRadius: BorderRadius.circular(12),
+              gradient: const LinearGradient(
+                  colors: [Color(0xFFFFE082), Color(0xFFD4A017)]),
+            ),
+            child: const T('✨ Goldenes Abzeichen',
+                style: TextStyle(color: Colors.black,
+                    fontWeight: FontWeight.w600)),
+          ),
+        if (eigenes)
+          Padding(
+            padding: const EdgeInsets.only(top: 4),
+            child: T(
+              r.golden
+                  ? 'Dein Rahmen und Titel gelten bis zur nächsten '
+                      'Monatswertung. Das goldene Abzeichen ersetzt das '
+                      'goldene App-Symbol – ein eigenes App-Symbol gibt es '
+                      '(noch) nicht.'
+                  : 'Dein Rahmen und Titel gelten bis zur nächsten '
+                      'Monatswertung.',
+              textAlign: TextAlign.center,
+              style: text.bodySmall,
+            ),
+          ),
+      ],
     );
   }
 }

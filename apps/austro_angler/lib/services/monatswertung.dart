@@ -190,6 +190,18 @@ class MonatsDienst {
     _cache = null;
   }
 
+  /// Fischart für den Titel der Top 10 (z. B. „Hecht-König März“);
+  /// leer = „Top 10 März“.
+  Future<void> titelFischSetzen(DateTime monat, String fischId) async {
+    final m = FangDienst.monatsSchluessel(monat);
+    await _doc.set({
+      'themen': {
+        m: {'fischId': fischId.isEmpty ? FieldValue.delete() : fischId}
+      }
+    }, SetOptions(merge: true));
+    _cache = null;
+  }
+
   /// Ergebnis eines abgeschlossenen Monats (null = noch nicht vergeben).
   Future<Monatsergebnis?> ergebnis(DateTime monat, {bool neu = false}) async {
     final m = FangDienst.monatsSchluessel(monat);
