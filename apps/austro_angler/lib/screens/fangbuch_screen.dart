@@ -903,15 +903,19 @@ class _FangFormularState extends State<FangFormular> {
                   keyboardType: TextInputType.number,
                   decoration: InputDecoration(
                     labelText: tr('Länge (cm)'),
-                    suffixIcon: IconButton(
+                    suffixIcon: !funktionAn('laenge_foto')
+                        ? null
+                        : IconButton(
                       tooltip: tr('Per Foto messen'),
                       icon: const Icon(Icons.straighten),
                       onPressed: () async {
                         final cm = await Navigator.of(context).push<double>(
                             MaterialPageRoute(
                                 builder: (_) => const MessenScreen()));
-                        if (cm != null) {
+                        if (cm != null && context.mounted) {
                           setState(() => _laenge.text = cm.toStringAsFixed(0));
+                          meldung(context, tr('Länge per Foto geschätzt – '
+                              'im Zweifel mit dem Maßband nachmessen.'));
                         }
                       },
                     ),

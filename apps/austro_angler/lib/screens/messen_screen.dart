@@ -5,14 +5,28 @@ import 'package:image_picker/image_picker.dart';
 import 'widgets.dart';
 import '../i18n/sprache.dart';
 
-/// Gegenstände mit bekannter Länge zum Vergleich.
-const _referenzen = <(String, double)>[
+/// Gegenstände mit bekannter Länge zum Vergleich. Der letzte Eintrag
+/// (Länge 0) steht für „eigener Wert“.
+const messReferenzen = <(String, double)>[
+  ('Feuerzeug (Standard)', 8.0),
   ('Bankomatkarte (lange Seite)', 8.56),
+  ('Zigarettenschachtel (Höhe)', 8.8),
   ('1-Euro-Münze (Durchmesser)', 2.325),
   ('2-Euro-Münze (Durchmesser)', 2.575),
-  ('Feuerzeug (Standard)', 8.0),
   ('Lineal / Maßband: 10 cm', 10),
+  ('Eigener Wert', 0),
 ];
+
+/// Länge aus vier markierten Punkten: [refA]–[refB] ist der Bezugsgegenstand
+/// mit [refCm] Zentimetern, [fischA]–[fischB] der Fisch. `null`, wenn der
+/// Bezug zu kurz markiert oder die Länge unbrauchbar ist.
+double? laengeAusFoto(
+    Offset refA, Offset refB, Offset fischA, Offset fischB, double refCm) {
+  final ref = (refB - refA).distance;
+  final fisch = (fischB - fischA).distance;
+  if (ref < 5 || refCm <= 0 || fisch <= 0) return null;
+  return fisch / ref * refCm;
+}
 
 /// Fischlänge aus einem Foto: erst einen bekannten Gegenstand markieren,
 /// dann Maul und Schwanzende antippen. Gibt die Länge in cm zurück.
@@ -25,8 +39,22 @@ class MessenScreen extends StatefulWidget {
 
 class _MessenScreenState extends State<MessenScreen> {
   Uint8List? _bild;
-  var _referenz = _referenzen.first;
+  var _referenz = messReferenzen.first;
+  final _eigenerWert = TextEditingController();
   final _punkte = <Offset>[];
+
+  bool get _eigen => _referenz.$2 == 0;
+
+  /// Länge des Bezugsgegenstands in cm (eigener Wert: aus dem Feld).
+  double get _refCm => _eigen
+      ? double.tryParse(_eigenerWert.text.trim().replaceAll(',', '.')) ?? 0
+      : _referenz.$2;
+
+  @override
+  void dispose() {
+    _eigenerWert.dispose();
+    super.dispose();
+  }
 
   bool get _hatKamera =>
       defaultTargetPlatform == TargetPlatform.android ||
@@ -46,14 +74,13 @@ class _MessenScreenState extends State<MessenScreen> {
 
   double? get _ergebnis {
     if (_punkte.length < 4) return null;
-    final ref = (_punkte[1] - _punkte[0]).distance;
-    final fisch = (_punkte[3] - _punkte[2]).distance;
-    if (ref < 5) return null;
-    return fisch / ref * _referenz.$2;
+    return laengeAusFoto(_punkte[0], _punkte[1], _punkte[2], _punkte[3], _refCm);
   }
 
   String get _anleitung => switch (_punkte.length) {
-        0 => trx('1️⃣ Tippe auf ein Ende der {}.', [_referenz.$1.split(' (').first]),
+        0 => _eigen
+            ? '1️⃣ Tippe auf ein Ende des Bezugsgegenstands.'
+            : trx('1️⃣ Tippe auf ein Ende: {}.', [tr(_referenz.$1.split(' (').first)]),
         1 => '2️⃣ Jetzt auf das andere Ende.',
         2 => '3️⃣ Tippe auf die Maulspitze des Fisches.',
         3 => '4️⃣ Jetzt auf das Ende der Schwanzflosse.',
@@ -82,11 +109,26 @@ class _MessenScreenState extends State<MessenScreen> {
             isExpanded: true,
             decoration: InputDecoration(labelText: tr('Vergleichsgegenstand')),
             items: [
-              for (final r in _referenzen)
-                DropdownMenuItem(value: r, child: Text(tr(r.$1))),
+              for (final r in messReferenzen)
+                DropdownMenuItem(
+                    value: r,
+                    child: Text(r.$2 == 0
+                        ? tr(r.$1)
+                        : '${tr(r.$1)} – ${_zahl(r.$2)} cm')),
             ],
             onChanged: (r) => setState(() => _referenz = r ?? _referenz),
           ),
+          if (_eigen) ...[
+            const SizedBox(height: 8),
+            TextField(
+              controller: _eigenerWert,
+              keyboardType:
+                  const TextInputType.numberWithOptions(decimal: true),
+              decoration: InputDecoration(
+                  labelText: tr('Länge des Gegenstands (cm)')),
+              onChanged: (_) => setState(() {}),
+            ),
+          ],
           const SizedBox(height: 8),
           Row(
             children: [
@@ -131,12 +173,18 @@ class _MessenScreenState extends State<MessenScreen> {
               children: [
                 Expanded(
                   child: Text(
-                    tr(ergebnis == null
+                    ergebnis == null
                         ? ''
-                        : trx('Länge: ca. {} cm', [ergebnis.toStringAsFixed(0)])),
+                        : trx('Schätzung: ca. {} cm', [ergebnis.toStringAsFixed(0)]),
                     style: text.headlineSmall,
                   ),
                 ),
+                if (_punkte.isNotEmpty)
+                  IconButton(
+                    tooltip: tr('Letzten Punkt entfernen'),
+                    onPressed: () => setState(_punkte.removeLast),
+                    icon: const Icon(Icons.undo),
+                  ),
                 TextButton(
                   onPressed: () => setState(_punkte.clear),
                   child: const T('Zurücksetzen'),
@@ -155,6 +203,10 @@ class _MessenScreenState extends State<MessenScreen> {
     );
   }
 }
+
+String _zahl(double cm) => cm == cm.roundToDouble()
+    ? cm.toStringAsFixed(0)
+    : cm.toString().replaceAll('.', ',');
 
 class _Markierungen extends CustomPainter {
   _Markierungen(this.punkte);
