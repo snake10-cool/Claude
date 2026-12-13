@@ -19,6 +19,7 @@ import 'heimat_screen.dart';
 import 'konto_screen.dart';
 import 'melden.dart';
 import 'petri_screen.dart';
+import '../data/ortsnamen.dart';
 import 'gewaesser_tipps_screen.dart';
 import 'widgets.dart';
 import '../services/fern_konfig.dart';
@@ -396,9 +397,9 @@ class _GewaesserKachel extends StatelessWidget {
                 : farben.onPrimaryContainer,
           ),
         ),
-        title: Text(tr(g.ausOsm ? g.name : '✅ ${g.name}')),
+        title: Text(tr(g.ausOsm ? g.nameAnzeige : '✅ ${g.nameAnzeige}')),
         subtitle: Text(
-          '${g.typ.name}$groesse · ${g.ort}'
+          '${g.typ.name}$groesse · ${g.ortAnzeige}'
           '${heimat == null ? '' : ' · ${const Distance().as(LengthUnit.Kilometer, heimat!, g.position).round()} km'}',
           maxLines: 2,
           overflow: TextOverflow.ellipsis,
@@ -433,7 +434,7 @@ class GewaesserDetail extends StatelessWidget {
 
     return Scaffold(
       appBar: AppBar(
-        title: T(g.name),
+        title: T(g.nameAnzeige),
         actions: [
           ListenableBuilder(
             listenable: SpeicherScope.of(context),
@@ -461,7 +462,7 @@ class GewaesserDetail extends StatelessWidget {
           Text(
               tr([
                 g.typ.name,
-                g.ort,
+                g.ortAnzeige,
                 if (g.bezirk.isNotEmpty && g.bezirk != g.ort) trx('Bezirk {}', [g.bezirk]),
                 g.land.name,
               ].join(' · ')),

@@ -9,6 +9,7 @@ import '../main.dart';
 import 'glossar_screen.dart';
 import 'heimat_screen.dart';
 import 'widgets.dart';
+import '../data/ortsnamen.dart';
 import '../design.dart';
 
 class EinstellungenScreen extends StatefulWidget {
@@ -122,6 +123,33 @@ class _EinstellungenScreenState extends State<EinstellungenScreen> {
               ),
             ),
           ),
+          if (funktionAn('ortsnamen'))
+            Card(
+              child: Padding(
+                padding: const EdgeInsets.all(12),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    const Titel('🏔️ Ortsnamen in Südtirol'),
+                    const SizedBox(height: 4),
+                    Text(trx('z. B. {}', [
+                      ortsname('Bozen, Etsch, Kalterer See', speicher.ortsnamen),
+                    ])),
+                    const SizedBox(height: 8),
+                    SegmentedButton<OrtsnamenArt>(
+                      showSelectedIcon: false,
+                      segments: [
+                        for (final a in OrtsnamenArt.values)
+                          ButtonSegment(value: a, label: T(a.titel)),
+                      ],
+                      selected: {speicher.ortsnamen},
+                      onSelectionChanged: (s) =>
+                          speicher.ortsnamenSetzen(s.first),
+                    ),
+                  ],
+                ),
+              ),
+            ),
           if (funktionAn('urlaub') || speicher.imUrlaub)
           Card(
             child: ListTile(

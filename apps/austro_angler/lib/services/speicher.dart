@@ -4,6 +4,7 @@ import '../i18n/sprache.dart';
 import 'package:flutter/foundation.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
+import '../data/ortsnamen.dart';
 import '../design.dart';
 
 import '../models/bundesland.dart';
@@ -129,6 +130,9 @@ class Speicher extends ChangeNotifier {
         Darstellung.values.asNameMap()[_prefs.getString('darstellung')] ??
             Darstellung.system;
     wasIstNeuGesehen = _prefs.getInt('wasIstNeu') ?? 0;
+    ortsnamenArt =
+        OrtsnamenArt.values.asNameMap()[_prefs.getString('ortsnamen')] ??
+            OrtsnamenArt.deutsch;
     bannerWeg = _prefs.getString('bannerWeg') ?? '';
     neuigkeitenGesehen = DateTime.fromMillisecondsSinceEpoch(
         _prefs.getInt('neuigkeitenGesehen') ?? 0);
@@ -200,6 +204,15 @@ class Speicher extends ChangeNotifier {
     sprache = s;
     notifyListeners();
     await _prefs.setString('sprache', s.name);
+  }
+
+  /// Ortsnamen in Südtirol (ab 1.3): Deutsch, Italienisch oder beides.
+  OrtsnamenArt get ortsnamen => ortsnamenArt;
+
+  Future<void> ortsnamenSetzen(OrtsnamenArt a) async {
+    ortsnamenArt = a;
+    notifyListeners();
+    await _prefs.setString('ortsnamen', a.name);
   }
 
   Future<void> darstellungSetzen(Darstellung d) async {
