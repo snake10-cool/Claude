@@ -482,11 +482,31 @@ service cloud.firestore {
     // Tipps von Anglern zu Gewässern (ab 1.3): erst prüft der Admin, sichtbar
     // sind nur freigegebene. Eigene sieht man immer (mit Status).
     match /gewaesser_tipps/{id} {
+      function gewaesserSchluessel(name) {
+        return name.lower().split(' [(]')[0].trim();
+      }
+      // Schreiben darf nur, wer an diesem Gewässer schon gefangen hat: Der
+      // Tipp nennt einen eigenen Fang (öffentlich oder privat) am Gewässer.
+      function fangDa(d) {
+        let pfad = d.fangOeffentlich
+            ? /databases/$(database)/documents/faenge/$(d.fangId)
+            : /databases/$(database)/documents/nutzer/$(request.auth.uid)/privat/$(d.fangId);
+        return d.fangId is string && d.fangId.size() <= 40
+            && d.fangOeffentlich is bool
+            && exists(pfad)
+            && get(pfad).data.uid == request.auth.uid
+            && get(pfad).data.gewaesser is string
+            && gewaesserSchluessel(get(pfad).data.gewaesser) != ''
+            && gewaesserSchluessel(get(pfad).data.gewaesser)
+                 == gewaesserSchluessel(d.gewaesserName);
+      }
       allow read: if resource.data.status == 'freigegeben'
           || ich(resource.data.uid) || istAdmin();
       allow create: if angemeldet() && !gesperrt()
           && request.resource.data.keys().hasOnly(['uid', 'nutzerName',
-               'gewaesserId', 'gewaesserName', 'text', 'status', 'erstellt'])
+               'gewaesserId', 'gewaesserName', 'text', 'status', 'erstellt',
+               'fangId', 'fangOeffentlich'])
+          && fangDa(request.resource.data)
           && request.resource.data.uid == request.auth.uid
           && request.resource.data.status == 'offen'
           && request.resource.data.nutzerName is string

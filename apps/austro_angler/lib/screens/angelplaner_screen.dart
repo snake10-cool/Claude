@@ -141,11 +141,8 @@ class _BesterTag extends StatelessWidget {
   Future<void> _erinnern(BuildContext context) async {
     final tag = t.tag.tag;
     final start = t.tag.index.fenster.isEmpty ? 7 : t.tag.index.fenster.first.$1;
-    var wann = DateTime(tag.year, tag.month, tag.day, start)
-        .subtract(const Duration(hours: 1));
-    if (wann.isBefore(DateTime.now())) {
-      wann = DateTime.now().add(const Duration(minutes: 1));
-    }
+    // Am Vorabend um 20:00 Uhr (sonst kurz vor dem Beißfenster).
+    final wann = planerErinnerungsZeit(tag, start, DateTime.now());
     final ok = await Wecker.instanz.planerErinnern(
       wann,
       trx('🎣 Top-Beißzeit: {}', [t.ort.name]),

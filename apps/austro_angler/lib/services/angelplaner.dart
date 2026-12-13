@@ -70,3 +70,15 @@ Termin? besterTermin(List<PlanOrt> plan, {DateTime? jetzt}) {
   }
   return bester;
 }
+
+/// Wann der Angelplaner an [tag] erinnert: am Vorabend um 20:00 Uhr. Ist das
+/// schon vorbei (Tag heute oder morgen, nach 20 Uhr), eine Stunde vor
+/// [startStunde] am Tag selbst – sonst in einer Minute.
+DateTime planerErinnerungsZeit(DateTime tag, int startStunde, DateTime jetzt) {
+  final vorabend = DateTime(tag.year, tag.month, tag.day - 1, 20);
+  if (vorabend.isAfter(jetzt)) return vorabend;
+  final vorher = DateTime(tag.year, tag.month, tag.day, startStunde)
+      .subtract(const Duration(hours: 1));
+  if (vorher.isAfter(jetzt)) return vorher;
+  return jetzt.add(const Duration(minutes: 1));
+}

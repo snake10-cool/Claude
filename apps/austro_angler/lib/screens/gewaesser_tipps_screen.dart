@@ -2,7 +2,9 @@ import 'package:flutter/material.dart';
 
 import '../i18n/sprache.dart';
 import '../main.dart';
+import '../models/fang.dart';
 import '../models/gewaesser.dart';
+import '../services/fang_dienst.dart';
 import '../services/gewaesser_tipps.dart';
 import 'profil_screen.dart';
 import 'widgets.dart';
@@ -27,6 +29,22 @@ class _GewaesserTippsKarteState extends State<GewaesserTippsKarte> {
     if (konto?.uid == null || !(konto?.angemeldet ?? false)) {
       return meldung(context, 'Bitte zuerst anmelden.');
     }
+    // Nur wer hier schon gefangen hat, darf einen Tipp schreiben.
+    Fang? nachweis;
+    try {
+      final faenge = await fangDienst
+          .meineFaenge(konto!.uid!)
+          .first
+          .timeout(const Duration(seconds: 10));
+      nachweis = fangAmGewaesser(faenge, widget.g.name);
+    } catch (_) {}
+    if (!mounted) return;
+    if (nachweis == null) {
+      return meldung(
+          context,
+          'Tipps schreiben kann, wer hier schon einen Fang eingetragen hat '
+          '(Gewässer im Fang genau so benannt).');
+    }
     final text = await showDialog<String>(
       context: context,
       builder: (_) => const _TippDialog(),
@@ -39,6 +57,7 @@ class _GewaesserTippsKarteState extends State<GewaesserTippsKarte> {
         gewaesserId: widget.g.id,
         gewaesserName: widget.g.name,
         text: text,
+        nachweis: nachweis,
       );
       if (mounted) {
         meldung(context, 'Danke! Dein Tipp wird geprüft und dann angezeigt.');

@@ -1,5 +1,7 @@
 import 'package:cloud_firestore/cloud_firestore.dart';
 
+import '../models/fang.dart';
+
 /// Tipps von Anglern zu einem Gewässer (ab 1.3). Der Admin prüft jeden Tipp;
 /// sichtbar sind nur freigegebene (Firestore `gewaesser_tipps`).
 enum TippStatus {
@@ -16,6 +18,24 @@ enum TippStatus {
 }
 
 const tippMaxLaenge = 300;
+
+/// Gewässername ohne Zusatz in Klammern, klein und ohne Leerzeichen am Rand –
+/// so vergleichen auch die Firestore-Regeln (`split(' [(]')[0]`).
+String gewaesserSchluessel(String name) =>
+    name.toLowerCase().split(' (').first.trim();
+
+/// Tipps schreiben darf nur, wer an diesem Gewässer schon einen Fang
+/// eingetragen hat (ab 1.3). Liefert diesen Fang oder null.
+Fang? fangAmGewaesser(Iterable<Fang> faenge, String gewaesserName) {
+  final ziel = gewaesserSchluessel(gewaesserName);
+  if (ziel.isEmpty) return null;
+  for (final f in faenge) {
+    if (f.gewaesser.length <= 100 && gewaesserSchluessel(f.gewaesser) == ziel) {
+      return f;
+    }
+  }
+  return null;
+}
 
 class GewaesserTipp {
   GewaesserTipp({
@@ -108,9 +128,13 @@ class GewaesserTippsDienst {
     required String gewaesserId,
     required String gewaesserName,
     required String text,
+    required Fang nachweis,
   }) =>
       _tipps.add({
         'uid': uid,
+        // Fang an diesem Gewässer – die Regeln prüfen, dass es ihn gibt.
+        'fangId': nachweis.id,
+        'fangOeffentlich': nachweis.oeffentlich,
         'nutzerName': nutzerName,
         'gewaesserId': gewaesserId,
         'gewaesserName': gewaesserName.length > 200
