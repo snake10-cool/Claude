@@ -101,9 +101,18 @@ service cloud.firestore {
                  'typ', 'text', 'bezug', 'erstellt'])
             && request.resource.data.von == request.auth.uid
             && request.resource.data.typ in ['petri', 'kommentar', 'anfrage', 'freund',
-                 'wettfischen', 'treffen']
+                 'wettfischen', 'treffen', 'verein']
             && request.resource.data.text is string
             && request.resource.data.text.size() <= 150;
+      }
+
+      // Meine Vereine (nur die Liste, ab 1.5).
+      match /vereine/{id} {
+        allow read, delete: if ich(uid);
+        allow create, update: if ich(uid)
+            && request.resource.data.keys().hasOnly(['name'])
+            && request.resource.data.name is string
+            && request.resource.data.name.size() <= 60;
       }
 
       // Meine Wettfischen (nur die Liste, für „Meine Wettfischen“).
@@ -443,10 +452,73 @@ service cloud.firestore {
       allow delete: if ich(uid) || istAdmin();
     }
 
-    // Vereins-Termine: alle Angemeldeten lesen, nur der Admin schreibt.
+    // Vereins-Konten (ab 1.5): Ersteller = Vereins-Admin, Mitglieder treten
+    // mit Code bei. Der Code liegt getrennt in /vereinscodes, damit ihn nur
+    // kennt, wer ihn bekommen hat.
+    function vereinsAdmin(vereinId) {
+      return angemeldet()
+          && get(/databases/$(database)/documents/vereine/$(vereinId)).data.get('admin', '')
+             == request.auth.uid;
+    }
+
+    function vereinsMitglied(vereinId) {
+      return angemeldet()
+          && exists(/databases/$(database)/documents/vereine/$(vereinId)/mitglieder/$(request.auth.uid));
+    }
+
+    // Vereins-Termine: alle Angemeldeten lesen, der Admin und (ab 1.5) der
+    // Vereins-Admin schreiben.
     match /vereine/{vereinId}/termine/{id} {
       allow read: if angemeldet();
-      allow write: if istAdmin();
+      allow write: if istAdmin() || vereinsAdmin(vereinId);
+    }
+
+    match /vereine/{vereinId} {
+      function gueltigerVerein(d) {
+        return d.keys().hasOnly(['name', 'ort', 'regeln', 'admin',
+                 'adminName', 'erstellt'])
+            && d.name is string && d.name.size() >= 3 && d.name.size() <= 60
+            && d.ort is string && d.ort.size() <= 60
+            && d.regeln is string && d.regeln.size() <= 3000
+            && d.adminName is string && d.adminName.size() <= 30;
+      }
+      allow read: if angemeldet();
+      allow create: if angemeldet() && !gesperrt()
+          && request.resource.data.admin == request.auth.uid
+          && gueltigerVerein(request.resource.data);
+      allow update: if angemeldet()
+          && resource.data.admin == request.auth.uid
+          && request.resource.data.admin == resource.data.admin
+          && gueltigerVerein(request.resource.data);
+      allow delete: if istAdmin()
+          || (angemeldet() && resource.data.admin == request.auth.uid);
+
+      match /mitglieder/{uid} {
+        allow read: if vereinsMitglied(vereinId) || vereinsAdmin(vereinId)
+            || istAdmin();
+        // Beitritt nur mit dem richtigen Code.
+        allow create: if ich(uid)
+            && request.resource.data.keys().hasOnly(['name', 'seit', 'code'])
+            && request.resource.data.name is string
+            && request.resource.data.name.size() <= 30
+            && request.resource.data.code is string
+            && getAfter(/databases/$(database)/documents/vereinscodes/$(request.resource.data.code))
+                 .data.vereinId == vereinId;
+        allow delete: if ich(uid) || vereinsAdmin(vereinId) || istAdmin();
+      }
+    }
+
+    match /vereinscodes/{code} {
+      allow get: if angemeldet();
+      allow list: if angemeldet() && resource.data.admin == request.auth.uid;
+      allow create: if angemeldet()
+          && code.matches('^[A-Z0-9]{6}$')
+          && request.resource.data.keys().hasOnly(['vereinId', 'admin'])
+          && request.resource.data.admin == request.auth.uid
+          && getAfter(/databases/$(database)/documents/vereine/$(request.resource.data.vereinId))
+               .data.admin == request.auth.uid;
+      allow delete: if istAdmin()
+          || (angemeldet() && resource.data.admin == request.auth.uid);
     }
 
     // Gemeinsame Angeltage.
