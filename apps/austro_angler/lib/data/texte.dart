@@ -5,8 +5,11 @@
 /// Stelle im Bildschirm `fernText('schlüssel')` statt des festen Textes
 /// verwenden. Ohne Wert in Firestore gilt immer der Standard von hier.
 const fernTexteStandard = <String, ({String wo, String text})>{
-  'neu.label': (wo: 'Was ist neu – kleine Zeile oben', text: 'Update 1.3'),
-  'neu.titel': (wo: 'Was ist neu – Überschrift', text: 'Neu in 1.3'),
+  'neu.label': (
+    wo: 'Was ist neu – kleine Zeile oben (leer = „Update 1.x – Name“)',
+    text: '',
+  ),
+  'neu.titel': (wo: 'Was ist neu – Überschrift (leer = keine)', text: ''),
   'premium.hinweis': (
     wo: 'Premium – Hinweis zu Preis und Gratis-Zeit',
     text: 'Bis zum Start im Google Play Store sind alle ⭐-Funktionen für '

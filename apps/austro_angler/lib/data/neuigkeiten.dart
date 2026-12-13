@@ -1,0 +1,223 @@
+/// Inhalte der „Was ist neu?“-Seite, pro Version (siehe docs/versionen.md).
+///
+/// Angezeigt werden nur Versionen bis zur freigegebenen Version und nur
+/// Punkte, deren Funktion ([Neuigkeit.funktion]) gerade an ist.
+/// [Neuigkeit.ziel] ist ein Schlüssel für den Bildschirm, der beim Antippen
+/// geöffnet wird (siehe `neu_screen.dart`).
+class Neuigkeit {
+  const Neuigkeit(this.symbol, this.titel, this.text,
+      {this.funktion, this.ziel});
+
+  final String symbol;
+  final String titel;
+  final String text;
+
+  /// Fern-Schalter; `null` = immer zeigen.
+  final String? funktion;
+
+  /// Bildschirm zum Öffnen; `null` = nicht antippbar.
+  final String? ziel;
+}
+
+const neuigkeiten = <String, List<Neuigkeit>>{
+  '1.0': [
+    Neuigkeit('🗺️', 'Google-Karte mit Suche',
+        'Gewässer suchen, nach Flüssen, Seen und geprüften Gewässern filtern.',
+        funktion: 'karte'),
+    Neuigkeit('🔔', 'Glocke',
+        'Petri Heil, Kommentare und Freunde – mit Zähler.',
+        funktion: 'glocke'),
+    Neuigkeit('🏆', 'Eigene Wettfischen',
+        'Mit Freunden oder dem Verein, per Code. Mit Rangliste und Urkunde.',
+        funktion: 'wettfischen', ziel: 'wettfischen'),
+    Neuigkeit('🎨', 'Hell, dunkel oder automatisch',
+        'Unabhängig vom Design einstellbar.',
+        ziel: 'einstellungen'),
+    Neuigkeit('🌍', 'Mehrsprachig',
+        '14 Sprachen – auch alle Fischinfos und Regeln.'),
+    Neuigkeit('🥇', 'Rangliste nach Punkten',
+        'Fair über alle Länder: Länge im Vergleich zur Art, Seltenheit, '
+            'Monat und Foto.',
+        funktion: 'punkte'),
+    Neuigkeit('💎', 'Seltenheit pro Gewässer',
+        'Wie selten ein Fisch an diesem Gewässer ist.'),
+    Neuigkeit('🪝', 'Köder-Tipp des Tages',
+        'Passend zur Jahreszeit für deine Lieblingsfische.',
+        funktion: 'koeder_tipp'),
+    Neuigkeit('⛔', 'Fangverbot-Alarm',
+        'Warnung, wenn du einen geschonten Fisch einträgst.',
+        funktion: 'fangverbot'),
+    Neuigkeit('🚩', 'Flagge pro Fang',
+        'Zeigt, in welchem Land gefangen wurde.',
+        funktion: 'flagge'),
+    Neuigkeit('🌉', 'Grenzgewässer-Hinweis',
+        'An Inn, Salzach & Co.: welche Regeln am anderen Ufer gelten.',
+        funktion: 'grenzgewaesser'),
+    Neuigkeit('🌟', 'Rampenlicht im Feed',
+        'Der beste Fang des Monats steht oben.',
+        funktion: 'rampenlicht'),
+  ],
+  '1.1': [
+    Neuigkeit('🤔', 'Darf ich …?',
+        'Frag einfach, wie du redest – die App antwortet aus den Schonzeiten '
+            'und Brittelmaßen.',
+        funktion: 'darf_ich', ziel: 'darf_ich'),
+    Neuigkeit('🏠', 'Heute-Startseite',
+        'Wetter, Beißzeit, deine Gewässer und Lieblingsfische auf einen Blick.',
+        funktion: 'tab_heute'),
+    Neuigkeit('⭐', 'Gewässer folgen',
+        'Stern antippen – deine Gewässer stehen immer oben.',
+        funktion: 'favoriten'),
+    Neuigkeit('🎁', 'Monatsgewinne',
+        'Jeden Monat ein Thema, Premium und Sponsorpreise für die Top 50 – '
+            'mit Konfetti für die Gewinner.',
+        funktion: 'monatsgewinne', ziel: 'monatsgewinne'),
+    Neuigkeit('📮', 'Adresse für Sachpreise',
+        'Gewinner geben ihre Adresse sicher in der App an – mit '
+            'Teilnahmebedingungen.',
+        funktion: 'sachpreis_adresse'),
+    Neuigkeit('🖼️', 'Profilrahmen und Titel',
+        'Die Top 10 des Monats bekommen einen Rahmen und einen Titel wie '
+            '„Hecht-König März“.',
+        funktion: 'profilrahmen'),
+    Neuigkeit('📅', 'Saison-Events',
+        'Zeitlich begrenzte Aktionen wie die Huchen-Saison – mit eigenem '
+            'Abzeichen.',
+        funktion: 'saison_events'),
+    Neuigkeit('🏖️', 'Urlaubsmodus',
+        'Im Urlaub gelten die Regeln deines Urlaubsorts.',
+        funktion: 'urlaub'),
+    Neuigkeit('📏', 'Rangliste: cm pro Art',
+        'Wer hat den längsten Hecht, Zander, Karpfen …?',
+        funktion: 'cm_tab'),
+    Neuigkeit('⭐', 'Premium',
+        'Mehr Funktionen und die App unterstützen – mit öffentlichem '
+            '⭐-Abzeichen.',
+        funktion: 'premium', ziel: 'premium'),
+  ],
+  '1.2': [
+    Neuigkeit('🇩🇪', 'Bayern',
+        'Regeln, Gewässer und Prüfungsfragen für Bayern.',
+        funktion: 'ausland'),
+    Neuigkeit('🇮🇹', 'Südtirol und Trentino',
+        'Regeln und Gewässer – mit Lizenz-Infos pro Land.',
+        funktion: 'ausland'),
+    Neuigkeit('📍', 'Land automatisch',
+        'Das Land wird beim Fang erkannt – und lässt sich filtern.',
+        funktion: 'ausland'),
+    Neuigkeit('🎯', 'Zielfisch-Modus',
+        '„Ich will Hecht“: wo, wann und mit welchem Köder.',
+        funktion: 'zielfisch', ziel: 'zielfisch'),
+    Neuigkeit('⚖️', 'Gewicht schätzen',
+        'Länge eingeben, das Gewicht wird für die Fischart geschätzt.',
+        funktion: 'gewicht_schaetzen'),
+    Neuigkeit('📈', 'Beißindex 0–100',
+        'Eine Zahl für heute: Luftdruck, Mond, Wolken, Wind und Dämmerung.',
+        funktion: 'beissindex'),
+    Neuigkeit('🏆', 'Angel-Karriere',
+        'Level und Ränge vom Grünschnabel bis zum Huchen-König.',
+        funktion: 'karriere', ziel: 'karriere'),
+    Neuigkeit('🆕', 'Was ist neu?',
+        'Diese Seite – nach jedem Update mit allen Neuigkeiten.',
+        funktion: 'was_ist_neu'),
+  ],
+  '1.3': [
+    Neuigkeit('⏱️', 'Live-Angeln',
+        'Angeltag starten, Uhr läuft. Biss, Fang und Köderwechsel mit einem '
+            'Tipp – mit Tageslimit.',
+        funktion: 'live_angeln', ziel: 'live_angeln'),
+    Neuigkeit('📋', 'Regeln heute',
+        'Alle Fischarten deines Bundeslands: offen oder geschont, mit '
+            'Brittelmaß.',
+        funktion: 'regeln', ziel: 'regeln'),
+    Neuigkeit('🎫', 'Digitale Fischerkarte',
+        'Name, Nummer und Ablauf mit QR-Code – mit Erinnerung vor Ablauf.',
+        funktion: 'fischerkarte', ziel: 'fischerkarte'),
+    Neuigkeit('📊', 'Fangbuch als CSV',
+        'Alle Fänge als Tabelle für Excel – deine Daten gehören dir.',
+        funktion: 'csv'),
+    Neuigkeit('📄', 'Fangliste für Vereine',
+        'Jahres-Fangmeldung als PDF und CSV – mit Revier und Jahr.',
+        funktion: 'vereins_fangliste'),
+    Neuigkeit('📒', 'Arten-Sammelalbum',
+        'Sammle alle Fischarten – von häufig bis legendär.',
+        funktion: 'album', ziel: 'album'),
+    Neuigkeit('🔗', 'Fang-Link teilen',
+        'Ein Link zu deinem Fang – öffnet sich auch ohne App.',
+        funktion: 'fang_link'),
+    Neuigkeit('📊', 'Statistik-Auswertung',
+        'Wann, wo und womit du am besten fängst.',
+        funktion: 'statistik_auswertung'),
+    Neuigkeit('🖼️', 'Karriere teilen',
+        'Dein Level als Bild zum Teilen.',
+        funktion: 'karriere_teilen'),
+    Neuigkeit('🎣', 'Angeltage mit Freunden',
+        'Beim Angeltag Freunde auswählen – sie bekommen eine Einladung.',
+        funktion: 'angeltage'),
+    Neuigkeit('🗣️', '6 neue Sprachen',
+        'Portugiesisch, Dänisch, Schwedisch, Ukrainisch, Bulgarisch und '
+            'Serbisch.',
+        funktion: 'neue_sprachen'),
+    Neuigkeit('💬', 'Gewässer-Tipps',
+        'Tipps von Anglern für Angler – geprüft, ohne Hotspots zu verraten.',
+        funktion: 'gewaesser_tipps'),
+    Neuigkeit('🧳', 'Mehr Urlaubsländer',
+        'Slowenien, Tschechien und Kroatien mit Lizenz-Infos.',
+        funktion: 'mehr_laender'),
+    Neuigkeit('🏔️', 'Ortsnamen Deutsch/Italienisch',
+        'In Südtirol Orts- und Gewässernamen auf Deutsch, Italienisch oder '
+            'beides.',
+        funktion: 'ortsnamen', ziel: 'einstellungen'),
+  ],
+  '1.4': [
+    Neuigkeit('🎣', 'Petri-KI – dein KI-Angelguide',
+        'Frag alles rund ums Angeln. Petri kennt die Regeln, dein Fangbuch '
+            'und den heutigen Tag.',
+        funktion: 'ki', ziel: 'petri'),
+    Neuigkeit('📷', 'Fisch per Foto bestimmen',
+        'Foto machen – Petri erkennt die Art, die App zeigt Schonzeit und '
+            'Brittelmaß.',
+        funktion: 'ki', ziel: 'petri_foto'),
+    Neuigkeit('🌊', 'Petri kennt jedes Gewässer',
+        'In der Gewässer-Ansicht: „Petri zu diesem Gewässer fragen“.',
+        funktion: 'ki_gewaesser'),
+    Neuigkeit('📅', 'Angelplaner',
+        'Der beste Angeltag der Woche für deine Gewässer – mit Erinnerung.',
+        funktion: 'planer', ziel: 'planer'),
+    Neuigkeit('📱', 'Widget',
+        'Beißzeit und Schonzeiten direkt am Startbildschirm.',
+        funktion: 'widget'),
+    Neuigkeit('📐', 'Länge per Foto',
+        'Fisch neben einem bekannten Gegenstand fotografieren – die App '
+            'schätzt die Länge.',
+        funktion: 'laenge_foto'),
+  ],
+  '1.5': [
+    Neuigkeit('🏛️', 'Vereins-Konto',
+        'Vereine verwalten Mitglieder, Termine und Fanglisten.',
+        funktion: 'vereins_konto'),
+    Neuigkeit('📴', 'Offline-Modus',
+        'Gewässer und Regeln auch ohne Netz.',
+        funktion: 'offline'),
+    Neuigkeit('🌡️', 'Pegel- und Temperatur-Alarm',
+        'Meldung, wenn dein Gewässer passt.',
+        funktion: 'pegel'),
+    Neuigkeit('🎟️', 'Tageskarte kaufen',
+        'Direkt in der App – bei teilnehmenden Revieren.',
+        funktion: 'tageskarte'),
+    Neuigkeit('⚖️', 'Live-Wiegeliste',
+        'Beim Wettfischen live mitverfolgen.',
+        funktion: 'wiegeliste'),
+    Neuigkeit('🌿', 'Umwelt-Meldungen',
+        'Fischsterben, Verschmutzung oder Müll melden.',
+        funktion: 'umwelt'),
+  ],
+  '1.6': [
+    Neuigkeit('🎓', 'Prüfungstrainer für alle Bundesländer',
+        'Üben für die Fischerprüfung – überall in Österreich.',
+        funktion: 'pruefungstrainer'),
+    Neuigkeit('🧒', 'Kinder-Modus',
+        'Einfach, sicher und mit Spaß für junge Angler.',
+        funktion: 'kinder'),
+  ],
+};
