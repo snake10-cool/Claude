@@ -113,6 +113,16 @@ class _FeedState extends State<_Feed> with AutomaticKeepAliveClientMixin {
                   textAlign: TextAlign.center,
                 ),
               ),
+            if (funktionAn('rampenlicht'))
+              if (_rampenlicht(faenge, konto) case final f?) ...[
+                Padding(
+                  padding: const EdgeInsets.only(left: 4, bottom: 4),
+                  child: Text(tr('🌟 Im Rampenlicht – bester Fang des Monats'),
+                      style: Theme.of(context).textTheme.titleMedium),
+                ),
+                _FeedKarte(f),
+                const Divider(height: 24),
+              ],
             for (final f in faenge)
               if (!konto.istBlockiert(f.uid)) _FeedKarte(f),
           ],
@@ -120,6 +130,23 @@ class _FeedState extends State<_Feed> with AutomaticKeepAliveClientMixin {
       },
     );
   }
+}
+
+/// Bester Fang des Monats: meiste „Petri Heil“, bei Gleichstand der längere.
+Fang? _rampenlicht(List<Fang> faenge, Konto konto) {
+  final jetzt = DateTime.now();
+  Fang? best;
+  for (final f in faenge) {
+    if (f.datum.year != jetzt.year || f.datum.month != jetzt.month) continue;
+    if (f.petriHeil.isEmpty || konto.istBlockiert(f.uid)) continue;
+    if (best == null ||
+        f.petriHeil.length > best.petriHeil.length ||
+        (f.petriHeil.length == best.petriHeil.length &&
+            (f.laengeCm ?? 0) > (best.laengeCm ?? 0))) {
+      best = f;
+    }
+  }
+  return best;
 }
 
 /// Offene Freundschaftsanfragen an mich.
