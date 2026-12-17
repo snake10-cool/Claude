@@ -410,7 +410,7 @@ class Daten extends ChangeNotifier {
       return tr0('Mehr Apps gleichzeitig gibt es mit Pro.');
     }
     if (!RegExp(r'^[a-zA-Z][\w]*(\.[a-zA-Z][\w]*)+$').hasMatch(paket)) {
-      return tr0('Der Paketname sieht nicht richtig aus.');
+      return tr0('Der Play-Store-Link sieht nicht richtig aus.');
     }
     if (apps.values.any((a) => a.paket == paket && !a.entfernt)) {
       return tr0('Diese App ist schon eingetragen.');
@@ -494,6 +494,47 @@ class Daten extends ChangeNotifier {
     for (final g in gruppen.values)
       if (g.mitglied(ichId) != null) g,
   ];
+
+  /// Die fünf Namensreihen für offene Gruppen.
+  static const gruppenReihen = [
+    'Night Owls',
+    'Pixel Pirates',
+    'Rubber Ducks',
+    'Lazy Llamas',
+    'Midnight Snackers',
+  ];
+
+  /// Öffnet die nächste Gruppe einer Reihe, z. B. „Night Owls II“.
+  Gruppe gruppeOeffnen(String reihe) {
+    final hoechste = gruppen.values
+        .where((g) => g.serie == reihe)
+        .fold<int>(0, (m, g) => max(m, g.nummer));
+    final n = hoechste + 1;
+    final g = Gruppe(
+      id: 'r${reihe.hashCode.abs()}_$n',
+      name: '$reihe ${roemisch(n)}',
+      serie: reihe,
+      nummer: n,
+    );
+    gruppen[g.id] = g;
+    return g;
+  }
+
+  /// Jede Reihe hat höchstens eine offene Gruppe. Gibt es gar keine
+  /// offene mehr, macht die Reihe mit der ältesten Gruppe eine neue auf.
+  void offeneGruppenSicherstellen() {
+    if (offeneGruppen.isNotEmpty) return;
+    final laufend = [
+      for (final r in gruppenReihen)
+        (
+          r,
+          gruppen.values
+              .where((g) => g.serie == r)
+              .fold<int>(0, (m, g) => max(m, g.startTag ?? 0)),
+        ),
+    ]..sort((a, b) => a.$2.compareTo(b.$2));
+    gruppeOeffnen(laufend.first.$1);
+  }
 
   bool get _gesperrt => (ich.gesperrtBisTag ?? -1) >= heute;
 
@@ -730,7 +771,7 @@ class Daten extends ChangeNotifier {
         appId != null && (log[appId] ?? 0) >= Werte.tagesMinuten;
 
     // Gruppen
-    for (final g in gruppen.values) {
+    for (final g in gruppen.values.toList()) {
       if (g.phase != GruppenPhase.aktiv ||
           g.startTag == null ||
           tag < g.startTag!) {
@@ -761,6 +802,14 @@ class Daten extends ChangeNotifier {
       }
       if (tag - g.startTag! + 1 >= Werte.gruppenTage) {
         g.phase = GruppenPhase.fertig;
+        // Gruppe durch: die nächste Nummer der Reihe macht auf.
+        final reihe = g.serie;
+        if (reihe != null &&
+            !gruppen.values.any(
+              (x) => x.serie == reihe && x.phase == GruppenPhase.sammeln,
+            )) {
+          gruppeOeffnen(reihe);
+        }
         for (final m in g.aktive) {
           final p = profile[m.profilId];
           if (p == null) continue;

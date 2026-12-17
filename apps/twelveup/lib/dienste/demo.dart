@@ -119,24 +119,26 @@ class Demo {
       }
       d.apps[a.id] = a;
     }
-    // Drei offene Gruppen, eine davon fast voll.
-    for (final (gi, n) in [(0, 13), (1, 8), (2, 3)]) {
-      final g = Gruppe(id: 'og$gi', name: 'Gruppe ${101 + gi}');
-      for (var k = 0; k < n; k++) {
+    // Fünf Namensreihen, je eine offene Gruppe Nummer I.
+    final fuellung = [13, 8, 3, 1, 0];
+    for (var gi = 0; gi < Daten.gruppenReihen.length; gi++) {
+      final g = d.gruppeOeffnen(Daten.gruppenReihen[gi]);
+      for (var k = 0; k < fuellung[gi]; k++) {
         final idx = (gi * 5 + k) % _apps.length;
         g.mitglieder.add(
           Teilnahme(profilId: 'p$idx', appId: 'd$idx', startTag: heute),
         );
       }
-      g.chat.add(
-        Nachricht(
-          id: 'c$gi',
-          vonId: 'p${gi * 5}',
-          text: 'Hi! Wir warten noch auf ein paar Leute.',
-          zeit: DateTime.now().subtract(const Duration(hours: 3)),
-        ),
-      );
-      d.gruppen[g.id] = g;
+      if (fuellung[gi] > 0) {
+        g.chat.add(
+          Nachricht(
+            id: 'c$gi',
+            vonId: 'p${gi * 5}',
+            text: 'Hi! Wir warten noch auf ein paar Leute.',
+            zeit: DateTime.now().subtract(const Duration(hours: 3)),
+          ),
+        );
+      }
     }
   }
 
@@ -182,13 +184,7 @@ class Demo {
         g.startTag = tag + 1;
       }
     }
-    if (d.offeneGruppen.length < 2) {
-      final g = Gruppe(
-        id: 'og${tag}_${z.nextInt(999)}',
-        name: 'Gruppe ${100 + d.gruppen.length + 1}',
-      );
-      d.gruppen[g.id] = g;
-    }
+    d.offeneGruppenSicherstellen();
     for (final a in d.apps.values) {
       if (a.inSchnell) a.schnellTests += z.nextInt(4);
       if (a.inSechzehn && z.nextDouble() < .4) {

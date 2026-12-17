@@ -110,17 +110,12 @@ class GruppenScreen extends StatelessWidget {
 Future<AppEintrag?> appWaehlen(BuildContext context, Daten d) async {
   final apps = d.meineApps.where((a) => !a.produktionszugang).toList();
   if (apps.isEmpty) {
-    final weiter = await bestaetigen(
-      context,
-      tr('Erst eine App eintragen'),
-      tr('In einer Gruppe testen die anderen deine App. Trag sie zuerst ein.'),
+    // Keine eigene App: direkt eintragen, danach geht es weiter zur Gruppe.
+    return Navigator.of(context).push<AppEintrag>(
+      MaterialPageRoute<AppEintrag>(
+        builder: (_) => const AppEintragenScreen(fuerGruppe: true),
+      ),
     );
-    if (weiter && context.mounted) {
-      await Navigator.of(context).push(
-        MaterialPageRoute<void>(builder: (_) => const AppEintragenScreen()),
-      );
-    }
-    return null;
   }
   if (apps.length == 1) return apps.first;
   return showModalBottomSheet<AppEintrag>(

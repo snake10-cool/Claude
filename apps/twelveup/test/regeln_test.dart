@@ -10,6 +10,7 @@ import 'package:twelveup/konfig/werte.dart';
 import 'package:twelveup/logik/punkte.dart';
 import 'package:twelveup/main.dart';
 import 'package:twelveup/modelle/modelle.dart';
+import 'package:twelveup/screens/meine_apps.dart';
 
 void main() {
   group('Regeln', () {
@@ -82,6 +83,27 @@ void main() {
     });
   });
 
+  test('Römische Zahlen', () {
+    expect([1, 2, 4, 9, 12, 40].map(roemisch).toList(), [
+      'I',
+      'II',
+      'IV',
+      'IX',
+      'XII',
+      'XL',
+    ]);
+  });
+
+  test('Play-Store-Link wird zum Paketnamen', () {
+    expect(
+      paketAusLink(
+        'https://play.google.com/store/apps/details?id=com.snake10.austroangler&hl=de',
+      ),
+      'com.snake10.austroangler',
+    );
+    expect(paketAusLink(' com.a.b '), 'com.a.b');
+  });
+
   test('Wortfilter', () {
     expect(Filter.saeubern('du Arschloch'), 'du *********');
     expect(Filter.saeubern('Hallo'), 'Hallo');
@@ -102,6 +124,7 @@ void main() {
       expect(d.ich.punkte, Werte.startPunkte);
       expect(d.schnellListe, isNotEmpty);
       expect(d.offeneGruppen, isNotEmpty);
+      expect(d.offeneGruppen.map((g) => g.name), contains('Night Owls I'));
     });
 
     test('Schnelltest gibt nach 2 Minuten Punkte, einmal', () {
@@ -152,6 +175,8 @@ void main() {
         d.demoNaechsterTag();
       }
       expect(g.phase, isNot(GruppenPhase.sammeln));
+      // Nach dem Ende macht die nächste Nummer der Reihe auf.
+      expect(d.gruppen.values.map((x) => x.name), contains('${g.serie} II'));
       // Ich habe nie getestet: nach 3 Strikes raus.
       expect(g.mitglied(Daten.ichId)!.raus, isTrue);
     });

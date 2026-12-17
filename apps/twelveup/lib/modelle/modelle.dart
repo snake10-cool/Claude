@@ -396,6 +396,8 @@ class Gruppe {
     required this.id,
     required this.name,
     this.eigene = false,
+    this.serie,
+    this.nummer = 1,
     this.erstellerId,
     this.phase = GruppenPhase.sammeln,
     this.startTag,
@@ -407,6 +409,11 @@ class Gruppe {
   final String id;
   String name;
   final bool eigene;
+
+  /// Namensreihe, z. B. „Night Owls“. Ist eine Gruppe durch, öffnet
+  /// die nächste mit derselben Reihe und der nächsten römischen Zahl.
+  final String? serie;
+  final int nummer;
   final String? erstellerId;
   GruppenPhase phase;
   int? startTag;
@@ -426,6 +433,8 @@ class Gruppe {
     'id': id,
     'name': name,
     'eigene': eigene,
+    'serie': serie,
+    'nummer': nummer,
     'erstellerId': erstellerId,
     'phase': phase.name,
     'startTag': startTag,
@@ -437,6 +446,8 @@ class Gruppe {
     id: j['id'] as String,
     name: j['name'] as String? ?? '',
     eigene: j['eigene'] as bool? ?? false,
+    serie: j['serie'] as String?,
+    nummer: j['nummer'] as int? ?? 1,
     erstellerId: j['erstellerId'] as String?,
     phase: _enum(GruppenPhase.values, j['phase'], GruppenPhase.sammeln),
     startTag: j['startTag'] as int?,
@@ -482,4 +493,32 @@ class Buchung {
     tag: j['tag'] as int? ?? 0,
     verdaechtig: j['verdaechtig'] as bool? ?? false,
   );
+}
+
+/// 1 → I, 4 → IV, 12 → XII.
+String roemisch(int n) {
+  const werte = [1000, 900, 500, 400, 100, 90, 50, 40, 10, 9, 5, 4, 1];
+  const zeichen = [
+    'M',
+    'CM',
+    'D',
+    'CD',
+    'C',
+    'XC',
+    'L',
+    'XL',
+    'X',
+    'IX',
+    'V',
+    'IV',
+    'I',
+  ];
+  final b = StringBuffer();
+  for (var i = 0; i < werte.length; i++) {
+    while (n >= werte[i]) {
+      b.write(zeichen[i]);
+      n -= werte[i];
+    }
+  }
+  return b.toString();
 }

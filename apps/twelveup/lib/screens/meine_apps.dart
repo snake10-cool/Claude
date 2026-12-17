@@ -57,8 +57,18 @@ class MeineAppsScreen extends StatelessWidget {
   }
 }
 
+/// Holt den Paketnamen aus einem Play-Store-Link (oder nimmt ihn direkt).
+String paketAusLink(String text) {
+  final t = text.trim();
+  final m = RegExp(r'id=([\w.]+)').firstMatch(t);
+  return m != null ? m[1]! : t;
+}
+
 class AppEintragenScreen extends StatefulWidget {
-  const AppEintragenScreen({super.key});
+  const AppEintragenScreen({super.key, this.fuerGruppe = false});
+
+  /// Aus dem Gruppen-Beitritt geöffnet: danach direkt weiter zur Gruppe.
+  final bool fuerGruppe;
 
   @override
   State<AppEintragenScreen> createState() => _AppEintragenScreenState();
@@ -89,15 +99,12 @@ class _AppEintragenScreenState extends State<AppEintragenScreen> {
           const SizedBox(height: 8),
           TextField(
             controller: _paket,
+            keyboardType: TextInputType.url,
             decoration: InputDecoration(
-              labelText: tr('Paketname'),
-              hintText: 'com.example.app',
-              helperText: tr('Steht im Play-Store-Link nach „id=“.'),
+              labelText: tr('Play-Store-Link'),
+              hintText: 'https://play.google.com/store/apps/details?id=…',
+              helperText: tr('Einfach den Link deiner App einfügen.'),
             ),
-            onChanged: (s) {
-              final m = RegExp(r'id=([\w.]+)').firstMatch(s);
-              if (m != null) _paket.text = m[1]!;
-            },
           ),
           const SizedBox(height: 14),
           DropdownButtonFormField<Kategorie>(
@@ -161,7 +168,7 @@ class _AppEintragenScreenState extends State<AppEintragenScreen> {
               }
               final f = d.appEintragen(
                 name: _name.text.trim(),
-                paket: _paket.text.trim(),
+                paket: paketAusLink(_paket.text),
                 kategorie: _kategorie,
                 sprache: _sprache,
                 bleibtInstalliert: _bleibt,
@@ -169,13 +176,16 @@ class _AppEintragenScreenState extends State<AppEintragenScreen> {
                 wasTesten: _wasTesten.text,
               );
               if (fehler(context, f)) return;
-              Navigator.pop(context);
-              hinweis(
-                context,
-                tr(
-                  'App eingetragen. Zahl jetzt Guthaben ein oder tritt einer Gruppe bei.',
-                ),
-              );
+              final neu = d.meineApps.last;
+              Navigator.pop(context, neu);
+              if (!widget.fuerGruppe) {
+                hinweis(
+                  context,
+                  tr(
+                    'App eingetragen. Zahl jetzt Guthaben ein oder tritt einer Gruppe bei.',
+                  ),
+                );
+              }
             },
             child: Text(tr('Eintragen')),
           ),

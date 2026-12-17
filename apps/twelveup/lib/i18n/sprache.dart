@@ -11,7 +11,7 @@ enum AppSprache {
   system('Wie das Handy', null),
   de('Deutsch', Locale('de')),
   en('English', Locale('en')),
-  at('Österreichisch', Locale('de', 'AT'));
+  at('Österreichisch (experimentell)', Locale('de', 'AT'));
 
   const AppSprache(this.titel, this.locale);
   final String titel;
@@ -31,9 +31,8 @@ void spracheSetzen(AppSprache s, Locale? handy) {
       sprachCode = 'at';
     case AppSprache.system:
       final c = handy?.languageCode;
-      sprachCode = c == 'de'
-          ? (handy?.countryCode == 'AT' ? 'at' : 'de')
-          : 'en';
+      // Österreichisch ist nur zum Spaß und nie automatisch eingestellt.
+      sprachCode = c == 'de' ? 'de' : 'en';
   }
 }
 

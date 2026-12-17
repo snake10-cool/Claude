@@ -344,4 +344,9 @@ const englisch = <String, String>{
   'Erinnert an deine Tests des Tages': 'Reminds you of your tests for the day',
   'Jeden Tag um 18 Uhr, solange du Tests hast.':
       'Every day at 6 pm while you have tests.',
+  'Play-Store-Link': 'Play Store link',
+  'Einfach den Link deiner App einfügen.': 'Just paste your app’s link.',
+  'Der Play-Store-Link sieht nicht richtig aus.':
+      'The Play Store link doesn’t look right.',
+  'Österreichisch (experimentell)': 'Austrian (experimental)',
 };
