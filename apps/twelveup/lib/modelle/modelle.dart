@@ -2,6 +2,10 @@
 /// (lokal im Demo-Modus, später in Firestore).
 library;
 
+import 'extra.dart';
+
+export 'extra.dart';
+
 enum Kategorie {
   spiel('Spiel'),
   werkzeug('Werkzeug'),
@@ -73,6 +77,28 @@ class Profil {
   int monatsPunkte;
   int gesamtPunkte;
 
+  // ── Profilseite (wie bei Discord) ──
+  String bio = '';
+  String status = '';
+  Gestaltung gestaltung = Gestaltung();
+
+  /// Im Punkte-Shop gekaufte Effekte und Rahmen.
+  Set<String> gekauft = {};
+
+  /// Spezialgebiete, z. B. Spiele, Tablet, Barrierefreiheit.
+  Set<String> spezial = {};
+  String geraet = '';
+  int android = 0;
+
+  /// Joker: verhindert einmal einen Strike.
+  int joker = 0;
+  bool mentor = false;
+  String? eingeladenVon;
+  bool einladungsBonusBezahlt = false;
+
+  /// Woche → erledigte Challenge-IDs.
+  Map<String, Set<String>> challenges = {};
+
   /// Zuverlässigkeit in Prozent: durchgehaltene Tests von allen beendeten.
   int get zuverlaessigkeit {
     final alle = durchgehalten + abgesprungen;
@@ -98,27 +124,55 @@ class Profil {
     'serie': serie,
     'monatsPunkte': monatsPunkte,
     'gesamtPunkte': gesamtPunkte,
+    'bio': bio,
+    'status': status,
+    'gestaltung': gestaltung.toJson(),
+    'gekauft': gekauft.toList(),
+    'spezial': spezial.toList(),
+    'geraet': geraet,
+    'android': android,
+    'joker': joker,
+    'mentor': mentor,
+    'eingeladenVon': eingeladenVon,
+    'einladungsBonusBezahlt': einladungsBonusBezahlt,
+    'challenges': challenges.map((k, v) => MapEntry(k, v.toList())),
   };
 
-  factory Profil.fromJson(Map<String, dynamic> j) => Profil(
-    id: j['id'] as String,
-    name: j['name'] as String? ?? '',
-    farbe: j['farbe'] as int? ?? 0,
-    punkte: j['punkte'] as int? ?? 0,
-    vertrauen: j['vertrauen'] as int? ?? 50,
-    pro: j['pro'] as bool? ?? false,
-    nutzungszugriff: j['nutzungszugriff'] as bool? ?? false,
-    gesperrtBisTag: j['gesperrtBisTag'] as int?,
-    abzeichen: {...?(j['abzeichen'] as List?)?.cast<String>()},
-    blockiert: {...?(j['blockiert'] as List?)?.cast<String>()},
-    getesteteApps: j['getesteteApps'] as int? ?? 0,
-    durchgehalten: j['durchgehalten'] as int? ?? 0,
-    abgesprungen: j['abgesprungen'] as int? ?? 0,
-    absturzMeldungen: j['absturzMeldungen'] as int? ?? 0,
-    serie: j['serie'] as int? ?? 0,
-    monatsPunkte: j['monatsPunkte'] as int? ?? 0,
-    gesamtPunkte: j['gesamtPunkte'] as int? ?? 0,
-  );
+  factory Profil.fromJson(Map<String, dynamic> j) =>
+      Profil(
+          id: j['id'] as String,
+          name: j['name'] as String? ?? '',
+          farbe: j['farbe'] as int? ?? 0,
+          punkte: j['punkte'] as int? ?? 0,
+          vertrauen: j['vertrauen'] as int? ?? 50,
+          pro: j['pro'] as bool? ?? false,
+          nutzungszugriff: j['nutzungszugriff'] as bool? ?? false,
+          gesperrtBisTag: j['gesperrtBisTag'] as int?,
+          abzeichen: {...?(j['abzeichen'] as List?)?.cast<String>()},
+          blockiert: {...?(j['blockiert'] as List?)?.cast<String>()},
+          getesteteApps: j['getesteteApps'] as int? ?? 0,
+          durchgehalten: j['durchgehalten'] as int? ?? 0,
+          abgesprungen: j['abgesprungen'] as int? ?? 0,
+          absturzMeldungen: j['absturzMeldungen'] as int? ?? 0,
+          serie: j['serie'] as int? ?? 0,
+          monatsPunkte: j['monatsPunkte'] as int? ?? 0,
+          gesamtPunkte: j['gesamtPunkte'] as int? ?? 0,
+        )
+        ..bio = j['bio'] as String? ?? ''
+        ..status = j['status'] as String? ?? ''
+        ..gestaltung = Gestaltung.fromJson(j['gestaltung'])
+        ..gekauft = {...?(j['gekauft'] as List?)?.cast<String>()}
+        ..spezial = {...?(j['spezial'] as List?)?.cast<String>()}
+        ..geraet = j['geraet'] as String? ?? ''
+        ..android = j['android'] as int? ?? 0
+        ..joker = j['joker'] as int? ?? 0
+        ..mentor = j['mentor'] as bool? ?? false
+        ..eingeladenVon = j['eingeladenVon'] as String?
+        ..einladungsBonusBezahlt = j['einladungsBonusBezahlt'] as bool? ?? false
+        ..challenges = {
+          for (final e in ((j['challenges'] as Map?) ?? {}).entries)
+            e.key as String: {...(e.value as List).cast<String>()},
+        };
 }
 
 class Meldung {
@@ -265,6 +319,29 @@ class AppEintrag {
   final Map<int, int> verlauf;
   final List<Nachricht> chat;
 
+  // ── App-Seite und „Ausgeflogen“ ──
+  Gestaltung gestaltung = Gestaltung();
+
+  /// Sucht Beta-Tester (offener Test), bezahlt aus [betaGuthaben].
+  bool betaAktiv = false;
+  int betaGuthaben = 0;
+
+  /// Sucht Tester für ein Update (interner Test).
+  bool updateTestAktiv = false;
+  String updateHinweis = '';
+
+  /// Im Schaufenster bis einschließlich diesem Tag.
+  int? schaufensterBisTag;
+  List<BetaFeedback> betaFeedback = [];
+  List<Bug> bugs = [];
+  Umfrage? umfrage;
+
+  /// Sprachen, in die übersetzt werden soll.
+  Set<String> uebersetzungGesucht = {};
+  List<Uebersetzung> uebersetzungen = [];
+  String? mentorId;
+  bool mentorBonusBezahlt = false;
+
   String get playLink => 'https://play.google.com/store/apps/details?id=$paket';
 
   int get offeneMeldungen => meldungen.where((m) => !m.erledigt).length;
@@ -294,46 +371,79 @@ class AppEintrag {
     'sechzehnTester': sechzehnTester.toList(),
     'verlauf': verlauf.map((k, v) => MapEntry('$k', v)),
     'chat': chat.map((n) => n.toJson()).toList(),
+    'gestaltung': gestaltung.toJson(),
+    'betaAktiv': betaAktiv,
+    'betaGuthaben': betaGuthaben,
+    'updateTestAktiv': updateTestAktiv,
+    'updateHinweis': updateHinweis,
+    'schaufensterBisTag': schaufensterBisTag,
+    'betaFeedback': betaFeedback.map((x) => x.toJson()).toList(),
+    'bugs': bugs.map((x) => x.toJson()).toList(),
+    'umfrage': umfrage?.toJson(),
+    'uebersetzungGesucht': uebersetzungGesucht.toList(),
+    'uebersetzungen': uebersetzungen.map((x) => x.toJson()).toList(),
+    'mentorId': mentorId,
+    'mentorBonusBezahlt': mentorBonusBezahlt,
   };
 
-  factory AppEintrag.fromJson(Map<String, dynamic> j) => AppEintrag(
-    id: j['id'] as String,
-    besitzerId: j['besitzerId'] as String,
-    name: j['name'] as String? ?? '',
-    paket: j['paket'] as String? ?? '',
-    kategorie: _enum(Kategorie.values, j['kategorie'], Kategorie.sonstiges),
-    sprache: j['sprache'] as String? ?? 'en',
-    bleibtInstalliert: j['bleibtInstalliert'] as bool? ?? false,
-    beschreibung: j['beschreibung'] as String? ?? '',
-    wasTesten: j['wasTesten'] as String? ?? '',
-    schnellGuthaben: j['schnellGuthaben'] as int? ?? 0,
-    sechzehnGuthaben: j['sechzehnGuthaben'] as int? ?? 0,
-    inSchnell: j['inSchnell'] as bool? ?? false,
-    inSechzehn: j['inSechzehn'] as bool? ?? false,
-    pausiert: j['pausiert'] as bool? ?? false,
-    pausen: j['pausen'] as int? ?? 0,
-    entfernt: j['entfernt'] as bool? ?? false,
-    produktionszugang: j['produktionszugang'] as bool? ?? false,
-    schnellTests: j['schnellTests'] as int? ?? 0,
-    eingetragenTag: j['eingetragenTag'] as int? ?? 0,
-    meldungen: [
-      for (final m in (j['meldungen'] as List? ?? []))
-        Meldung.fromJson((m as Map).cast<String, dynamic>()),
-    ],
-    feedback: [
-      for (final f in (j['feedback'] as List? ?? []))
-        Feedback.fromJson((f as Map).cast<String, dynamic>()),
-    ],
-    sechzehnTester: {...?(j['sechzehnTester'] as List?)?.cast<String>()},
-    verlauf: {
-      for (final e in ((j['verlauf'] as Map?) ?? {}).entries)
-        int.parse(e.key as String): e.value as int,
-    },
-    chat: [
-      for (final n in (j['chat'] as List? ?? []))
-        Nachricht.fromJson((n as Map).cast<String, dynamic>()),
-    ],
-  );
+  factory AppEintrag.fromJson(Map<String, dynamic> j) =>
+      AppEintrag(
+          id: j['id'] as String,
+          besitzerId: j['besitzerId'] as String,
+          name: j['name'] as String? ?? '',
+          paket: j['paket'] as String? ?? '',
+          kategorie: _enum(
+            Kategorie.values,
+            j['kategorie'],
+            Kategorie.sonstiges,
+          ),
+          sprache: j['sprache'] as String? ?? 'en',
+          bleibtInstalliert: j['bleibtInstalliert'] as bool? ?? false,
+          beschreibung: j['beschreibung'] as String? ?? '',
+          wasTesten: j['wasTesten'] as String? ?? '',
+          schnellGuthaben: j['schnellGuthaben'] as int? ?? 0,
+          sechzehnGuthaben: j['sechzehnGuthaben'] as int? ?? 0,
+          inSchnell: j['inSchnell'] as bool? ?? false,
+          inSechzehn: j['inSechzehn'] as bool? ?? false,
+          pausiert: j['pausiert'] as bool? ?? false,
+          pausen: j['pausen'] as int? ?? 0,
+          entfernt: j['entfernt'] as bool? ?? false,
+          produktionszugang: j['produktionszugang'] as bool? ?? false,
+          schnellTests: j['schnellTests'] as int? ?? 0,
+          eingetragenTag: j['eingetragenTag'] as int? ?? 0,
+          meldungen: [
+            for (final m in (j['meldungen'] as List? ?? []))
+              Meldung.fromJson((m as Map).cast<String, dynamic>()),
+          ],
+          feedback: [
+            for (final f in (j['feedback'] as List? ?? []))
+              Feedback.fromJson((f as Map).cast<String, dynamic>()),
+          ],
+          sechzehnTester: {...?(j['sechzehnTester'] as List?)?.cast<String>()},
+          verlauf: {
+            for (final e in ((j['verlauf'] as Map?) ?? {}).entries)
+              int.parse(e.key as String): e.value as int,
+          },
+          chat: [
+            for (final n in (j['chat'] as List? ?? []))
+              Nachricht.fromJson((n as Map).cast<String, dynamic>()),
+          ],
+        )
+        ..gestaltung = Gestaltung.fromJson(j['gestaltung'])
+        ..betaAktiv = j['betaAktiv'] as bool? ?? false
+        ..betaGuthaben = j['betaGuthaben'] as int? ?? 0
+        ..updateTestAktiv = j['updateTestAktiv'] as bool? ?? false
+        ..updateHinweis = j['updateHinweis'] as String? ?? ''
+        ..schaufensterBisTag = j['schaufensterBisTag'] as int?
+        ..betaFeedback = liste(j['betaFeedback'], BetaFeedback.fromJson)
+        ..bugs = liste(j['bugs'], Bug.fromJson)
+        ..umfrage = j['umfrage'] == null ? null : Umfrage.fromJson(j['umfrage'])
+        ..uebersetzungGesucht = {
+          ...?(j['uebersetzungGesucht'] as List?)?.cast<String>(),
+        }
+        ..uebersetzungen = liste(j['uebersetzungen'], Uebersetzung.fromJson)
+        ..mentorId = j['mentorId'] as String?
+        ..mentorBonusBezahlt = j['mentorBonusBezahlt'] as bool? ?? false;
 }
 
 /// Ein laufender Test: in einer Gruppe oder in der 16-Tage-Liste.

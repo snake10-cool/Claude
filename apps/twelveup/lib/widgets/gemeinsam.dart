@@ -1,10 +1,15 @@
+import 'dart:io';
+
 import 'package:flutter/material.dart';
+import 'package:image_picker/image_picker.dart';
 import 'package:url_launcher/url_launcher.dart';
 
 import '../dienste/daten.dart';
 import '../i18n/sprache.dart';
 import '../main.dart';
 import '../modelle/modelle.dart';
+import '../screens/profil.dart';
+import 'effekte.dart';
 
 const _farben = [
   Color(0xFF1F7A5C),
@@ -19,16 +24,24 @@ const _farben = [
 
 /// Rundes Profilbild mit Anfangsbuchstaben.
 class Avatar extends StatelessWidget {
-  const Avatar(this.profil, {super.key, this.groesse = 36});
+  const Avatar(
+    this.profil, {
+    super.key,
+    this.groesse = 36,
+    this.mitRahmen = false,
+  });
 
   final Profil? profil;
   final double groesse;
+
+  /// Rahmen aus der Profil-Gestaltung zeigen (Profilseite, Listen).
+  final bool mitRahmen;
 
   @override
   Widget build(BuildContext context) {
     final p = profil;
     final f = _farben[(p?.farbe ?? 7) % _farben.length];
-    return CircleAvatar(
+    final bild = CircleAvatar(
       radius: groesse / 2,
       backgroundColor: f,
       child: Text(
@@ -42,6 +55,8 @@ class Avatar extends StatelessWidget {
         ),
       ),
     );
+    if (!mitRahmen || p == null) return bild;
+    return Rahmen(art: p.gestaltung.rahmen, groesse: groesse, child: bild);
   }
 }
 
@@ -54,21 +69,27 @@ class AppSymbol extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final f = _farben[app.name.hashCode.abs() % _farben.length];
-    return Container(
-      width: groesse,
-      height: groesse,
-      decoration: BoxDecoration(
-        color: f,
-        borderRadius: BorderRadius.circular(groesse * .26),
-      ),
-      alignment: Alignment.center,
-      child: Text(
-        app.name.isEmpty ? '?' : app.name.characters.first.toUpperCase(),
-        style: TextStyle(
-          color: Colors.white,
-          fontWeight: FontWeight.w700,
-          fontSize: groesse * .45,
+    final v = bannerVerlaeufe[app.gestaltung.banner % bannerVerlaeufe.length];
+    return ClipPath(
+      clipper: const SechseckClipper(),
+      child: Container(
+        width: groesse,
+        height: groesse,
+        decoration: BoxDecoration(
+          gradient: LinearGradient(
+            colors: v,
+            begin: Alignment.topLeft,
+            end: Alignment.bottomRight,
+          ),
+        ),
+        alignment: Alignment.center,
+        child: Text(
+          app.name.isEmpty ? '?' : app.name.characters.first.toUpperCase(),
+          style: TextStyle(
+            color: Colors.white,
+            fontWeight: FontWeight.w700,
+            fontSize: groesse * .42,
+          ),
         ),
       ),
     );
@@ -92,7 +113,7 @@ class PunkteChip extends StatelessWidget {
       child: Row(
         mainAxisSize: MainAxisSize.min,
         children: [
-          Icon(Icons.toll, size: 18, color: s.onPrimaryContainer),
+          Icon(Icons.hexagon_outlined, size: 18, color: s.onPrimaryContainer),
           const SizedBox(width: 6),
           Text(
             '$punkte',
@@ -274,7 +295,7 @@ class Titel extends StatelessWidget {
 
 /// Leerer Zustand mit kurzer Erklärung.
 class Leer extends StatelessWidget {
-  const Leer(this.text, {super.key, this.icon = Icons.inbox_outlined});
+  const Leer(this.text, {super.key, this.icon = Icons.emoji_nature_outlined});
 
   final String text;
   final IconData icon;
@@ -298,3 +319,69 @@ class Leer extends StatelessWidget {
 
 String profilName(Daten d, String id) =>
     id == Daten.ichId ? tr('Du') : (d.profile[id]?.name ?? '?');
+
+/// Profilbild oben rechts: öffnet „Ich“.
+class IchKnopf extends StatelessWidget {
+  const IchKnopf({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    final d = DatenScope.of(context);
+    return Padding(
+      padding: const EdgeInsets.only(right: 10, left: 4),
+      child: InkWell(
+        customBorder: const CircleBorder(),
+        onTap: () => Navigator.of(
+          context,
+        ).push(MaterialPageRoute<void>(builder: (_) => const ProfilScreen())),
+        child: Tooltip(message: tr('Ich'), child: Avatar(d.ich, groesse: 34)),
+      ),
+    );
+  }
+}
+
+/// Punkte und Profilbild für die App-Leiste.
+List<Widget> leistenAktionen(BuildContext context) => [
+  PunkteChip(DatenScope.of(context).ich.punkte),
+  const IchKnopf(),
+];
+
+/// Zeigt ein Bild vom Handy (Screenshot, Umfrage-Bild).
+class BildVorschau extends StatelessWidget {
+  const BildVorschau(this.pfad, {super.key, this.hoehe = 120});
+
+  final String pfad;
+  final double hoehe;
+
+  @override
+  Widget build(BuildContext context) {
+    final f = File(pfad);
+    if (!f.existsSync()) {
+      return SizedBox(
+        height: hoehe / 2,
+        child: const Center(child: Icon(Icons.image_not_supported_outlined)),
+      );
+    }
+    return Padding(
+      padding: const EdgeInsets.only(bottom: 6),
+      child: ClipRRect(
+        borderRadius: BorderRadius.circular(10),
+        child: Image.file(f, height: hoehe, fit: BoxFit.cover),
+      ),
+    );
+  }
+}
+
+/// Bild aus der Galerie wählen. Gibt den Pfad zurück oder null.
+Future<String?> bildWaehlen() async {
+  try {
+    final x = await ImagePicker().pickImage(
+      source: ImageSource.gallery,
+      maxWidth: 1600,
+      imageQuality: 85,
+    );
+    return x?.path;
+  } catch (_) {
+    return null;
+  }
+}

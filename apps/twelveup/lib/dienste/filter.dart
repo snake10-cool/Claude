@@ -27,4 +27,28 @@ class Filter {
       text.replaceAllMapped(_muster, (m) => '*' * m[0]!.length);
 
   static bool enthaelt(String text) => _muster.hasMatch(text);
+
+  /// Müll-Erkennung für Beta-Feedback. Wirft nur offensichtlichen Unsinn
+  /// raus (Buchstabensalat, Beleidigungen, zu kurz). Alles andere prüft
+  /// der Entwickler selbst. Gibt den Grund zurück oder null.
+  static String? muell(String text, {int mindestZeichen = 20}) {
+    final t = text.trim();
+    if (enthaelt(t)) return 'Bitte ohne Beleidigungen.';
+    if (t.length < mindestZeichen) return 'Schreib etwas ausführlicher.';
+    final woerter = t.split(RegExp(r'\s+')).where((w) => w.length > 1).toList();
+    if (woerter.length < 4) return 'Schreib in ganzen Sätzen.';
+    if (RegExp(r'(.)\1{4,}').hasMatch(t)) {
+      return 'Das sieht nach Buchstabensalat aus.';
+    }
+    final buchstaben = t.toLowerCase().replaceAll(RegExp(r'[^a-zäöüß]'), '');
+    if (buchstaben.isEmpty) return 'Das sieht nach Buchstabensalat aus.';
+    final vokale = buchstaben.replaceAll(RegExp(r'[^aeiouäöüy]'), '').length;
+    if (vokale / buchstaben.length < .2) {
+      return 'Das sieht nach Buchstabensalat aus.';
+    }
+    if (woerter.toSet().length < woerter.length / 2) {
+      return 'Bitte nicht immer dasselbe Wort.';
+    }
+    return null;
+  }
 }

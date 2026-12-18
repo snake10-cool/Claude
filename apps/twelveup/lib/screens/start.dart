@@ -6,8 +6,9 @@ import '../i18n/sprache.dart';
 import '../main.dart';
 import 'gruppen.dart';
 import 'heute.dart';
-import 'listen.dart';
-import 'profil.dart';
+import 'ausgeflogen.dart';
+import 'entdecken.dart';
+import 'testen.dart';
 
 class StartScreen extends StatefulWidget {
   const StartScreen({super.key});
@@ -44,10 +45,10 @@ class _StartScreenState extends State<StartScreen> {
   Widget build(BuildContext context) {
     final seiten = [
       HeuteScreen(zuTab: (i) => setState(() => _tab = i)),
-      const ListenScreen(schnell: true),
-      const ListenScreen(schnell: false),
+      const TestenScreen(),
       const GruppenScreen(),
-      const ProfilScreen(),
+      const AusgeflogenScreen(),
+      const EntdeckenScreen(),
     ];
     return Scaffold(
       body: IndexedStack(index: _tab, children: seiten),
@@ -63,22 +64,22 @@ class _StartScreenState extends State<StartScreen> {
           NavigationDestination(
             icon: const Icon(Icons.bolt_outlined),
             selectedIcon: const Icon(Icons.bolt),
-            label: tr('Schnelltest'),
+            label: tr('Testen'),
           ),
           NavigationDestination(
-            icon: const Icon(Icons.event_repeat_outlined),
-            selectedIcon: const Icon(Icons.event_repeat),
-            label: tr('16 Tage'),
+            icon: const Icon(Icons.hive_outlined),
+            selectedIcon: const Icon(Icons.hive),
+            label: tr('Schwärme'),
           ),
           NavigationDestination(
-            icon: const Icon(Icons.groups_outlined),
-            selectedIcon: const Icon(Icons.groups),
-            label: tr('Gruppen'),
+            icon: const Icon(Icons.flight_takeoff),
+            selectedIcon: const Icon(Icons.flight_takeoff),
+            label: tr('Ausgeflogen'),
           ),
           NavigationDestination(
-            icon: const Icon(Icons.person_outline),
-            selectedIcon: const Icon(Icons.person),
-            label: tr('Ich'),
+            icon: const Icon(Icons.explore_outlined),
+            selectedIcon: const Icon(Icons.explore),
+            label: tr('Entdecken'),
           ),
         ],
       ),

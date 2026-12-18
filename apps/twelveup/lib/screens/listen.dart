@@ -21,9 +21,16 @@ const sprachNamen = {
 
 /// Schnelltest-Liste oder 16-Tage-Liste, mit Filtern und Random-Knopf.
 class ListenScreen extends StatefulWidget {
-  const ListenScreen({super.key, required this.schnell});
+  const ListenScreen({
+    super.key,
+    required this.schnell,
+    this.eingebettet = false,
+  });
 
   final bool schnell;
+
+  /// Im Testen-Tab: ohne eigene App-Leiste.
+  final bool eingebettet;
 
   @override
   State<ListenScreen> createState() => _ListenScreenState();
@@ -51,15 +58,14 @@ class _ListenScreenState extends State<ListenScreen> {
     }).toList();
     final sprachen = {for (final a in alle) a.sprache}.toList()..sort();
     return Scaffold(
-      appBar: AppBar(
-        title: Text(widget.schnell ? tr('Schnelltest') : tr('16-Tage-Liste')),
-        actions: [
-          Padding(
-            padding: const EdgeInsets.only(right: 12),
-            child: PunkteChip(d.ich.punkte),
-          ),
-        ],
-      ),
+      appBar: widget.eingebettet
+          ? null
+          : AppBar(
+              title: Text(
+                widget.schnell ? tr('Schnelltest') : tr('16-Tage-Liste'),
+              ),
+              actions: leistenAktionen(context),
+            ),
       floatingActionButton: FloatingActionButton.extended(
         heroTag: null,
         onPressed: () => _zufall(context, d),

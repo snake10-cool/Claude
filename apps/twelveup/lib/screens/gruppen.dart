@@ -24,37 +24,32 @@ class GruppenScreen extends StatelessWidget {
         .toList();
     return Scaffold(
       appBar: AppBar(
-        title: Text(tr('Gruppen')),
-        actions: [
-          Padding(
-            padding: const EdgeInsets.only(right: 12),
-            child: PunkteChip(d.ich.punkte),
-          ),
-        ],
+        title: Text(tr('Schwärme')),
+        actions: leistenAktionen(context),
       ),
       floatingActionButton: FloatingActionButton.extended(
         heroTag: null,
         onPressed: () => _erstellen(context, d),
         icon: const Icon(Icons.add),
-        label: Text(tr('Eigene Gruppe')),
+        label: Text(tr('Eigener Schwarm')),
       ),
       body: ListView(
         padding: const EdgeInsets.fromLTRB(16, 0, 16, 90),
         children: [
           Text(
             tr(
-              '16 Leute testen 16 Tage lang die Apps der anderen. Pro Tag mindestens 12 von 15 Apps. Beitritt: {k} Punkte.',
+              'Ein Schwarm: 16 Leute testen 16 Tage lang die Apps der anderen. Pro Tag mindestens 12 von 15 Apps. Beitritt: {k} Punkte.',
               {'k': d.kosten(Werte.gruppeBeitreten)},
             ),
             style: TextStyle(color: Theme.of(context).colorScheme.outline),
           ),
-          if (meine.isNotEmpty) Titel(tr('Meine Gruppen')),
+          if (meine.isNotEmpty) Titel(tr('Meine Schwärme')),
           for (final g in meine) _GruppenKarte(g),
-          Titel(tr('Offene Gruppen')),
+          Titel(tr('Offene Schwärme')),
           if (d.offeneGruppen
               .where((g) => g.mitglied(Daten.ichId) == null)
               .isEmpty)
-            Leer(tr('Gerade keine offene Gruppe. Erstelle eine eigene!')),
+            Leer(tr('Gerade kein offener Schwarm. Gründe einen eigenen!')),
           for (final g in d.offeneGruppen.where(
             (g) => g.mitglied(Daten.ichId) == null,
           ))
@@ -71,14 +66,14 @@ class GruppenScreen extends StatelessWidget {
     final ok = await showDialog<bool>(
       context: context,
       builder: (context) => AlertDialog(
-        title: Text(tr('Eigene Gruppe erstellen')),
+        title: Text(tr('Eigenen Schwarm gründen')),
         content: Column(
           mainAxisSize: MainAxisSize.min,
           children: [
             TextField(
               controller: c,
               maxLength: 30,
-              decoration: InputDecoration(labelText: tr('Name der Gruppe')),
+              decoration: InputDecoration(labelText: tr('Name des Schwarms')),
             ),
             Text(
               tr(
@@ -246,7 +241,7 @@ class GruppeScreen extends StatelessWidget {
     if (g == null) {
       return Scaffold(
         appBar: AppBar(),
-        body: Leer(tr('Gruppe nicht gefunden.')),
+        body: Leer(tr('Schwarm nicht gefunden.')),
       );
     }
     final ich = g.mitglied(Daten.ichId);
@@ -261,7 +256,7 @@ class GruppeScreen extends StatelessWidget {
         title: Text(g.name),
         actions: [
           IconButton(
-            tooltip: tr('Gruppenchat'),
+            tooltip: tr('Schwarm-Chat'),
             onPressed: () => Navigator.of(context).push(
               MaterialPageRoute<void>(
                 builder: (_) => ChatScreen(titel: g.name, nachrichten: g.chat),
@@ -386,11 +381,15 @@ class GruppeScreen extends StatelessWidget {
                         'p': d.kosten(Werte.freiwilligAussteigen),
                       })
                     : tr('Du bekommst den Beitritt zurück.');
-                if (await bestaetigen(context, tr('Gruppe verlassen?'), text)) {
+                if (await bestaetigen(
+                  context,
+                  tr('Schwarm verlassen?'),
+                  text,
+                )) {
                   d.gruppeVerlassen(g);
                 }
               },
-              child: Text(tr('Gruppe verlassen')),
+              child: Text(tr('Schwarm verlassen')),
             ),
         ],
       ),

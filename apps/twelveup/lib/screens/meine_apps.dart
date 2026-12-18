@@ -8,7 +8,9 @@ import '../konfig/werte.dart';
 import '../main.dart';
 import '../modelle/modelle.dart';
 import '../widgets/chat.dart';
+import '../widgets/effekte.dart';
 import '../widgets/gemeinsam.dart';
+import 'app_werkzeuge.dart';
 import 'listen.dart';
 
 class MeineAppsScreen extends StatelessWidget {
@@ -182,7 +184,7 @@ class _AppEintragenScreenState extends State<AppEintragenScreen> {
                 hinweis(
                   context,
                   tr(
-                    'App eingetragen. Zahl jetzt Guthaben ein oder tritt einer Gruppe bei.',
+                    'App eingetragen. Zahl jetzt Guthaben ein oder tritt einem Schwarm bei.',
                   ),
                 );
               }
@@ -258,7 +260,7 @@ class MeineAppScreen extends StatelessWidget {
               _Zahl(tr('Schnelltests'), '${a.schnellTests}'),
               if (gruppe != null)
                 _Zahl(
-                  tr('Gruppe'),
+                  tr('Schwarm'),
                   tr('Tag {x}', {'x': d.gruppenTag(gruppe)}),
                   ziel: tr('von 16'),
                 ),
@@ -308,6 +310,7 @@ class MeineAppScreen extends StatelessWidget {
                 subtitle: m.text.isEmpty ? null : Text(m.text),
               ),
           ],
+          AppWerkzeuge(a: a),
           Titel(tr('Austausch')),
           OutlinedButton.icon(
             onPressed: () => Navigator.of(context).push(
@@ -343,6 +346,7 @@ class MeineAppScreen extends StatelessWidget {
                   ),
                 )) {
                   d.produktionszugang(a);
+                  if (context.mounted) await startparty(context, a);
                 }
               },
               icon: const Icon(Icons.celebration_outlined),
@@ -635,3 +639,46 @@ class _AntragScreen extends StatelessWidget {
     );
   }
 }
+
+/// Startparty: Konfetti, wenn eine App den Produktionszugang bekommt.
+Future<void> startparty(BuildContext context, AppEintrag a) => showDialog<void>(
+  context: context,
+  builder: (context) => Dialog(
+    clipBehavior: Clip.antiAlias,
+    child: SizedBox(
+      height: 320,
+      child: EffektHintergrund(
+        art: 'konfetti',
+        farbe: Theme.of(context).colorScheme.primary,
+        child: Padding(
+          padding: const EdgeInsets.all(20),
+          child: Column(
+            mainAxisAlignment: MainAxisAlignment.center,
+            children: [
+              AppSymbol(a, groesse: 84),
+              const SizedBox(height: 14),
+              Text(
+                tr('{n} ist ausgeflogen!', {'n': a.name}),
+                textAlign: TextAlign.center,
+                style: Theme.of(context).textTheme.headlineSmall
+                    ?.copyWith(fontWeight: FontWeight.w800),
+              ),
+              const SizedBox(height: 8),
+              Text(
+                tr(
+                  'Glückwunsch zum Produktionszugang! Als Geschenk ist deine App einen Tag im Schaufenster.',
+                ),
+                textAlign: TextAlign.center,
+              ),
+              const SizedBox(height: 16),
+              FilledButton(
+                onPressed: () => Navigator.pop(context),
+                child: Text(tr('Juhu!')),
+              ),
+            ],
+          ),
+        ),
+      ),
+    ),
+  ),
+);

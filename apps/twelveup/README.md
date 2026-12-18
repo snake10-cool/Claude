@@ -6,7 +6,7 @@ Tester-Tausch für Googles Regel „12 Tester, 14 Tage“. Entwickler testen geg
 
 - **Schnelltest-Liste**: App installieren, 2 Minuten testen, wieder löschen. 8 Punkte.
 - **16-Tage-Liste**: fest eintragen und 16 Tage jeden Tag testen. 6 Punkte pro Tag plus Bonus.
-- **Gruppen**: 16 Leute testen 16 Tage lang die Apps der anderen, mindestens 12 von 15 pro Tag. Beitritt 300 Punkte, eigene Gruppe 600.
+- **Schwärme** (Gruppen): 16 Leute testen 16 Tage lang die Apps der anderen, mindestens 12 von 15 pro Tag. Beitritt 300 Punkte, eigene Gruppe 600.
 - **Guthaben**: Punkte auf die eigene App einzahlen, pro Tag wird abgezogen, jederzeit zu 100 % zurückholbar. Bei 16 festen Testern verlässt die App die 16-Tage-Liste automatisch.
 - **Strikes**: 1. keine Punkte, 2. −20, 3. Rauswurf mit −50 und weniger Vertrauen. 3 Rauswürfe in 30 Tagen = 7 Tage Sperre.
 - **Vertrauenslevel**: hoch = alles 20 % billiger, niedrig = 50 % teurer.
@@ -15,7 +15,12 @@ Tester-Tausch für Googles Regel „12 Tester, 14 Tage“. Entwickler testen geg
 - **Melden, Blockieren, Wortfilter**, Chats (Gruppe, App, Direkt), Admin-Bereich mit Meldungen, verdächtigen Punkten und Bot-Verdacht.
 - **Rangliste** (Monat, Gesamt), Abzeichen, Statistiken, Antwort-Vorlagen für den Antrag auf Produktionszugang.
 - **Tägliche Erinnerung** um 18 Uhr, ausschaltbar.
-- Sprachen: Deutsch, Englisch, Österreichisch.
+- **Ausgeflogen** (Apps mit Produktionszugang): Beta-Tester suchen, Update-Tests, Schaufenster („App der Woche“). Feedback läuft durch einen Müll-Filter, Punkte gibt es erst, wenn der Entwickler bestätigt.
+- **Entdecken**: alle Leute und Apps, Profil- und App-Seiten im Discord-Stil mit Banner, animiertem Hintergrund, Rahmen, Akzentfarbe, Bio und Status. Besondere Effekte gibt es im Punkte-Shop (nur Aussehen).
+- **Mithelfen**: Bug-Board mit Screenshots, Store-Umfragen (A/B), Übersetzungs-Tausch, Mentoren, Freunde einladen, Ablehnungs-Wiki, Geräte-Übersicht, Spezialgebiete.
+- **Wochen-Challenges** und **Joker** (verhindert einen Strike, alle 30 Tage Serie).
+- **Farb-Modi**: Honig (Standard), Wald, Ozean, Beere, Mitternacht, eigene Farbe. Dezentes Bienen-Thema: Gruppen heißen Schwärme, Apps sind Waben.
+- Sprachen: Deutsch, Englisch, Österreichisch (experimentell).
 
 Alle Punkte-Werte stehen in `lib/konfig/werte.dart`.
 

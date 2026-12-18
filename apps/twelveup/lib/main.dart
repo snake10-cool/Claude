@@ -32,11 +32,34 @@ class Aussehen extends ChangeNotifier {
     modus =
         ThemeMode.values.asNameMap()[_prefs.getString('modus')] ??
         ThemeMode.system;
+    farbmodus =
+        Farbmodus.values.asNameMap()[_prefs.getString('farbmodus')] ??
+        Farbmodus.honig;
+    eigeneFarbe = Color(_prefs.getInt('eigeneFarbe') ?? 0xFFE0A100);
   }
 
   final SharedPreferences _prefs;
   late AppSprache sprache;
   late ThemeMode modus;
+  late Farbmodus farbmodus;
+  late Color eigeneFarbe;
+
+  Color get grundfarbe =>
+      farbmodus == Farbmodus.eigene ? eigeneFarbe : farbmodus.farbe;
+
+  void setzeFarbmodus(Farbmodus f) {
+    farbmodus = f;
+    _prefs.setString('farbmodus', f.name);
+    notifyListeners();
+  }
+
+  void setzeEigeneFarbe(Color c) {
+    eigeneFarbe = c;
+    farbmodus = Farbmodus.eigene;
+    _prefs.setInt('eigeneFarbe', c.toARGB32());
+    _prefs.setString('farbmodus', Farbmodus.eigene.name);
+    notifyListeners();
+  }
 
   void setzeSprache(AppSprache s) {
     sprache = s;
@@ -62,15 +85,32 @@ class AussehenScope extends InheritedNotifier<Aussehen> {
       context.dependOnInheritedWidgetOfExactType<AussehenScope>()!.notifier!;
 }
 
-const markenFarbe = Color(0xFF1F7A5C);
-const akzentFarbe = Color(0xFFFF8A3D);
+/// Farb-Modi zum Aussuchen. Honig ist Standard (dezentes Bienen-Thema).
+enum Farbmodus {
+  honig('Honig', Color(0xFFE0A100)),
+  wald('Wald', Color(0xFF2E7D4F)),
+  ozean('Ozean', Color(0xFF1565C0)),
+  beere('Beere', Color(0xFFAD1457)),
+  mitternacht('Mitternacht', Color(0xFF5C6BC0)),
+  eigene('Eigene Farbe', Color(0xFFE0A100));
 
-ThemeData _thema(Brightness b) {
-  final schema = ColorScheme.fromSeed(
-    seedColor: markenFarbe,
-    brightness: b,
-    secondary: akzentFarbe,
-  );
+  const Farbmodus(this.titel, this.farbe);
+  final String titel;
+  final Color farbe;
+}
+
+ThemeData thema(Brightness b, Color farbe, {bool mitternacht = false}) {
+  var schema = ColorScheme.fromSeed(seedColor: farbe, brightness: b);
+  if (mitternacht && b == Brightness.dark) {
+    schema = schema.copyWith(
+      surface: const Color(0xFF05060A),
+      surfaceContainerLowest: const Color(0xFF000000),
+      surfaceContainerLow: const Color(0xFF0A0B10),
+      surfaceContainer: const Color(0xFF0E1016),
+      surfaceContainerHigh: const Color(0xFF14161E),
+      surfaceContainerHighest: const Color(0xFF1A1D27),
+    );
+  }
   return ThemeData(
     colorScheme: schema,
     useMaterial3: true,
@@ -146,9 +186,16 @@ class _TwelveUpAppState extends State<TwelveUpApp> with WidgetsBindingObserver {
             child: MaterialApp(
               title: 'TwelveUp',
               debugShowCheckedModeBanner: false,
-              theme: _thema(Brightness.light),
-              darkTheme: _thema(Brightness.dark),
-              themeMode: aussehen.modus,
+              theme: thema(Brightness.light, aussehen.grundfarbe),
+              darkTheme: thema(
+                Brightness.dark,
+                aussehen.grundfarbe,
+                mitternacht: aussehen.farbmodus == Farbmodus.mitternacht,
+              ),
+              // Mitternacht ist immer dunkel.
+              themeMode: aussehen.farbmodus == Farbmodus.mitternacht
+                  ? ThemeMode.dark
+                  : aussehen.modus,
               locale: aktuelleLocale,
               supportedLocales: const [
                 Locale('en'),

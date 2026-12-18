@@ -7,6 +7,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 import '../konfig/werte.dart';
 import '../logik/punkte.dart';
 import '../modelle/modelle.dart';
+import 'daten_extra.dart';
 import 'demo.dart';
 import 'erinnerung.dart';
 import 'filter.dart';
@@ -71,6 +72,11 @@ class Daten extends ChangeNotifier {
       d.letzterTag = d.heute;
     }
     d.geraeteId = await Nutzung.instanz.geraeteId();
+    final info = await Nutzung.instanz.geraetInfo();
+    if (info != null) {
+      d.ich.geraet = info.$1;
+      d.ich.android = info.$2;
+    }
     d.tageNachholen();
     return d;
   }
@@ -137,6 +143,7 @@ class Daten extends ChangeNotifier {
     demoVersatz = 0;
     admin = false;
     direkt.clear();
+    wiki.clear();
   }
 
   Map<String, dynamic> _zuJson() => {
@@ -154,6 +161,7 @@ class Daten extends ChangeNotifier {
     'admin': admin,
     'botVerdacht': botVerdacht,
     'erinnerung': erinnerung,
+    'wiki': wiki.map((w) => w.toJson()).toList(),
     'direkt': direkt.map(
       (k, v) => MapEntry(k, v.map((n) => n.toJson()).toList()),
     ),
@@ -190,6 +198,7 @@ class Daten extends ChangeNotifier {
     admin = j['admin'] as bool? ?? false;
     botVerdacht = j['botVerdacht'] as bool? ?? false;
     erinnerung = j['erinnerung'] as bool? ?? true;
+    wiki.addAll(liste(j['wiki'], WikiEintrag.fromJson));
     for (final e in ((j['direkt'] as Map?) ?? {}).entries) {
       direkt[e.key as String] = [
         for (final n in e.value as List) Nachricht.fromJson(m(n)),
@@ -473,6 +482,9 @@ class Daten extends ChangeNotifier {
     guthabenZurueck(a, schnell: false);
     a.produktionszugang = true;
     ich.abzeichen.add('live');
+    // Startparty: ein Tag gratis im Schaufenster.
+    a.schaufensterBisTag = heute + Werte.startpartySchaufensterTage - 1;
+    mentorBonusPruefen(a);
     speichern();
   }
 
@@ -548,7 +560,7 @@ class Daten extends ChangeNotifier {
     }
     if (g.mitglied(ichId) != null) return null;
     if (g.mitglieder.length >= Werte.gruppenGroesse) {
-      return tr0('Die Gruppe ist voll.');
+      return tr0('Der Schwarm ist voll.');
     }
     final k = kosten(Werte.gruppeBeitreten);
     if (ich.punkte < k) return tr0('Nicht genug Punkte.');
@@ -568,7 +580,7 @@ class Daten extends ChangeNotifier {
     buchen(ich, -k, 'Gruppe erstellen');
     final g = Gruppe(
       id: 'g${DateTime.now().microsecondsSinceEpoch}',
-      name: Filter.saeubern(name.isEmpty ? tr0('Meine Gruppe') : name),
+      name: Filter.saeubern(name.isEmpty ? tr0('Mein Schwarm') : name),
       eigene: true,
       erstellerId: ichId,
     );
@@ -710,6 +722,9 @@ class Daten extends ChangeNotifier {
 
   /// Direktnachrichten: Schlüssel aus beiden IDs, sortiert.
   final direkt = <String, List<Nachricht>>{};
+
+  /// Ablehnungs-Wiki: Gründe, warum Google Anträge abgelehnt hat.
+  final wiki = <WikiEintrag>[];
   List<Nachricht> direktChat(String profilId) {
     final k = ([ichId, profilId]..sort()).join('|');
     return direkt.putIfAbsent(k, () => []);
@@ -825,6 +840,7 @@ class Daten extends ChangeNotifier {
             Werte.vertrauenDurchgehalten,
           );
           p.durchgehalten++;
+          einladungsBonusPruefen(p, tag);
           p.getesteteApps += g.aktive.length - 1;
           p.abzeichen.add('durchgehalten');
           _abzeichenPruefen(p);
@@ -858,6 +874,7 @@ class Daten extends ChangeNotifier {
           Werte.vertrauenDurchgehalten,
         );
         p.durchgehalten++;
+        einladungsBonusPruefen(p, tag);
         p.getesteteApps++;
         _abzeichenPruefen(p);
       }
@@ -899,6 +916,7 @@ class Daten extends ChangeNotifier {
     }
 
     // Simulierte Nutzer im Demo-Modus.
+    tagExtra(tag);
     Demo.tagSimulieren(this, _zufall, tag);
     for (final g in gruppen.values) {
       _gruppeVollPruefen(g);
@@ -912,6 +930,15 @@ class Daten extends ChangeNotifier {
     int tag,
     String grund,
   ) {
+    // Joker fängt einen Strike ab (nur, solange man nicht rausfliegt).
+    if (e.strikes > m.strikes && p.joker > 0) {
+      p.joker--;
+      m.perfekt = false;
+      buchungen.add(
+        Buchung(profilId: p.id, betrag: 0, grund: 'Joker', tag: tag),
+      );
+      return;
+    }
     m.strikes = e.strikes;
     if (!e.perfekt) m.perfekt = false;
     if (e.punkte != 0) {

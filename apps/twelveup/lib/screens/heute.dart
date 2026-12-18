@@ -1,6 +1,8 @@
 import 'package:flutter/material.dart';
 
 import '../dienste/daten.dart';
+import '../dienste/daten_extra.dart';
+import '../konfig/werte.dart';
 import '../i18n/sprache.dart';
 import '../logik/punkte.dart';
 import '../main.dart';
@@ -30,12 +32,7 @@ class HeuteScreen extends StatelessWidget {
     return Scaffold(
       appBar: AppBar(
         title: const Text('TwelveUp'),
-        actions: [
-          Padding(
-            padding: const EdgeInsets.only(right: 12),
-            child: PunkteChip(d.ich.punkte),
-          ),
-        ],
+        actions: leistenAktionen(context),
       ),
       body: RefreshIndicator(
         onRefresh: d.nutzungAktualisieren,
@@ -86,8 +83,8 @@ class HeuteScreen extends StatelessWidget {
                             child: Text(tr('Schnelltest machen')),
                           ),
                           FilledButton.tonal(
-                            onPressed: () => zuTab(3),
-                            child: Text(tr('Gruppe suchen')),
+                            onPressed: () => zuTab(2),
+                            child: Text(tr('Schwarm suchen')),
                           ),
                         ],
                       ),
@@ -97,6 +94,7 @@ class HeuteScreen extends StatelessWidget {
               ),
             for (final a in tests) _TestKarte(a),
             for (final g in aktiveGruppen) _GruppenFortschritt(g),
+            const _Challenges(),
             Titel(
               tr('Meine Apps'),
               rechts: TextButton(
@@ -282,6 +280,68 @@ class _DemoBanner extends StatelessWidget {
           ],
         ),
       ),
+    );
+  }
+}
+
+/// Wochen-Challenges und Joker.
+class _Challenges extends StatelessWidget {
+  const _Challenges();
+
+  @override
+  Widget build(BuildContext context) {
+    final d = DatenScope.of(context);
+    final s = Theme.of(context).colorScheme;
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        Titel(
+          tr('Wochen-Challenges'),
+          rechts: Tooltip(
+            message: tr(
+              'Joker verhindern einen Strike. Du bekommst einen alle {n} Tage Serie.',
+              {'n': Werte.jokerSerie},
+            ),
+            child: Chip(
+              avatar: const Icon(Icons.shield_outlined, size: 18),
+              label: Text(tr('{n} Joker', {'n': d.ich.joker})),
+            ),
+          ),
+        ),
+        Card(
+          child: Column(
+            children: [
+              for (final c in d.challengesDieseWoche)
+                Builder(
+                  builder: (context) {
+                    final stand = d.challengeStand(c).clamp(0, c.ziel);
+                    final fertig = stand >= c.ziel;
+                    final abgeholt = d.challengeAbgeholt(c);
+                    return ListTile(
+                      title: Text(tr(c.titel)),
+                      subtitle: Padding(
+                        padding: const EdgeInsets.only(top: 6),
+                        child: LinearProgressIndicator(
+                          value: stand / c.ziel,
+                          minHeight: 6,
+                          borderRadius: BorderRadius.circular(3),
+                        ),
+                      ),
+                      trailing: abgeholt
+                          ? Icon(Icons.check_circle, color: s.primary)
+                          : fertig
+                          ? FilledButton(
+                              onPressed: () => d.challengeAbholen(c),
+                              child: Text('+${Werte.challengeBonus}'),
+                            )
+                          : Text('$stand / ${c.ziel}'),
+                    );
+                  },
+                ),
+            ],
+          ),
+        ),
+      ],
     );
   }
 }

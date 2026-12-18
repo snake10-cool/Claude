@@ -31,6 +31,12 @@ class MainActivity : FlutterActivity() {
                     "geraeteId" -> result.success(
                         Settings.Secure.getString(contentResolver, Settings.Secure.ANDROID_ID)
                     )
+                    "geraetInfo" -> result.success(
+                        mapOf(
+                            "modell" to "${Build.MANUFACTURER} ${Build.MODEL}",
+                            "android" to Build.VERSION.SDK_INT
+                        )
+                    )
                     else -> result.notImplemented()
                 }
             }

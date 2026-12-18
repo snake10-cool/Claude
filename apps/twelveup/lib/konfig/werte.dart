@@ -106,4 +106,30 @@ class Werte {
   /// So viele Klicks in Folge mit fast gleichem Abstand wirken wie ein Bot.
   static const botKlicksInFolge = 25;
   static const botAbstandToleranzMs = 8;
+
+  // ── Ausgeflogen (Apps mit Produktionszugang) ─────────────────────
+  static const betaFeedbackPunkte = 15;
+  static const updateTestPunkte = 10;
+  static const betaKostenProTag = 10;
+  static const schaufensterProWoche = 200;
+
+  /// Startparty: so viele Tage gratis im Schaufenster.
+  static const startpartySchaufensterTage = 1;
+
+  // ── Mithelfen ────────────────────────────────────────────────────
+  static const bugPunkte = 10;
+  static const uebersetzungPunkte = 25;
+  static const abstimmungPunkte = 2;
+  static const mentorBonus = 100;
+  static const einladungBonus = 100;
+
+  /// Ab dieser Serie gibt es einen Joker (verhindert einen Strike).
+  static const jokerSerie = 30;
+  static const jokerMax = 3;
+
+  /// Bonus für eine erledigte Wochen-Challenge.
+  static const challengeBonus = 40;
+
+  /// Mindestlänge für Beta-Feedback (Müll-Filter).
+  static const feedbackMindestZeichen = 20;
 }

@@ -11,6 +11,8 @@ import 'package:twelveup/logik/punkte.dart';
 import 'package:twelveup/main.dart';
 import 'package:twelveup/modelle/modelle.dart';
 import 'package:twelveup/screens/meine_apps.dart';
+import 'package:twelveup/widgets/gemeinsam.dart';
+import 'package:twelveup/dienste/daten_extra.dart';
 
 void main() {
   group('Regeln', () {
@@ -104,6 +106,21 @@ void main() {
     expect(paketAusLink(' com.a.b '), 'com.a.b');
   });
 
+  test('Müll-Filter für Beta-Feedback', () {
+    expect(Filter.muell('asdfghjkl qwrtzp xcvbnm'), isNotNull);
+    expect(Filter.muell('gut'), isNotNull);
+    expect(
+      Filter.muell('gefällt mir gefällt mir gefällt mir gefällt mir'),
+      isNotNull,
+    );
+    expect(
+      Filter.muell(
+        'Beim Speichern stürzt die App ab, wenn das Internet aus ist.',
+      ),
+      isNull,
+    );
+  });
+
   test('Wortfilter', () {
     expect(Filter.saeubern('du Arschloch'), 'du *********');
     expect(Filter.saeubern('Hallo'), 'Hallo');
@@ -182,6 +199,69 @@ void main() {
     });
   });
 
+  group('Neue Funktionen (Demo)', () {
+    late Daten d;
+    setUp(() async {
+      SharedPreferences.setMockInitialValues({});
+      d = await Daten.laden();
+    });
+
+    test('Beta-Feedback: erst nach Bestätigung Punkte', () {
+      final a = d.betaApps.first;
+      expect(d.betaFeedbackSenden(a, 'gut', update: false), isNotNull);
+      expect(
+        d.betaFeedbackSenden(
+          a,
+          'Die Startseite lädt bei mir sehr langsam, sonst läuft alles.',
+          update: false,
+        ),
+        isNull,
+      );
+      final vorher = d.ich.punkte;
+      d.feedbackPruefen(a.betaFeedback.last, ok: true);
+      expect(d.ich.punkte, vorher + Werte.betaFeedbackPunkte);
+    });
+
+    test('Joker verhindert einen Strike', () {
+      d.appEintragen(
+        name: 'J',
+        paket: 'com.test.j',
+        kategorie: Kategorie.spiel,
+        sprache: 'de',
+        bleibtInstalliert: false,
+        beschreibung: '',
+        wasTesten: '',
+      );
+      d.ich.joker = 1;
+      final a = d.sechzehnListe.first;
+      d.sechzehnEintragen(a);
+      final t = d.meineSechzehnTeilnahme(a.id)!;
+      d.demoNaechsterTag(); // nicht getestet → Joker statt Strike
+      expect(d.ich.joker, 0);
+      expect(t.strikes, 0);
+    });
+
+    test('Shop: Kaufen kostet Punkte, Gratis nicht', () {
+      final gratis = shop.firstWhere(
+        (s) => s.preis == 0 && s.art == 'hintergrund',
+      );
+      expect(d.besitzt(gratis), isTrue);
+      final teuer = shop.firstWhere((s) => s.preis > 0);
+      d.ich.punkte = 1000;
+      expect(d.kaufen(teuer), isNull);
+      expect(d.ich.punkte, 1000 - teuer.preis);
+      expect(d.besitzt(teuer), isTrue);
+    });
+
+    test('Bug bestätigt gibt Punkte', () {
+      final a = d.apps.values.first;
+      d.bugMelden(a, 'Absturz beim Öffnen der Einstellungen', null);
+      final vorher = d.ich.punkte;
+      d.bugPruefen(a.bugs.last, echt: true);
+      expect(d.ich.punkte, vorher + Werte.bugPunkte);
+    });
+  });
+
   testWidgets('App startet und zeigt Heute', (tester) async {
     SharedPreferences.setMockInitialValues({'erklaerung-gesehen': true});
     final (d, p) = (await tester.runAsync(
@@ -194,15 +274,18 @@ void main() {
     // Alle Tabs einmal öffnen: keine Layout-Fehler.
     for (final icon in [
       Icons.bolt_outlined,
-      Icons.event_repeat_outlined,
-      Icons.groups_outlined,
-      Icons.person_outline,
+      Icons.hive_outlined,
+      Icons.flight_takeoff,
+      Icons.explore_outlined,
     ]) {
-      await tester.tap(find.byIcon(icon));
+      await tester.tap(find.byIcon(icon).last);
       await tester.pump(const Duration(milliseconds: 400));
     }
+    await tester.tap(find.byType(IchKnopf).last);
+    await tester.pump(const Duration(milliseconds: 600));
+    await tester.pump(const Duration(milliseconds: 600));
     await tester.tap(find.byIcon(Icons.settings_outlined));
-    await tester.pump(const Duration(milliseconds: 400));
+    await tester.pump(const Duration(milliseconds: 600));
     expect(tester.takeException(), isNull);
   });
 }

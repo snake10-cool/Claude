@@ -3,6 +3,7 @@ import 'dart:math';
 import '../konfig/werte.dart';
 import '../modelle/modelle.dart';
 import 'daten.dart';
+import 'daten_extra.dart';
 
 /// Testdaten für den Demo-Modus (ohne Firebase). Alles hier ist erfunden.
 class Demo {
@@ -93,6 +94,43 @@ class Demo {
       p.monatsPunkte = z.nextInt(600);
       if (p.getesteteApps > 0) p.abzeichen.add('ersterTest');
       if (p.durchgehalten > 0) p.abzeichen.add('durchgehalten');
+      p
+        ..bio = _bios[i % _bios.length]
+        ..status = _status[i % _status.length]
+        ..gestaltung = Gestaltung(
+          banner: i % 8,
+          hintergrund: const [
+            'keiner',
+            'waben',
+            'sterne',
+            'punkte',
+            'wellen',
+            'gluehwuermchen',
+            'konfetti',
+            'polarlicht',
+          ][i % 8],
+          rahmen: const [
+            'keiner',
+            'ring',
+            'doppelt',
+            'honig',
+            'regenbogen',
+          ][i % 5],
+        )
+        ..spezial = {
+          spezialgebiete[i % spezialgebiete.length],
+          spezialgebiete[(i * 3 + 1) % spezialgebiete.length],
+        }
+        ..geraet = const [
+          'Samsung Galaxy A54',
+          'Google Pixel 8',
+          'Xiaomi Redmi Note 12',
+          'OnePlus Nord 3',
+          'Samsung Galaxy Tab S9',
+          'Motorola G84',
+        ][i % 6]
+        ..android = const [33, 34, 35, 31, 30, 29][i % 6]
+        ..mentor = i % 5 == 1;
       d.profile[p.id] = p;
     }
     for (var i = 0; i < _apps.length; i++) {
@@ -117,7 +155,67 @@ class Demo {
       for (var k = 0; k < z.nextInt(12); k++) {
         a.sechzehnTester.add('p${(i + k + 1) % _namen.length}');
       }
+      // Einige Apps sind schon „ausgeflogen“ (Produktionszugang).
+      if (i >= _apps.length - 6) {
+        a
+          ..produktionszugang = true
+          ..inSchnell = false
+          ..inSechzehn = false
+          ..betaAktiv = i.isEven
+          ..betaGuthaben = 200
+          ..updateTestAktiv = i % 3 == 0
+          ..updateHinweis =
+              'Neue Version mit Dunkelmodus, bitte alles durchklicken.'
+          ..schaufensterBisTag = i % 4 == 0 ? heute + 5 : null;
+      }
+      a.gestaltung = Gestaltung(
+        banner: (i * 3) % 8,
+        hintergrund: const ['waben', 'punkte', 'sterne', 'keiner'][i % 4],
+      );
+      if (i % 5 == 0) {
+        a.umfrage = Umfrage(
+          frage: 'Welcher App-Name klingt besser?',
+          a: name,
+          b: '$name Pro',
+        );
+      }
+      if (i % 4 == 1) {
+        a.uebersetzungGesucht.addAll(['de', 'en']..remove(sprache));
+      }
       d.apps[a.id] = a;
+    }
+    for (final (i, g, l) in [
+      (
+        1,
+        'Zu wenig Tester-Aktivität',
+        'Tester haben die App nur am ersten Tag geöffnet. Mit einem Schwarm, der täglich testet, ging es beim zweiten Antrag durch.',
+      ),
+      (
+        3,
+        'App wirkt unfertig',
+        'Platzhaltertexte und leere Bildschirme entfernt, dazu echte Screenshots im Store-Eintrag.',
+      ),
+      (
+        6,
+        'Fragen im Antrag zu kurz beantwortet',
+        'Konkret beschrieben, welche Fehler Tester gefunden haben und was ich geändert habe.',
+      ),
+      (
+        8,
+        'Datenschutzerklärung fehlt oder passt nicht',
+        'Eigene Seite mit allen genutzten Diensten (Firebase usw.) verlinkt.',
+      ),
+    ]) {
+      d.wiki.add(
+        WikiEintrag(
+          id: 'w$i',
+          vonId: 'p$i',
+          grund: g,
+          loesung: l,
+          tag: heute - i,
+          hilfreich: {for (var k = 0; k < 12 - i; k++) 'p$k'},
+        ),
+      );
     }
     // Fünf Namensreihen, je eine offene Gruppe Nummer I.
     final fuellung = [13, 8, 3, 1, 0];
@@ -197,6 +295,49 @@ class Demo {
         }
       }
     }
+    // Meine ausgeflogenen Apps: Beta-Feedback, Bugs und Stimmen.
+    for (final a in d.meineApps) {
+      final b = bots[z.nextInt(bots.length)];
+      if ((a.betaAktiv || a.updateTestAktiv) && z.nextDouble() < .6) {
+        a.betaFeedback.add(
+          BetaFeedback(
+            id: 'bf$tag${z.nextInt(99999)}',
+            vonId: b.id,
+            text: const [
+              'Der Login hat beim ersten Mal nicht geklappt, beim zweiten Versuch schon. Sonst läuft alles flüssig.',
+              'Die neue Startseite gefällt mir, aber die Schrift ist auf meinem kleinen Handy etwas zu klein.',
+              'Nach dem Drehen des Bildschirms war die Liste leer, ich musste die App neu starten.',
+            ][z.nextInt(3)],
+            tag: tag,
+            update: a.updateTestAktiv && !a.betaAktiv,
+          ),
+        );
+      }
+      if (z.nextDouble() < .2) {
+        a.bugs.add(
+          Bug(
+            id: 'b$tag${z.nextInt(99999)}',
+            vonId: b.id,
+            text: 'Beim Zurück-Knopf auf der Einstellungsseite stürzt die App ab.',
+            tag: tag,
+          ),
+        );
+      }
+      final u = a.umfrage;
+      if (u != null && z.nextDouble() < .7) {
+        (z.nextBool() ? u.stimmenA : u.stimmenB).add(b.id);
+      }
+      if (a.uebersetzungGesucht.isNotEmpty && z.nextDouble() < .15) {
+        a.uebersetzungen.add(
+          Uebersetzung(
+            id: 'u$tag${z.nextInt(9999)}',
+            vonId: b.id,
+            sprache: a.uebersetzungGesucht.first,
+            text: '(Übersetzung der Beschreibung von ${b.name})',
+          ),
+        );
+      }
+    }
     // Meine Apps bekommen im Demo auch Besuch.
     for (final a in d.meineApps) {
       if (a.inSchnell) a.schnellTests += z.nextInt(5);
@@ -225,4 +366,21 @@ class Demo {
       }
     }
   }
+
+  static const _bios = [
+    'Indie-Entwickler aus Graz. Baue kleine Spiele am Wochenende.',
+    'Teste alles, was nicht bei drei auf den Bäumen ist.',
+    'Student, mache gerade meine erste Flutter-App.',
+    'Bugs finden ist mein Hobby.',
+    'Ich mag schöne Apps und gutes Feedback.',
+    'Tablet-Tester mit viel Geduld.',
+  ];
+
+  static const _status = [
+    'Teste gerade 15 Apps gleichzeitig',
+    'Warte auf den Produktionszugang',
+    'Kaffee und Kotlin',
+    'Suche Tester für mein Spiel',
+    'Im Schwarm unterwegs',
+  ];
 }

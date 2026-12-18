@@ -1,13 +1,17 @@
 import 'package:flutter/material.dart';
 
 import '../dienste/daten.dart';
+import '../dienste/daten_extra.dart';
 import '../dienste/nutzung.dart';
 import '../i18n/sprache.dart';
 import '../konfig/werte.dart';
 import '../main.dart';
 import '../modelle/modelle.dart';
 import '../widgets/gemeinsam.dart';
+import 'anpassen.dart';
+import 'entdecken.dart';
 import 'meine_apps.dart';
+import 'wiki.dart';
 import 'start.dart';
 
 const abzeichenInfo = {
@@ -105,6 +109,68 @@ class ProfilScreen extends StatelessWidget {
             child: Column(
               children: [
                 ListTile(
+                  leading: const Icon(Icons.badge_outlined),
+                  title: Text(tr('Meine Profilseite')),
+                  subtitle: Text(tr('So sehen dich die anderen')),
+                  trailing: const Icon(Icons.chevron_right),
+                  onTap: () => oeffne(const ProfilSeite(profilId: Daten.ichId)),
+                ),
+                ListTile(
+                  leading: const Icon(Icons.brush_outlined),
+                  title: Text(tr('Profil gestalten')),
+                  subtitle: Text(tr('Banner, Hintergrund, Rahmen, Bio')),
+                  trailing: const Icon(Icons.chevron_right),
+                  onTap: () => oeffne(const ProfilAnpassen()),
+                ),
+              ],
+            ),
+          ),
+          Card(
+            child: Column(
+              children: [
+                ListTile(
+                  leading: const Icon(Icons.card_giftcard_outlined),
+                  title: Text(tr('Freunde einladen')),
+                  subtitle: Text(
+                    tr('Dein Code: {c}', {'c': d.einladungscode(p)}),
+                  ),
+                  trailing: const Icon(Icons.chevron_right),
+                  onTap: () => _einladen(context, d),
+                ),
+                SwitchListTile(
+                  secondary: const Icon(Icons.school_outlined),
+                  title: Text(tr('Als Mentor helfen')),
+                  subtitle: Text(
+                    d.kannMentorSein
+                        ? tr(
+                            'Hilf Neuen beim Antrag: {p} Punkte, wenn ihre App durchkommt.',
+                            {'p': Werte.mentorBonus},
+                          )
+                        : tr(
+                            'Geht, sobald eine deiner Apps Produktionszugang hat.',
+                          ),
+                  ),
+                  value: p.mentor,
+                  onChanged: d.kannMentorSein
+                      ? (v) {
+                          p.mentor = v;
+                          d.speichern();
+                        }
+                      : null,
+                ),
+                ListTile(
+                  leading: const Icon(Icons.menu_book_outlined),
+                  title: Text(tr('Ablehnungs-Wiki')),
+                  trailing: const Icon(Icons.chevron_right),
+                  onTap: () => oeffne(const WikiScreen()),
+                ),
+              ],
+            ),
+          ),
+          Card(
+            child: Column(
+              children: [
+                ListTile(
                   leading: const Icon(Icons.apps),
                   title: Text(tr('Meine Apps')),
                   trailing: const Icon(Icons.chevron_right),
@@ -154,6 +220,61 @@ class ProfilScreen extends StatelessWidget {
               {'n': p.getesteteApps, 's': p.serie, 'g': p.gesamtPunkte},
             ),
           ),
+        ],
+      ),
+    );
+  }
+
+  Future<void> _einladen(BuildContext context, Daten d) async {
+    final c = TextEditingController();
+    await showDialog<void>(
+      context: context,
+      builder: (context) => AlertDialog(
+        title: Text(tr('Freunde einladen')),
+        content: Column(
+          mainAxisSize: MainAxisSize.min,
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Text(
+              tr(
+                'Gib deinen Code weiter. Hält dein Freund seinen ersten Test ganz durch, bekommt ihr beide {p} Punkte.',
+                {'p': Werte.einladungBonus},
+              ),
+            ),
+            const SizedBox(height: 10),
+            SelectableText(
+              d.einladungscode(d.ich),
+              style: const TextStyle(
+                fontSize: 22,
+                fontWeight: FontWeight.w800,
+                letterSpacing: 2,
+              ),
+            ),
+            const SizedBox(height: 16),
+            if (d.ich.eingeladenVon == null)
+              TextField(
+                controller: c,
+                textCapitalization: TextCapitalization.characters,
+                decoration: InputDecoration(
+                  labelText: tr('Code von einem Freund'),
+                ),
+              ),
+          ],
+        ),
+        actions: [
+          TextButton(
+            onPressed: () => Navigator.pop(context),
+            child: Text(tr('Schließen')),
+          ),
+          if (d.ich.eingeladenVon == null)
+            FilledButton(
+              onPressed: () {
+                final f = d.codeEinloesen(c.text);
+                Navigator.pop(context);
+                hinweis(context, tr(f ?? 'Code eingelöst!'));
+              },
+              child: Text(tr('Einlösen')),
+            ),
         ],
       ),
     );
@@ -315,7 +436,7 @@ class ProScreen extends StatelessWidget {
           ),
           const SizedBox(height: 10),
           for (final z in [
-            'Deine Apps kommen beim Zufall-Knopf und in Gruppen schneller dran.',
+            'Deine Apps kommen beim Zufall-Knopf und in Schwärmen schneller dran.',
             'Bis zu 3 eigene Apps gleichzeitig statt 1.',
             'Ausführliche Statistiken.',
             'Pro-Abzeichen im Profil.',
@@ -388,6 +509,51 @@ class EinstellungenScreen extends StatelessWidget {
                   DropdownMenuItem(value: s, child: Text(tr(s.titel))),
               ],
               onChanged: (s) => a.setzeSprache(s!),
+            ),
+          ),
+          ListTile(
+            leading: const Icon(Icons.palette_outlined),
+            title: Text(tr('Farbe der App')),
+            subtitle: Padding(
+              padding: const EdgeInsets.only(top: 8),
+              child: Wrap(
+                spacing: 6,
+                runSpacing: 6,
+                children: [
+                  for (final f in Farbmodus.values.where(
+                    (f) => f != Farbmodus.eigene,
+                  ))
+                    ChoiceChip(
+                      avatar: CircleAvatar(backgroundColor: f.farbe, radius: 8),
+                      label: Text(tr(f.titel)),
+                      selected: a.farbmodus == f,
+                      onSelected: (_) => a.setzeFarbmodus(f),
+                    ),
+                  ChoiceChip(
+                    avatar: CircleAvatar(
+                      backgroundColor: a.eigeneFarbe,
+                      radius: 8,
+                    ),
+                    label: Text(tr('Eigene Farbe')),
+                    selected: a.farbmodus == Farbmodus.eigene,
+                    onSelected: (_) => showModalBottomSheet<void>(
+                      context: context,
+                      builder: (context) => SafeArea(
+                        child: Padding(
+                          padding: const EdgeInsets.all(20),
+                          child: FarbAuswahl(
+                            gewaehlt: a.eigeneFarbe.toARGB32(),
+                            onWahl: (c) {
+                              a.setzeEigeneFarbe(Color(c));
+                              Navigator.pop(context);
+                            },
+                          ),
+                        ),
+                      ),
+                    ),
+                  ),
+                ],
+              ),
             ),
           ),
           ListTile(
@@ -471,7 +637,7 @@ class EinstellungenScreen extends StatelessWidget {
               if (await bestaetigen(
                 context,
                 tr('Demo neu starten?'),
-                tr('Alle Punkte, Apps und Gruppen werden zurückgesetzt.'),
+                tr('Alle Punkte, Apps und Schwärme werden zurückgesetzt.'),
               )) {
                 await d.zuruecksetzen();
               }
@@ -560,7 +726,7 @@ class AdminScreen extends StatelessWidget {
                 (tr('Mit Nutzungszugriff'), d.anzahlMitNutzungszugriff),
                 (tr('Apps'), d.apps.values.where((a) => !a.entfernt).length),
                 (
-                  tr('Aktive Gruppen'),
+                  tr('Aktive Schwärme'),
                   d.gruppen.values
                       .where((g) => g.phase == GruppenPhase.aktiv)
                       .length,

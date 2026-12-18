@@ -54,4 +54,16 @@ class Nutzung {
       return null;
     }
   }
+
+  /// Handy-Modell und Android-Version (für die Geräte-Übersicht).
+  Future<(String, int)?> geraetInfo() async {
+    if (!_android) return null;
+    try {
+      final r = await _kanal.invokeMapMethod<String, Object>('geraetInfo');
+      if (r == null) return null;
+      return ('${r['modell'] ?? ''}', (r['android'] as int?) ?? 0);
+    } catch (_) {
+      return null;
+    }
+  }
 }
