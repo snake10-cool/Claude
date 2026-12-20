@@ -1,0 +1,87 @@
+name: Austro Angler – Firebase Deploy
+
+# Nur per Knopf: GitHub → Actions → „Austro Angler – Firebase Deploy“ → Run workflow.
+# Braucht einmalig das Secret FIREBASE_SERVICE_ACCOUNT (JSON-Schlüssel eines
+# Dienstkontos, siehe apps/austro_angler/docs/deploy-knopf.md).
+on:
+  workflow_dispatch:
+    inputs:
+      was:
+        description: 'Was soll hochgeladen werden?'
+        type: choice
+        options:
+          - alles
+          - functions
+          - firestore-regeln
+          - hosting
+        default: alles
+      bestaetigen:
+        description: 'Zur Sicherheit „ja“ eintippen'
+        type: string
+        default: ''
+
+permissions:
+  contents: read
+
+concurrency:
+  group: firebase-deploy
+  cancel-in-progress: false
+
+env:
+  PROJEKT: austro-angler-202495bd
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    if: inputs.bestaetigen == 'ja'
+    defaults:
+      run:
+        working-directory: apps/austro_angler
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: apps/austro_angler/functions/package-lock.json
+
+      - name: Schlüssel prüfen
+        env:
+          SCHLUESSEL: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+        run: |
+          if [ -z "$SCHLUESSEL" ]; then
+            echo "::error::Secret FIREBASE_SERVICE_ACCOUNT fehlt – siehe docs/deploy-knopf.md"
+            exit 1
+          fi
+
+      - uses: google-github-actions/auth@v2
+        with:
+          credentials_json: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+
+      - name: Functions bauen und testen
+        if: inputs.was == 'alles' || inputs.was == 'functions'
+        working-directory: apps/austro_angler/functions
+        run: |
+          npm ci
+          npm run build
+          npm test
+
+      - name: Hochladen
+        run: |
+          case "${{ inputs.was }}" in
+            alles)            NUR="functions,firestore:rules,hosting" ;;
+            functions)        NUR="functions" ;;
+            firestore-regeln) NUR="firestore:rules" ;;
+            hosting)          NUR="hosting" ;;
+          esac
+          npx --yes firebase-tools@13 deploy --only "$NUR" \
+            --project "$PROJEKT" --non-interactive --force
+
+  abgebrochen:
+    runs-on: ubuntu-latest
+    if: inputs.bestaetigen != 'ja'
+    steps:
+      - run: |
+          echo "::error::Nicht bestätigt – bitte im Feld „ja“ eintippen."
+          exit 1
