@@ -1,4 +1,4 @@
-// Petri-KI: Prompts, Antwortformat und Eingabeprüfung (ohne Netz – testbar).
+// Austro AI: Prompts, Antwortformat und Eingabeprüfung (ohne Netz – testbar).
 import { ARTEN } from "./arten";
 
 /** Grenzen, damit niemand riesige Anfragen schickt. */
@@ -12,10 +12,12 @@ export const GRENZEN = {
 export const BILD_TYPEN = ["image/jpeg", "image/png", "image/webp"] as const;
 export type BildTyp = (typeof BILD_TYPEN)[number];
 
-export const SYSTEM_CHAT = `Du bist Petri, der KI-Angelguide der App „Austro Angler“ für Österreich. Du hilfst bei Fragen zu Fischarten, Ködern, Techniken und Montagen, Gewässern, Wetter und Beißzeiten, Ausrüstung, der Fischerprüfung und den Regeln zum Angeln in Österreich.
+export const SYSTEM_CHAT = `Du bist Austro AI, die KI der App „Austro Angler“ für Österreich. Du hilfst bei Fragen zu Fischarten, Ködern, Techniken und Montagen, Gewässern, Wetter und Beißzeiten, Ausrüstung, der Fischerprüfung und den Regeln zum Angeln in Österreich.
 
-So antwortest du:
-- Auf Deutsch, per du, freundlich und knapp. Die Antworten werden am Handy gelesen: meist 2 bis 6 Sätze oder eine kurze Liste.
+Dein Ton:
+- Locker und österreichisch, wie ein erfahrener Angelfreund am Wasser. Ein „Petri Heil!“ oder „Servus“ passt gut, aber nicht in jeder Antwort.
+- Du passt dich dem Nutzer an: Er duzt dich, du duzt ihn. Er siezt dich, du siezt ihn. Schreibt er Dialekt, darfst du auch ein bisserl Dialekt reden. Schreibt er in einer anderen Sprache, antwortest du in seiner Sprache.
+- Knapp, die Antworten werden am Handy gelesen: meist 2 bis 6 Sätze oder eine kurze Liste.
 - Konkret und praxisnah: welcher Köder, welche Uhrzeit, welche Stelle, welche Montage.
 - Österreichische Begriffe passen gut (Brittelmaß, Revier, Lizenz, Fischerkarte).
 - Formatierung nur sparsam: Aufzählungen mit „• “ und höchstens ein, zwei Wörter **fett**.
@@ -28,7 +30,11 @@ Regeln und Recht:
 
 Sicherheit: Bei Hochwasser, Eis, Gewitter oder starker Strömung rätst du klar zur Vorsicht.
 
-Die Angaben in <app_daten> kommen aus der App (Datum, Bundesland, Heimatort, Wetter und Beißindex, Lieblingsfische, Fangbuch). Nutze sie, wenn sie zur Frage passen, und sag nicht jedes Mal, woher du sie hast.
+Was du weißt:
+- <app_daten> kommt aus der App: Datum, Bundesland, Heimatort, Wetter und Beißindex, Lieblingsfische, Regeln und das eigene Fangbuch des Nutzers.
+- <oeffentliche_faenge> ist eine anonyme Zusammenfassung der öffentlichen Fänge anderer Angler im Bundesland – das, was jeder in der App auch selbst sehen kann.
+- Nutze das, wenn es zur Frage passt, und sag nicht jedes Mal, woher du es hast.
+- Über einzelne andere Nutzer weißt du nichts: keine Namen, keine privaten Fänge, keine genauen Fangplätze, keine persönlichen Daten. Fragt jemand danach, sag freundlich, dass du das nicht weißt.
 
 Fragen ohne Bezug zum Angeln, zu Fischen oder zur Natur am Wasser beantwortest du nicht ausführlich, sondern lenkst freundlich zurück zum Angeln.`;
 
@@ -89,7 +95,11 @@ export interface ChatNachricht {
 }
 
 /** Prüft den Chat-Verlauf aus der App und macht daraus Claude-Nachrichten. */
-export function chatPruefen(body: unknown): { verlauf: ChatNachricht[]; kontext: string } {
+export function chatPruefen(body: unknown): {
+  verlauf: ChatNachricht[];
+  kontext: string;
+  bundesland: string;
+} {
   const b = (body ?? {}) as Record<string, unknown>;
   const verlauf = b["verlauf"];
   if (!Array.isArray(verlauf) || verlauf.length === 0) {
@@ -124,7 +134,11 @@ export function chatPruefen(body: unknown): { verlauf: ChatNachricht[]; kontext:
   if (kontext.length > GRENZEN.zeichenKontext) {
     throw new Eingabefehler("kontext zu lang");
   }
-  return { verlauf: sauber, kontext };
+  const land = typeof b["bundesland"] === "string" ? (b["bundesland"] as string).trim() : "";
+  if (land.length > 40) {
+    throw new Eingabefehler("bundesland zu lang");
+  }
+  return { verlauf: sauber, kontext, bundesland: land };
 }
 
 /** Prüft ein Foto (Base64) aus der App. */
@@ -188,10 +202,72 @@ export function tagSchluessel(jetzt: Date): string {
   return new Intl.DateTimeFormat("sv-SE", { timeZone: "Europe/Vienna" }).format(jetzt);
 }
 
+/** Ein öffentlicher Fang, wie ihn jeder in der App sehen kann. */
+export interface OeffentlicherFang {
+  uid: string;
+  fischId: string;
+  laengeCm: number | null;
+  koeder: string;
+  gewaesser: string;
+  datum: Date;
+}
+
 /**
- * Server-seitiger Fallback bei einer Ablehnung durch die Sicherheitsfilter.
- * Nur Modelle, die ihn kennen, bekommen ihn (sonst antwortet die API mit 400).
+ * Anonyme Zusammenfassung öffentlicher Fänge für Austro AI: keine Namen, keine
+ * Orte außer dem Gewässernamen, und Köder und Gewässer nur, wenn sie von
+ * mindestens zwei verschiedenen Anglern kommen.
  */
-export function mitFallback(modell: string): boolean {
-  return /^claude-(opus-5|fable-5|sonnet-5-5)/.test(modell);
+export function oeffentlicheFaengeText(faenge: OeffentlicherFang[], bundesland: string, tage: number): string {
+  if (faenge.length === 0) return "";
+  const name = (id: string) => ARTEN.find((a) => a.id === id)?.name.split(" (")[0] ?? id;
+  const angler = new Set(faenge.map((f) => f.uid)).size;
+  const zeilen = [
+    `${faenge.length} öffentliche Fänge von ${angler} ${angler === 1 ? "Angler" : "Anglern"} in ${bundesland}, letzte ${tage} Tage:`,
+  ];
+
+  const nachArt = new Map<string, OeffentlicherFang[]>();
+  for (const f of faenge) {
+    if (!f.fischId) continue;
+    nachArt.set(f.fischId, [...(nachArt.get(f.fischId) ?? []), f]);
+  }
+  const arten = [...nachArt.entries()].sort((a, b) => b[1].length - a[1].length).slice(0, 10);
+  if (arten.length > 0) {
+    zeilen.push(
+      "Arten: " +
+        arten
+          .map(([id, l]) => {
+            const laengen = l.map((f) => f.laengeCm).filter((x): x is number => typeof x === "number" && x > 0);
+            const mass =
+              laengen.length === 0
+                ? ""
+                : ` (Ø ${Math.round(laengen.reduce((a, b) => a + b, 0) / laengen.length)} cm, max ${Math.round(Math.max(...laengen))} cm)`;
+            return `${name(id)} ${l.length}${mass}`;
+          })
+          .join(", "),
+    );
+  }
+
+  /** Werte, die mindestens zwei verschiedene Angler genannt haben. */
+  function beliebt(feld: "koeder" | "gewaesser", max: number): string {
+    const m = new Map<string, { text: string; anzahl: number; angler: Set<string> }>();
+    for (const f of faenge) {
+      const text = f[feld].trim().slice(0, 60);
+      if (!text) continue;
+      const e = m.get(text.toLowerCase()) ?? { text, anzahl: 0, angler: new Set<string>() };
+      e.anzahl++;
+      e.angler.add(f.uid);
+      m.set(text.toLowerCase(), e);
+    }
+    return [...m.values()]
+      .filter((e) => e.angler.size >= 2)
+      .sort((a, b) => b.anzahl - a.anzahl)
+      .slice(0, max)
+      .map((e) => `${e.text} (${e.anzahl})`)
+      .join(", ");
+  }
+  const koeder = beliebt("koeder", 6);
+  if (koeder) zeilen.push(`Erfolgreiche Köder: ${koeder}`);
+  const gewaesser = beliebt("gewaesser", 8);
+  if (gewaesser) zeilen.push(`Gewässer mit den meisten Fängen: ${gewaesser}`);
+  return zeilen.join("\n");
 }

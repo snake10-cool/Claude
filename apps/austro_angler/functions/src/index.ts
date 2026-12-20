@@ -1,29 +1,38 @@
-// Firebase Cloud Function „petri“: KI-Angelguide (Chat) und Foto-Fischerkennung
-// mit Claude. Die App ruft sie mit dem Firebase-ID-Token des Nutzers auf.
+// Firebase Cloud Function „petri“: Austro AI – KI-Angelguide (Chat) und
+// Foto-Fischerkennung mit Claude über Google Cloud Vertex AI. Die App ruft sie
+// mit dem Firebase-ID-Token des Nutzers auf. Abgerechnet wird über das
+// Google-Cloud-Projekt; ein Anthropic-Schlüssel ist nicht nötig.
 // Einrichtung und Kosten: siehe functions/README.md.
 import Anthropic from "@anthropic-ai/sdk";
+import { AnthropicVertex } from "@anthropic-ai/vertex-sdk";
 import { initializeApp } from "firebase-admin/app";
-import { getAuth } from "firebase-admin/auth";
-import { FieldValue, getFirestore } from "firebase-admin/firestore";
+import { DecodedIdToken, getAuth } from "firebase-admin/auth";
+import { FieldValue, Timestamp, getFirestore } from "firebase-admin/firestore";
 import { logger } from "firebase-functions";
-import { defineInt, defineSecret, defineString } from "firebase-functions/params";
+import { defineInt, defineSecret, defineString, projectID } from "firebase-functions/params";
 import { onRequest } from "firebase-functions/v2/https";
 
+import { Abschnitt, SYSTEM_ADMIN, adminDatenText } from "./admin_ki";
 import {
   Eingabefehler,
   FOTO_SCHEMA,
+  OeffentlicherFang,
   SYSTEM_CHAT,
   SYSTEM_FOTO,
   chatPruefen,
   fotoAntwortPruefen,
   fotoPruefen,
-  mitFallback,
+  oeffentlicheFaengeText,
   tagSchluessel,
 } from "./petri";
 
-const ANTHROPIC_API_KEY = defineSecret("ANTHROPIC_API_KEY");
 /** Modell – in .env änderbar (KI_MODELL=...), ohne Code anzufassen. */
-const KI_MODELL = defineString("KI_MODELL", { default: "claude-opus-5-5" });
+const KI_MODELL = defineString("KI_MODELL", { default: "claude-haiku-5-5" });
+/**
+ * Vertex-AI-Region für Claude: "eu" (Multi-Region, Daten bleiben in der EU),
+ * "global" oder "us".
+ */
+const KI_REGION = defineString("KI_REGION", { default: "eu" });
 /** KI-Anfragen pro Nutzer und Tag. */
 const KI_LIMIT_TAG = defineInt("KI_LIMIT_TAG", { default: 20 });
 /** KI-Anfragen aller Nutzer zusammen pro Tag – Kostenbremse. */
@@ -33,6 +42,22 @@ initializeApp();
 
 /** Dokument mit dem Zähler aller Nutzer zusammen (keine echte uid). */
 const GESAMT = "_gesamt";
+
+let vertex: AnthropicVertex | undefined;
+
+/**
+ * Claude über Vertex AI. Anmeldung mit dem Dienstkonto der Function
+ * (Application Default Credentials) – kein API-Schlüssel.
+ */
+function claude(): AnthropicVertex {
+  vertex ??= new AnthropicVertex({
+    projectId: projectID.value(),
+    region: KI_REGION.value(),
+    maxRetries: 2,
+    timeout: 100_000,
+  });
+  return vertex;
+}
 
 /**
  * Zählt eine Anfrage für den Nutzer und für alle zusammen. Gibt die restlichen
@@ -73,55 +98,102 @@ async function zurueckgeben(uid: string): Promise<void> {
   }
 }
 
-function textAus(antwort: Anthropic.Beta.Messages.BetaMessage): string {
+/** Liest die Antwort nach Blocktyp – Haiku 5.5 kann mit Denk-Blöcken beginnen. */
+function textAus(antwort: Anthropic.Message): string {
   return antwort.content
     .map((b) => (b.type === "text" ? b.text : ""))
     .join("")
     .trim();
 }
 
-/** Anfrage-Optionen, die für jedes Modell gleich sind. */
-function grundlage(modell: string) {
-  return mitFallback(modell)
-    ? { betas: ["server-side-fallback-2026-07-01"], fallbacks: "default" as const }
-    : {};
-}
-
-async function chat(client: Anthropic, modell: string, body: unknown): Promise<object> {
-  const { verlauf, kontext } = chatPruefen(body);
-  const messages: Anthropic.Beta.Messages.BetaMessageParam[] = verlauf.map((n, i) => ({
+/** Macht aus dem Chat-Verlauf der App Claude-Nachrichten. */
+function nachrichten(
+  verlauf: { rolle: "nutzer" | "petri"; text: string }[],
+  daten: string,
+): Anthropic.MessageParam[] {
+  return verlauf.map((n, i) => ({
     role: n.rolle === "nutzer" ? "user" : "assistant",
-    // Die App-Daten stehen vor der ersten Frage und bleiben im ganzen Chat gleich –
+    // Die Daten stehen vor der ersten Frage und bleiben im ganzen Chat gleich –
     // so kann der Anfang des Gesprächs im Cache bleiben.
     content:
-      i === 0 && kontext
+      i === 0 && daten
         ? [
-            { type: "text", text: `<app_daten>\n${kontext}\n</app_daten>` },
+            { type: "text", text: daten },
             { type: "text", text: n.text },
           ]
         : n.text,
   }));
-  const antwort = await client.beta.messages.create({
-    ...grundlage(modell),
+}
+
+/** Öffentliche Fänge im Bundesland – 10 Minuten zwischengespeichert. */
+const TAGE_OEFFENTLICH = 30;
+const oeffentlichCache = new Map<string, { bis: number; text: Promise<string> }>();
+
+function oeffentlicheFaenge(bundesland: string): Promise<string> {
+  if (!bundesland) return Promise.resolve("");
+  const jetzt = Date.now();
+  const c = oeffentlichCache.get(bundesland);
+  if (c && c.bis > jetzt) return c.text;
+  const text = (async () => {
+    // Nur nach Datum sortieren (Einzelfeld-Index); das Bundesland filtern wir hier.
+    const seit = Timestamp.fromMillis(jetzt - TAGE_OEFFENTLICH * 86_400_000);
+    const s = await getFirestore()
+      .collection("faenge")
+      .where("datum", ">=", seit)
+      .orderBy("datum", "desc")
+      .limit(1500)
+      .get();
+    const faenge: OeffentlicherFang[] = s.docs
+      .map((d) => d.data())
+      .filter((d) => d["bundesland"] === bundesland)
+      .map((d) => ({
+        uid: String(d["uid"] ?? ""),
+        fischId: String(d["fischId"] ?? ""),
+        laengeCm: typeof d["laengeCm"] === "number" ? d["laengeCm"] : null,
+        koeder: String(d["koeder"] ?? ""),
+        gewaesser: String(d["gewaesser"] ?? ""),
+        datum: (d["datum"] as Timestamp | undefined)?.toDate() ?? new Date(0),
+      }));
+    return oeffentlicheFaengeText(faenge, bundesland, TAGE_OEFFENTLICH);
+  })().catch((e) => {
+    logger.warn("Öffentliche Fänge nicht lesbar", e);
+    oeffentlichCache.delete(bundesland);
+    return "";
+  });
+  oeffentlichCache.set(bundesland, { bis: jetzt + 10 * 60_000, text });
+  return text;
+}
+
+async function chat(client: AnthropicVertex, modell: string, body: unknown): Promise<object> {
+  const { verlauf, kontext, bundesland } = chatPruefen(body);
+  const oeffentlich = await oeffentlicheFaenge(bundesland);
+  const daten = [
+    kontext ? `<app_daten>\n${kontext}\n</app_daten>` : "",
+    oeffentlich ? `<oeffentliche_faenge>\n${oeffentlich}\n</oeffentliche_faenge>` : "",
+  ]
+    .filter(Boolean)
+    .join("\n\n");
+  const antwort = await client.messages.create({
     model: modell,
     max_tokens: 4000,
-    system: [{ type: "text", text: SYSTEM_CHAT }],
-    messages,
+    system: SYSTEM_CHAT,
+    messages: nachrichten(verlauf, daten),
     output_config: { effort: "low" },
     cache_control: { type: "ephemeral" },
   });
+  // Ablehnung durch die Sicherheitsfilter: Haiku 5.5 hat keinen Fallback.
   if (antwort.stop_reason === "refusal") {
-    return { antwort: "Dazu kann ich dir leider nichts sagen. Frag mich gern etwas anderes rund ums Angeln!" };
+    logger.info("KI hat abgelehnt", { kategorie: antwort.stop_details?.category ?? null });
+    return { antwort: "Dazu kann ich dir leider nichts sagen. Frag mich gern etwas anderes rund ums Angeln – Petri Heil!" };
   }
   const text = textAus(antwort);
   if (!text) throw new Error(`Leere Antwort (${antwort.stop_reason})`);
   return { antwort: text };
 }
 
-async function foto(client: Anthropic, modell: string, body: unknown): Promise<object> {
+async function foto(client: AnthropicVertex, modell: string, body: unknown): Promise<object> {
   const { bild, typ } = fotoPruefen(body);
-  const antwort = await client.beta.messages.create({
-    ...grundlage(modell),
+  const antwort = await client.messages.create({
     model: modell,
     max_tokens: 4000,
     system: [{ type: "text", text: SYSTEM_FOTO, cache_control: { type: "ephemeral" } }],
@@ -140,6 +212,7 @@ async function foto(client: Anthropic, modell: string, body: unknown): Promise<o
     },
   });
   if (antwort.stop_reason === "refusal") {
+    logger.info("KI hat abgelehnt", { kategorie: antwort.stop_details?.category ?? null });
     return { ergebnis: fotoAntwortPruefen({ erkannt: false }) };
   }
   let roh: unknown;
@@ -151,10 +224,40 @@ async function foto(client: Anthropic, modell: string, body: unknown): Promise<o
   return { ergebnis: fotoAntwortPruefen(roh) };
 }
 
+/** Beantwortet einen Fehler beim Aufruf von Claude. */
+function kiFehler(e: unknown, res: { status(code: number): { json(body: unknown): unknown } }): void {
+  if (
+    e instanceof Anthropic.AuthenticationError ||
+    e instanceof Anthropic.PermissionDeniedError ||
+    e instanceof Anthropic.NotFoundError
+  ) {
+    // Vertex AI API aus, Modell im Model Garden nicht aktiviert oder dem
+    // Dienstkonto fehlt die Rolle „Vertex AI User“.
+    logger.error("Vertex AI nicht eingerichtet", e);
+    res.status(503).json({ fehler: "nicht eingerichtet" });
+  } else if (e instanceof Anthropic.RateLimitError) {
+    res.status(503).json({ fehler: "ausgelastet" });
+  } else if (e instanceof Anthropic.APIError && (e.status ?? 0) >= 500) {
+    res.status(503).json({ fehler: "ausgelastet" });
+  } else {
+    logger.error("KI-Fehler", e);
+    res.status(502).json({ fehler: "ki" });
+  }
+}
+
+/** Firebase-ID-Token aus dem Authorization-Header prüfen. */
+async function tokenPruefen(header: string | undefined): Promise<DecodedIdToken | null> {
+  const token = (header ?? "").replace(/^Bearer\s+/i, "");
+  try {
+    return await getAuth().verifyIdToken(token);
+  } catch {
+    return null;
+  }
+}
+
 export const petri = onRequest(
   {
     region: "europe-west3",
-    secrets: [ANTHROPIC_API_KEY],
     timeoutSeconds: 120,
     memory: "512MiB",
     maxInstances: 5,
@@ -164,14 +267,12 @@ export const petri = onRequest(
       res.status(405).json({ fehler: "nur POST" });
       return;
     }
-    const token = (req.get("Authorization") ?? "").replace(/^Bearer\s+/i, "");
-    let uid: string;
-    try {
-      uid = (await getAuth().verifyIdToken(token)).uid;
-    } catch {
+    const t = await tokenPruefen(req.get("Authorization"));
+    if (t === null) {
       res.status(401).json({ fehler: "anmelden" });
       return;
     }
+    const uid = t.uid;
 
     const modus = (req.body ?? {})["modus"];
     const ablauf = modus === "chat" ? chat : modus === "foto" ? foto : null;
@@ -203,22 +304,11 @@ export const petri = onRequest(
     }
 
     try {
-      const client = new Anthropic({ apiKey: ANTHROPIC_API_KEY.value(), maxRetries: 2, timeout: 100_000 });
-      const ergebnis = await ablauf(client, KI_MODELL.value(), req.body);
+      const ergebnis = await ablauf(claude(), KI_MODELL.value(), req.body);
       res.json({ ...ergebnis, rest });
     } catch (e) {
       await zurueckgeben(uid);
-      if (e instanceof Anthropic.AuthenticationError || e instanceof Anthropic.PermissionDeniedError) {
-        logger.error("KI-Schlüssel ungültig", e);
-        res.status(503).json({ fehler: "nicht eingerichtet" });
-      } else if (e instanceof Anthropic.RateLimitError) {
-        res.status(503).json({ fehler: "ausgelastet" });
-      } else if (e instanceof Anthropic.APIError && (e.status ?? 0) >= 500) {
-        res.status(503).json({ fehler: "ausgelastet" });
-      } else {
-        logger.error("KI-Fehler", e);
-        res.status(502).json({ fehler: "ki" });
-      }
+      kiFehler(e, res);
     }
   },
 );
@@ -294,6 +384,11 @@ export const gewinnerMail = onDocumentWritten(
 
 const ADMIN_EMAIL = "snakejoni10@yahoo.com";
 
+/** Nur das Konto mit der Admin-E-Mail, und nur bestätigt. */
+function istAdmin(t: DecodedIdToken): boolean {
+  return t.email?.toLowerCase() === ADMIN_EMAIL && t.email_verified === true;
+}
+
 export const kontoAdmin = onRequest(
   { region: "europe-west3", timeoutSeconds: 300, memory: "512MiB", maxInstances: 2 },
   async (req, res) => {
@@ -301,15 +396,13 @@ export const kontoAdmin = onRequest(
       res.status(405).json({ fehler: "nur POST" });
       return;
     }
-    const token = (req.get("Authorization") ?? "").replace(/^Bearer\s+/i, "");
-    try {
-      const t = await getAuth().verifyIdToken(token);
-      if (t.email?.toLowerCase() !== ADMIN_EMAIL || t.email_verified !== true) {
-        res.status(403).json({ fehler: "nur Admin" });
-        return;
-      }
-    } catch {
+    const t = await tokenPruefen(req.get("Authorization"));
+    if (t === null) {
       res.status(401).json({ fehler: "anmelden" });
+      return;
+    }
+    if (!istAdmin(t)) {
+      res.status(403).json({ fehler: "nur Admin" });
       return;
     }
     const db = getFirestore();
@@ -376,5 +469,182 @@ export const kontoAdmin = onRequest(
     }
 
     res.status(400).json({ fehler: "aktion" });
+  },
+);
+
+// ── Austro AI (Admin) ──
+// POST {verlauf: [...]} → Antwort auf Fragen des Admins zu allen Daten der App.
+// Nur Lesen: Die Funktion liest mit dem Admin SDK und gibt dem Modell die Daten
+// als Text – ohne Werkzeuge, es kann also nichts ändern.
+
+/** Admin-Daten – 5 Minuten zwischengespeichert, damit Folgefragen schnell sind. */
+let adminCache: { bis: number; text: Promise<string> } | undefined;
+
+function adminDaten(): Promise<string> {
+  const jetzt = Date.now();
+  if (adminCache && adminCache.bis > jetzt) return adminCache.text;
+  const text = adminDatenLesen().catch((e) => {
+    adminCache = undefined;
+    throw e;
+  });
+  adminCache = { bis: jetzt + 5 * 60_000, text };
+  return text;
+}
+
+async function adminDatenLesen(): Promise<string> {
+  const db = getFirestore();
+  const mitId = (s: FirebaseFirestore.QuerySnapshot) => s.docs.map((d) => ({ id: d.id, ...d.data() }));
+  const anzahl = async (q: FirebaseFirestore.Query) => (await q.count().get()).data().count;
+
+  const konten: { uid: string; email: string | null; erstellt: string | null; letzteAnmeldung: string | null; deaktiviert: boolean }[] = [];
+  let seite: string | undefined;
+  do {
+    const r = await getAuth().listUsers(1000, seite);
+    for (const u of r.users) {
+      konten.push({
+        uid: u.uid,
+        email: u.email ?? null,
+        erstellt: u.metadata.creationTime ? new Date(u.metadata.creationTime).toISOString().slice(0, 10) : null,
+        letzteAnmeldung: u.metadata.lastSignInTime ? new Date(u.metadata.lastSignInTime).toISOString().slice(0, 10) : null,
+        deaktiviert: u.disabled,
+      });
+    }
+    seite = r.pageToken;
+  } while (seite && konten.length < 5000);
+
+  const [profile, premium, abo, gesperrt, meldungen, umwelt, wuensche, oeffentlich, privat, nutzung] = await Promise.all([
+    db.collection("nutzer").limit(5000).get(),
+    db.collection("premium").get(),
+    db.collection("abo").get(),
+    db.collection("gesperrt").get(),
+    db.collection("meldungen").orderBy("erstellt", "desc").limit(100).get(),
+    db.collection("umwelt_meldungen").limit(50).get(),
+    db.collection("wuensche").orderBy("erstellt", "desc").limit(50).get(),
+    db.collection("faenge").orderBy("datum", "desc").limit(300).get(),
+    db.collectionGroup("privat").limit(3000).get(),
+    db.collection("ki_nutzung").doc(GESAMT).get(),
+  ]);
+  const [faengeGesamt, meldungenGesamt] = await Promise.all([
+    anzahl(db.collection("faenge")),
+    anzahl(db.collection("meldungen")),
+  ]);
+
+  // Name und Zähler je Nutzer, damit Fänge und Meldungen lesbar sind.
+  const name = new Map(profile.docs.map((d) => [d.id, String(d.data()["name"] ?? "")]));
+  const oeffentlichJe = new Map<string, number>();
+  for (const d of (await db.collection("faenge").select("uid").get()).docs) {
+    const u = String(d.data()["uid"] ?? "");
+    oeffentlichJe.set(u, (oeffentlichJe.get(u) ?? 0) + 1);
+  }
+  const privatJe = new Map<string, number>();
+  for (const d of privat.docs) {
+    const u = d.ref.parent.parent?.id ?? "";
+    privatJe.set(u, (privatJe.get(u) ?? 0) + 1);
+  }
+  const p = new Map(profile.docs.map((d) => [d.id, d.data()]));
+  const premiumIds = new Set(premium.docs.map((d) => d.id));
+  const gesperrtIds = new Set(gesperrt.docs.map((d) => d.id));
+  const aboIds = new Map(abo.docs.map((d) => [d.id, d.data()["produkt"]]));
+
+  const nutzer = konten
+    .sort((a, b) => (b.erstellt ?? "").localeCompare(a.erstellt ?? ""))
+    .map((k) => {
+      const d = p.get(k.uid) ?? {};
+      return {
+        ...k,
+        name: d["name"] ?? "",
+        verein: d["verein"] ?? "",
+        bundesland: d["bundesland"] ?? "",
+        premium: premiumIds.has(k.uid) || undefined,
+        abo: aboIds.get(k.uid),
+        gesperrt: gesperrtIds.has(k.uid) || undefined,
+        faengeOeffentlich: oeffentlichJe.get(k.uid) ?? 0,
+        faengePrivat: privatJe.get(k.uid) ?? 0,
+      };
+    });
+  const mitName = (e: Record<string, unknown>, uid: unknown) => ({ ...e, nutzer: name.get(String(uid ?? "")) ?? "" });
+  const zeit = (d: FirebaseFirestore.DocumentData) => (d["datum"] as Timestamp | undefined)?.toMillis?.() ?? 0;
+  const privatListe = [...privat.docs]
+    .sort((a, b) => zeit(b.data()) - zeit(a.data()))
+    .slice(0, 200)
+    .map((d) => mitName({ id: d.id, uid: d.ref.parent.parent?.id ?? "", ...d.data() }, d.ref.parent.parent?.id));
+
+  const abschnitte: Abschnitt[] = [
+    {
+      titel: "Übersicht",
+      eintraege: [
+        {
+          konten: konten.length,
+          profile: profile.size,
+          faengeOeffentlich: faengeGesamt,
+          faengePrivat: privat.size,
+          premium: premium.size,
+          abos: abo.size,
+          gesperrt: gesperrt.size,
+          meldungen: meldungenGesamt,
+          kiAnfragenHeute: nutzung.data()?.["tag"] === tagSchluessel(new Date()) ? nutzung.data()?.["anzahl"] : 0,
+        },
+      ],
+    },
+    { titel: "Meldungen (neueste zuerst)", gesamt: meldungenGesamt, eintraege: mitId(meldungen).map((e) => mitName(e, (e as Record<string, unknown>)["uid"])) },
+    { titel: "Umwelt-Meldungen", eintraege: mitId(umwelt) },
+    { titel: "Gesperrte Konten", eintraege: mitId(gesperrt).map((e) => mitName(e, e.id)) },
+    { titel: "Premium (vom Admin vergeben)", eintraege: mitId(premium).map((e) => mitName(e, e.id)) },
+    { titel: "Abos über Google Play", eintraege: mitId(abo).map((e) => mitName(e, e.id)) },
+    { titel: "Wünsche (neueste zuerst)", eintraege: mitId(wuensche) },
+    { titel: "Nutzer (neueste zuerst)", gesamt: konten.length, eintraege: nutzer },
+    { titel: "Öffentliche Fänge (neueste zuerst)", gesamt: faengeGesamt, eintraege: mitId(oeffentlich).map((e) => mitName(e, (e as Record<string, unknown>)["uid"])) },
+    { titel: "Private Fänge (neueste zuerst)", gesamt: privat.size, eintraege: privatListe },
+  ];
+  return adminDatenText(abschnitte, new Date());
+}
+
+export const austroAiAdmin = onRequest(
+  { region: "europe-west3", timeoutSeconds: 180, memory: "1GiB", maxInstances: 1 },
+  async (req, res) => {
+    if (req.method !== "POST") {
+      res.status(405).json({ fehler: "nur POST" });
+      return;
+    }
+    const t = await tokenPruefen(req.get("Authorization"));
+    if (t === null) {
+      res.status(401).json({ fehler: "anmelden" });
+      return;
+    }
+    if (!istAdmin(t)) {
+      res.status(403).json({ fehler: "nur Admin" });
+      return;
+    }
+    let verlauf;
+    try {
+      verlauf = chatPruefen(req.body).verlauf;
+    } catch (e) {
+      if (e instanceof Eingabefehler) {
+        res.status(400).json({ fehler: e.message });
+        return;
+      }
+      throw e;
+    }
+    try {
+      const daten = await adminDaten();
+      const antwort = await claude().messages.create({
+        model: KI_MODELL.value(),
+        max_tokens: 8000,
+        system: SYSTEM_ADMIN,
+        messages: nachrichten(verlauf, `<admin_daten>\n${daten}\n</admin_daten>`),
+        output_config: { effort: "medium" },
+        cache_control: { type: "ephemeral" },
+      });
+      if (antwort.stop_reason === "refusal") {
+        logger.info("KI hat abgelehnt (Admin)", { kategorie: antwort.stop_details?.category ?? null });
+        res.json({ antwort: "Dazu kann ich leider nichts sagen. Frag bitte anders." });
+        return;
+      }
+      const text = textAus(antwort);
+      if (!text) throw new Error(`Leere Antwort (${antwort.stop_reason})`);
+      res.json({ antwort: text });
+    } catch (e) {
+      kiFehler(e, res);
+    }
   },
 );

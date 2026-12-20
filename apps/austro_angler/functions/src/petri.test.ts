@@ -10,7 +10,7 @@ import {
   chatPruefen,
   fotoAntwortPruefen,
   fotoPruefen,
-  mitFallback,
+  oeffentlicheFaengeText,
   tagSchluessel,
 } from "./petri";
 
@@ -87,8 +87,41 @@ test("Tageslimit zählt nach Wiener Zeit", () => {
   assert.equal(tagSchluessel(new Date("2026-11-07T12:00:00Z")), "2026-11-07");
 });
 
-test("Fallback nur für Modelle, die ihn kennen", () => {
-  assert.ok(mitFallback("claude-opus-5-5"));
-  assert.ok(mitFallback("claude-sonnet-5-5"));
-  assert.ok(!mitFallback("claude-haiku-5-5"));
+test("Chat: Bundesland wird übernommen und begrenzt", () => {
+  const verlauf = [{ rolle: "nutzer", text: "Was beißt?" }];
+  assert.equal(chatPruefen({ verlauf, bundesland: " Tirol " }).bundesland, "Tirol");
+  assert.equal(chatPruefen({ verlauf }).bundesland, "");
+  assert.throws(() => chatPruefen({ verlauf, bundesland: "x".repeat(41) }), Eingabefehler);
+});
+
+test("Öffentliche Fänge: anonym und zusammengefasst", () => {
+  const datum = new Date("2026-12-01T18:00:00Z");
+  const f = (uid: string, fischId: string, laengeCm: number | null, koeder: string, gewaesser: string) => ({
+    uid,
+    fischId,
+    laengeCm,
+    koeder,
+    gewaesser,
+    datum,
+  });
+  const text = oeffentlicheFaengeText(
+    [
+      f("a", "hecht", 70, "Gummifisch", "Inn"),
+      f("b", "hecht", 90, "gummifisch", "Inn"),
+      f("c", "zander", null, "Wobbler", "Geheimteich"),
+      f("c", "zander", 55, "Wobbler", "Geheimteich"),
+    ],
+    "Oberösterreich",
+    30,
+  );
+  assert.match(text, /4 öffentliche Fänge von 3 Anglern in Oberösterreich, letzte 30 Tage/);
+  assert.match(text, /Hecht 2 \(Ø 80 cm, max 90 cm\)/);
+  assert.match(text, /Zander 2 \(Ø 55 cm, max 55 cm\)/);
+  assert.match(text, /Erfolgreiche Köder: Gummifisch \(2\)/);
+  assert.match(text, /Gewässer mit den meisten Fängen: Inn \(2\)/);
+  // Nur ein Angler: Köder und Gewässer bleiben geheim.
+  assert.ok(!text.includes("Wobbler"));
+  assert.ok(!text.includes("Geheimteich"));
+  assert.ok(!text.includes("uid"));
+  assert.equal(oeffentlicheFaengeText([], "Tirol", 30), "");
 });
