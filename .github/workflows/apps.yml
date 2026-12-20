@@ -88,9 +88,18 @@ jobs:
           flutter test
           flutter build apk --release
 
+      - name: TwelveUp prüfen und bauen
+        working-directory: apps/twelveup
+        run: |
+          flutter pub get
+          flutter analyze
+          flutter test
+          flutter build apk --release
+
       - name: APKs einsammeln
         run: |
           mkdir -p ausgabe
+          cp apps/twelveup/build/app/outputs/flutter-apk/app-release.apk ausgabe/TwelveUp.apk
           cp apps/austro_angler/build/app/outputs/flutter-apk/app-release.apk ausgabe/AustroAngler.apk
           cp apps/lernapp/build/app/outputs/flutter-apk/app-release.apk ausgabe/Lernfuchs.apk
 

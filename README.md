@@ -5,6 +5,7 @@ Android-Apps, gebaut mit Flutter, für Google Play.
 | App | Ordner | Inhalt |
 |---|---|---|
 | 🎣 **Austro Angler** | `apps/austro_angler` | Angel-App für ganz Österreich (über 22.000 Gewässer, Filter nach Bezirk und Ort), Schwerpunkt Braunau, mit Community |
+| 🔼 **TwelveUp** | `apps/twelveup` | Tester-Tausch für Googles 12-Tester-Regel: Schnelltest-Liste, 16-Tage-Liste, Gruppen à 16 Leute, Punkte, Chats (Demo-Modus bis Firebase eingerichtet ist) |
 | 🦊 **Lernfuchs** (Arbeitsname, pausiert) | `apps/lernapp` | Lern-App für Volksschule 1–4 und Mittelschule 1–4 |
 
 ## Testversion holen
