@@ -8,7 +8,7 @@
 <main>
 
 <h1>Datenschutzerklärung</h1>
-<p class="klein">Stand: 9. Oktober 2026</p>
+<p class="klein">Stand: 20. Dezember 2026</p>
 <p>Hier steht in einfachen Worten, welche Daten die App „Austro Angler“
 verarbeitet, wofür und welche Rechte du hast.</p>
 
@@ -38,6 +38,7 @@ verarbeitet, wofür und welche Rechte du hast.</p>
 <tr><td>Umwelt-Meldungen (Art, Beschreibung, Gewässer, Bundesland, Ort und Foto – freiwillig, @Nutzername)</td><td>Hinweise auf Fischsterben, Verschmutzung oder invasive Arten an das Team weitergeben</td><td>Nur der Betreiber</td></tr>
 <tr><td>Live-Wiegeliste bei Wettfischen (Name, Gewicht, Stückzahl, längster Fisch)</td><td>Rangliste beim Wettfischen</td><td>Alle angemeldeten Nutzer</td></tr>
 <tr><td>Ausrüstungs-Liste</td><td>Dein Ausrüstungs-Tagebuch</td><td>Nur du</td></tr>
+<tr><td>Fragen an Austro AI und Fotos zur Fischbestimmung (nur wenn du Austro AI verwendest)</td><td>Antwort der KI – wird nicht gespeichert, nur ein Zähler der Anfragen pro Tag (Tageslimit)</td><td>Niemand; die Anfrage geht nur zur Auswertung an Google Cloud / Claude (siehe 4.)</td></tr>
 <tr><td>Gemessene Wassertemperaturen, Fahrgemeinschafts-Angebote, Gewässer-Infos und Preisvorschläge</td><td>Community-Infos zu Gewässern und Angeltagen</td><td>Alle angemeldeten Nutzer (Infos und Preise erst nach Prüfung)</td></tr>
 </table>
 <p><b>Standort:</b> Die App fragt <b>nie</b> nach deinem GPS-Standort und
@@ -51,12 +52,33 @@ Startbildschirm-Widget.</p>
 Videos) und Galerie zu, wenn du selbst ein Foto oder Video auswählst. Für
 "Länge per Foto messen" wird das Foto nur auf dem Handy ausgewertet und
 nicht hochgeladen.</p>
+<p><b>Austro AI (KI-Angelguide):</b> Nur wenn du Austro AI verwendest und
+beim ersten Mal zustimmst, gehen deine Frage bzw. dein Foto zur Auswertung an
+das KI-Modell Claude (Anthropic), das wir über Google Cloud (Vertex AI) in der
+EU aufrufen. Mitgeschickt wird nur, was die KI für die Antwort braucht und was
+du in der App auch selbst siehst: Datum, Bundesland, selbst gewählter
+Heimatort, Wetter und Beißindex dort, Lieblingsfische, die Regeln deines
+Bundeslands und eine Zusammenfassung <b>deines eigenen</b> Fangbuchs. Dazu
+kommt eine <b>anonyme</b> Zusammenfassung der öffentlichen Fänge anderer im
+Bundesland (Fischarten, Längen, Köder und Gewässernamen, keine Namen, keine
+privaten Fänge, keine Fangorte). Über andere Nutzer erfährt die KI sonst
+nichts. Wir speichern Fragen, Antworten und Fotos nicht. Die KI kann sich
+irren; bei Regeln gelten Landesgesetz und Revierordnung.</p>
+<p><b>Admin-Werkzeug:</b> Der Betreiber kann im Admin-Bereich Austro AI
+Fragen zu den gespeicherten Daten stellen (z. B. zu Meldungen oder
+auffälligen Fängen), um die App zu betreuen und zu moderieren. Dafür werden
+die Daten, die der Betreiber ohnehin sehen darf, zur Auswertung an denselben
+Dienst (Google Cloud / Claude) übertragen. Die KI kann dabei nur lesen,
+nichts ändern.</p>
 <p><b>Keine Werbung, kein Tracking, kein Verkauf von Daten.</b></p>
 
 <h2>3. Rechtsgrundlagen</h2>
 <p>Wir verarbeiten deine Daten, um dir die App mit Konto bereitzustellen
 (Vertrag, Art. 6 Abs. 1 lit. b DSGVO). Moderation und Schutz vor Missbrauch
-erfolgen aufgrund berechtigter Interessen (Art. 6 Abs. 1 lit. f DSGVO).</p>
+erfolgen aufgrund berechtigter Interessen (Art. 6 Abs. 1 lit. f DSGVO).
+Austro AI verwendest du freiwillig mit deiner Einwilligung (Art. 6 Abs. 1
+lit. a DSGVO); du kannst sie jederzeit widerrufen, indem du Austro AI nicht
+mehr verwendest.</p>
 
 <h2>4. Dienstleister</h2>
 <ul>
@@ -65,6 +87,12 @@ Dublin 4, Irland): Anmeldung (Firebase Authentication) und Datenbank
 (Cloud Firestore). Google verarbeitet die Daten in unserem Auftrag; dabei
 kann eine Übermittlung in die USA stattfinden (EU-US Data Privacy Framework
 und Standardvertragsklauseln). <a href="https://firebase.google.com/support/privacy">Datenschutz bei Firebase</a></li>
+<li><b>Google Cloud Vertex AI</b> (Google Ireland Ltd.) mit dem KI-Modell
+<b>Claude</b> von Anthropic: Antworten und Fischbestimmung von Austro AI. Die
+Anfragen werden in der EU verarbeitet (Vertex-AI-Region „eu“); Google
+verarbeitet sie in unserem Auftrag. Bei deinen Fragen werden keine
+E-Mail-Adresse und kein Nutzername übertragen.
+<a href="https://cloud.google.com/terms/cloud-privacy-notice">Datenschutz bei Google Cloud</a></li>
 <li><b>Open-Meteo</b> (Schweiz): Wetter, Abfluss und Beißzeit. Es werden nur
 die Koordinaten der Gewässer bzw. des von dir gewählten Ortes übertragen,
 keine Kontodaten. <a href="https://open-meteo.com/en/terms">Bedingungen</a></li>
