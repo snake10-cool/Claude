@@ -125,7 +125,7 @@ class _BestimmungScreenState extends State<BestimmungScreen> {
               onPressed: () => Navigator.of(context).push(MaterialPageRoute(
                   builder: (_) => const PetriFotoScreen())),
               icon: const Icon(Icons.photo_camera_outlined),
-              label: const T('Mit Foto bestimmen (Petri-KI)'),
+              label: const T('Mit Foto bestimmen (Austro AI)'),
             ),
             const SizedBox(height: 12),
           ],

@@ -54,7 +54,7 @@ class _StatistikScreenState extends State<StatistikScreen> {
                 Card(
                   child: ListTile(
                     leading: const Text('🎣', style: TextStyle(fontSize: 28)),
-                    title: const T('Petri, werte mein Fangbuch aus'),
+                    title: const T('Austro AI, werte mein Fangbuch aus'),
                     subtitle: const T('Die KI sucht Muster in deinen Fängen'),
                     trailing: const Icon(Icons.auto_awesome_outlined),
                     onTap: () => Navigator.of(context).push(MaterialPageRoute(

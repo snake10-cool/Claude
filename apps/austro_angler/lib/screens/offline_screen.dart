@@ -122,7 +122,7 @@ class _OfflineScreenState extends State<OfflineScreen> {
                   const SizedBox(height: 8),
                   const Titel('📶 Nur mit Netz'),
                   const _Zeile('Wetter, Beißindex, Angelplaner', an: false),
-                  const _Zeile('Google-Karte, neue Feed-Beiträge, Petri-KI',
+                  const _Zeile('Google-Karte, neue Feed-Beiträge, Austro AI',
                       an: false),
                 ],
               ),

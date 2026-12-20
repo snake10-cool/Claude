@@ -141,7 +141,7 @@ class _HeuteScreenState extends State<HeuteScreen> {
   }
 }
 
-/// Einstieg zur Petri-KI.
+/// Einstieg zur Austro AI.
 class _PetriKarte extends StatelessWidget {
   const _PetriKarte();
 
@@ -153,7 +153,7 @@ class _PetriKarte extends StatelessWidget {
       child: ListTile(
         contentPadding: const EdgeInsets.fromLTRB(16, 6, 8, 6),
         leading: const Text('🎣', style: TextStyle(fontSize: 30)),
-        title: const T('Frag Petri – dein KI-Angelguide'),
+        title: const T('Frag Austro AI – dein KI-Angelguide'),
         subtitle: const T('Köder, Regeln, Taktik – oder Fisch per Foto bestimmen'),
         trailing: IconButton(
           tooltip: tr('Fisch per Foto bestimmen'),

@@ -308,7 +308,7 @@ class _LiveAngelnScreenState extends State<LiveAngelnScreen> {
                       frage: trx('Ich angle gerade am {}{}. Seit {} h {} min hatte ich {} Bisse und {} Fänge. Was soll ich jetzt probieren?', [s.gewaesser, s.koeder.isEmpty ? '' : trx(' mit {}', [s.koeder]), d.inHours, d.inMinutes % 60, s.zaehle(Ereignis.biss), s.zaehle(Ereignis.fang)]))));
             },
             icon: const Icon(Icons.auto_awesome_outlined),
-            label: const T('KI-Tipp von Petri'),
+            label: const T('KI-Tipp von Austro AI'),
           ),
         const SizedBox(height: 12),
         if (s.eintraege.isNotEmpty) ...[

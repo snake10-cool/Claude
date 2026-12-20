@@ -170,16 +170,16 @@ const neuigkeiten = <String, List<Neuigkeit>>{
         funktion: 'wrapped', ziel: 'wrapped'),
   ],
   '1.4': [
-    Neuigkeit('🎣', 'Petri-KI – dein KI-Angelguide',
-        'Frag alles rund ums Angeln. Petri kennt die Regeln, dein Fangbuch '
+    Neuigkeit('🎣', 'Austro AI – dein KI-Angelguide',
+        'Frag alles rund ums Angeln. Austro AI kennt die Regeln, dein Fangbuch '
             'und den heutigen Tag.',
         funktion: 'ki', ziel: 'petri'),
     Neuigkeit('📷', 'Fisch per Foto bestimmen',
-        'Foto machen – Petri erkennt die Art, die App zeigt Schonzeit und '
+        'Foto machen – Austro AI erkennt die Art, die App zeigt Schonzeit und '
             'Brittelmaß.',
         funktion: 'ki', ziel: 'petri_foto'),
-    Neuigkeit('🌊', 'Petri kennt jedes Gewässer',
-        'In der Gewässer-Ansicht: „Petri zu diesem Gewässer fragen“.',
+    Neuigkeit('🌊', 'Austro AI kennt jedes Gewässer',
+        'In der Gewässer-Ansicht: „Austro AI zu diesem Gewässer fragen“.',
         funktion: 'ki_gewaesser'),
     Neuigkeit('📅', 'Angelplaner',
         'Der beste Angeltag der Woche für deine Gewässer – mit Erinnerung.',

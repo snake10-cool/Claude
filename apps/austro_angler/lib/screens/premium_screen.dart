@@ -66,7 +66,7 @@ Future<bool> kiFotoGratis(BuildContext context) => gratisNutzen(context,
     erlaubt: (n, j) => kiFotoErlaubt(
         nutzungen: n, jetzt: j, premiumSchalter: true, premium: false),
     titel: '📷 KI-Grenze erreicht',
-    text: trx('Gratis erkennt Petri {}× pro Monat eine Fischart auf dem '
+    text: trx('Gratis erkennt Austro AI {}× pro Monat eine Fischart auf dem '
         'Foto. Mit Premium unbegrenzt.', [gratisKiFotoProMonat]));
 
 /// KI-Gewässerberater: gratis [gratisKiBeraterProWoche]× pro Woche.
@@ -75,7 +75,7 @@ Future<bool> kiBeraterGratis(BuildContext context) => gratisNutzen(context,
     erlaubt: (n, j) => kiBeraterErlaubt(
         nutzungen: n, jetzt: j, premiumSchalter: true, premium: false),
     titel: '🤖 KI-Grenze erreicht',
-    text: trx('Gratis kannst du Petri {}× pro Woche zu einem Gewässer '
+    text: trx('Gratis kannst du Austro AI {}× pro Woche zu einem Gewässer '
         'fragen. Mit Premium unbegrenzt – ab Montag geht es gratis weiter.',
         [gratisKiBeraterProWoche]));
 

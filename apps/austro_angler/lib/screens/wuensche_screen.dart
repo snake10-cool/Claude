@@ -11,6 +11,7 @@ import '../services/premium_abzeichen.dart';
 import '../services/fern_konfig.dart';
 import 'inhalte_admin_screen.dart';
 import 'funktionen_admin_screen.dart';
+import 'austro_ai_admin_screen.dart';
 import 'konten_admin_screen.dart';
 import '../i18n/sprache.dart';
 
@@ -671,6 +672,16 @@ class _SteuerungState extends State<_Steuerung> {
                 trailing: const Icon(Icons.chevron_right),
                 onTap: () => Navigator.of(context).push(MaterialPageRoute<void>(
                     builder: (_) => const KontenAdminScreen())),
+              ),
+            ),
+            Card(
+              child: ListTile(
+                leading: const Icon(Icons.auto_awesome_outlined),
+                title: const T('Austro AI (Admin)'),
+                subtitle: const T('Fragen zu allen Daten – nur lesen'),
+                trailing: const Icon(Icons.chevron_right),
+                onTap: () => Navigator.of(context).push(MaterialPageRoute<void>(
+                    builder: (_) => const AustroAiAdminScreen())),
               ),
             ),
             Card(

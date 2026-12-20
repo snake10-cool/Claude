@@ -180,7 +180,7 @@ class NeuScreen extends StatelessWidget {
   }
 }
 
-/// Großer Aufmacher: Petri-KI (1.4) oder Angel-Karriere (1.2).
+/// Großer Aufmacher: Austro AI (1.4) oder Angel-Karriere (1.2).
 class _Held extends StatelessWidget {
   const _Held({required this.ki});
 
@@ -203,12 +203,12 @@ class _Held extends StatelessWidget {
             Text(tr(ki ? 'DAS KI-UPDATE' : 'DAS GROSSE UPDATE'),
                 style: text.labelLarge
                     ?.copyWith(color: akzent, letterSpacing: 1.4)),
-            Text(tr(ki ? 'Petri – dein KI-Angelguide.' : 'Deine Angel-Karriere.'),
+            Text(tr(ki ? 'Austro AI – dein KI-Angelguide.' : 'Deine Angel-Karriere.'),
                 style: text.headlineMedium),
             const SizedBox(height: 6),
             Text(tr(ki
-                ? 'Frag Petri alles rund ums Angeln – Köder, Taktik, Regeln. Oder '
-                    'fotografier deinen Fang: Petri erkennt die Art und sagt dir '
+                ? 'Frag Austro AI alles rund ums Angeln – Köder, Taktik, Regeln. Oder '
+                    'fotografier deinen Fang: Austro AI erkennt die Art und sagt dir '
                     'gleich, ob sie heute geschont ist.'
                 : 'Ab sofort sammelst du Punkte für alles, was du am Wasser '
                     'erlebst und in der App lernst – vom Grünschnabel bis zum '
@@ -221,7 +221,7 @@ class _Held extends StatelessWidget {
                     child: FilledButton.icon(
                       onPressed: () => oeffnen(const PetriScreen()),
                       icon: const Icon(Icons.chat_bubble_outline),
-                      label: const T('Frag Petri'),
+                      label: const T('Frag Austro AI'),
                     ),
                   ),
                   const SizedBox(width: 10),

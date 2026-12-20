@@ -14,7 +14,7 @@ import 'konto.dart';
 import 'sonne.dart';
 import 'wetter.dart';
 
-/// Eine Nachricht im Chat mit Petri.
+/// Eine Nachricht im Chat mit Austro AI.
 typedef KiNachricht = ({bool vonMir, String text});
 
 /// Ergebnis der Foto-Bestimmung.
@@ -98,7 +98,7 @@ String? bildTyp(Uint8List b) {
   return null;
 }
 
-/// Petri-KI: Chat mit dem KI-Angelguide und Foto-Bestimmung. Läuft über die
+/// Austro AI: Chat mit dem KI-Angelguide und Foto-Bestimmung. Läuft über die
 /// Cloud Function „petri“ (Claude) – der Schlüssel liegt nur am Server.
 class PetriKi extends ChangeNotifier {
   PetriKi._();
@@ -139,7 +139,7 @@ class PetriKi extends ChangeNotifier {
     } else {
       final nutzer = konto?.nutzer;
       if (nutzer == null) {
-        throw const KiFehler('Melde dich an, um Petri zu fragen.',
+        throw const KiFehler('Melde dich an, um Austro AI zu fragen.',
             anmelden: true);
       }
       final http.Response r;
@@ -156,8 +156,8 @@ class PetriKi extends ChangeNotifier {
             )
             .timeout(const Duration(seconds: 110));
       } catch (e) {
-        debugPrint('Petri: $e');
-        throw const KiFehler('Keine Verbindung – Petri braucht Internet.');
+        debugPrint('Austro AI: $e');
+        throw const KiFehler('Keine Verbindung – Austro AI braucht Internet.');
       }
       status = r.statusCode;
       try {
@@ -176,17 +176,20 @@ class PetriKi extends ChangeNotifier {
             'Deine KI-Fragen für heute sind aufgebraucht – morgen geht’s weiter.');
       case 503:
         throw const KiFehler(
-            'Petri ist gerade ausgelastet. Probier es gleich nochmal.');
+            'Austro AI ist gerade ausgelastet. Probier es gleich nochmal.');
       default:
         throw const KiFehler('Das hat nicht geklappt. Probier es nochmal.');
     }
   }
 
-  /// Stellt Petri eine Frage. Frage und Antwort landen im [verlauf].
+  /// Stellt Austro AI eine Frage. Frage und Antwort landen im [verlauf].
   /// [kontext] wird nur beim ersten Mal im Chat gebaut und bleibt dann gleich.
+  /// [bundesland] (Name wie in den Fängen): Damit fasst der Server die
+  /// öffentlichen Fänge anderer im Bundesland anonym zusammen.
   Future<void> fragen(String frage,
       {required Konto? konto,
-      required FutureOr<String> Function() kontext}) async {
+      required FutureOr<String> Function() kontext,
+      String bundesland = ''}) async {
     final f = frage.trim();
     if (f.isEmpty || denkt) return;
     verlauf.add((vonMir: true, text: f));
@@ -202,6 +205,7 @@ class PetriKi extends ChangeNotifier {
       final d = await _senden(konto, {
         'modus': 'chat',
         'kontext': _kontext,
+        if (bundesland.isNotEmpty) 'bundesland': bundesland,
         'verlauf': [
           for (final n in schicken)
             {'rolle': n.vonMir ? 'nutzer' : 'petri', 'text': n.text},
@@ -216,7 +220,7 @@ class PetriKi extends ChangeNotifier {
       // Frage zurücknehmen, damit sie nochmal gestellt werden kann.
       verlauf.removeLast();
       if (e is KiFehler) rethrow;
-      debugPrint('Petri: $e');
+      debugPrint('Austro AI: $e');
       throw const KiFehler('Das hat nicht geklappt. Probier es nochmal.');
     } finally {
       denkt = false;
@@ -241,7 +245,7 @@ class PetriKi extends ChangeNotifier {
       rethrow;
     } catch (e) {
       // Unerwartete Antwort – lieber ein klarer Hinweis als ein Absturz.
-      debugPrint('Petri-Foto: $e');
+      debugPrint('Austro AI-Foto: $e');
       throw const KiFehler('Das hat nicht geklappt. Probier es nochmal.');
     } finally {
       notifyListeners();
@@ -260,7 +264,7 @@ const _sprachNamen = {
   'bg': 'Bulgarisch', 'sr': 'Serbisch', //
 };
 
-/// Sagt Petri, in welcher Sprache die App gerade läuft.
+/// Sagt Austro AI, in welcher Sprache die App gerade läuft.
 String _sprachHinweis() {
   final name = _sprachNamen[sprachCode];
   return name == null
@@ -274,7 +278,7 @@ const _wochentage = [
   'Sonntag', //
 ];
 
-/// Was Petri über den Tag, den Ort, die Regeln und das Fangbuch wissen soll.
+/// Was Austro AI über den Tag, den Ort, die Regeln und das Fangbuch wissen soll.
 /// Steht im Chat vor der ersten Frage.
 String kiKontext({
   required DateTime jetzt,
@@ -387,7 +391,7 @@ String kiKontext({
   return b.toString().trim();
 }
 
-/// Wetter und Beißindex heute am [ort] als kurzer Text für Petri – oder null.
+/// Wetter und Beißindex heute am [ort] als kurzer Text für Austro AI – oder null.
 Future<String?> kiWetter(LatLng ort, {DateTime? jetzt}) async {
   try {
     final j = jetzt ?? DateTime.now();
@@ -429,7 +433,7 @@ Future<String?> kiWetter(LatLng ort, {DateTime? jetzt}) async {
     ];
     return teile.join('; ');
   } catch (e) {
-    debugPrint('Petri-Wetter: $e');
+    debugPrint('Austro AI-Wetter: $e');
     return null;
   }
 }

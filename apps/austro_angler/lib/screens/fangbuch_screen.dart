@@ -22,6 +22,7 @@ import 'profil_screen.dart';
 import 'video.dart';
 import 'koeder_screen.dart';
 import 'ort_waehlen.dart';
+import 'petri_screen.dart';
 import 'premium_screen.dart';
 import 'statistik_screen.dart';
 import 'story_screen.dart';
@@ -522,12 +523,13 @@ class _FangFormularState extends State<FangFormular> {
   }
   bool _speichert = false;
 
-  /// Petri-KI bestimmt gerade die Art auf dem Foto.
+  /// Austro AI bestimmt gerade die Art auf dem Foto.
   bool _erkennt = false;
 
   Future<void> _artErkennen() async {
     final bild = _neuesFoto;
     if (bild == null || _erkennt) return;
+    if (!await kiEinwilligung(context) || !mounted) return;
     if (!await kiFotoGratis(context) || !mounted) return;
     final konto = KontoScope.of(context);
     setState(() => _erkennt = true);
@@ -538,12 +540,12 @@ class _FangFormularState extends State<FangFormular> {
       if (e.erkannt && f != null) {
         setState(() => _fischId = f.id);
         meldung(context,
-            trx('Petri erkennt: {} ({})', [f.name.split(' (').first, e.sicherheitText]));
+            trx('Austro AI erkennt: {} ({})', [f.name.split(' (').first, e.sicherheitText]));
       } else {
         meldung(
             context,
             e.hinweis.isEmpty
-                ? 'Petri erkennt auf dem Foto keinen Fisch.'
+                ? 'Austro AI erkennt auf dem Foto keinen Fisch.'
                 : e.hinweis);
       }
     } on KiFehler catch (e) {
@@ -896,7 +898,7 @@ class _FangFormularState extends State<FangFormular> {
                           child: CircularProgressIndicator(strokeWidth: 2))
                       : const Icon(Icons.auto_awesome_outlined),
                   label: Text(tr(_erkennt
-                      ? 'Petri schaut genau hin …'
+                      ? 'Austro AI schaut genau hin …'
                       : 'Fischart per KI erkennen')),
                 ),
               ),

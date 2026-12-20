@@ -26,7 +26,37 @@ const petriBeispiele = [
   'Tipps für meine Fischerprüfung',
 ];
 
-/// Petri-KI: Chat mit dem KI-Angelguide.
+/// Fragt beim ersten Mal, ob Fotos und Fragen an Austro AI gehen dürfen.
+/// Gibt true zurück, wenn der Nutzer zugestimmt hat (jetzt oder früher).
+Future<bool> kiEinwilligung(BuildContext context) async {
+  final speicher = SpeicherScope.of(context);
+  if (speicher.kiEinwilligung) return true;
+  final ok = await showDialog<bool>(
+    context: context,
+    builder: (context) => AlertDialog(
+      title: const T('Austro AI verwenden?'),
+      content: const T(
+          'Fotos und Fragen gehen zur Auswertung an Claude (Anthropic) über '
+          'Google Cloud in der EU. Mit dabei sind die Angaben, die Austro AI '
+          'für die Antwort braucht: Bundesland, Heimatort, Wetter, '
+          'Lieblingsfische und eine Zusammenfassung deines Fangbuchs. Mehr '
+          'dazu in der Datenschutzerklärung.'),
+      actions: [
+        TextButton(
+            onPressed: () => Navigator.pop(context, false),
+            child: const T('Abbrechen')),
+        FilledButton(
+            onPressed: () => Navigator.pop(context, true),
+            child: const T('Einverstanden')),
+      ],
+    ),
+  );
+  if (ok != true) return false;
+  await speicher.kiEinwilligen();
+  return true;
+}
+
+/// Austro AI: Chat mit dem KI-Angelguide.
 class PetriScreen extends StatefulWidget {
   const PetriScreen({super.key, this.frage});
 
@@ -59,7 +89,7 @@ class _PetriScreenState extends State<PetriScreen> {
     super.dispose();
   }
 
-  /// Was Petri wissen soll – angemeldet mit den Fängen aus der Cloud und dem
+  /// Was Austro AI wissen soll – angemeldet mit den Fängen aus der Cloud und dem
   /// Wetter am Heimatort.
   Future<String> _kontext() async {
     final s = SpeicherScope.of(context);
@@ -78,7 +108,7 @@ class _PetriScreenState extends State<PetriScreen> {
             .first
             .timeout(const Duration(seconds: 6));
       } catch (e) {
-        debugPrint('Petri-Fänge: $e');
+        debugPrint('Austro AI-Fänge: $e');
       }
     }
     final wetter =
@@ -107,8 +137,14 @@ class _PetriScreenState extends State<PetriScreen> {
     _eingabe.clear();
     _nachUnten();
     try {
+      if (!await kiEinwilligung(context) || !mounted) {
+        _eingabe.text = text;
+        return;
+      }
       await petriKi.fragen(text,
-          konto: KontoScope.of(context), kontext: _kontext);
+          konto: KontoScope.of(context),
+          kontext: _kontext,
+          bundesland: SpeicherScope.of(context).bundesland.name);
       _nachUnten();
     } on KiFehler catch (e) {
       if (!mounted) return;
@@ -122,13 +158,13 @@ class _PetriScreenState extends State<PetriScreen> {
 
   @override
   Widget build(BuildContext context) {
-    if (!funktionAn('ki')) return const FunktionAusSeite('Petri-KI');
+    if (!funktionAn('ki')) return const FunktionAusSeite('Austro AI');
     final konto = KontoScope.of(context);
     final angemeldet =
         konto?.angemeldet == true || PetriKi.testModus;
     return Scaffold(
       appBar: AppBar(
-        title: const T('Petri-KI'),
+        title: const T('Austro AI'),
         actions: [
           IconButton(
             tooltip: tr('Fisch per Foto bestimmen'),
@@ -204,7 +240,7 @@ class _Willkommen extends StatelessWidget {
                           T('KI-ANGELGUIDE',
                               style: text.labelMedium?.copyWith(
                                   color: akzent, letterSpacing: 1.3)),
-                          T('Frag Petri', style: text.headlineSmall),
+                          T('Frag Austro AI', style: text.headlineSmall),
                         ],
                       ),
                     ),
@@ -212,7 +248,7 @@ class _Willkommen extends StatelessWidget {
                 ),
                 const SizedBox(height: 10),
                 const T(
-                    'Petri kennt die Schonzeiten und Brittelmaße deines '
+                    'Austro AI kennt die Schonzeiten und Brittelmaße deines '
                     'Bundeslands, dein Fangbuch und den heutigen Tag. Frag '
                     'einfach drauflos – wie einen erfahrenen Angelfreund.'),
                 const SizedBox(height: 14),
@@ -238,7 +274,7 @@ class _Willkommen extends StatelessWidget {
         ),
         const SizedBox(height: 14),
         T(
-          'Petri ist eine KI und kann sich irren. Bei Regeln gelten das '
+          'Austro AI ist eine KI und kann sich irren. Bei Regeln gelten das '
           'Landesgesetz und die Revierordnung.',
           style: text.bodySmall,
         ),
@@ -325,7 +361,7 @@ class _Denkt extends StatelessWidget {
             child: CircularProgressIndicator(strokeWidth: 2.4),
           ),
           const SizedBox(width: 10),
-          T('Petri denkt nach …',
+          T('Austro AI denkt nach …',
               style: Theme.of(context).textTheme.bodyMedium),
         ],
       ),
@@ -369,7 +405,7 @@ class _Eingabe extends StatelessWidget {
                       textInputAction: TextInputAction.send,
                       onSubmitted: onSenden,
                       decoration: InputDecoration(
-                        hintText: tr('Frag Petri …'),
+                        hintText: tr('Frag Austro AI …'),
                         counterText: '',
                         isDense: true,
                       ),
@@ -423,14 +459,14 @@ class _AnmeldenLeiste extends StatelessWidget {
           onPressed: () => Navigator.of(context)
               .push(MaterialPageRoute(builder: (_) => const KontoScreen())),
           icon: const Icon(Icons.login),
-          label: const T('Anmelden, um Petri zu fragen'),
+          label: const T('Anmelden, um Austro AI zu fragen'),
         ),
       ),
     );
   }
 }
 
-/// Foto-Bestimmung: Foto aufnehmen oder wählen, Petri sagt, welcher Fisch
+/// Foto-Bestimmung: Foto aufnehmen oder wählen, Austro AI sagt, welcher Fisch
 /// das ist – die App ergänzt Schonzeit und Brittelmaß.
 class PetriFotoScreen extends StatefulWidget {
   const PetriFotoScreen({super.key, this.testBild});
@@ -470,7 +506,8 @@ class _PetriFotoScreenState extends State<PetriFotoScreen> {
   }
 
   Future<void> _bestimmen(Uint8List bild) async {
-    if (!mounted || !await kiFotoGratis(context) || !mounted) return;
+    if (!mounted || !await kiEinwilligung(context) || !mounted) return;
+    if (!await kiFotoGratis(context) || !mounted) return;
     final konto = KontoScope.of(context);
     setState(() {
       _bild = bild;
@@ -490,7 +527,7 @@ class _PetriFotoScreenState extends State<PetriFotoScreen> {
 
   @override
   Widget build(BuildContext context) {
-    if (!funktionAn('ki')) return const FunktionAusSeite('Petri-KI');
+    if (!funktionAn('ki')) return const FunktionAusSeite('Austro AI');
     final angemeldet = KontoScope.of(context)?.angemeldet == true ||
         PetriKi.testModus;
     final text = Theme.of(context).textTheme;
@@ -505,7 +542,7 @@ class _PetriFotoScreenState extends State<PetriFotoScreen> {
             T('Welcher Fisch ist das?', style: text.headlineSmall),
             const SizedBox(height: 6),
             Text(
-              trx('Mach ein Foto vom ganzen Fisch, am besten von der Seite. Petri erkennt {} heimische Arten – und die App sagt dir gleich, ob die Art heute bei dir geschont ist.', [fische.where((f) => !f.ausgestorben).length]),
+              trx('Mach ein Foto vom ganzen Fisch, am besten von der Seite. Austro AI erkennt {} heimische Arten – und die App sagt dir gleich, ob die Art heute bei dir geschont ist.', [fische.where((f) => !f.ausgestorben).length]),
             ),
             const SizedBox(height: 18),
           ] else
@@ -523,7 +560,7 @@ class _PetriFotoScreenState extends State<PetriFotoScreen> {
                 children: [
                   CircularProgressIndicator(),
                   SizedBox(height: 12),
-                  T('Petri schaut genau hin …'),
+                  T('Austro AI schaut genau hin …'),
                 ],
               ),
             ),
@@ -591,7 +628,7 @@ class FotoErgebnisKarte extends StatelessWidget {
     if (!e.erkannt || f == null) {
       return HinweisKarte(
         e.hinweis.isEmpty
-            ? 'Petri erkennt auf diesem Foto keinen Fisch. Versuch es mit '
+            ? 'Austro AI erkennt auf diesem Foto keinen Fisch. Versuch es mit '
                 'einem schärferen Foto von der Seite.'
             : e.hinweis,
         icon: Icons.help_outline,

@@ -86,7 +86,7 @@ class MehrScreen extends StatelessWidget {
               'Frag nach Schonzeit, Brittelmaß und Gewässer', () => _oeffnen(context,
                   const DarfIchScreen())),
           if (funktionAn('ki'))
-          _Eintrag(Icons.auto_awesome_outlined, 'Petri-KI ✨',
+          _Eintrag(Icons.auto_awesome_outlined, 'Austro AI ✨',
               'KI-Angelguide und Fischerkennung per Foto', () => _oeffnen(context,
                   const PetriScreen())),
           if (funktionAn('wrapped'))

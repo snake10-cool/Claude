@@ -597,7 +597,7 @@ class GewaesserDetail extends StatelessWidget {
                         frage: trx('Ich will heute am Gewässer „{}“ angeln ({}, {}, {}{}). Worauf soll ich gehen, und wie gehe ich es an?', [g.name, g.typ.name, g.ort, g.land.name, arten.isEmpty ? '' : trx('; Fischarten laut App: {}', [arten.join(', ')])]))));
               },
               icon: const Icon(Icons.auto_awesome_outlined),
-              label: const T('Petri zu diesem Gewässer fragen'),
+              label: const T('Austro AI zu diesem Gewässer fragen'),
             ),
           ],
           Fern('umwelt', child: Padding(

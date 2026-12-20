@@ -62,6 +62,9 @@ class Speicher extends ChangeNotifier {
   /// Einführung beim ersten Start schon gezeigt?
   bool einfuehrungGesehen = false;
 
+  /// Hat der Nutzer zugestimmt, dass Fotos und Fragen an Austro AI gehen?
+  bool kiEinwilligung = false;
+
   /// Digitale Fischerkarte (nur zur Übersicht, ersetzt nicht die amtliche).
   Map<String, String> fischerkarte = const {};
 
@@ -122,6 +125,7 @@ class Speicher extends ChangeNotifier {
     heimatLon = _prefs.getDouble('heimatLon');
     jungangler = _prefs.getBool('jungangler') ?? false;
     einfuehrungGesehen = _prefs.getBool('einfuehrung') ?? false;
+    kiEinwilligung = _prefs.getBool('kiEinwilligung') ?? false;
     // Neue Installationen starten im neuen Design, bisherige Nutzer behalten
     // ihr gewohntes, bis sie selbst umschalten.
     design = AppDesign.values.asNameMap()[_prefs.getString('design')] ??
@@ -269,6 +273,12 @@ class Speicher extends ChangeNotifier {
     darstellung = d;
     notifyListeners();
     await _prefs.setString('darstellung', d.name);
+  }
+
+  Future<void> kiEinwilligen() async {
+    kiEinwilligung = true;
+    notifyListeners();
+    await _prefs.setBool('kiEinwilligung', true);
   }
 
   Future<void> einfuehrungErledigt() async {

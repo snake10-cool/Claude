@@ -28,6 +28,7 @@ import 'package:austro_angler/services/karriere.dart';
 import 'package:austro_angler/services/angelplaner.dart';
 import 'package:austro_angler/services/abzeichen.dart';
 import 'package:austro_angler/screens/karriere_screen.dart';
+import 'package:austro_angler/screens/austro_ai_admin_screen.dart';
 import 'package:austro_angler/screens/petri_screen.dart';
 import 'package:austro_angler/screens/live_angeln_screen.dart';
 import 'package:austro_angler/screens/fangbuch_screen.dart';
@@ -465,7 +466,7 @@ void main() {
     }
   });
 
-  test('Petri-KI: Kontext enthält Tag, Regeln und Fangbuch', () {
+  test('Austro AI: Kontext enthält Tag, Regeln und Fangbuch', () {
     final k = kiKontext(
       jetzt: DateTime(2026, 11, 7, 18, 5),
       land: Bundesland.values.firstWhere((b) => b.name == 'Oberösterreich'),
@@ -497,7 +498,7 @@ void main() {
         'Monate: Okt (4); Köder: Gummifisch (4); Gewässer: Inn (4)'));
   });
 
-  test('Petri-KI: Foto-Ergebnis und Bildformat', () {
+  test('Austro AI: Foto-Ergebnis und Bildformat', () {
     final e = FotoErgebnis.ausJson({
       'erkannt': true,
       'fisch_id': 'zander',
@@ -520,7 +521,7 @@ void main() {
     expect(bildTyp(Uint8List.fromList([1, 2, 3, 4, 5])), isNull);
   });
 
-  testWidgets('Petri-KI: Frage, Antwort und Tageslimit', (tester) async {
+  testWidgets('Austro AI: Frage, Antwort und Tageslimit', (tester) async {
     fernKonfig.uebernehmen(FernDaten(ein: const {'ki'}));
     addTearDown(() => fernKonfig.uebernehmen(FernDaten()));
     final gesendet = <Map<String, dynamic>>[];
@@ -543,13 +544,25 @@ void main() {
         MaterialPageRoute(builder: (_) => const PetriScreen()));
     await tester.pumpAndSettle();
 
+    // Beim ersten Mal fragt die App, ob Fragen an die KI gehen dürfen.
     await tester.tap(find.text(petriBeispiele.first));
     await tester.pumpAndSettle();
+    expect(find.textContaining('Claude (Anthropic) über Google Cloud'),
+        findsOneWidget);
+    await tester.tap(find.text('Abbrechen'));
+    await tester.pumpAndSettle();
+    expect(gesendet, isEmpty);
+    await tester.tap(find.widgetWithText(ActionChip, petriBeispiele.first));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Einverstanden'));
+    await tester.pumpAndSettle();
+    expect(speicher.kiEinwilligung, isTrue);
     expect(find.textContaining('Gummifisch', findRichText: true), findsOneWidget);
     expect(find.text('Heute noch 19 KI-Fragen'), findsOneWidget);
     final erste = gesendet.single;
     expect(erste['modus'], 'chat');
     expect(erste['kontext'], contains('Bundesland:'));
+    expect(erste['bundesland'], speicher.bundesland.name);
     expect((erste['verlauf'] as List).single['text'], petriBeispiele.first);
 
     limit = true;
@@ -579,6 +592,29 @@ void main() {
         (_) async => (200, <String, dynamic>{'ergebnis': 'kaputt'});
     await expectLater(
         petriKi.fotoBestimmen(jpg, konto: null), throwsA(isA<KiFehler>()));
+  });
+
+  testWidgets('Austro AI (Admin): Frage und Fehler', (tester) async {
+    final gesendet = <Map<String, dynamic>>[];
+    var status = 200;
+    AustroAiAdminScreen.testServer = (body) async {
+      gesendet.add(body);
+      return (status, <String, dynamic>{'antwort': '3 neue Nutzer.'});
+    };
+    addTearDown(() => AustroAiAdminScreen.testServer = null);
+    await tester.pumpWidget(const MaterialApp(home: AustroAiAdminScreen()));
+    await tester.tap(find.text(austroAiAdminBeispiele.first));
+    await tester.pumpAndSettle();
+    expect(find.text('3 neue Nutzer.'), findsOneWidget);
+    expect((gesendet.single['verlauf'] as List).single['rolle'], 'nutzer');
+
+    status = 403;
+    await tester.enterText(find.byType(TextField), 'Und Meldungen?');
+    await tester.tap(find.byTooltip('Senden'));
+    await tester.pumpAndSettle();
+    expect(find.text('Nur für den Admin.'), findsOneWidget);
+    expect(find.widgetWithText(TextField, 'Und Meldungen?'), findsOneWidget);
+    expect((gesendet.last['verlauf'] as List).length, 3);
   });
 
   test('Angel-Karriere: Level, Ränge und Punkte', () {
