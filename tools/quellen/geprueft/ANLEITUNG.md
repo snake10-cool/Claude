@@ -35,7 +35,7 @@ Lieber 20 sichere als 200 geratene.
   `osm_id: null` und `lat`/`lon` nur, wenn eine Quelle die Koordinaten nennt
   (Quelle in `beleg_ort`), sonst `status: "offen"`.
 - `fischarten`: nur IDs aus `fisch_ids.txt`.
-- `stand`: Jahr der Angabe auf der Seite. Alte Preise (vor 2025) weglassen.
+- `stand`: Jahr der Angabe auf der Seite; ohne Datum `abgerufen 12/2026`. Alte Preise (vor 2025) weglassen.
 - Texte selbst formulieren, nicht abschreiben. Keine Privatpersonen: keine
   Namen, privaten Telefonnummern oder Mailadressen, nur Geschäfte und Vereine.
 - Die genaue Lage prüft danach `tools/gewaesser_pruefen.py` gegen die

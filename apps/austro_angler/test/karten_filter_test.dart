@@ -64,7 +64,10 @@ void main() {
     final daten = (jsonDecode(File('assets/daten/geprueft.json')
         .readAsStringSync()) as Map)['gewaesser'] as Map;
     final ids = {for (final f in fische) f.id};
-    final liste = {for (final g in alleGewaesser.liste) g.id: g};
+    final liste = {
+      for (final g in alleGewaesser.liste)
+        g.ausOsm ? '${g.id}|${g.bezirk}' : g.id: g,
+    };
     for (final id in daten.keys) {
       final g = liste[id];
       if (g == null) continue; // durch handgepflegten Eintrag ersetzt

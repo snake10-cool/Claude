@@ -86,7 +86,7 @@ class _KarteScreenState extends State<KarteScreen> {
     final gruppen = kartenGruppen(
       alleGewaesser.liste
           .where((g) =>
-              g.id != gewaehlt?.id &&
+              !identical(g, gewaehlt) &&
               _filter.passt(g, favorit: speicher.istFavorit(g.id))),
       ort: (g) => (g.position.latitude, g.position.longitude),
       zoom: _zoom,
@@ -114,7 +114,7 @@ class _KarteScreenState extends State<KarteScreen> {
   }
 
   Marker _pin(Gewaesser g) => Marker(
-        markerId: MarkerId(g.id),
+        markerId: MarkerId('${g.id}|${g.bezirk}'),
         position: LatLng(g.position.latitude, g.position.longitude),
         icon: BitmapDescriptor.defaultMarkerWithHue(_art(g).farbton),
         infoWindow: InfoWindow(
@@ -185,7 +185,7 @@ class _KarteScreenState extends State<KarteScreen> {
         LatLng(g.position.latitude, g.position.longitude), 13));
     await _punkteFuerAusschnitt();
     try {
-      await karte.showMarkerInfoWindow(MarkerId(g.id));
+      await karte.showMarkerInfoWindow(MarkerId('${g.id}|${g.bezirk}'));
     } catch (_) {}
   }
 

@@ -202,7 +202,8 @@ class AlleGewaesser extends ChangeNotifier {
 
     liste = [
       for (final g in [...geprueft.values, ...osm])
-        if (pruefung[g.id] case final Map<String, dynamic> p)
+        // Ein Fluss hat in jedem Bezirk einen Eintrag, oft mit gleicher ID.
+        if (pruefung[g.ausOsm ? '${g.id}|${g.bezirk}' : g.id] case final Map<String, dynamic> p)
           g.mitPruefung(p)
         else
           g,

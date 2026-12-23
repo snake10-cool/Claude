@@ -78,7 +78,9 @@ def main():
     roh = json.loads(gzip.decompress(
         (APP / 'assets/daten/gewaesser_at.json.gz').read_bytes()))
     bez, gem = roh['bezirke'], roh['gemeinden']
-    osm = {x[0]: x for x in roh['gewaesser']}
+    # Schlüssel „ID|Bezirk“: Ein Fluss hat in jedem Bezirk einen Eintrag.
+    osm = {f'{x[0]}|{bez[gem[x[5][0]][1] if x[5] else x[7]][0]}': x
+           for x in roh['gewaesser']}
     fische = set(re.findall(r"id: '([^']+)'",
                             (APP / 'lib/data/fische.dart').read_text()))
 
@@ -90,16 +92,13 @@ def main():
             if e.get('status') != 'geprueft':
                 offen += 1
                 continue
-            i, fehler = e.get('osm_id'), []
+            i, fehler = f"{e.get('osm_id')}|{e.get('bezirk')}", []
             if i not in osm:
-                fehler.append('keine OSM-ID aus der Liste')
+                fehler.append('OSM-ID mit diesem Bezirk nicht in der Liste')
             else:
                 x = osm[i]
-                b = bez[gem[x[5][0]][1] if x[5] else x[7]][0]
                 if norm(x[1]) != norm(e['name']):
                     fehler.append(f'Name in der Liste ist {x[1]}')
-                if b != e.get('bezirk'):
-                    fehler.append(f'Bezirk in der Liste ist {b}')
             for feld in ('kartenverkauf', 'fischarten', 'url', 'quelle',
                          'stand', 'beleg_ort'):
                 if not e.get(feld):
@@ -120,7 +119,7 @@ def main():
 
     hand = json.loads((ORDNER / 'hand.json').read_text()) \
         if (ORDNER / 'hand.json').exists() else {}
-    geo = geometrien(sorted(set(gut) | {h['osm_id'] for h in hand.values()}))
+    geo = geometrien(sorted({i.split('|')[0] for i in gut} | {h['osm_id'] for h in hand.values()}))
 
     aus = {}
     for hid, h in hand.items():
@@ -131,18 +130,22 @@ def main():
             continue
         aus[hid] = {'lat': punkt[0], 'lon': punkt[1]}
     for i, e in gut.items():
-        g, x = geo.get(i), osm[i]
+        g, x = geo.get(i.split('|')[0]), osm[i]
         if not g:
             weg.append(('lage', e['name'], ['OSM-Geometrie nicht gefunden']))
             continue
         punkt, m = lage(g, x[3], x[4])
-        if not punkt or m > 300 or norm(g['name']) != norm(x[1]):
+        if not punkt or m > 300 or norm(g['name']) not in {
+                norm(t) for t in [x[1], *x[1].split('/')]}:
             weg.append(('lage', e['name'], [f'Lage/Name passt nicht ({g["name"]}, '
                                             f'{m and round(m)} m)']))
             continue
+        jahr = re.search(r'20\d\d', str(e['stand']))
+        alt = (f'Angaben von {jahr[0]} – frag vor dem Fischen kurz nach.'
+               if jahr and int(jahr[0]) < 2025 else '')
         hinweis = ' '.join(t for t in (
             f"Gilt für: {e['abschnitt']}." if e.get('abschnitt') else '',
-            e.get('hinweis') or '') if t)
+            e.get('hinweis') or '', alt) if t)
         a = {'lat': punkt[0], 'lon': punkt[1], 'fische': e['fischarten'],
              'preise': [[p['art'], p['euro']] for p in e.get('preise') or []],
              'kauf': e['kartenverkauf'], 'quelle': e['quelle'],
