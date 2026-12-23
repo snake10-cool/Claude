@@ -47,7 +47,8 @@ void main() {
     expect(mattighofen.length, greaterThan(3));
 
     // Große Gewässer haben Fischarten aus Fachquellen.
-    final donau = alleGewaesser.liste.firstWhere((g) => g.name == 'Donau');
+    final donau = alleGewaesser.liste
+        .firstWhere((g) => g.name == 'Donau' && !g.geprueft);
     expect(donau.fischQuelle, FischQuelle.bekannt);
     expect(donau.fischarten, contains('huchen'));
 
