@@ -103,6 +103,8 @@ def main():
                          'stand', 'beleg_ort'):
                 if not e.get(feld):
                     fehler.append(f'{feld} fehlt')
+            if len(set(e.get('fischarten') or [])) == 1:
+                fehler.append('nur eine Fischart belegt')
             if fremd := set(e.get('fischarten') or []) - fische:
                 fehler.append(f'unbekannte Fische {fremd}')
             if not str(e.get('url', '')).startswith('http'):

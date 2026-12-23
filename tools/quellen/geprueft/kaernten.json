@@ -1,0 +1,789 @@
+[
+ {
+  "osm_id": "w123593412",
+  "name": "Drau",
+  "bezirk": "Klagenfurt-Land",
+  "status": "geprueft",
+  "fischarten": [
+   "aesche",
+   "bachforelle",
+   "bachsaibling",
+   "barbe",
+   "brachse",
+   "hecht",
+   "huchen",
+   "karpfen",
+   "nase",
+   "regenbogenforelle",
+   "schleie",
+   "seeforelle",
+   "seesaibling",
+   "wels",
+   "zander",
+   "reinanke",
+   "frauennerfling",
+   "aalrutte",
+   "rotauge",
+   "rotfeder",
+   "aitel",
+   "flussbarsch"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte",
+    "euro": 250
+   },
+   {
+    "art": "Tageskarte",
+    "euro": 20
+   }
+  ],
+  "kartenverkauf": "BP-Tankstelle Ferlach, Gasthaus Plasch (Ressnig/Ferlach), Fischertreff Falle Klagenfurt (Völkermarkter Straße 144)",
+  "bewirtschafter": "Kärntner Fischereivereinigung (KFV)",
+  "abschnitt": "Vom Kraftwerk Ferlach (etwa 150 m unterhalb) bis zur Mündung des Freibachs im Stauraum Annabrücke",
+  "hinweis": "Die Karte gilt nur für dieses KFV-Revier, nicht für die ganze Drau im Bezirk. Tageskarten vom 15. Februar bis 30. November. Huchen und Nase werden zurückgesetzt. Guntschacher Au vom 1. Jänner bis 31. Juli gesperrt.",
+  "beschreibung": "Gestaute Drau südlich von Klagenfurt mit Salmoniden, Weißfischen und Raubfischen. Die KFV gibt hier Tages- und Jahreskarten aus.",
+  "url": "https://www.kaerntner-fischerei.at/pachtgewaesser/",
+  "quelle": "kaerntner-fischerei.at",
+  "stand": "2026",
+  "beleg_ort": "Gemeinden Maria Rain, Ebenthal, Ferlach und St. Margareten im Rosental laut Revierbeschreibung"
+ },
+ {
+  "osm_id": "r1734678",
+  "name": "Ressnigteich",
+  "bezirk": "Klagenfurt-Land",
+  "status": "geprueft",
+  "fischarten": [
+   "zander",
+   "hecht",
+   "karpfen",
+   "regenbogenforelle",
+   "schleie",
+   "rotauge",
+   "rotfeder",
+   "aitel",
+   "flussbarsch"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte (gilt auch für das Drau-Revier der KFV)",
+    "euro": 250
+   }
+  ],
+  "kartenverkauf": "KFV-Jahreskarte über die Kärntner Fischereivereinigung und den Fischertreff Falle Klagenfurt",
+  "bewirtschafter": "Kärntner Fischereivereinigung (KFV)",
+  "abschnitt": "",
+  "hinweis": "Keine Tageskarten, nur für Inhaber der KFV-Jahreskarte.",
+  "beschreibung": "Vereinsteich bei Ferlach mit Zander, Hecht und Karpfen. Gefischt wird hier nur mit der Jahreskarte.",
+  "url": "https://www.kaerntner-fischerei.at/pachtgewaesser/",
+  "quelle": "kaerntner-fischerei.at",
+  "stand": "2026",
+  "beleg_ort": "Grundstück 129/1, KG Unterferlach"
+ },
+ {
+  "osm_id": "w431879092",
+  "name": "Vorfluter Kleine Drau",
+  "bezirk": "Klagenfurt-Land",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "aalrutte",
+   "koppe"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte (KFV)",
+    "euro": 250
+   }
+  ],
+  "kartenverkauf": "KFV-Jahreskarte über die Kärntner Fischereivereinigung",
+  "bewirtschafter": "Kärntner Fischereivereinigung (KFV)",
+  "abschnitt": "Vom Hafen Seidolach bis zum Dükereinlauf unter der Drau nahe der Rottensteiner Brücke",
+  "hinweis": "Nur für Inhaber der KFV-Jahreskarte, keine Tageskarten. Nur mit der Fliegenrute, Bachforellen werden zurückgesetzt.",
+  "beschreibung": "Begleitgerinne der Drau, das als Aufzuchtgewässer dient. Fliegenfischen auf Bachforellen mit strengen Regeln.",
+  "url": "https://www.kaerntner-fischerei.at/pachtgewaesser/",
+  "quelle": "kaerntner-fischerei.at",
+  "stand": "2026",
+  "beleg_ort": "Hafen Seidolach und Rottensteiner Brücke, Bezirk Klagenfurt-Land"
+ },
+ {
+  "osm_id": "r3144321",
+  "name": "Weißensee",
+  "bezirk": "Spittal an der Drau",
+  "status": "geprueft",
+  "fischarten": [
+   "seeforelle",
+   "bachforelle",
+   "regenbogenforelle",
+   "seesaibling",
+   "zander",
+   "hecht",
+   "schleie",
+   "karpfen",
+   "reinanke",
+   "flussbarsch",
+   "aitel"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte (ohne Gästekarte)",
+    "euro": 43
+   },
+   {
+    "art": "Tageskarte (mit Gästekarte)",
+    "euro": 40
+   },
+   {
+    "art": "2-Tageskarte (ohne Gästekarte)",
+    "euro": 75
+   },
+   {
+    "art": "Wochenkarte (ohne Gästekarte)",
+    "euro": 92
+   },
+   {
+    "art": "Wochenkarte (mit Gästekarte)",
+    "euro": 87
+   },
+   {
+    "art": "2-Wochenkarte (ohne Gästekarte)",
+    "euro": 118
+   },
+   {
+    "art": "Monatskarte (ohne Gästekarte)",
+    "euro": 133
+   },
+   {
+    "art": "Tageskarte Jugend 12–15",
+    "euro": 25
+   }
+  ],
+  "kartenverkauf": "Weissensee Information Techendorf, Hotel Neusacherhof (Neusach 1), Gasthaus Wassermann (Stockenboi); online für Inhaber der Kärntner Jahresfischerkarte",
+  "bewirtschafter": "Agrargemeinschaft und Weissensee Information, Techendorf 78",
+  "abschnitt": "",
+  "hinweis": "Preise 2027 als Fischergastkarte inklusive Landesabgabe. Saison 2027 vom 1. Mai bis 20. November. Fischarten aus den Richtlinien 2026 und der Fischereiseite auf weissensee.com.",
+  "beschreibung": "Eine Karte gilt für den ganzen See, Reviergrenzen gibt es nicht. Laut Betreibern leben hier 22 Fischarten.",
+  "url": "https://www.weissensee.com/PDFs/WS/Fischerkartenpreise_2027.pdf",
+  "quelle": "weissensee.com",
+  "stand": "2027",
+  "beleg_ort": "Techendorf und Neusach, Gemeinde Weißensee"
+ },
+ {
+  "osm_id": "w29881083",
+  "name": "Klopeiner See",
+  "bezirk": "Völkermarkt",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "graskarpfen",
+   "schleie",
+   "wels",
+   "hecht",
+   "zander",
+   "aal",
+   "flussbarsch",
+   "aitel",
+   "reinanke"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 32
+   },
+   {
+    "art": "Tageskarte Jugend",
+    "euro": 15
+   },
+   {
+    "art": "Wochenkarte",
+    "euro": 85
+   },
+   {
+    "art": "Wochenkarte Jugend",
+    "euro": 32
+   },
+   {
+    "art": "4-Wochenkarte",
+    "euro": 140
+   },
+   {
+    "art": "4-Wochenkarte Jugend",
+    "euro": 56
+   },
+   {
+    "art": "Jahreskarte",
+    "euro": 300
+   },
+   {
+    "art": "Jahreskarte Jugend",
+    "euro": 130
+   }
+  ],
+  "kartenverkauf": "Gemeindeamt St. Kanzian (Bürgerservice), KSL Tourismus (Schulstraße 10), Tankstelle Jakosch, Miki's Angelshop Völkermarkt, Zoo- und Angelsport Geiger St. Gertraud",
+  "bewirtschafter": "Gemeinde St. Kanzian am Klopeiner See",
+  "abschnitt": "",
+  "hinweis": "Ohne Kärntner Jahresfischerkarte kommt die Landesabgabe dazu (8 € für Tag und Woche, 17 € für 4 Wochen). Saison 1. April bis 15. November, Reinanke nur bis 30. Juni. Auch Störe sind besetzt.",
+  "beschreibung": "Warmer Badesee, den die Gemeinde selbst bewirtschaftet. Karten gibt es beim Gemeindeamt und in Angelshops der Umgebung.",
+  "url": "https://kanzian.at/Info_Service/Informationen/Fischen_am_Klopeiner_See",
+  "quelle": "kanzian.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Gemeinde St. Kanzian am Klopeiner See"
+ },
+ {
+  "osm_id": "w29880313",
+  "name": "Kleinsee",
+  "bezirk": "Völkermarkt",
+  "status": "geprueft",
+  "fischarten": [
+   "hecht",
+   "wels",
+   "zander",
+   "karpfen",
+   "schleie",
+   "reinanke"
+  ],
+  "preise": [],
+  "kartenverkauf": "Gasthof Pension Nachbar, Steinerberg 1, 9122 St. Kanzian",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Preise in den gelesenen Quellen nicht gefunden. Kartenstelle laut Gemeinde, Fischarten laut kaernten.at (Seite Klopeiner See). Bewirtschafter dort nicht genannt.",
+  "beschreibung": "Kleiner, bis zu 9 m tiefer See nahe dem Klopeiner See. Karten verkauft ein Gasthof am Steinerberg, nicht das Gemeindeamt.",
+  "url": "https://kanzian.at/Info_Service/Informationen/Fischen_am_Klopeiner_See",
+  "quelle": "kanzian.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "St. Kanzian am Klopeiner See"
+ },
+ {
+  "osm_id": "w29960039",
+  "name": "Gail (Revier Gail-Ost)",
+  "bezirk": "Villach-Land",
+  "status": "geprueft",
+  "fischarten": [
+   "aitel",
+   "aesche",
+   "bachforelle",
+   "huchen",
+   "nase",
+   "regenbogenforelle"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte Gäste",
+    "euro": 78
+   },
+   {
+    "art": "Tageskarte Mitglieder",
+    "euro": 66
+   },
+   {
+    "art": "Jahreskarte",
+    "euro": 650
+   },
+   {
+    "art": "Jahreskarte Jugend",
+    "euro": 190
+   }
+  ],
+  "kartenverkauf": "Vereinslokal Cafe am Eck, Rosentalstraße 12, 9586 Fürnitz (Montag bis Samstag 9–16 Uhr)",
+  "bewirtschafter": "VÖAFV, Verein Gail-Ost",
+  "abschnitt": "Beide Ufer von der Gemeindegrenze Arnoldstein/Finkenstein (KG Hart/Fürnitz) bis zur alten Müllnerer Straßenbrücke, etwa 3,5 km, ohne Seitengewässer",
+  "hinweis": "Nur Fliegenfischen, kein Nachtfischen, Huchen dürfen nicht entnommen werden. Tageskarten von Mitte April bis 30. November.",
+  "beschreibung": "Salmonidenstrecke an der unteren Gail bei Fürnitz. Sie gehört dem Verband der Österreichischen Arbeiter-Fischerei-Vereine.",
+  "url": "https://www.fischundwasser.at/reviere/gail-ost-salmoniden/",
+  "quelle": "fischundwasser.at",
+  "stand": "2027",
+  "beleg_ort": "Gemeindegrenze Arnoldstein/Finkenstein, Fürnitz, Müllnern"
+ },
+ {
+  "osm_id": "w181070710",
+  "name": "Millstätter See",
+  "bezirk": "Spittal an der Drau",
+  "status": "geprueft",
+  "fischarten": [
+   "reinanke",
+   "seesaibling",
+   "hecht",
+   "karpfen",
+   "seeforelle",
+   "aalrutte",
+   "flussbarsch"
+  ],
+  "preise": [],
+  "kartenverkauf": "Ausgabestellen rund um den See; digital über renke.at",
+  "bewirtschafter": "Fischereiverband Millstätter See (Pächter der ÖBf für den größeren Teil), Fischerei Soravia und weitere private Seelehen",
+  "abschnitt": "Karten von Fischereiverband und Fischerei Soravia gelten zusammen für rund 70 % der Seefläche",
+  "hinweis": "Der See ist in Seelehen geteilt, die Karte gilt nicht überall. Es gibt Tages-, 2-Tages-, Wochen-, 2-Wochen- und Saisonkarten; aktuelle Preise waren in den gelesenen Seiten nicht angegeben. Fischarten aus weiteren meinbezirk.at-Berichten (2017, 2019, 2023).",
+  "beschreibung": "Bis zu 142 m tiefer See mit der Renke als Hauptfisch. Verpachtet ist er in mehreren Seelehen.",
+  "url": "https://www.meinbezirk.at/spittal/c-wirtschaft/keine-preiserhoehung-der-erlaubnisscheine_a5953024",
+  "quelle": "meinbezirk.at",
+  "stand": "2023",
+  "beleg_ort": "Millstatt, Seeboden, Spittal, Ferndorf und Radenthein als Verbandsgemeinden"
+ },
+ {
+  "osm_id": "w136893407",
+  "name": "St. Andräer See",
+  "bezirk": "Wolfsberg",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "zander",
+   "schleie",
+   "hecht",
+   "graskarpfen",
+   "wels"
+  ],
+  "preise": [],
+  "kartenverkauf": "Hauptkasse der Freizeitanlage St. Andräer See, Tageskarten zuletzt täglich um 9 und 16 Uhr (2024)",
+  "bewirtschafter": "Freizeitanlage St. Andräer See, Stadtgemeinde St. Andrä",
+  "abschnitt": "",
+  "hinweis": "Aktuelle Preise nicht gefunden (die letzten bekannten sind von 2023). Karte oder Anmeldung ist vor dem Fischen nötig. Auch Störe sind besetzt. Fischarten aus 2022, Kartenverkauf aus einem Bericht vom Februar 2024.",
+  "beschreibung": "Badesee der Stadtgemeinde mit Karpfen, Zander und Wels. Tages- und Jahreskarten gibt es direkt an der Anlage.",
+  "url": "https://www.meinbezirk.at/lavanttal/c-lokales/petrijuenger-koennen-ihre-ruten-wieder-auswerfen_a5149513",
+  "quelle": "meinbezirk.at",
+  "stand": "2024",
+  "beleg_ort": "St. Andrä im Lavanttal"
+ },
+ {
+  "osm_id": "w156342879",
+  "name": "Möll",
+  "bezirk": "Spittal an der Drau",
+  "status": "offen",
+  "fischarten": [
+   "aesche",
+   "bachforelle",
+   "regenbogenforelle",
+   "huchen"
+  ],
+  "preise": [],
+  "kartenverkauf": "Gut Aichenegg für sein eigenes Revier (höchstens 6 Fischer pro Tag); Landgut Moserhof organisiert für Gäste Karten für mehrere Abschnitte",
+  "bewirtschafter": "Gut Aichenegg im oberen Mölltal, weitere Reviere mit anderen Bewirtschaftern",
+  "abschnitt": "Revier Gut Aichenegg im oberen Mölltal sowie einzelne Abschnitte bei Flattach und beim Landgut Moserhof",
+  "hinweis": "Die Möll ist in viele Reviere geteilt, genaue Grenzen vorher beim Verkäufer erfragen. Preise nicht gefunden. Forelle und Äsche 1. Mai bis Mitte November, Huchen 1. Februar bis 31. Mai geschont.",
+  "beschreibung": "Fliegenfischerfluss mit wild aufwachsenden Forellen und kräftigen Äschen. Karten laufen über Gutsbetriebe und Gastgeber im Tal.",
+  "url": "https://www.kaernten.at/fileadmin/user_upload/Touris/Clippings/Nationalpark_Hohe_Tauern/Sommer_2026/CH_PetriHeil_ER_Fischen.pdf",
+  "quelle": "kaernten.at",
+  "stand": "2026",
+  "beleg_ort": "Mölltal, Flattach",
+  "offen_weil": "Reviergrenzen nicht belegt"
+ },
+ {
+  "osm_id": "w817340119",
+  "name": "Keutschacher See",
+  "bezirk": "Klagenfurt-Land",
+  "status": "geprueft",
+  "fischarten": [
+   "reinanke",
+   "seeforelle",
+   "hecht",
+   "wels",
+   "aal",
+   "aitel",
+   "brachse",
+   "bitterling",
+   "guester",
+   "karausche",
+   "karpfen",
+   "laube",
+   "rotauge",
+   "rotfeder",
+   "schleie",
+   "silberkarpfen",
+   "flussbarsch",
+   "zander",
+   "forellenbarsch"
+  ],
+  "preise": [],
+  "kartenverkauf": "Tourismusbüro Keutschach am See",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Preise in den gelesenen Quellen nicht gefunden. Kartenstelle laut kaernten.at, Fischarten laut Wikipedia-Artikel Keutschacher See. Die Fischereirechte sind privat.",
+  "beschreibung": "Größter See im Keutschacher Seental mit 19 nachgewiesenen Fischarten. Die Fischerkarte gibt es im Tourismusbüro.",
+  "url": "https://www.kaernten.at/seen/keutschacher-seen-tal/",
+  "quelle": "kaernten.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Keutschach am See"
+ },
+ {
+  "osm_id": "w22725795",
+  "name": "Hafnersee",
+  "bezirk": "Klagenfurt-Land",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "Tourismusbüro Keutschach am See",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Laut kaernten.at 19 Fischarten, aber ohne Liste. Es fehlt die Artenliste.",
+  "beschreibung": "",
+  "url": "https://www.kaernten.at/seen/keutschacher-seen-tal/",
+  "quelle": "kaernten.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Keutschach am See"
+ },
+ {
+  "osm_id": "w20576571",
+  "name": "Rauschelesee",
+  "bezirk": "Klagenfurt-Land",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "Tourismusbüro Keutschach am See",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Fischarten und Preise nicht belegt. Es fehlt die Artenliste.",
+  "beschreibung": "",
+  "url": "https://www.kaernten.at/seen/keutschacher-seen-tal/",
+  "quelle": "kaernten.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Keutschach am See"
+ },
+ {
+  "osm_id": "w200400407",
+  "name": "Drau",
+  "bezirk": "Völkermarkt",
+  "status": "offen",
+  "fischarten": [
+   "karpfen"
+  ],
+  "preise": [],
+  "kartenverkauf": "Rechtes Ufer: Miki's Angelshop Völkermarkt; linkes Ufer: Kommunalgesellschaft Völkermarkt GmbH",
+  "bewirtschafter": "Mehrere Fischereiberechtigte, darunter die Stadtgemeinde Völkermarkt",
+  "abschnitt": "",
+  "hinweis": "Es fehlen vollständige Artenliste, Preise und genaue Reviergrenzen. Karpfen ist durch den Besatz 2018 belegt (meinbezirk.at).",
+  "beschreibung": "",
+  "url": "https://kanzian.at/Info_Service/Informationen/Fischen_am_Klopeiner_See",
+  "quelle": "kanzian.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Drau bei Völkermarkt"
+ },
+ {
+  "osm_id": "r2896390",
+  "name": "Völkermarkter Stausee",
+  "bezirk": "Völkermarkt",
+  "status": "offen",
+  "fischarten": [
+   "karpfen"
+  ],
+  "preise": [],
+  "kartenverkauf": "Rechtes Ufer: Miki's Angelshop Völkermarkt; linkes Ufer: Kommunalgesellschaft Völkermarkt GmbH",
+  "bewirtschafter": "Mehrere Fischereiberechtigte, darunter die Stadtgemeinde Völkermarkt",
+  "abschnitt": "",
+  "hinweis": "Es fehlen vollständige Artenliste, Preise und genaue Reviergrenzen. Karpfen ist durch den Besatz 2018 belegt (meinbezirk.at).",
+  "beschreibung": "",
+  "url": "https://kanzian.at/Info_Service/Informationen/Fischen_am_Klopeiner_See",
+  "quelle": "kanzian.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Drau bei Völkermarkt"
+ },
+ {
+  "osm_id": "w29359891",
+  "name": "Kleinkirchheimerbach",
+  "bezirk": "Spittal an der Drau",
+  "status": "offen",
+  "fischarten": [
+   "bachforelle",
+   "regenbogenforelle"
+  ],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "ÖBf, Forstbetrieb Kärnten-Lungau",
+  "abschnitt": "",
+  "hinweis": "Nur ein mehrjähriges Pachtangebot gefunden, kein Verkauf von Tages- oder Jahreskarten.",
+  "beschreibung": "",
+  "url": "https://www.bundesforste.at/leistungen/fischerei/angebote/fisch/kleinkirchheimerbach-nr-206.html",
+  "quelle": "bundesforste.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "ÖBf-Revier Nr. 206 Kleinkirchheimerbach"
+ },
+ {
+  "osm_id": "w29948878",
+  "name": "Pressegger See",
+  "bezirk": "Hermagor",
+  "status": "offen",
+  "fischarten": [
+   "hecht",
+   "wels",
+   "aitel",
+   "bitterling",
+   "brachse",
+   "karpfen",
+   "laube",
+   "rotauge",
+   "rotfeder",
+   "schleie",
+   "flussbarsch",
+   "zander"
+  ],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Rechte in Privatbesitz, keine Kartenstelle belegt.",
+  "beschreibung": "",
+  "url": "https://de.wikipedia.org/wiki/Pressegger_See",
+  "quelle": "de.wikipedia.org",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Hermagor-Pressegger See"
+ },
+ {
+  "osm_id": "r17284687",
+  "name": "Forstsee",
+  "bezirk": "Klagenfurt-Land",
+  "status": "offen",
+  "fischarten": [
+   "hecht",
+   "wels",
+   "karpfen",
+   "zander",
+   "brachse",
+   "laube",
+   "rotfeder",
+   "rotauge",
+   "schleie",
+   "flussbarsch"
+  ],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "Fischereigemeinschaft Forstsee",
+  "abschnitt": "",
+  "hinweis": "Kein Kartenverkauf für Gäste belegt.",
+  "beschreibung": "",
+  "url": "https://de.wikipedia.org/wiki/Forstsee",
+  "quelle": "de.wikipedia.org",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Techelsberg am Wörther See"
+ },
+ {
+  "osm_id": "w29879844",
+  "name": "Turnersee",
+  "bezirk": "Völkermarkt",
+  "status": "offen",
+  "fischarten": [
+   "hecht",
+   "wels",
+   "guester",
+   "karpfen"
+  ],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Fischen mit Lizenz ist laut Wikipedia erlaubt, Kartenstelle und Preise fehlen.",
+  "beschreibung": "",
+  "url": "https://de.wikipedia.org/wiki/Turnersee",
+  "quelle": "de.wikipedia.org",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "St. Kanzian am Klopeiner See"
+ },
+ {
+  "osm_id": "w180875801",
+  "name": "Hörzendorfer See",
+  "bezirk": "St. Veit an der Glan",
+  "status": "offen",
+  "fischarten": [
+   "karpfen",
+   "zander",
+   "hecht",
+   "forellenbarsch",
+   "sonnenbarsch"
+  ],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Kartenstelle und Preise fehlen.",
+  "beschreibung": "",
+  "url": "https://de.wikipedia.org/wiki/H%C3%B6rzendorfer_See",
+  "quelle": "de.wikipedia.org",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "St. Veit an der Glan"
+ },
+ {
+  "osm_id": "w30394961",
+  "name": "Kraiger See",
+  "bezirk": "St. Veit an der Glan",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Laut Wikipedia wurde der Fischereibetrieb eingestellt.",
+  "beschreibung": "",
+  "url": "https://de.wikipedia.org/wiki/Kraiger_See",
+  "quelle": "de.wikipedia.org",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Frauenstein"
+ },
+ {
+  "osm_id": "r373291",
+  "name": "Faaker See",
+  "bezirk": "Villach-Land",
+  "status": "offen",
+  "fischarten": [
+   "seeforelle",
+   "seesaibling",
+   "hecht"
+  ],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "Fischerverein Forelle",
+  "abschnitt": "",
+  "hinweis": "Verein und Fischarten aus Berichten von 2018 und 2021. Kartenstelle für Gäste und Preise fehlen.",
+  "beschreibung": "",
+  "url": "https://www.meinbezirk.at/villach-land/c-lokales/fischen-ist-erlaubt-feiern-weiterhin-nicht_a4597052",
+  "quelle": "meinbezirk.at",
+  "stand": "2021",
+  "beleg_ort": "Faaker See"
+ },
+ {
+  "osm_id": "w124416908",
+  "name": "Dietrichsteiner See",
+  "bezirk": "Feldkirchen",
+  "status": "offen",
+  "fischarten": [
+   "zander"
+  ],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "Fischereiverein Feldkirchen",
+  "abschnitt": "",
+  "hinweis": "Kartenverkauf, vollständige Artenliste und Preise fehlen.",
+  "beschreibung": "",
+  "url": "https://www.meinbezirk.at/feldkirchen/c-lokales/die-fischer-werfen-wieder-die-angeln-aus_a3350034",
+  "quelle": "meinbezirk.at",
+  "stand": "2019",
+  "beleg_ort": "Dietrichstein, Feldkirchen"
+ },
+ {
+  "osm_id": "w181022058",
+  "name": "Birkenhofsee",
+  "bezirk": "Klagenfurt-Land",
+  "status": "offen",
+  "fischarten": [
+   "karpfen",
+   "wels",
+   "hecht"
+  ],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Privat geführter Angelsee mit Tageskarten laut Bericht vom April 2020; aktueller Betrieb und Preise nicht belegt.",
+  "beschreibung": "",
+  "url": "https://www.meinbezirk.at/klagenfurt-land/c-lokales/petri-heil-am-birkenhofsee_a4044399",
+  "quelle": "meinbezirk.at",
+  "stand": "2020",
+  "beleg_ort": "Feistritz im Rosental"
+ },
+ {
+  "osm_id": "w29960039",
+  "name": "Gail",
+  "bezirk": "Hermagor",
+  "status": "offen",
+  "fischarten": [
+   "aesche",
+   "bachforelle",
+   "regenbogenforelle",
+   "ukr_bachneunauge",
+   "aalrutte",
+   "koppe",
+   "aitel",
+   "hasel",
+   "nase",
+   "huchen",
+   "barbe",
+   "stroemer",
+   "schneider",
+   "rotauge",
+   "flussbarsch"
+  ],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "Stadtgemeinde Hermagor",
+  "abschnitt": "Von der Garnitzenbachmündung bei Möderndorf bis zur Wieltschnigbrücke, 16 km",
+  "hinweis": "Kartenstelle nur auf einer alten Seite ohne Datum genannt, aktueller Verkauf nicht belegt.",
+  "beschreibung": "",
+  "url": "https://www.kaerntner-fischerei.at/fliegenreviere/",
+  "quelle": "kaerntner-fischerei.at",
+  "stand": "ohne Datum, vermutlich alt",
+  "beleg_ort": "Hermagor, Möderndorf"
+ },
+ {
+  "osm_id": "w489405068",
+  "name": "Vellach/Bela",
+  "bezirk": "Völkermarkt",
+  "status": "offen",
+  "fischarten": [
+   "aesche",
+   "bachforelle",
+   "regenbogenforelle"
+  ],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "Gemeinde Bad Eisenkappel und Gemeinde Sittersdorf",
+  "abschnitt": "",
+  "hinweis": "Nur eine alte Seite ohne Datum, aktueller Kartenverkauf nicht belegt.",
+  "beschreibung": "",
+  "url": "https://www.kaerntner-fischerei.at/fliegenreviere/",
+  "quelle": "kaerntner-fischerei.at",
+  "stand": "ohne Datum, vermutlich alt",
+  "beleg_ort": "Bad Eisenkappel, Miklautzhof"
+ },
+ {
+  "osm_id": "w945822398",
+  "name": "Lieser",
+  "bezirk": "Spittal an der Drau",
+  "status": "offen",
+  "fischarten": [
+   "bachforelle",
+   "bachsaibling",
+   "regenbogenforelle",
+   "aesche"
+  ],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "",
+  "abschnitt": "Obere Lieser im Pöllatal, untere Grenze Katschbachmündung",
+  "hinweis": "Nur eine alte Seite ohne Datum, aktueller Kartenverkauf nicht belegt.",
+  "beschreibung": "",
+  "url": "https://www.kaerntner-fischerei.at/fliegenreviere/",
+  "quelle": "kaerntner-fischerei.at",
+  "stand": "ohne Datum, vermutlich alt",
+  "beleg_ort": "Rennweg am Katschberg"
+ },
+ {
+  "osm_id": "w164227254",
+  "name": "Glan",
+  "bezirk": "St. Veit an der Glan",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "Stadtgemeinde St. Veit an der Glan",
+  "abschnitt": "",
+  "hinweis": "Laut Bericht vom Dezember 2021 gab die Stadt bis auf Weiteres keine Fischerkarten aus. Ob das noch gilt, ist nicht belegt.",
+  "beschreibung": "",
+  "url": "https://www.meinbezirk.at/st-veit/c-lokales/kein-fischen-in-der-glan-und-der-wimitz_a5044594",
+  "quelle": "meinbezirk.at",
+  "stand": "2021",
+  "beleg_ort": "St. Veit an der Glan"
+ },
+ {
+  "osm_id": "w30395050",
+  "name": "Wimitzbach",
+  "bezirk": "St. Veit an der Glan",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "Stadtgemeinde St. Veit an der Glan",
+  "abschnitt": "",
+  "hinweis": "Laut Bericht vom Dezember 2021 gab die Stadt bis auf Weiteres keine Fischerkarten aus. Ob das noch gilt, ist nicht belegt.",
+  "beschreibung": "",
+  "url": "https://www.meinbezirk.at/st-veit/c-lokales/kein-fischen-in-der-glan-und-der-wimitz_a5044594",
+  "quelle": "meinbezirk.at",
+  "stand": "2021",
+  "beleg_ort": "St. Veit an der Glan"
+ }
+]
