@@ -63,6 +63,7 @@ class Gewaesser {
     this.gemeinden = const [],
     this.groesse,
     this.ausOsm = false,
+    this.geprueft = false,
     this.fischQuelle = FischQuelle.geprueft,
   });
 
@@ -93,6 +94,7 @@ class Gewaesser {
             'noch nicht geprüft. Kennst du sie? Tipp unten auf '
             '"Preis ergänzen" oder melde die Infos.',
         lizenzUrl = null,
+        geprueft = false,
         ausOsm = true;
 
   static String _osmText(String name, GewaesserTyp typ, String bezirk,
@@ -132,7 +134,38 @@ class Gewaesser {
         gemeinden: gemeinden,
         groesse: groesse,
         ausOsm: ausOsm,
+        geprueft: geprueft,
         fischQuelle: fischQuelle,
+      );
+
+  /// Kopie mit geprüften Infos und geprüfter Lage aus
+  /// assets/daten/geprueft.json.
+  Gewaesser mitPruefung(Map<String, dynamic> p) => Gewaesser(
+        id: id,
+        name: name,
+        typ: typ,
+        land: land,
+        ort: ort,
+        position: LatLng(
+            (p['lat'] as num).toDouble(), (p['lon'] as num).toDouble()),
+        beschreibung: p['text'] as String? ?? beschreibung,
+        fischarten: (p['fische'] as List?)?.cast<String>() ?? fischarten,
+        preise: p['preise'] == null
+            ? preise
+            : [
+                for (final x in p['preise'] as List)
+                  Preis(x[0] as String, (x[1] as num).toDouble()),
+              ],
+        kartenverkauf: p['kauf'] as String? ?? kartenverkauf,
+        quelle: p['quelle'] as String? ?? quelle,
+        stand: p['stand'] as String? ?? stand,
+        hinweis: p.containsKey('fische') ? p['hinweis'] as String? : hinweis,
+        lizenzUrl: p['url'] as String? ?? lizenzUrl,
+        bezirk: bezirk,
+        gemeinden: gemeinden,
+        groesse: groesse,
+        ausOsm: ausOsm,
+        geprueft: true,
       );
 
   /// Kopie mit Bezirk und Gemeinden (für die geprüften Gewässer).
@@ -155,6 +188,7 @@ class Gewaesser {
         bezirk: bezirk,
         gemeinden: gemeinden,
         groesse: groesse,
+        geprueft: geprueft,
       );
 
   final String id;
@@ -189,8 +223,12 @@ class Gewaesser {
   /// km Länge im Bezirk (Fließgewässer) oder ha Fläche.
   final double? groesse;
 
-  /// Aus OpenStreetMap, ohne geprüfte Infos.
+  /// Eintrag stammt aus OpenStreetMap (Name ist dann nicht eindeutig).
   final bool ausOsm;
+
+  /// Grünes Häkchen: Lizenzstelle und Fischarten sind belegt **und** die
+  /// genaue Lage ist gegen die OpenStreetMap-Karte geprüft.
+  final bool geprueft;
 
   final FischQuelle fischQuelle;
 
@@ -204,7 +242,7 @@ class Gewaesser {
   bool liegtIn(String gemeinde) => gemeinden.contains(gemeinde);
 
   String get preisKurz {
-    if (preise.isEmpty) return ausOsm ? 'Lizenz ungeprüft' : 'Preis unbekannt';
+    if (preise.isEmpty) return !geprueft ? 'Lizenz ungeprüft' : 'Preis unbekannt';
     final tag = preise.where((p) => p.art == 'Tageskarte');
     final p = tag.isNotEmpty ? tag.first : preise.first;
     return '${p.art} ${p.euroText}';

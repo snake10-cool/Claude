@@ -104,7 +104,7 @@ class _GewaesserScreenState extends State<GewaesserScreen> {
     liste.sort((a, b) {
       final fa = speicher.istFavorit(a.id), fb = speicher.istFavorit(b.id);
       if (fa != fb) return fa ? -1 : 1;
-      return a.ausOsm == b.ausOsm ? vergleich(a, b) : (a.ausOsm ? 1 : -1);
+      return a.geprueft == b.geprueft ? vergleich(a, b) : (a.geprueft ? -1 : 1);
     });
     return liste;
   }
@@ -386,7 +386,7 @@ class _GewaesserKachel extends StatelessWidget {
       child: ListTile(
         leading: CircleAvatar(
           backgroundColor:
-              g.ausOsm ? farben.surfaceContainerHighest : farben.primaryContainer,
+              g.geprueft ? farben.primaryContainer : farben.surfaceContainerHighest,
           child: Icon(
             switch (g.typ) {
               GewaesserTyp.fluss ||
@@ -396,19 +396,19 @@ class _GewaesserKachel extends StatelessWidget {
               GewaesserTyp.teich => Icons.water_drop,
               _ => Icons.water,
             },
-            color: g.ausOsm
-                ? farben.onSurfaceVariant
-                : farben.onPrimaryContainer,
+            color: g.geprueft
+                ? farben.onPrimaryContainer
+                : farben.onSurfaceVariant,
           ),
         ),
-        title: Text(tr(g.ausOsm ? g.nameAnzeige : '✅ ${g.nameAnzeige}')),
+        title: Text(tr(g.geprueft ? '✅ ${g.nameAnzeige}' : g.nameAnzeige)),
         subtitle: Text(
           '${g.typ.name}$groesse · ${g.ortAnzeige}'
           '${heimat == null ? '' : ' · ${const Distance().as(LengthUnit.Kilometer, heimat!, g.position).round()} km'}',
           maxLines: 2,
           overflow: TextOverflow.ellipsis,
         ),
-        trailing: g.ausOsm
+        trailing: g.preise.isEmpty
             ? null
             : Text(
                 tr(tag?.euroText ?? '?'),
@@ -1435,7 +1435,7 @@ class InfoKnoepfe extends StatelessWidget {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          if (g.ausOsm)
+          if (!g.geprueft)
             const HinweisKarte(
               'Zu diesem Gewässer fehlen noch sichere Infos. Weißt du mehr? '
               'Ergänze es – oder wünsch dir, dass wir nachforschen.',

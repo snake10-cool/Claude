@@ -7,8 +7,10 @@ import 'package:google_maps_flutter/google_maps_flutter.dart';
 import 'package:url_launcher/url_launcher.dart';
 
 import '../main.dart';
+import '../data/fische.dart';
 import '../models/gewaesser.dart';
 import '../services/alle_gewaesser.dart';
+import '../services/karten_filter.dart';
 import '../services/karten_gruppen.dart';
 import 'gewaesser_screen.dart';
 import '../services/fern_konfig.dart';
@@ -45,13 +47,12 @@ class _KarteScreenState extends State<KarteScreen> {
   /// Fertige Kreis-Bilder je Zahl und Farbe.
   static final _kreise = <(String, bool, double), Future<BitmapDescriptor>>{};
 
-  /// Sichtbare Gruppen (Filter-Knöpfe).
-  final _zeigen = <_Art>{..._Art.values};
+  KartenFilter _filter = const KartenFilter();
 
   /// Per Suche gewähltes Gewässer – wird immer gezeigt.
   Gewaesser? _gewaehlt;
 
-  static _Art _art(Gewaesser g) => !g.ausOsm
+  static _Art _art(Gewaesser g) => g.geprueft
       ? _Art.geprueft
       : g.typ.fliesst
           ? _Art.fluss
@@ -81,9 +82,12 @@ class _KarteScreenState extends State<KarteScreen> {
     final b = await karte.getVisibleRegion();
     if (!mounted || lauf != _lauf) return;
     final gewaehlt = _gewaehlt;
+    final speicher = SpeicherScope.of(context);
     final gruppen = kartenGruppen(
       alleGewaesser.liste
-          .where((g) => _zeigen.contains(_art(g)) && g.id != gewaehlt?.id),
+          .where((g) =>
+              g.id != gewaehlt?.id &&
+              _filter.passt(g, favorit: speicher.istFavorit(g.id))),
       ort: (g) => (g.position.latitude, g.position.longitude),
       zoom: _zoom,
       sued: b.southwest.latitude,
@@ -98,9 +102,12 @@ class _KarteScreenState extends State<KarteScreen> {
     };
     if (!mounted || lauf != _lauf) return;
     // Gleiche Punkte wie vorher: nichts neu zeichnen.
-    final vorher = {for (final m in _punkte) (m.markerId, m.position)};
+    final vorher = {
+      for (final m in _punkte) (m.markerId, m.position, m.infoWindow.title),
+    };
     if (vorher.length == punkte.length &&
-        punkte.every((m) => vorher.contains((m.markerId, m.position)))) {
+        punkte.every((m) => vorher
+            .contains((m.markerId, m.position, m.infoWindow.title)))) {
       return;
     }
     setState(() => _punkte = punkte);
@@ -111,7 +118,7 @@ class _KarteScreenState extends State<KarteScreen> {
         position: LatLng(g.position.latitude, g.position.longitude),
         icon: BitmapDescriptor.defaultMarkerWithHue(_art(g).farbton),
         infoWindow: InfoWindow(
-          title: g.ausOsm ? g.anzeigeName : '✅ ${g.anzeigeName}',
+          title: g.geprueft ? '✅ ${g.anzeigeName}' : g.anzeigeName,
           snippet: [
             g.typ.name,
             if (g.bezirk.isNotEmpty) trx('Bezirk {}', [g.bezirk]),
@@ -126,7 +133,7 @@ class _KarteScreenState extends State<KarteScreen> {
   Future<Marker> _kreis(KartenGruppe<Gewaesser> x, double dichte) async {
     final n = x.punkte.length;
     final text = n < 1000 ? '$n' : '${n ~/ 1000}k+';
-    final geprueft = x.punkte.any((g) => !g.ausOsm);
+    final geprueft = x.punkte.any((g) => g.geprueft);
     final ziel = LatLng(x.lat, x.lon);
     return Marker(
       markerId: MarkerId('${x.id}${geprueft ? 'p' : ''}'),
@@ -171,10 +178,7 @@ class _KarteScreenState extends State<KarteScreen> {
   /// Gewässer aus der Suche anfliegen und seine Sprechblase zeigen.
   Future<void> _hinfliegen(Gewaesser g) async {
     FocusScope.of(context).unfocus();
-    setState(() {
-      _gewaehlt = g;
-      _zeigen.add(_art(g));
-    });
+    setState(() => _gewaehlt = g);
     final karte = _karte;
     if (karte == null) return;
     await karte.animateCamera(CameraUpdate.newLatLngZoom(
@@ -197,10 +201,33 @@ class _KarteScreenState extends State<KarteScreen> {
         final aa = a.anzeigeName.toLowerCase().startsWith(t);
         final bb = b.anzeigeName.toLowerCase().startsWith(t);
         if (aa != bb) return aa ? -1 : 1;
-        if (a.ausOsm != b.ausOsm) return a.ausOsm ? 1 : -1;
+        if (a.geprueft != b.geprueft) return a.geprueft ? -1 : 1;
         return (b.groesse ?? 0).compareTo(a.groesse ?? 0);
       });
     return liste.take(8);
+  }
+
+  static const _filterTypen = [
+    GewaesserTyp.see,
+    GewaesserTyp.teich,
+    GewaesserTyp.fluss,
+    GewaesserTyp.bach,
+    GewaesserTyp.kanal,
+  ];
+
+  void _filterSetzen(KartenFilter f) {
+    setState(() => _filter = f);
+    _punkteFuerAusschnitt();
+  }
+
+  Future<void> _filterOeffnen() async {
+    final neu = await showModalBottomSheet<KartenFilter>(
+      context: context,
+      isScrollControlled: true,
+      showDragHandle: true,
+      builder: (_) => KartenFilterBlatt(_filter),
+    );
+    if (neu != null && mounted) _filterSetzen(neu);
   }
 
   LatLng _start(BuildContext context) {
@@ -258,24 +285,37 @@ class _KarteScreenState extends State<KarteScreen> {
                     children: [
                       _Suche(treffer: _treffer, gewaehlt: _hinfliegen),
                       const SizedBox(height: 6),
-                      Wrap(
-                        spacing: 6,
-                        runSpacing: 6,
-                        children: [
-                          for (final a in _Art.values)
-                            FilterChip(
-                              avatar: CircleAvatar(
-                                  radius: 6, backgroundColor: a.farbe),
-                              label: T(a.name),
-                              selected: _zeigen.contains(a),
-                              showCheckmark: false,
-                              onSelected: (an) {
-                                setState(() =>
-                                    an ? _zeigen.add(a) : _zeigen.remove(a));
-                                _punkteFuerAusschnitt();
-                              },
+                      SingleChildScrollView(
+                        scrollDirection: Axis.horizontal,
+                        child: Row(
+                          spacing: 6,
+                          children: [
+                            ActionChip(
+                              avatar: const Icon(Icons.tune, size: 18),
+                              label: Text(_filter.anzahl == 0
+                                  ? tr('Filter')
+                                  : '${tr('Filter')} (${_filter.anzahl})'),
+                              onPressed: _filterOeffnen,
                             ),
-                        ],
+                            FilterChip(
+                              avatar: const Text('✅'),
+                              label: const T('Nur geprüfte'),
+                              selected: _filter.nurGeprueft,
+                              showCheckmark: false,
+                              onSelected: (an) => _filterSetzen(
+                                  _filter.mit(nurGeprueft: an)),
+                            ),
+                            for (final t in _filterTypen)
+                              FilterChip(
+                                label: T(t.name),
+                                selected: _filter.typen.contains(t),
+                                onSelected: (an) => _filterSetzen(_filter.mit(
+                                    typen: an
+                                        ? {..._filter.typen, t}
+                                        : ({..._filter.typen}..remove(t)))),
+                              ),
+                          ],
+                        ),
                       ),
                     ],
                   ),
@@ -294,16 +334,107 @@ class _KarteScreenState extends State<KarteScreen> {
   }
 }
 
-/// Gruppen auf der Karte mit Farbe (wie die Punkte).
+/// Farbe der Punkte auf der Karte.
 enum _Art {
-  geprueft('geprüft', Colors.green, BitmapDescriptor.hueGreen),
-  fluss('Fluss / Bach', Colors.blue, BitmapDescriptor.hueAzure),
-  see('See / Teich', Colors.cyan, BitmapDescriptor.hueCyan);
+  geprueft(BitmapDescriptor.hueGreen),
+  fluss(BitmapDescriptor.hueAzure),
+  see(BitmapDescriptor.hueCyan);
 
-  const _Art(this.name, this.farbe, this.farbton);
-  final String name;
-  final Color farbe;
+  const _Art(this.farbton);
   final double farbton;
+}
+
+/// Alle Filter der Karte zum Auswählen. Gibt den neuen Filter zurück.
+class KartenFilterBlatt extends StatefulWidget {
+  const KartenFilterBlatt(this.start, {super.key});
+
+  final KartenFilter start;
+
+  @override
+  State<KartenFilterBlatt> createState() => _KartenFilterBlattState();
+}
+
+class _KartenFilterBlattState extends State<KartenFilterBlatt> {
+  late KartenFilter _f = widget.start;
+
+  @override
+  Widget build(BuildContext context) {
+    final arten = [...fische]
+      ..sort((a, b) => deutschSortieren(tr(a.name), tr(b.name)));
+    void setzen(KartenFilter f) => setState(() => _f = f);
+    return SafeArea(
+      child: SingleChildScrollView(
+        padding: const EdgeInsets.fromLTRB(16, 0, 16, 16),
+        child: Column(
+          mainAxisSize: MainAxisSize.min,
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: [
+            SwitchListTile(
+              contentPadding: EdgeInsets.zero,
+              title: const T('Nur geprüfte'),
+              subtitle: const T('Lizenz, Fische und genaue Lage sind geprüft.'),
+              value: _f.nurGeprueft,
+              onChanged: (an) => setzen(_f.mit(nurGeprueft: an)),
+            ),
+            SwitchListTile(
+              contentPadding: EdgeInsets.zero,
+              title: const T('Nur meine Gewässer'),
+              value: _f.nurFavoriten,
+              onChanged: (an) => setzen(_f.mit(nurFavoriten: an)),
+            ),
+            SwitchListTile(
+              contentPadding: EdgeInsets.zero,
+              title: const T('Nur mit Tageskarten-Preis'),
+              value: _f.mitTageskarte,
+              onChanged: (an) => setzen(_f.mit(mitTageskarte: an)),
+            ),
+            const SizedBox(height: 8),
+            DropdownButtonFormField<String?>(
+              initialValue: _f.fisch,
+              isExpanded: true,
+              decoration: InputDecoration(labelText: tr('Fischart')),
+              items: [
+                const DropdownMenuItem(child: T('Alle Fischarten')),
+                for (final x in arten)
+                  DropdownMenuItem(value: x.id, child: T(x.name)),
+              ],
+              onChanged: (v) => setzen(_f.mit(fisch: () => v)),
+            ),
+            const SizedBox(height: 12),
+            DropdownButtonFormField<double?>(
+              initialValue: _f.maxPreis,
+              decoration: InputDecoration(labelText: tr('Tageskarte höchstens')),
+              items: [
+                const DropdownMenuItem(child: T('Egal')),
+                for (final p in const [15.0, 20.0, 30.0, 40.0, 60.0])
+                  DropdownMenuItem(value: p, child: Text('€ ${p.toInt()}')),
+              ],
+              onChanged: (v) => setzen(_f.mit(maxPreis: () => v)),
+            ),
+            const SizedBox(height: 16),
+            Row(
+              children: [
+                Expanded(
+                  child: OutlinedButton(
+                    onPressed: () =>
+                        Navigator.pop(context, const KartenFilter()),
+                    child: const T('Zurücksetzen'),
+                  ),
+                ),
+                const SizedBox(width: 8),
+                Expanded(
+                  child: FilledButton(
+                    onPressed: () => Navigator.pop(context, _f),
+                    child: const T('Anzeigen'),
+                  ),
+                ),
+              ],
+            ),
+          ],
+        ),
+      ),
+    );
+  }
 }
 
 /// Suchfeld „Gewässer suchen“ mit Vorschlägen.
@@ -358,7 +489,7 @@ class _Suche extends StatelessWidget {
                 for (final g in optionen)
                   ListTile(
                     dense: true,
-                    leading: Text(tr(g.ausOsm ? '📍' : '✅')),
+                    leading: Text(tr(g.geprueft ? '✅' : '📍')),
                     title: T(g.anzeigeName),
                     subtitle: Text(tr([
                       g.typ.name,

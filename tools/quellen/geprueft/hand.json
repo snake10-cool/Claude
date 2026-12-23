@@ -1,0 +1,112 @@
+{
+ "inn-braunau": {
+  "osm_id": "r406437",
+  "lat": 48.24378,
+  "lon": 13.00565
+ },
+ "inn-schaerding": {
+  "osm_id": "r406437",
+  "lat": 48.46361,
+  "lon": 13.43016
+ },
+ "mattig-schalchen": {
+  "osm_id": "r2209496",
+  "lat": 48.1075,
+  "lon": 13.13738
+ },
+ "mattig": {
+  "osm_id": "r2209496",
+  "lat": 48.25737,
+  "lon": 13.06491
+ },
+ "schwemmbach": {
+  "osm_id": "r9529562",
+  "lat": 48.11484,
+  "lon": 13.15596
+ },
+ "enknach": {
+  "osm_id": "w583558885",
+  "lat": 48.2325,
+  "lon": 13.02005
+ },
+ "kuehbach-moserweiher": {
+  "osm_id": "w553811796",
+  "lat": 48.10488,
+  "lon": 13.148
+ },
+ "holzoestersee": {
+  "osm_id": "w260076993",
+  "lat": 48.05831,
+  "lon": 12.90071
+ },
+ "muehlheimer-ache": {
+  "osm_id": "w28621548",
+  "lat": 48.24072,
+  "lon": 13.24279
+ },
+ "antiesen": {
+  "osm_id": "r2209492",
+  "lat": 48.24945,
+  "lon": 13.45937
+ },
+ "hoellerersee": {
+  "osm_id": "w22772985",
+  "lat": 48.02603,
+  "lon": 12.8898
+ },
+ "ibmer-moor": {
+  "osm_id": "w24676070",
+  "lat": 48.07007,
+  "lon": 12.95026
+ },
+ "mondsee": {
+  "osm_id": "w3868930",
+  "lat": 47.82551,
+  "lon": 13.37998
+ },
+ "attersee": {
+  "osm_id": "r1751615",
+  "lat": 47.86994,
+  "lon": 13.54463
+ },
+ "obertrumer-see": {
+  "osm_id": "w169802913",
+  "lat": 47.9619,
+  "lon": 13.08504
+ },
+ "fischach-ssfv": {
+  "osm_id": "r17497191",
+  "lat": 47.87406,
+  "lon": 13.11874
+ },
+ "fischach-seekirchen": {
+  "osm_id": "r17497191",
+  "lat": 47.88533,
+  "lon": 13.12243
+ },
+ "salzach-ooe": {
+  "osm_id": "w60541060",
+  "lat": 48.05956,
+  "lon": 12.78083
+ },
+ "mattsee": {
+  "osm_id": "w337928374",
+  "lat": 47.98187,
+  "lon": 13.1171
+ },
+ "grabensee": {
+  "osm_id": "w3868927",
+  "lat": 47.99077,
+  "lon": 13.09352
+ },
+ "wallersee": {
+  "osm_id": "w26602907",
+  "lat": 47.91425,
+  "lon": 13.1685
+ },
+ "fuschlsee": {
+  "osm_id": "w3868878",
+  "lat": 47.80292,
+  "lon": 13.28068
+ }
+}

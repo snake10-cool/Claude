@@ -74,7 +74,14 @@ class AlleGewaesser extends ChangeNotifier {
     try {
       final daten = await rootBundle.load('assets/daten/gewaesser_at.json.gz');
       final roh = await compute(_entpacken, daten.buffer.asUint8List());
-      _uebernehmen(roh);
+      var pruefung = const <String, dynamic>{};
+      try {
+        pruefung = jsonDecode(await rootBundle.loadString(
+            'assets/daten/geprueft.json')) as Map<String, dynamic>;
+      } catch (e) {
+        debugPrint('Geprüfte Gewässer nicht geladen: $e');
+      }
+      _uebernehmen(roh, pruefung['gewaesser'] as Map<String, dynamic>? ?? {});
     } catch (e) {
       debugPrint('Gewässerliste nicht geladen: $e');
       liste = [
@@ -93,7 +100,8 @@ class AlleGewaesser extends ChangeNotifier {
     notifyListeners();
   }
 
-  void _uebernehmen(Map<String, dynamic> roh) {
+  void _uebernehmen(
+      Map<String, dynamic> roh, Map<String, dynamic> pruefung) {
     stand = roh['stand'] as String? ?? '';
     final laender = [
       for (final n in roh['laender'] as List) Bundesland.ausName(n as String),
@@ -192,7 +200,13 @@ class AlleGewaesser extends ChangeNotifier {
           : g.mitOrt(bezirk: z.bezirk, gemeinden: gemZusatz[g.id]!.toList()..sort());
     }
 
-    liste = [...geprueft.values, ...osm];
+    liste = [
+      for (final g in [...geprueft.values, ...osm])
+        if (pruefung[g.id] case final Map<String, dynamic> p)
+          g.mitPruefung(p)
+        else
+          g,
+    ];
 
     // Filter-Listen
     final bezSets = <Bundesland, Set<String>>{};
@@ -234,7 +248,7 @@ class AlleGewaesser extends ChangeNotifier {
     if (t.isEmpty) {
       final nah = liste.where(imGebiet).toList()
         ..sort((a, b) {
-          if (a.ausOsm != b.ausOsm) return a.ausOsm ? 1 : -1;
+          if (a.geprueft != b.geprueft) return a.geprueft ? -1 : 1;
           return (b.groesse ?? 0).compareTo(a.groesse ?? 0);
         });
       return nah.take(max);

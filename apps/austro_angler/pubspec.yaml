@@ -50,6 +50,7 @@ flutter:
     - assets/bilder/knoten/
     - assets/icon/app.png
     - assets/daten/gewaesser_at.json.gz
+    - assets/daten/geprueft.json
     - assets/schriften/OFL-BebasNeue.txt
     - assets/schriften/OFL-Barlow.txt
   fonts:

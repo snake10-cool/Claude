@@ -449,7 +449,7 @@ class DarfIch {
   /// Bei gleichnamigen Gewässern: geprüfte zuerst, dann das größte.
   Gewaesser _wahl(List<Gewaesser> treffer) {
     final l = [...treffer]..sort((a, b) {
-        if (a.ausOsm != b.ausOsm) return a.ausOsm ? 1 : -1;
+        if (a.geprueft != b.geprueft) return a.geprueft ? -1 : 1;
         return (b.groesse ?? 0).compareTo(a.groesse ?? 0);
       });
     return l.first;
