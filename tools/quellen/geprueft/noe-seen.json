@@ -1,0 +1,1337 @@
+[
+ {
+  "osm_id": "w186775654",
+  "name": "Lunzer See",
+  "bezirk": "Scheibbs",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "seeforelle",
+   "hecht",
+   "flussbarsch",
+   "aitel",
+   "rotauge"
+  ],
+  "preise": [],
+  "kartenverkauf": "Kanzlei der Forstverwaltung Seehof und Schlosstaverne, 3293 Lunz am See",
+  "bewirtschafter": "Forstverwaltung Seehof GmbH & Co KG",
+  "abschnitt": "",
+  "hinweis": "Keine öffentlichen Preise gefunden.",
+  "beschreibung": "Natursee in den Ybbstaler Alpen mit Forellen, Hecht und Barsch.",
+  "url": "https://www.noe-lfv.at/angelplaetze.php",
+  "quelle": "noe-lfv.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Revier Seebach B I/10, Lunz am See, KG Lunzamt"
+ },
+ {
+  "osm_id": "w3868922",
+  "name": "Erlaufsee",
+  "bezirk": "Lilienfeld",
+  "status": "offen",
+  "fischarten": [
+   "seesaibling",
+   "aitel",
+   "hecht",
+   "koppe",
+   "flussbarsch",
+   "reinanke",
+   "rotauge",
+   "rotfeder",
+   "schleie",
+   "seeforelle",
+   "zander"
+  ],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "Stift Lilienfeld (NÖ-Seite) und Österreichische Bundesforste (steirische Seite), gemeinsam",
+  "abschnitt": "",
+  "hinweis": "Keine öffentlichen Preise gefunden. Keine Kartenstelle gefunden; Fischarten und Bewirtschafter laut Angaben von 2015.",
+  "beschreibung": "Rund 58 ha großer Bergsee auf 830 m an der Grenze zur Steiermark.",
+  "url": "https://www.noe-lfv.at/mitteilungsblatt/NOE-LFV_Mitteilungsblatt_2015_1.pdf",
+  "quelle": "noe-lfv.at",
+  "stand": "2015",
+  "beleg_ort": "Grenzsee Niederösterreich/Steiermark, 58,41 ha, 830 m; passt zu Mitterbach am Erlaufsee"
+ },
+ {
+  "osm_id": "r1744878",
+  "name": "Ottensteiner Stausee",
+  "bezirk": "Krems",
+  "status": "offen",
+  "fischarten": [
+   "hecht",
+   "karpfen",
+   "flussbarsch",
+   "zander",
+   "schleie"
+  ],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Die angegebene Wikipedia-Seite nennt nur Fischarten und Lage. Kartenstelle und Bewirtschafter sind dort nicht belegt; die Gutsseite ottenstein.at ist in dieser Umgebung gesperrt.",
+  "beschreibung": "Größter der drei Kampstauseen, lang und stark verzweigt.",
+  "url": "https://de.wikipedia.org/wiki/Stausee_Ottenstein",
+  "quelle": "de.wikipedia.org",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Stausee am Kamp bei Rastenfeld, 48.597/15.319"
+ },
+ {
+  "osm_id": "r2044826",
+  "name": "Stausee Dobra",
+  "bezirk": "Zwettl",
+  "status": "offen",
+  "fischarten": [
+   "karpfen",
+   "hecht",
+   "zander",
+   "aal",
+   "schleie",
+   "brachse",
+   "nase",
+   "aitel"
+  ],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Die angegebene Wikipedia-Seite nennt nur Fischarten und Lage. Kartenstelle und Bewirtschafter sind dort nicht belegt; die Gutsseite ottenstein.at ist in dieser Umgebung gesperrt.",
+  "beschreibung": "Mittlerer Kampstausee zwischen Ottenstein und Thurnberg.",
+  "url": "https://de.wikipedia.org/wiki/Stausee_Dobra",
+  "quelle": "de.wikipedia.org",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Gemeinden Rastenfeld und Pölla, 48.5936/15.386"
+ },
+ {
+  "osm_id": "w348346859",
+  "name": "Frauenwieser Teich",
+  "bezirk": "Zwettl",
+  "status": "offen",
+  "fischarten": [
+   "karpfen",
+   "hecht",
+   "zander"
+  ],
+  "preise": [],
+  "kartenverkauf": "Gemeinde Langschlag",
+  "bewirtschafter": "Gemeinde Langschlag",
+  "abschnitt": "",
+  "hinweis": "Bisher nur durch Wikipedia belegt (Lizenzen durch die Gemeinde, Fischarten); Gemeindeseite in dieser Umgebung gesperrt. Keine öffentlichen Preise gefunden.",
+  "beschreibung": "Waldviertler Teich, für den die Gemeinde Lizenzen vergibt.",
+  "url": "https://de.wikipedia.org/wiki/Frauenwieserteich",
+  "quelle": "de.wikipedia.org",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Gemeinde Langschlag, Bezirk Zwettl"
+ },
+ {
+  "osm_id": "w3870644",
+  "name": "Thurnberger Stausee",
+  "bezirk": "Krems",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "hecht",
+   "flussbarsch",
+   "karpfen",
+   "schleie",
+   "regenbogenforelle",
+   "reinanke"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 40
+   },
+   {
+    "art": "Wochenkarte",
+    "euro": 100
+   },
+   {
+    "art": "Monatskarte",
+    "euro": 235
+   },
+   {
+    "art": "Jahreskarte",
+    "euro": 550
+   }
+  ],
+  "kartenverkauf": "Krumau am Kamp: Marktgemeinde (Jahreskarten), Gasthaus Zum Goldenen Kreuz, Seestüberl-Camping; Monster-Fish St. Pölten",
+  "bewirtschafter": "Österreichische Fischereigesellschaft gegr. 1880",
+  "abschnitt": "",
+  "hinweis": "Preise laut ÖFG-Preisliste 2026.",
+  "beschreibung": "Unterster der drei Kampstauseen, ganzjährig befischbar.",
+  "url": "https://www.oefg1880.at/reviere/raub-und-friedfischreviere/stausee-thurnberg/",
+  "quelle": "oefg1880.at",
+  "stand": "2026",
+  "beleg_ort": "Stausee am Kamp, Ausgabestellen in Krumau am Kamp und Idolsberg"
+ },
+ {
+  "osm_id": "w29733346",
+  "name": "Badeteich Kronsegg",
+  "bezirk": "Krems",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte Gäste",
+    "euro": 57
+   },
+   {
+    "art": "Tageskarte Mitglieder",
+    "euro": 45
+   },
+   {
+    "art": "Jahreskarte",
+    "euro": 500
+   }
+  ],
+  "kartenverkauf": "Monster-Fish, St. Pölten; ÖFG-Büro, Kienmayergasse 9, 1140 Wien",
+  "bewirtschafter": "Österreichische Fischereigesellschaft gegr. 1880",
+  "abschnitt": "",
+  "hinweis": "Saison 15. April bis 31. Dezember. Preise laut ÖFG-Preisliste 2026.",
+  "beschreibung": "Rund 4,5 ha großer Teich an der Straße von Langenlois nach Kronsegg.",
+  "url": "https://www.oefg1880.at/reviere/raub-und-friedfischreviere/kronsegger-teich/",
+  "quelle": "oefg1880.at",
+  "stand": "2026",
+  "beleg_ort": "Teich an der Straße Langenlois–Kronsegg, 4,5 ha"
+ },
+ {
+  "osm_id": "w87074274",
+  "name": "Müllerteich",
+  "bezirk": "Gmünd",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Gasttageskarte",
+    "euro": 60
+   },
+   {
+    "art": "Jahreskarte",
+    "euro": 1000
+   }
+  ],
+  "kartenverkauf": "ÖFG-Büro, Kienmayergasse 9, 1140 Wien",
+  "bewirtschafter": "Österreichische Fischereigesellschaft gegr. 1880",
+  "abschnitt": "",
+  "hinweis": "Bei der ÖFG heißt das Revier Mühlteich. Die Tageskarte ist eine Gasttageskarte (für Gäste von Jahreskarteninhabern), Ausgabe ab 1. Juni. Preise laut ÖFG-Preisliste 2026.",
+  "beschreibung": "Großer Karpfenteich direkt am nördlichen Ortsrand von Reingers.",
+  "url": "https://www.oefg1880.at/reviere/raub-und-friedfischreviere/teiche-waldviertel/",
+  "quelle": "oefg1880.at",
+  "stand": "2026",
+  "beleg_ort": "Mühlteich in Reingers, rund 10 ha; Form und Lage am Ortsrand auf der ÖFG-Revierkarte stimmen mit dem OSM-Teich „Müllerteich“ überein"
+ },
+ {
+  "osm_id": "w9969714",
+  "name": "Fürstenwasser",
+  "bezirk": "Bruck an der Leitha",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "hecht"
+  ],
+  "preise": [
+   {
+    "art": "Gasttageskarte",
+    "euro": 60
+   },
+   {
+    "art": "Jahreskarte",
+    "euro": 620
+   }
+  ],
+  "kartenverkauf": "ÖFG-Büro, Kienmayergasse 9, 1140 Wien",
+  "bewirtschafter": "Österreichische Fischereigesellschaft gegr. 1880",
+  "abschnitt": "",
+  "hinweis": "Gasttageskarte nur für Gäste von Jahreskarteninhabern anfragen. Preise laut ÖFG-Preisliste 2026.",
+  "beschreibung": "Großer und Kleiner Fürstenteich, zwei Schotterseen südlich von Wienerherberg.",
+  "url": "https://www.oefg1880.at/reviere/raub-und-friedfischreviere/fuerstenwasser/",
+  "quelle": "oefg1880.at",
+  "stand": "2026",
+  "beleg_ort": "Revierkarte: Teiche zwischen Wienerherberg, Ebergassing und Götzendorf"
+ },
+ {
+  "osm_id": "w29297156",
+  "name": "Badesee Traismauer",
+  "bezirk": "St. Pölten",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "hecht",
+   "zander",
+   "wels"
+  ],
+  "preise": [
+   {
+    "art": "Gasttageskarte",
+    "euro": 55
+   },
+   {
+    "art": "Jahreskarte",
+    "euro": 450
+   }
+  ],
+  "kartenverkauf": "ÖFG-Büro, Kienmayergasse 9, 1140 Wien",
+  "bewirtschafter": "Österreichische Fischereigesellschaft gegr. 1880",
+  "abschnitt": "",
+  "hinweis": "Frei erhältlich ist nur die Jahreskarte; die Gasttageskarte gibt es nur für Gäste von Jahreskarteninhabern. Der nördlichste Teil ist laut Revierplan Anrainern vorbehalten. Preise laut ÖFG-Preisliste 2026.",
+  "beschreibung": "Früherer Mündungslauf der Traisen, heute Badesee; die ÖFG nennt ihn Traisensee.",
+  "url": "https://www.oefg1880.at/reviere/raub-und-friedfischreviere/traisen-see/",
+  "quelle": "oefg1880.at",
+  "stand": "2026",
+  "beleg_ort": "Revierkarte R 087: See neben Marina und Donaustraße in Traismauer, Lage und Form passen"
+ },
+ {
+  "osm_id": "w15004396",
+  "name": "Badner Teich",
+  "bezirk": "Baden",
+  "status": "geprueft",
+  "fischarten": [
+   "flussbarsch",
+   "brachse",
+   "hecht",
+   "karpfen",
+   "regenbogenforelle",
+   "rotauge",
+   "rotfeder",
+   "schleie",
+   "wels",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte",
+    "euro": 371
+   },
+   {
+    "art": "Jahreskarte Jugend",
+    "euro": 185
+   }
+  ],
+  "kartenverkauf": "VÖAFV-Verbandssekretariat, Lenaugasse 14, 1080 Wien, und Verein Albern",
+  "bewirtschafter": "VÖAFV, Verein Albern",
+  "abschnitt": "",
+  "hinweis": "",
+  "beschreibung": "Baggerteich nahe der Haidhofsiedlung mit gemischtem Bestand.",
+  "url": "https://www.fischundwasser.at/reviere/badner-teich/",
+  "quelle": "fischundwasser.at",
+  "stand": "2027",
+  "beleg_ort": "Baden, nahe Haidhofsiedlung; auf der Revierkarte als Badner Teich eingezeichnet"
+ },
+ {
+  "osm_id": "r13474678",
+  "name": "Breiteneicher Teich",
+  "bezirk": "Melk",
+  "status": "geprueft",
+  "fischarten": [
+   "aal",
+   "bachforelle",
+   "hecht",
+   "karpfen",
+   "reinanke",
+   "schleie",
+   "wels",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte",
+    "euro": 291
+   },
+   {
+    "art": "Jahreskarte Jugend",
+    "euro": 145
+   }
+  ],
+  "kartenverkauf": "VÖAFV-Verbandssekretariat, Lenaugasse 14, 1080 Wien, und Verein Wieselburg",
+  "bewirtschafter": "VÖAFV, Verein Wieselburg",
+  "abschnitt": "",
+  "hinweis": "",
+  "beschreibung": "Rund 3 ha großer Teich, unter anderem mit Reinanken.",
+  "url": "https://www.fischundwasser.at/reviere/breiteneicher-teich/",
+  "quelle": "fischundwasser.at",
+  "stand": "2027",
+  "beleg_ort": "Nächst der Bahnstation Petzenkirchen; passt zu Bergland"
+ },
+ {
+  "osm_id": "w95152475",
+  "name": "Erholungsteich Franzen",
+  "bezirk": "Zwettl",
+  "status": "geprueft",
+  "fischarten": [
+   "hecht",
+   "karpfen",
+   "schleie"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte",
+    "euro": 261
+   },
+   {
+    "art": "Jahreskarte Jugend",
+    "euro": 130
+   }
+  ],
+  "kartenverkauf": "VÖAFV-Verbandssekretariat, Lenaugasse 14, 1080 Wien, und Verein Franzen",
+  "bewirtschafter": "VÖAFV, Verein Franzen",
+  "abschnitt": "",
+  "hinweis": "Tageskarten gibt es vor Ort, der Preis ist nicht veröffentlicht.",
+  "beschreibung": "Ruhiger Waldviertler Teich am Rand von Franzen.",
+  "url": "https://www.fischundwasser.at/reviere/franzener-teich/",
+  "quelle": "fischundwasser.at",
+  "stand": "2027",
+  "beleg_ort": "Südlicher Ortsrand von Franzen an der B38, Gemeinde Pölla; Revierkarte passt"
+ },
+ {
+  "osm_id": "w29766111",
+  "name": "Fürholzteich",
+  "bezirk": "Melk",
+  "status": "geprueft",
+  "fischarten": [
+   "hecht",
+   "karpfen",
+   "regenbogenforelle",
+   "schleie",
+   "wels",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte Gäste",
+    "euro": 48
+   },
+   {
+    "art": "Tageskarte Mitglieder",
+    "euro": 36
+   },
+   {
+    "art": "Jahreskarte",
+    "euro": 291
+   },
+   {
+    "art": "Jahreskarte Jugend",
+    "euro": 145
+   }
+  ],
+  "kartenverkauf": "VÖAFV-Verbandssekretariat, Lenaugasse 14, 1080 Wien, und Verein Wieselburg",
+  "bewirtschafter": "VÖAFV, Verein Wieselburg",
+  "abschnitt": "",
+  "hinweis": "Tageskarten 1. April bis 31. Oktober.",
+  "beschreibung": "Kleiner Vereinsteich im südlichen Waldviertel.",
+  "url": "https://www.fischundwasser.at/reviere/fuerholz-teich/",
+  "quelle": "fischundwasser.at",
+  "stand": "2027",
+  "beleg_ort": "Fürholz, Gemeinde Hofamt Priel"
+ },
+ {
+  "osm_id": "w12292665",
+  "name": "Wolfsgrube",
+  "bezirk": "Korneuburg",
+  "status": "geprueft",
+  "fischarten": [
+   "graskarpfen",
+   "flussbarsch",
+   "brachse",
+   "hecht",
+   "karpfen",
+   "laube",
+   "rotauge",
+   "rotfeder",
+   "schleie",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte",
+    "euro": 390
+   },
+   {
+    "art": "Jahreskarte Jugend",
+    "euro": 171
+   }
+  ],
+  "kartenverkauf": "VÖAFV-Verbandssekretariat, Lenaugasse 14, 1080 Wien, und Verein Schwechat 71",
+  "bewirtschafter": "VÖAFV, Verein Schwechat 71",
+  "abschnitt": "",
+  "hinweis": "",
+  "beschreibung": "Auteich in der Stockerauer Au mit vielen Weißfischarten.",
+  "url": "https://www.fischundwasser.at/reviere/wolfsgrube-spillern/",
+  "quelle": "fischundwasser.at",
+  "stand": "2027",
+  "beleg_ort": "Revierkarte: südlich von Bahnhof Spillern, zwischen A22 und Stockerauer Arm"
+ },
+ {
+  "osm_id": "w3870593",
+  "name": "Wienerwaldsee",
+  "bezirk": "St. Pölten",
+  "status": "geprueft",
+  "fischarten": [
+   "hecht",
+   "karpfen",
+   "schleie",
+   "wels",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte mit Wienfluss, Tarif 1",
+    "euro": 522
+   },
+   {
+    "art": "Jahreskarte mit Wienfluss, Tarif 2",
+    "euro": 651
+   },
+   {
+    "art": "Jahreskarte Jugend mit Wienfluss",
+    "euro": 190
+   }
+  ],
+  "kartenverkauf": "VÖAFV-Verbandssekretariat, Lenaugasse 14, 1080 Wien, und Verein Wienerwald",
+  "bewirtschafter": "VÖAFV, Verein Wienerwald",
+  "abschnitt": "",
+  "hinweis": "Jahreskarten nur in Kombination mit dem Wienfluss. Die Seite nennt zwei Erwachsenentarife, ohne den Unterschied zu erklären; beim Verband erfragen.",
+  "beschreibung": "Stausee des Wienflusses westlich von Wien.",
+  "url": "https://www.fischundwasser.at/reviere/wienerwaldsee/",
+  "quelle": "fischundwasser.at",
+  "stand": "2027",
+  "beleg_ort": "Wienerwaldsee am Wienfluss bei Pressbaum"
+ },
+ {
+  "osm_id": "r1773014",
+  "name": "Schönauer Wasser",
+  "bezirk": "Gänserndorf",
+  "status": "geprueft",
+  "fischarten": [
+   "barbe",
+   "flussbarsch",
+   "brachse",
+   "hecht",
+   "karpfen",
+   "laube",
+   "nase",
+   "regenbogenforelle",
+   "rotauge",
+   "rotfeder",
+   "rapfen",
+   "schleie",
+   "wels",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte",
+    "euro": 359
+   },
+   {
+    "art": "Jahreskarte Jugend",
+    "euro": 171
+   }
+  ],
+  "kartenverkauf": "VÖAFV-Verbandssekretariat, Lenaugasse 14, 1080 Wien, und Verein Schönau/Orth",
+  "bewirtschafter": "VÖAFV, Verein Schönau/Orth",
+  "abschnitt": "Schönauer Traverse bis Hechtenloch; der Bereich dahinter ist Schongebiet",
+  "hinweis": "",
+  "beschreibung": "Donaualtarm im Nationalpark-Bereich bei Schönau.",
+  "url": "https://www.fischundwasser.at/reviere/schoenauer-wasser/",
+  "quelle": "fischundwasser.at",
+  "stand": "2027",
+  "beleg_ort": "Revierkarte: Altarm bei Schönau an der Donau"
+ },
+ {
+  "osm_id": "w327111656",
+  "name": "Donau-Altarm",
+  "bezirk": "Tulln",
+  "status": "geprueft",
+  "fischarten": [
+   "aalrutte",
+   "aitel",
+   "bachforelle",
+   "barbe",
+   "flussbarsch",
+   "brachse",
+   "hecht",
+   "karpfen",
+   "laube",
+   "nase",
+   "regenbogenforelle",
+   "rotauge",
+   "rotfeder",
+   "rapfen",
+   "schleie",
+   "wels",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte",
+    "euro": 391
+   },
+   {
+    "art": "Jahreskarte Jugend",
+    "euro": 190
+   }
+  ],
+  "kartenverkauf": "VÖAFV-Verbandssekretariat, Lenaugasse 14, 1080 Wien, und Verein Muckendorf",
+  "bewirtschafter": "VÖAFV, Verein Muckendorf",
+  "abschnitt": "Altarm Greifenstein als Teil des Donaureviers Muckendorf",
+  "hinweis": "Fischarten gelten für das ganze Revier.",
+  "beschreibung": "Großer Donaualtarm beim Kraftwerk Greifenstein.",
+  "url": "https://www.fischundwasser.at/reviere/muckendorf/",
+  "quelle": "fischundwasser.at",
+  "stand": "2027",
+  "beleg_ort": "Revierkarte Muckendorf, Teil Greifenstein: Altarm zwischen Altenberg/Greifenstein und Donau; passt zu St. Andrä-Wördern"
+ },
+ {
+  "osm_id": "r1755746",
+  "name": "Schönauer Altarm",
+  "bezirk": "Gänserndorf",
+  "status": "geprueft",
+  "fischarten": [
+   "rotfeder",
+   "hecht",
+   "schleie",
+   "karpfen",
+   "zander",
+   "wels",
+   "rotauge"
+  ],
+  "preise": [
+   {
+    "art": "Lizenz ab",
+    "euro": 345
+   }
+  ],
+  "kartenverkauf": "Lizenzverkauf online über die Bundesforste-Angebotsseite",
+  "bewirtschafter": "Österreichische Bundesforste",
+  "abschnitt": "Revier Schönau, Teich und Altarm",
+  "hinweis": "Jahres-, Halbjahres- und Sonderlizenz.",
+  "beschreibung": "Altarm in den Donau-Auen, dazu gehört ein Teich.",
+  "url": "https://www.bundesforste.at/leistungen/fischerei/angebote.html",
+  "quelle": "bundesforste.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Koordinaten der Quelle 48.13053/16.64929 liegen am Altarm bei Mannsdorf an der Donau"
+ },
+ {
+  "osm_id": "w740906474",
+  "name": "Narrischer Arm",
+  "bezirk": "Gänserndorf",
+  "status": "geprueft",
+  "fischarten": [
+   "rotfeder",
+   "hecht",
+   "schleie",
+   "karpfen",
+   "zander",
+   "wels",
+   "rotauge"
+  ],
+  "preise": [
+   {
+    "art": "Jahreslizenz ab",
+    "euro": 355
+   }
+  ],
+  "kartenverkauf": "Lizenzverkauf online über die Bundesforste-Angebotsseite",
+  "bewirtschafter": "Österreichische Bundesforste",
+  "abschnitt": "Revier Rundelle, Teich und Altarm",
+  "hinweis": "Bei den Bundesforsten heißt das Revier Rundelle.",
+  "beschreibung": "Gewundener Altarm in den Donau-Auen südlich von Witzelsdorf.",
+  "url": "https://www.bundesforste.at/leistungen/fischerei/angebote.html",
+  "quelle": "bundesforste.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Koordinaten der Quelle 48.13130/16.84149 liegen auf der Südschleife dieses Arms in Eckartsau"
+ },
+ {
+  "osm_id": null,
+  "name": "Donau Stopfenreuth",
+  "bezirk": "Gänserndorf",
+  "status": "geprueft",
+  "fischarten": [
+   "rotfeder",
+   "hecht",
+   "schleie",
+   "karpfen",
+   "zander",
+   "wels",
+   "rotauge"
+  ],
+  "preise": [
+   {
+    "art": "Lizenz ab",
+    "euro": 550
+   }
+  ],
+  "kartenverkauf": "Lizenzverkauf online über die Bundesforste-Angebotsseite",
+  "bewirtschafter": "Österreichische Bundesforste",
+  "abschnitt": "",
+  "hinweis": "Jahres-, Halbjahres- und Sonderlizenz.",
+  "beschreibung": "Donaurevier mit Augewässern bei Stopfenreuth.",
+  "url": "https://www.bundesforste.at/leistungen/fischerei/angebote.html",
+  "quelle": "bundesforste.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Koordinaten nennt die Bundesforste-Seite: 48.14354/16.89916, bei Stopfenreuth, Gemeinde Engelhartstetten",
+  "lat": 48.14354,
+  "lon": 16.89916
+ },
+ {
+  "osm_id": null,
+  "name": "Altarme Orth/Donau",
+  "bezirk": "Gänserndorf",
+  "status": "geprueft",
+  "fischarten": [
+   "barbe",
+   "hecht",
+   "schleie",
+   "karpfen",
+   "zander",
+   "wels",
+   "rotauge"
+  ],
+  "preise": [
+   {
+    "art": "Jahreslizenz ab",
+    "euro": 340
+   }
+  ],
+  "kartenverkauf": "Lizenzverkauf online über die Bundesforste-Angebotsseite",
+  "bewirtschafter": "Österreichische Bundesforste",
+  "abschnitt": "",
+  "hinweis": "",
+  "beschreibung": "Altarme der Donau unterhalb von Orth.",
+  "url": "https://www.bundesforste.at/leistungen/fischerei/angebote.html",
+  "quelle": "bundesforste.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Koordinaten nennt die Bundesforste-Seite: 48.12414/16.70823, südlich von Orth an der Donau",
+  "lat": 48.12414,
+  "lon": 16.70823
+ },
+ {
+  "osm_id": null,
+  "name": "Oeynhausener Teiche",
+  "bezirk": "Baden",
+  "status": "offen",
+  "fischarten": [
+   "aal",
+   "graskarpfen",
+   "flussbarsch",
+   "hecht",
+   "karpfen",
+   "rotauge",
+   "rotfeder",
+   "schleie",
+   "wels",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte",
+    "euro": 450
+   },
+   {
+    "art": "Jahreskarte Jugend",
+    "euro": 190
+   }
+  ],
+  "kartenverkauf": "VÖAFV-Verbandssekretariat, Lenaugasse 14, 1080 Wien, und Verein Oeynhausen",
+  "bewirtschafter": "VÖAFV, Verein Oeynhausen",
+  "abschnitt": "",
+  "hinweis": "Gewässer fehlt in der Kandidatenliste und die Quelle nennt keine Koordinaten.",
+  "beschreibung": "",
+  "url": "https://www.fischundwasser.at/reviere/oeynhausener-teiche/",
+  "quelle": "fischundwasser.at",
+  "stand": "2027",
+  "beleg_ort": "Nördlich von Oeynhausen zwischen A2 und B17"
+ },
+ {
+  "osm_id": null,
+  "name": "Seebarner Teiche I und II",
+  "bezirk": "Tulln",
+  "status": "offen",
+  "fischarten": [
+   "aal",
+   "flussbarsch",
+   "hecht",
+   "karpfen",
+   "regenbogenforelle",
+   "rotauge",
+   "rotfeder",
+   "schleie",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte",
+    "euro": 301
+   },
+   {
+    "art": "Jahreskarte Jugend",
+    "euro": 150
+   }
+  ],
+  "kartenverkauf": "VÖAFV-Verbandssekretariat, Lenaugasse 14, 1080 Wien, und Verein Krems",
+  "bewirtschafter": "VÖAFV, Verein Krems",
+  "abschnitt": "",
+  "hinweis": "Gewässer fehlt in der Kandidatenliste und die Quelle nennt keine Koordinaten.",
+  "beschreibung": "",
+  "url": "https://www.fischundwasser.at/reviere/seebarner-teiche-i-und-ii/",
+  "quelle": "fischundwasser.at",
+  "stand": "2027",
+  "beleg_ort": "Nördlich von Seebarn, Grafenwörth, nördlich der S5"
+ },
+ {
+  "osm_id": null,
+  "name": "Tullner Teich",
+  "bezirk": "Tulln",
+  "status": "offen",
+  "fischarten": [
+   "flussbarsch",
+   "hecht",
+   "karpfen",
+   "rotauge",
+   "rotfeder",
+   "schleie",
+   "wels"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte",
+    "euro": 291
+   },
+   {
+    "art": "Jahreskarte Jugend",
+    "euro": 145
+   }
+  ],
+  "kartenverkauf": "VÖAFV-Verbandssekretariat, Lenaugasse 14, 1080 Wien, und Verein Tulln",
+  "bewirtschafter": "VÖAFV, Verein Tulln",
+  "abschnitt": "",
+  "hinweis": "Gewässer fehlt in der Kandidatenliste und die Quelle nennt keine Koordinaten.",
+  "beschreibung": "",
+  "url": "https://www.fischundwasser.at/reviere/tullner-teich/",
+  "quelle": "fischundwasser.at",
+  "stand": "2027",
+  "beleg_ort": "Südwestlich von Tulln neben der B14"
+ },
+ {
+  "osm_id": null,
+  "name": "Mitterburger Teich",
+  "bezirk": "Melk",
+  "status": "offen",
+  "fischarten": [
+   "flussbarsch",
+   "hecht",
+   "karpfen",
+   "regenbogenforelle",
+   "rotauge",
+   "rotfeder",
+   "schleie",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte",
+    "euro": 291
+   },
+   {
+    "art": "Jahreskarte Jugend",
+    "euro": 145
+   }
+  ],
+  "kartenverkauf": "VÖAFV-Verbandssekretariat, Lenaugasse 14, 1080 Wien, und Verein Amstetten",
+  "bewirtschafter": "VÖAFV, Verein Amstetten",
+  "abschnitt": "",
+  "hinweis": "Gewässer fehlt in der Kandidatenliste und die Quelle nennt keine Koordinaten.",
+  "beschreibung": "",
+  "url": "https://www.fischundwasser.at/reviere/mitterburger-teich/",
+  "quelle": "fischundwasser.at",
+  "stand": "2027",
+  "beleg_ort": "Neumarkt an der Ybbs, östlicher Nachbar des Teichs Maria"
+ },
+ {
+  "osm_id": null,
+  "name": "Neumarkter See I",
+  "bezirk": "Melk",
+  "status": "offen",
+  "fischarten": [
+   "flussbarsch",
+   "hecht",
+   "karpfen",
+   "regenbogenforelle",
+   "rotauge",
+   "rotfeder",
+   "schleie",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte",
+    "euro": 266
+   },
+   {
+    "art": "Jahreskarte Jugend",
+    "euro": 133
+   }
+  ],
+  "kartenverkauf": "VÖAFV-Verbandssekretariat, Lenaugasse 14, 1080 Wien, und dem betreuenden Verein",
+  "bewirtschafter": "VÖAFV, dem betreuenden Verein",
+  "abschnitt": "",
+  "hinweis": "Gewässer fehlt in der Kandidatenliste und die Quelle nennt keine Koordinaten.",
+  "beschreibung": "",
+  "url": "https://www.fischundwasser.at/reviere/neumarkter-see-i/",
+  "quelle": "fischundwasser.at",
+  "stand": "2027",
+  "beleg_ort": "An der B1 zwischen Neumarkt und Blindenmarkt"
+ },
+ {
+  "osm_id": null,
+  "name": "Drei-Birken-Teich",
+  "bezirk": "Gänserndorf",
+  "status": "offen",
+  "fischarten": [
+   "hecht",
+   "karpfen",
+   "schleie",
+   "wels",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte",
+    "euro": 411
+   },
+   {
+    "art": "Jahreskarte Jugend",
+    "euro": 190
+   }
+  ],
+  "kartenverkauf": "VÖAFV-Verbandssekretariat, Lenaugasse 14, 1080 Wien, und dem betreuenden Verein",
+  "bewirtschafter": "VÖAFV, dem betreuenden Verein",
+  "abschnitt": "",
+  "hinweis": "Gewässer fehlt in der Kandidatenliste und die Quelle nennt keine Koordinaten.",
+  "beschreibung": "",
+  "url": "https://www.fischundwasser.at/reviere/drei-birken-teich/",
+  "quelle": "fischundwasser.at",
+  "stand": "2027",
+  "beleg_ort": "Deutsch-Wagram, Franz-Mair-Straße"
+ },
+ {
+  "osm_id": null,
+  "name": "Gerasdorfer Teich",
+  "bezirk": "Korneuburg",
+  "status": "offen",
+  "fischarten": [
+   "flussbarsch",
+   "hecht",
+   "karpfen",
+   "rotauge",
+   "rotfeder",
+   "schleie",
+   "wels",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte",
+    "euro": 346
+   },
+   {
+    "art": "Jahreskarte Jugend",
+    "euro": 173
+   }
+  ],
+  "kartenverkauf": "VÖAFV-Verbandssekretariat, Lenaugasse 14, 1080 Wien, und Verein Donaustadt",
+  "bewirtschafter": "VÖAFV, Verein Donaustadt",
+  "abschnitt": "",
+  "hinweis": "Gewässer fehlt in der Kandidatenliste und die Quelle nennt keine Koordinaten.",
+  "beschreibung": "",
+  "url": "https://www.fischundwasser.at/reviere/gerasdorfer-teich/",
+  "quelle": "fischundwasser.at",
+  "stand": "2027",
+  "beleg_ort": "Gerasdorf, schmaler Teich östlich der Leopoldauer Straße; nicht Mlnarsky-, Minarsky- oder Schmatelkateich"
+ },
+ {
+  "osm_id": null,
+  "name": "Albrechtsberger Teiche",
+  "bezirk": "Melk",
+  "status": "offen",
+  "fischarten": [
+   "aal",
+   "flussbarsch",
+   "hecht",
+   "karpfen",
+   "rotauge",
+   "rotfeder",
+   "schleie",
+   "wels",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte",
+    "euro": 285
+   },
+   {
+    "art": "Jahreskarte Jugend",
+    "euro": 142
+   }
+  ],
+  "kartenverkauf": "VÖAFV-Verbandssekretariat, Lenaugasse 14, 1080 Wien, und dem betreuenden Verein",
+  "bewirtschafter": "VÖAFV, dem betreuenden Verein",
+  "abschnitt": "",
+  "hinweis": "Gewässer fehlt in der Kandidatenliste und die Quelle nennt keine Koordinaten.",
+  "beschreibung": "",
+  "url": "https://www.fischundwasser.at/reviere/albrechtsberger-teiche/",
+  "quelle": "fischundwasser.at",
+  "stand": "2027",
+  "beleg_ort": "Drei Teiche in Albrechtsberg bei Loosdorf"
+ },
+ {
+  "osm_id": null,
+  "name": "Teich Neustift",
+  "bezirk": "Tulln",
+  "status": "offen",
+  "fischarten": [
+   "hecht",
+   "karpfen"
+  ],
+  "preise": [
+   {
+    "art": "Gasttageskarte",
+    "euro": 57
+   },
+   {
+    "art": "Jahreskarte",
+    "euro": 860
+   }
+  ],
+  "kartenverkauf": "ÖFG-Büro, Kienmayergasse 9, 1140 Wien",
+  "bewirtschafter": "Österreichische Fischereigesellschaft gegr. 1880",
+  "abschnitt": "",
+  "hinweis": "Gewässer fehlt in der Kandidatenliste und die Quelle nennt keine Koordinaten.",
+  "beschreibung": "",
+  "url": "https://www.oefg1880.at/reviere/raub-und-friedfischreviere/teich-neustift/",
+  "quelle": "oefg1880.at",
+  "stand": "2026",
+  "beleg_ort": "Bei Neustift im Felde, Kirchberg am Wagram"
+ },
+ {
+  "osm_id": null,
+  "name": "Stadlteich",
+  "bezirk": "Gmünd",
+  "status": "offen",
+  "fischarten": [
+   "karpfen",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte Gäste",
+    "euro": 40
+   },
+   {
+    "art": "Jahreskarte",
+    "euro": 400
+   }
+  ],
+  "kartenverkauf": "ÖFG-Büro, Kienmayergasse 9, 1140 Wien",
+  "bewirtschafter": "Österreichische Fischereigesellschaft gegr. 1880",
+  "abschnitt": "",
+  "hinweis": "Gewässer fehlt in der Kandidatenliste und die Quelle nennt keine Koordinaten.",
+  "beschreibung": "",
+  "url": "https://www.oefg1880.at/reviere/raub-und-friedfischreviere/teiche-waldviertel/",
+  "quelle": "oefg1880.at",
+  "stand": "2026",
+  "beleg_ort": "Reingers, direkt südlich des Mühlteichs"
+ },
+ {
+  "osm_id": "w72477154",
+  "name": "Stausee Wienerbruck",
+  "bezirk": "Lilienfeld",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Tageskarte Gäste",
+    "euro": 95
+   },
+   {
+    "art": "Tageskarte Mitglieder",
+    "euro": 75
+   },
+   {
+    "art": "Jahreskarte",
+    "euro": 530
+   }
+  ],
+  "kartenverkauf": "Naturparkzentrum Ötscher-Basis Wienerbruck",
+  "bewirtschafter": "Österreichische Fischereigesellschaft gegr. 1880",
+  "abschnitt": "",
+  "hinweis": "Die Quelle nennt keine Fischarten.",
+  "beschreibung": "",
+  "url": "https://www.oefg1880.at/reviere/salmoniden-reviere/stausee-wienerbruck-lassingbach/",
+  "quelle": "oefg1880.at",
+  "stand": "2026",
+  "beleg_ort": "Wienerbruck, Annaberg"
+ },
+ {
+  "osm_id": "w27752814",
+  "name": "Erlaufstausee",
+  "bezirk": "Lilienfeld",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "Tourismusverein Mitterbach",
+  "bewirtschafter": "EVN Fischfreunde",
+  "abschnitt": "",
+  "hinweis": "Fischliste gilt gemeinsam für zwei Erlauf-Reviere, nicht eigens für den Stausee; Seite der EVN Fischfreunde nicht erreichbar.",
+  "beschreibung": "",
+  "url": "https://www.noe-lfv.at/angelplaetze.php",
+  "quelle": "noe-lfv.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Große Erlauf A I/7a einschließlich Stausee Erlaufklause, Mitterbach"
+ },
+ {
+  "osm_id": "w144589950",
+  "name": "Stadtweiher",
+  "bezirk": "Melk",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "Stadtgemeinde Pöchlarn, Bürgerservice",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Fischliste gilt für das ganze Donaurevier I/7a, nicht eigens für den Weiher.",
+  "beschreibung": "",
+  "url": "https://www.noe-lfv.at/angelplaetze.php",
+  "quelle": "noe-lfv.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Stadtweiher Pöchlarn als Teil von Donau I/7a"
+ },
+ {
+  "osm_id": "w3870627",
+  "name": "Herrensee",
+  "bezirk": "Gmünd",
+  "status": "offen",
+  "fischarten": [
+   "karpfen",
+   "brachse",
+   "aitel",
+   "hecht",
+   "zander",
+   "schleie",
+   "wels"
+  ],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Fischarten belegt, aber keine lesbare Quelle zu Lizenzstelle oder Bewirtschafter.",
+  "beschreibung": "",
+  "url": "https://de.wikipedia.org/wiki/Herrensee_(Litschau)",
+  "quelle": "de.wikipedia.org",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Stadtgemeinde Litschau"
+ },
+ {
+  "osm_id": "w30076357",
+  "name": "Teich Maria",
+  "bezirk": "Melk",
+  "status": "offen",
+  "fischarten": [
+   "flussbarsch",
+   "hecht",
+   "wels",
+   "rotfeder",
+   "zander",
+   "regenbogenforelle"
+  ],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Saison- und Tageskarten gibt es laut Quelle, Bewirtschafter und Kartenstelle fehlen.",
+  "beschreibung": "",
+  "url": "https://de.wikipedia.org/wiki/Teich_Maria",
+  "quelle": "de.wikipedia.org",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Neumarkt an der Ybbs"
+ },
+ {
+  "osm_id": "w26450516",
+  "name": "Meiseldorfer Teich",
+  "bezirk": "Horn",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "Fischereiverein Meiseldorf",
+  "abschnitt": "",
+  "hinweis": "Anglerteich des Fischereivereins Meiseldorf, Fischarten fehlen.",
+  "beschreibung": "",
+  "url": "https://de.wikipedia.org/wiki/Meiseldorfer_Teich",
+  "quelle": "de.wikipedia.org",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Meiseldorf"
+ },
+ {
+  "osm_id": "w32346901",
+  "name": "Bergwerksee",
+  "bezirk": "Horn",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Hinweis auf bergfex.at gefunden, Seite sperrt automatische Abfragen (403).",
+  "beschreibung": "",
+  "url": "https://www.bergfex.at/sommer/langau/highlights/15877-barsch--hecht--fischen-der-besonderen-art/",
+  "quelle": "bergfex.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": ""
+ },
+ {
+  "osm_id": null,
+  "name": "Neumarkter See II",
+  "bezirk": "Melk",
+  "status": "offen",
+  "fischarten": [
+   "flussbarsch",
+   "hecht",
+   "karpfen",
+   "regenbogenforelle",
+   "rotauge",
+   "rotfeder",
+   "schleie",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte",
+    "euro": 266
+   },
+   {
+    "art": "Jahreskarte Jugend",
+    "euro": 133
+   }
+  ],
+  "kartenverkauf": "VÖAFV-Verbandssekretariat, Lenaugasse 14, 1080 Wien, und Verein Amstetten",
+  "bewirtschafter": "VÖAFV, Verein Amstetten",
+  "abschnitt": "",
+  "hinweis": "Gewässer fehlt in der Kandidatenliste und die Quelle nennt keine Koordinaten.",
+  "beschreibung": "",
+  "url": "https://www.fischundwasser.at/reviere/neumarkter-see-ii/",
+  "quelle": "fischundwasser.at",
+  "stand": "2027",
+  "beleg_ort": "An der B1 zwischen Neumarkt und Blindenmarkt, östlicher Teil bis zum Damm"
+ },
+ {
+  "osm_id": null,
+  "name": "Teich Hausleiten",
+  "bezirk": "Korneuburg",
+  "status": "offen",
+  "fischarten": [
+   "graskarpfen",
+   "flussbarsch",
+   "brachse",
+   "hecht",
+   "karpfen",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte",
+    "euro": 400
+   },
+   {
+    "art": "Jahreskarte Jugend",
+    "euro": 190
+   }
+  ],
+  "kartenverkauf": "VÖAFV-Verbandssekretariat, Lenaugasse 14, 1080 Wien, und Verein Cyprinus Hausleiten",
+  "bewirtschafter": "VÖAFV, Verein Cyprinus Hausleiten",
+  "abschnitt": "",
+  "hinweis": "Gewässer fehlt in der Kandidatenliste und die Quelle nennt keine Koordinaten.",
+  "beschreibung": "",
+  "url": "https://www.fischundwasser.at/reviere/hausleiten/",
+  "quelle": "fischundwasser.at",
+  "stand": "2027",
+  "beleg_ort": "Teichanlage bei Hausleiten, Zufahrt von der L1135"
+ },
+ {
+  "osm_id": null,
+  "name": "Schlosspark-Rinne Harrachpark",
+  "bezirk": "Bruck an der Leitha",
+  "status": "offen",
+  "fischarten": [
+   "karpfen"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte",
+    "euro": 190
+   },
+   {
+    "art": "Jahreskarte Jugend",
+    "euro": 95
+   }
+  ],
+  "kartenverkauf": "VÖAFV-Verbandssekretariat, Lenaugasse 14, 1080 Wien, und Verein Leitha 7",
+  "bewirtschafter": "VÖAFV, Verein Leitha 7",
+  "abschnitt": "",
+  "hinweis": "Gewässer fehlt in der Kandidatenliste und die Quelle nennt keine Koordinaten.",
+  "beschreibung": "",
+  "url": "https://www.fischundwasser.at/reviere/harrach-park/",
+  "quelle": "fischundwasser.at",
+  "stand": "2027",
+  "beleg_ort": "Harrachpark in Bruck an der Leitha"
+ },
+ {
+  "osm_id": null,
+  "name": "Karthäuserteich Gaming",
+  "bezirk": "Scheibbs",
+  "status": "offen",
+  "fischarten": [
+   "karpfen",
+   "schleie",
+   "hecht",
+   "zander",
+   "wels",
+   "regenbogenforelle",
+   "flussbarsch"
+  ],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "Fischereiverein Wieselburg",
+  "abschnitt": "",
+  "hinweis": "Gewässer fehlt in der Kandidatenliste und die Quelle nennt keine Koordinaten.",
+  "beschreibung": "",
+  "url": "https://www.mostviertel.at/ausflug-freizeit/fischen-im-teich-gaming-karthaeuserteich",
+  "quelle": "mostviertel.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Teich in Gaming"
+ },
+ {
+  "osm_id": "w9815997",
+  "name": "Donau-Oder-Kanal Becken III",
+  "bezirk": "Gänserndorf",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "VÖAFV, Verein Lobau",
+  "abschnitt": "",
+  "hinweis": "Die Quelle beschreibt beim Hafenbecken III ausdrücklich nur den Wiener Teil; ob der niederösterreichische Teil dazugehört, ist nicht belegt.",
+  "beschreibung": "",
+  "url": "https://www.fischundwasser.at/reviere/donau-oder-kanal-iii/",
+  "quelle": "fischundwasser.at",
+  "stand": "2027",
+  "beleg_ort": "Donau-Oder-Kanal III, Wiener Revierteil"
+ }
+]

@@ -14,18 +14,26 @@
   ],
   "preise": [
    {
-    "art": "Günstigste Lizenz (ab)",
-    "euro": 10
+    "art": "Tageskarte Hecht",
+    "euro": 15
+   },
+   {
+    "art": "Wochenkarte Hecht",
+    "euro": 40
+   },
+   {
+    "art": "Saisonkarte Hecht",
+    "euro": 100
    }
   ],
-  "kartenverkauf": "Online über den hejfish-Shop der Österreichischen Bundesforste (verlinkt auf bundesforste.at)",
+  "kartenverkauf": "Informationsbüro Grundlsee oder Onlineshop der Österreichischen Bundesforste",
   "bewirtschafter": "Österreichische Bundesforste",
   "abschnitt": "",
-  "hinweis": "Tages-, Mehrtages- und Jahreslizenzen; die Quelle nennt nur den Ab-Preis. Das Ostufer ist laut Wikipedia Laichschongebiet.",
+  "hinweis": "Saison 15. Mai bis 15. September. Fischerkarte oder Gastkarte Steiermark nötig. Preise: https://www.steiermark.com/00_Regionen/03_Ausseerland-Salzkammergut/website/PDF/Fischen/Fischkarten_Preisliste.pdf",
   "beschreibung": "Größter See der Steiermark am Fuß des Toten Gebirges. Geangelt wird mit Spinn- und Fliegenrute, vor allem auf Hecht, Barsch und Saibling.",
-  "url": "https://www.bundesforste.at/leistungen/fischerei/angebote.html",
-  "quelle": "bundesforste.at",
-  "stand": "abgerufen 12/2026",
+  "url": "https://www.steiermark.com/de/Ausseerland-Salzkammergut/Urlaub-planen/Ausflugsziele/Fischen-am-Grundlsee_isd_3421233",
+  "quelle": "steiermark.com",
+  "stand": "2026",
   "beleg_ort": "bundesforste.at führt den Grundlsee unter Steiermark; laut de.wikipedia.org/wiki/Grundlsee_(See) liegt er ganz in der Gemeinde Grundlsee und gehört den Bundesforsten. Der Name ist eindeutig."
  },
  {
@@ -42,17 +50,17 @@
   ],
   "preise": [
    {
-    "art": "Tageskarte (ab)",
-    "euro": 45
+    "art": "Tageskarte Schleppfischen",
+    "euro": 65
    }
   ],
-  "kartenverkauf": "Online über den hejfish-Shop der Österreichischen Bundesforste (verlinkt auf bundesforste.at)",
+  "kartenverkauf": "Fischerhütte am Toplitzsee (Westufer) oder Onlineshop der Österreichischen Bundesforste",
   "bewirtschafter": "Österreichische Bundesforste",
   "abschnitt": "",
-  "hinweis": "Laut Quelle nur Tageslizenzen.",
+  "hinweis": "Saison 1. Juni bis 31. August, höchstens vier Tageskarten pro Tag, Leihboot nötig. Die Preisliste 2026 des Tourismusverbands nennt noch 50 Euro.",
   "beschreibung": "Abgelegener Bergsee hinter dem Grundlsee mit steilen Waldufern. Erlaubt sind Spinnangeln, Fliegenfischen und Naturköder.",
-  "url": "https://www.bundesforste.at/leistungen/fischerei/angebote.html",
-  "quelle": "bundesforste.at",
+  "url": "https://www.steiermark.com/de/Ausseerland-Salzkammergut/Urlaub-planen/Ausflugsziele/Fischen-am-Toplitzsee_isd_3419548",
+  "quelle": "steiermark.com",
   "stand": "abgerufen 12/2026",
   "beleg_ort": "bundesforste.at führt den Toplitzsee unter Steiermark; de.wikipedia.org/wiki/Toplitzsee nennt die Gemeinde Grundlsee und die Bundesforste als Eigentümer und Bewirtschafter."
  },
@@ -278,12 +286,28 @@
    {
     "art": "Jahreskarte (nur Mitglieder)",
     "euro": 1200
+   },
+   {
+    "art": "Stau St. Georgen Tageskarte",
+    "euro": 35
+   },
+   {
+    "art": "Stau St. Georgen Nachmittagskarte",
+    "euro": 24
+   },
+   {
+    "art": "Stau Bodendorf Tageskarte",
+    "euro": 43
+   },
+   {
+    "art": "Stau Bodendorf Nachmittagskarte",
+    "euro": 30
    }
   ],
   "kartenverkauf": "Gasthof Leitner, Flößerstraße 13, Scheifling; Sekretariat der Österreichischen Fischereigesellschaft (Kienmayergasse 9, 1140 Wien); nur mit Vormerkung",
   "bewirtschafter": "Österreichische Fischereigesellschaft gegr. 1880",
   "abschnitt": "Revier Scheifling (ca. 4 km)",
-  "hinweis": "Nur Fliegenrute; die Bachforelle ist ganzjährig geschont. Forellenkarten 1. April bis 31. Oktober, Huchenkarten Jänner/Februar und 16. September bis 31. Dezember. Für einen entnommenen Huchen fallen 500 € Besatzbeitrag an. Steirische Fischerkarte oder Gastkarte nötig.",
+  "hinweis": "Nur Fliegenrute im ÖFG-Revier Scheifling; die Bachforelle ist dort ganzjährig geschont. Forellenkarten 1. April bis 31. Oktober. Zusätzlich Karten für die Staue St. Georgen und Bodendorf beim Tourismusbüro am Kreischberg (nur bar): https://www.steiermark.com/de/Murau/Urlaub-planen/Ausflugsziele/Fischen-im-Stau-Bodendorf_isd_13947939",
   "beschreibung": "Rund 50 Meter breite Mur mit großen Schotterbänken, nach der Schneeschmelze gut watbar. Im Herbst und Winter geht es mit dem Streamer auf Huchen.",
   "url": "https://www.oefg1880.at/reviere/salmoniden-reviere/mur-scheifling/",
   "quelle": "oefg1880.at",
@@ -443,90 +467,150 @@
   "fischarten": [
    "karpfen",
    "graskarpfen",
+   "schleie",
    "hecht",
-   "wels",
-   "zander"
+   "zander",
+   "wels"
   ],
   "preise": [],
   "kartenverkauf": "Direkt am Teich bei den Fischereibetreuern (Großhart, Gemeinde Hartl)",
-  "bewirtschafter": "Gemeinde Hartl (Eigentümerin; von der früheren Gemeinde Großhart gekauft)",
+  "bewirtschafter": "Gemeinde (Großhart/Hartl)",
   "abschnitt": "",
-  "hinweis": "Tageskarten vorhanden; keine öffentlichen Preise gefunden. Je Tageskarte darf ein Karpfen und ein Amur, Wels, Hecht oder Zander mitgenommen werden. Der Teich ist Naturschutzgebiet.",
+  "hinweis": "Saison 1. März bis 30. November, Landesfischerkarte nötig. Tages-, Dreitages- und Wochenkarten; keine Preise in der Quelle. Barsch ganzjährig geschont.",
   "beschreibung": "Auch Großharter Naturteich genannt, schon im 17. Jahrhundert erwähnt. Bekannt für Karpfen und sehr große Welse.",
-  "url": "https://www.meinbezirk.at/hartberg-fuerstenfeld/c-lokales/anglerparadies-am-grossharter-naturteich_a7304871",
-  "quelle": "meinbezirk.at",
-  "stand": "2025",
+  "url": "https://www.steiermark.com/de/Oststeiermark/Urlaub-planen/Ausflugsziele/Fischen-im-Grossharter-Naturteich_isd_318875",
+  "quelle": "steiermark.com",
+  "stand": "abgerufen 12/2026",
   "beleg_ort": "Artikel über die Gemeinde Hartl nennt „Harter Naturteich“ bzw. „Großharter Naturteich“ in Großhart; der OSM-Eintrag Harter Teich liegt in der Gemeinde Hartl."
  },
  {
   "osm_id": "r20273416",
   "name": "Altausseer See",
   "bezirk": "Liezen",
-  "status": "offen",
-  "fischarten": [],
-  "preise": [],
-  "kartenverkauf": "",
-  "bewirtschafter": "",
+  "status": "geprueft",
+  "fischarten": [
+   "seesaibling",
+   "seeforelle",
+   "flussbarsch",
+   "aitel",
+   "aalrutte",
+   "koppe",
+   "elritze"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte Schleppfischen",
+    "euro": 25
+   },
+   {
+    "art": "Wochenkarte Schleppfischen",
+    "euro": 115
+   },
+   {
+    "art": "Monatskarte Schleppfischen",
+    "euro": 220
+   },
+   {
+    "art": "Saisonkarte Schleppfischen",
+    "euro": 300
+   },
+   {
+    "art": "Tageskarte Ufer Jugend 14–16",
+    "euro": 8
+   },
+   {
+    "art": "Saisonkarte Ufer Jugend 14–16",
+    "euro": 75
+   },
+   {
+    "art": "Tageskarte Ufer Kind",
+    "euro": 3
+   },
+   {
+    "art": "Saisonkarte Ufer Kind",
+    "euro": 30
+   }
+  ],
+  "kartenverkauf": "Lizenzausgabe in Altaussee (Zeiten und Kontakt auf der Quellseite)",
+  "bewirtschafter": "Fischereivereinigung Altaussee",
   "abschnitt": "",
-  "hinweis": "Lizenzstelle und Fischarten auf erreichbaren Seiten nicht belegt; www.steiermark.com (gesperrt) hätte Karten und Preise 2026.",
-  "beschreibung": "",
-  "url": "",
-  "quelle": "",
-  "stand": "",
-  "beleg_ort": ""
+  "hinweis": "Saison 15. Juni bis 31. August. Fischerkarte oder Gastkarte Steiermark nötig. Preise: https://www.steiermark.com/00_Regionen/03_Ausseerland-Salzkammergut/website/PDF/Fischen/Fischkarten_Preisliste.pdf",
+  "beschreibung": "Klarer Alpensee bei Altaussee mit Saiblingen, Seeforellen und Barschen.",
+  "url": "https://www.steiermark.com/de/Ausseerland-Salzkammergut/Urlaub-planen/Ausflugsziele/Fischen-im-Altausseer-See_isd_3418964",
+  "quelle": "steiermark.com",
+  "stand": "2026",
+  "beleg_ort": "Altaussee"
  },
  {
   "osm_id": "w33172941",
   "name": "Enns",
   "bezirk": "Liezen",
-  "status": "offen",
+  "status": "geprueft",
   "fischarten": [
    "bachforelle",
    "regenbogenforelle",
+   "bachsaibling",
    "aesche",
-   "huchen",
    "koppe",
    "hecht",
-   "bachsaibling",
+   "huchen",
    "aalrutte"
   ],
-  "preise": [],
-  "kartenverkauf": "",
-  "bewirtschafter": "Stiftung Theresianische Akademie",
-  "abschnitt": "Röthelbrücke bis Strom-km 153,5",
-  "hinweis": "Keine Kartenstelle in der Quelle; auf der Seite des Fischereivereins Liezen prüfen (steiermark.com gesperrt).",
-  "beschreibung": "",
-  "url": "https://www.lfvooe.at/wp-content/uploads/Fischereireviere-Stiftung-Theresianische-Akademie.pdf",
-  "quelle": "lfvooe.at",
-  "stand": "2022",
-  "beleg_ort": "Zwischen Liezen und Admont, Röthelbrücke ca. 6 km abwärts bis Strom-km 153,5"
+  "preise": [
+   {
+    "art": "Tageskarte Fliegenstrecke Krippau/Wolfswasser",
+    "euro": 70
+   },
+   {
+    "art": "3-Tageskarten-Block Krippau/Wolfswasser",
+    "euro": 180
+   },
+   {
+    "art": "Jahreskarte Krippau",
+    "euro": 700
+   },
+   {
+    "art": "Kombi-Jahreskarte Krippau und Wolfswasser",
+    "euro": 900
+   }
+  ],
+  "kartenverkauf": "Active Fishing in Großreifling (auch online); Campingplatz Forstgarten in Gstatterboden; Online-Karten des Fischereivereins Liezen",
+  "bewirtschafter": "Active Fishing KG; Fischereiverein Gesäuse-Gstatterboden; Fischereiverein Liezen und Umgebung",
+  "abschnitt": "Liezen–Admont (ab Zwirtnersee 12 km); Gstatterboden–Hartelsgraben; Krippau (Altenmarkt–Großreifling) und Wolfswasser (Weißenbach–Landesgrenze)",
+  "hinweis": "Arten laut Revier Liezen. Preise gelten nur für die Reviere von Active Fishing (https://www.steiermark.com/de/Gesaeuse/Urlaub-planen/Ausflugsziele/Active-Fishing_isd_11757830); für Liezen und Gstatterboden keine Preise gefunden.",
+  "beschreibung": "Steirische Enns mit mehreren getrennt vergebenen Revieren zwischen Liezen und der Landesgrenze.",
+  "url": "https://www.steiermark.com/de/Gesaeuse/Urlaub-planen/Ausflugsziele/Fischereiverein-Liezen-Umgebung_isd_11758697",
+  "quelle": "steiermark.com",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Liezen, Admont, Gstatterboden, Großreifling, Altenmarkt bei Sankt Gallen"
  },
  {
   "osm_id": "w30534658",
   "name": "Palten",
   "bezirk": "Liezen",
-  "status": "offen",
+  "status": "geprueft",
   "fischarten": [
    "bachforelle",
    "regenbogenforelle",
+   "bachsaibling",
    "aesche",
    "koppe",
-   "bachsaibling",
    "elritze",
    "hecht",
+   "huchen",
    "aalrutte",
    "bachneunauge"
   ],
   "preise": [],
-  "kartenverkauf": "",
-  "bewirtschafter": "Stiftung Theresianische Akademie",
-  "abschnitt": "Strechenbach bis 1 km vor der Enns",
-  "hinweis": "Keine Kartenstelle in der Quelle; auf der Seite des Fischereivereins Liezen prüfen (steiermark.com gesperrt).",
-  "beschreibung": "",
-  "url": "https://www.lfvooe.at/wp-content/uploads/Fischereireviere-Stiftung-Theresianische-Akademie.pdf",
-  "quelle": "lfvooe.at",
-  "stand": "2022",
-  "beleg_ort": "Einmündung des Strechenbachs bis 1 km vor die Mündung in die Enns"
+  "kartenverkauf": "Online-Karten des Fischereivereins Liezen",
+  "bewirtschafter": "Fischereiverein Liezen und Umgebung",
+  "abschnitt": "Ab Pöllinger Brücke oberhalb Bärndorf ca. 8,2 km bis zur Mündung des Strechenbachs",
+  "hinweis": "Tageskarten 16. März bis 15. November; keine Preise in der Quelle.",
+  "beschreibung": "Forellenfluss bei Rottenmann mit Äschen und vereinzelt Huchen.",
+  "url": "https://www.steiermark.com/de/Gesaeuse/Urlaub-planen/Ausflugsziele/Fischereiverein-Liezen-Umgebung_isd_11758697",
+  "quelle": "steiermark.com",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Rottenmann, Bärndorf"
  },
  {
   "osm_id": "w718428929",
@@ -694,13 +778,13 @@
   "status": "offen",
   "fischarten": [],
   "preise": [],
-  "kartenverkauf": "",
+  "kartenverkauf": "Buffet Seeblick beim Stausee",
   "bewirtschafter": "",
   "abschnitt": "",
-  "hinweis": "Fischerkarten laut Artikel von 2019 beim Buffet Seeblick; Fischarten fehlen.",
+  "hinweis": "Fischarten fehlen weiterhin; keine Preise auf der Seite.",
   "beschreibung": "",
-  "url": "https://www.meinbezirk.at/voitsberg/c-freizeit/pure-erholung-an-den-seen_a3480486",
-  "quelle": "meinbezirk.at",
+  "url": "https://www.steiermark.com/de/Region-Graz/Region/Kultur-und-Ausflugsziele/Ausflugsziele/Hirzmann-Stausee_isd_291837",
+  "quelle": "steiermark.com",
   "stand": "2019",
   "beleg_ort": "Edelschrott"
  },
@@ -725,22 +809,23 @@
   "osm_id": "w30533133",
   "name": "Gaishorner Badesee",
   "bezirk": "Liezen",
-  "status": "offen",
+  "status": "geprueft",
   "fischarten": [
-   "karpfen",
-   "schleie",
-   "flussbarsch",
+   "bachforelle",
+   "regenbogenforelle",
+   "seesaibling",
+   "seeforelle",
    "hecht"
   ],
   "preise": [],
-  "kartenverkauf": "",
-  "bewirtschafter": "Fischereigemeinschaft Gaishorn",
+  "kartenverkauf": "Tageskarten vor Ort",
+  "bewirtschafter": "Fischereigemeinschaft Gaishorn am See",
   "abschnitt": "",
-  "hinweis": "Nur Bericht über ein Hegefischen 2017; Kartenstelle fehlt.",
-  "beschreibung": "",
-  "url": "https://www.meinbezirk.at/liezen/c-lokales/grosse-faenge-beim-24-stunden-hegefischen-am-gaishorner-see_a2229800",
-  "quelle": "meinbezirk.at",
-  "stand": "2017",
+  "hinweis": "Keine öffentlichen Preise auf der Seite.",
+  "beschreibung": "See in Gaishorn mit Forellen, Saiblingen und Hechten.",
+  "url": "https://www.steiermark.com/de/Gesaeuse/Urlaub-planen/Ausflugsziele/Fischereigemeinschaft-Gaishorn-am-See_isd_62430977",
+  "quelle": "steiermark.com",
+  "stand": "abgerufen 12/2026",
   "beleg_ort": "Gaishorn am See"
  },
  {
@@ -786,5 +871,839 @@
   "quelle": "meinbezirk.at",
   "stand": "2021",
   "beleg_ort": "Saaz, Gemeinde Paldau"
+ },
+ {
+  "osm_id": "w30534100",
+  "name": "Altausseer Traun",
+  "bezirk": "Liezen",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "regenbogenforelle",
+   "bachsaibling",
+   "aesche"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 80
+   },
+   {
+    "art": "Abendkarte",
+    "euro": 45
+   },
+   {
+    "art": "Tageskarte Jugend 15–18",
+    "euro": 35
+   },
+   {
+    "art": "Abendkarte Jugend 15–18",
+    "euro": 20
+   }
+  ],
+  "kartenverkauf": "Tourismusbüros Altaussee, Bad Aussee und Grundlsee; Gasthöfe Staud´nwirt und Kalßwirt; Hotel Erzherzog Johann",
+  "bewirtschafter": "Verein IG Traun-Ursprung",
+  "abschnitt": "",
+  "hinweis": "Nur Fliegenfischen, begrenzte Tageskarten; Saison 15. April bis 15. Oktober. Steirische Fischerkarte oder Gastkarte nötig. Fischarten laut Regeln der gemeinsamen Traunstrecke. Preise: https://www.steiermark.com/00_Regionen/03_Ausseerland-Salzkammergut/website/PDF/Fischen/Fischkarten_Preisliste.pdf",
+  "beschreibung": "Traunfluss im Ausseerland, der nur mit der Kunstfliege befischt wird.",
+  "url": "https://www.steiermark.com/de/Ausseerland-Salzkammergut/Urlaub-planen/Ausflugsziele/Fliegenfischen-Traunfluesse_isd_3417430",
+  "quelle": "steiermark.com",
+  "stand": "2026",
+  "beleg_ort": "Preisliste nennt Altausseer, Grundlseer, Kainisch- und Koppentraun im Ausseerland"
+ },
+ {
+  "osm_id": "w30534078",
+  "name": "Grundlseer Traun",
+  "bezirk": "Liezen",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "regenbogenforelle",
+   "bachsaibling",
+   "aesche"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 80
+   },
+   {
+    "art": "Abendkarte",
+    "euro": 45
+   },
+   {
+    "art": "Tageskarte Jugend 15–18",
+    "euro": 35
+   },
+   {
+    "art": "Abendkarte Jugend 15–18",
+    "euro": 20
+   }
+  ],
+  "kartenverkauf": "Tourismusbüros Altaussee, Bad Aussee und Grundlsee; Gasthöfe Staud´nwirt und Kalßwirt; Hotel Erzherzog Johann",
+  "bewirtschafter": "Verein IG Traun-Ursprung",
+  "abschnitt": "",
+  "hinweis": "Nur Fliegenfischen, begrenzte Tageskarten; Saison 15. April bis 15. Oktober. Steirische Fischerkarte oder Gastkarte nötig. Fischarten laut Regeln der gemeinsamen Traunstrecke. Preise: https://www.steiermark.com/00_Regionen/03_Ausseerland-Salzkammergut/website/PDF/Fischen/Fischkarten_Preisliste.pdf",
+  "beschreibung": "Traunfluss im Ausseerland, der nur mit der Kunstfliege befischt wird.",
+  "url": "https://www.steiermark.com/de/Ausseerland-Salzkammergut/Urlaub-planen/Ausflugsziele/Fliegenfischen-Traunfluesse_isd_3417430",
+  "quelle": "steiermark.com",
+  "stand": "2026",
+  "beleg_ort": "Preisliste nennt Altausseer, Grundlseer, Kainisch- und Koppentraun im Ausseerland"
+ },
+ {
+  "osm_id": "w30535300",
+  "name": "Kainischtraun",
+  "bezirk": "Liezen",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "regenbogenforelle",
+   "bachsaibling",
+   "aesche"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 80
+   },
+   {
+    "art": "Abendkarte",
+    "euro": 45
+   },
+   {
+    "art": "Tageskarte Jugend 15–18",
+    "euro": 35
+   },
+   {
+    "art": "Abendkarte Jugend 15–18",
+    "euro": 20
+   }
+  ],
+  "kartenverkauf": "Tourismusbüros Altaussee, Bad Aussee und Grundlsee; Gasthöfe Staud´nwirt und Kalßwirt; Hotel Erzherzog Johann",
+  "bewirtschafter": "Verein IG Traun-Ursprung",
+  "abschnitt": "",
+  "hinweis": "Nur Fliegenfischen, begrenzte Tageskarten; Saison 15. April bis 15. Oktober. Steirische Fischerkarte oder Gastkarte nötig. Fischarten laut Regeln der gemeinsamen Traunstrecke. Preise: https://www.steiermark.com/00_Regionen/03_Ausseerland-Salzkammergut/website/PDF/Fischen/Fischkarten_Preisliste.pdf",
+  "beschreibung": "Traunfluss im Ausseerland, der nur mit der Kunstfliege befischt wird.",
+  "url": "https://www.steiermark.com/de/Ausseerland-Salzkammergut/Urlaub-planen/Ausflugsziele/Fliegenfischen-Traunfluesse_isd_3417430",
+  "quelle": "steiermark.com",
+  "stand": "2026",
+  "beleg_ort": "Preisliste nennt Altausseer, Grundlseer, Kainisch- und Koppentraun im Ausseerland"
+ },
+ {
+  "osm_id": "w161960658",
+  "name": "Koppentraun",
+  "bezirk": "Liezen",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "regenbogenforelle",
+   "bachsaibling",
+   "aesche"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 80
+   },
+   {
+    "art": "Abendkarte",
+    "euro": 45
+   },
+   {
+    "art": "Tageskarte Jugend 15–18",
+    "euro": 35
+   },
+   {
+    "art": "Abendkarte Jugend 15–18",
+    "euro": 20
+   }
+  ],
+  "kartenverkauf": "Tourismusbüros Altaussee, Bad Aussee und Grundlsee; Gasthöfe Staud´nwirt und Kalßwirt; Hotel Erzherzog Johann",
+  "bewirtschafter": "Verein IG Traun-Ursprung",
+  "abschnitt": "",
+  "hinweis": "Nur Fliegenfischen, begrenzte Tageskarten; Saison 15. April bis 15. Oktober. Steirische Fischerkarte oder Gastkarte nötig. Fischarten laut Regeln der gemeinsamen Traunstrecke. Preise: https://www.steiermark.com/00_Regionen/03_Ausseerland-Salzkammergut/website/PDF/Fischen/Fischkarten_Preisliste.pdf",
+  "beschreibung": "Traunfluss im Ausseerland, der nur mit der Kunstfliege befischt wird.",
+  "url": "https://www.steiermark.com/de/Ausseerland-Salzkammergut/Urlaub-planen/Ausflugsziele/Fliegenfischen-Traunfluesse_isd_3417430",
+  "quelle": "steiermark.com",
+  "stand": "2026",
+  "beleg_ort": "Preisliste nennt Altausseer, Grundlseer, Kainisch- und Koppentraun im Ausseerland"
+ },
+ {
+  "osm_id": "r6533446",
+  "name": "Vorderer Lahngangsee",
+  "bezirk": "Liezen",
+  "status": "geprueft",
+  "fischarten": [
+   "seesaibling"
+  ],
+  "preise": [],
+  "kartenverkauf": "Familienbetrieb in Grundlsee, Kontakt auf der Quellseite",
+  "bewirtschafter": "Private Bewirtschaftung in Grundlsee",
+  "abschnitt": "",
+  "hinweis": "Preis nur auf Anfrage. Fischen nur in Begleitung der Bewirtschafter. Die Seite nennt als Saisonbeginn teils 1. Juni, teils 1. Juli; Ende 31. August.",
+  "beschreibung": "Hochalpiner Saiblingssee im Toten Gebirge, nur zu Fuß erreichbar.",
+  "url": "https://www.steiermark.com/de/Ausseerland-Salzkammergut/Urlaub-planen/Ausflugsziele/Fischen-am-Lahngangsee_isd_3418871",
+  "quelle": "steiermark.com",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Grundlsee, Vorderer Lahngangsee, rund 1490 m"
+ },
+ {
+  "osm_id": "r12613095",
+  "name": "Spechtensee",
+  "bezirk": "Liezen",
+  "status": "geprueft",
+  "fischarten": [
+   "hecht"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 25
+   },
+   {
+    "art": "Tageskarte Jugend 14–18",
+    "euro": 18
+   }
+  ],
+  "kartenverkauf": "Spechtenseehütte",
+  "bewirtschafter": "Spechtenseehütte",
+  "abschnitt": "",
+  "hinweis": "Außer Hecht nennt die Quelle nur allgemein Forellen und Saiblinge. Kinder bis 14 gratis. Preise auch: https://www.steiermark.com/00_Regionen/03_Ausseerland-Salzkammergut/website/PDF/Fischen/Fischkarten_Preisliste.pdf",
+  "beschreibung": "Kleiner Moorsee bei Wörschachwald zum Spinnfischen.",
+  "url": "https://www.steiermark.com/de/Ausseerland-Salzkammergut/Urlaub-planen/Ausflugsziele/Fischen-am-Spechtensee_isd_4164420",
+  "quelle": "steiermark.com",
+  "stand": "2026",
+  "beleg_ort": "Wörschachwald, Stainach-Pürgg"
+ },
+ {
+  "osm_id": "w30533229",
+  "name": "Großsee",
+  "bezirk": "Liezen",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 35
+   }
+  ],
+  "kartenverkauf": "Hotel Hierzegger, Tauplitzalm",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Quelle nennt nur allgemein Forelle und Saibling, keine Art.",
+  "beschreibung": "See auf der Tauplitzalm mit Tageskarten.",
+  "url": "https://www.steiermark.com/de/Ausseerland-Salzkammergut/Urlaub-planen/Ausflugsziele/Fischen-am-Grosssee_isd_4165009",
+  "quelle": "steiermark.com",
+  "stand": "2026",
+  "beleg_ort": "Tauplitzalm, Bad Mitterndorf"
+ },
+ {
+  "osm_id": "w189063189",
+  "name": "Stiegerteich",
+  "bezirk": "Liezen",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 30
+   }
+  ],
+  "kartenverkauf": "Jausenstation Stieger",
+  "bewirtschafter": "Jausenstation Stieger",
+  "abschnitt": "",
+  "hinweis": "Quelle nennt nur allgemein Saiblinge, keine Art.",
+  "beschreibung": "Quellwasserteich bei Bad Mitterndorf mit Tageskarten.",
+  "url": "https://www.steiermark.com/de/Ausseerland-Salzkammergut/Urlaub-planen/Ausflugsziele/Fischen-am-Stiegerteich_isd_4165948",
+  "quelle": "steiermark.com",
+  "stand": "2026",
+  "beleg_ort": "Mühlreith, Bad Mitterndorf"
+ },
+ {
+  "osm_id": null,
+  "name": "Ödensee",
+  "bezirk": "Liezen",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "regenbogenforelle",
+   "karpfen",
+   "hecht"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 35
+   },
+   {
+    "art": "Tageskarte Jugend 6–14",
+    "euro": 15
+   },
+   {
+    "art": "3-Tageskarte",
+    "euro": 80
+   },
+   {
+    "art": "Saisonkarte",
+    "euro": 350
+   },
+   {
+    "art": "Saisonkarte Kind 6–14",
+    "euro": 150
+   }
+  ],
+  "kartenverkauf": "hejfish; vor Ort bei Kohlröserlhütte oder Fischereiaufsicht (15 % Zuschlag)",
+  "bewirtschafter": "Fischereiverein am Ödensee (laut Fischereiordnung Vereinsgewässer)",
+  "abschnitt": "",
+  "hinweis": "Saison 1. Mai bis 15. September. Gastkarte hier 10 Euro. Außerdem Saiblinge (Art nicht genannt). Preise: https://www.steiermark.com/00_Regionen/03_Ausseerland-Salzkammergut/website/PDF/Fischen/Fischkarten_Preisliste.pdf",
+  "beschreibung": "Waldmoorsee zwischen Bad Aussee und Bad Mitterndorf.",
+  "url": "https://www.steiermark.com/de/Ausseerland-Salzkammergut/Urlaub-planen/Ausflugsziele/Fischen-am-Oedensee_isd_3419881",
+  "quelle": "steiermark.com",
+  "stand": "2026",
+  "beleg_ort": "Zwischen Bad Aussee und Bad Mitterndorf (Koordinaten von der Quellseite)",
+  "lat": 47.561052,
+  "lon": 13.820928
+ },
+ {
+  "osm_id": "w496690067",
+  "name": "Panoramasee",
+  "bezirk": "Liezen",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "graskarpfen",
+   "silberkarpfen",
+   "schleie",
+   "rotauge",
+   "rotfeder",
+   "karausche",
+   "hecht",
+   "zander",
+   "flussbarsch"
+  ],
+  "preise": [],
+  "kartenverkauf": "Online-Karten des Fischereivereins Liezen",
+  "bewirtschafter": "Fischereiverein Liezen und Umgebung",
+  "abschnitt": "",
+  "hinweis": "Keine Preise in der Quelle. Auch Stör und Koi.",
+  "beschreibung": "Flacher, rund 12 Hektar großer See auf einer ehemaligen Torffläche in Admont.",
+  "url": "https://www.steiermark.com/de/Gesaeuse/Urlaub-planen/Ausflugsziele/Fischereiverein-Liezen-Umgebung_isd_11758697",
+  "quelle": "steiermark.com",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Aigen 106, Admont (Frauenberg)"
+ },
+ {
+  "osm_id": "w32358763",
+  "name": "Feistritz",
+  "bezirk": "Hartberg-Fürstenfeld",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "nase",
+   "aitel",
+   "rotauge",
+   "barbe",
+   "regenbogenforelle",
+   "bachforelle",
+   "hecht",
+   "flussbarsch",
+   "zander",
+   "wels",
+   "aalrutte"
+  ],
+  "preise": [],
+  "kartenverkauf": "Carp Center Fürstenfeld, Grazer Straße 20b",
+  "bewirtschafter": "FV Angelspass-Oststeiermark",
+  "abschnitt": "Ca. 9 km: oberhalb Freibad Fürstenfeld bis Bagdy-Mühle",
+  "hinweis": "Keine Preise auf der Seite. Zum Revier gehören auch die Lafnitz im Stadtgebiet und Altarme.",
+  "beschreibung": "Artenreiche Flussstrecke der Feistritz im Stadtgebiet von Fürstenfeld.",
+  "url": "https://www.steiermark.com/de/Thermen-Vulkanland/Urlaub-planen/Ausflugsziele/Fischen-in-Fuerstenfeld_isd_2042792",
+  "quelle": "steiermark.com",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Fürstenfeld"
+ },
+ {
+  "osm_id": "r15070178",
+  "name": "Karner Teich",
+  "bezirk": "Hartberg-Fürstenfeld",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "schleie",
+   "graskarpfen",
+   "silberkarpfen",
+   "hecht",
+   "wels",
+   "zander"
+  ],
+  "preise": [],
+  "kartenverkauf": "Karner Teiche, Obersaifen 153, Pöllau",
+  "bewirtschafter": "Karner Teiche",
+  "abschnitt": "",
+  "hinweis": "Saison 14. März bis 31. Oktober; keine Preise auf der Seite. Auch Stör.",
+  "beschreibung": "Kleiner Angelteich im Naturpark Pöllauer Tal.",
+  "url": "https://www.steiermark.com/de/Oststeiermark/Urlaub-planen/Ausflugsziele/Fischen-Karner-Teich_isd_302341",
+  "quelle": "steiermark.com",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Pöllau, Obersaifen"
+ },
+ {
+  "osm_id": null,
+  "name": "Winzendorfer Teiche",
+  "bezirk": "Hartberg-Fürstenfeld",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "wels",
+   "graskarpfen",
+   "schleie",
+   "zander",
+   "hecht"
+  ],
+  "preise": [],
+  "kartenverkauf": "Fischerhaus am Teich, Winzendorf",
+  "bewirtschafter": "Angelzentrum Terler",
+  "abschnitt": "",
+  "hinweis": "Ende März bis Mitte November; keine Preise. Auch Stör und Koi.",
+  "beschreibung": "Teichanlage mit rund 5 Hektar in Pöllau.",
+  "url": "https://www.steiermark.com/de/Oststeiermark/Urlaub-planen/Ausflugsziele/Fischen-Winzendorfer-Teiche_isd_303818",
+  "quelle": "steiermark.com",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Winzendorf, Pöllau (Koordinaten von der Quellseite)",
+  "lat": 47.274777,
+  "lon": 15.870517
+ },
+ {
+  "osm_id": "r15764772",
+  "name": "Röcksee",
+  "bezirk": "Südoststeiermark",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "graskarpfen",
+   "hecht",
+   "zander",
+   "wels"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte 2 Ruten",
+    "euro": 20
+   },
+   {
+    "art": "Tageskarte 3 Ruten",
+    "euro": 30
+   }
+  ],
+  "kartenverkauf": "Am Röcksee in Mureck",
+  "bewirtschafter": "Betreiber des Röcksee-Fischwassers",
+  "abschnitt": "",
+  "hinweis": "Gefischt wird nur im zweiten See; steirische Fischerkarte oder Gastkarte (BH) nötig.",
+  "beschreibung": "Rund 10 Hektar großer Fischteich in Mureck.",
+  "url": "https://www.steiermark.com/de/Thermen-Vulkanland/Urlaub-planen/Ausflugsziele/Roecksee-Fischwasser_isd_318770",
+  "quelle": "steiermark.com",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Mureck"
+ },
+ {
+  "osm_id": "w29512942",
+  "name": "Hainfelder Teich",
+  "bezirk": "Südoststeiermark",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "graskarpfen",
+   "hecht",
+   "zander",
+   "wels"
+  ],
+  "preise": [],
+  "kartenverkauf": "Hainfelderteich Anglerbetrieb, Leitersdorf 2, Feldbach",
+  "bewirtschafter": "Hainfelderteich Anglerbetrieb",
+  "abschnitt": "",
+  "hinweis": "Keine Preise auf der Tourismusseite; Preisliste beim Betrieb (hainfelderteich.at, nicht gelesen). Auch Stör.",
+  "beschreibung": "8,7 Hektar großer Angelteich bei Feldbach.",
+  "url": "https://www.steiermark.com/de/Thermen-Vulkanland/Urlaub-planen/Ausflugsziele/Hainfelderteich-Anglerbetrieb_isd_2107714",
+  "quelle": "steiermark.com",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Leitersdorf, Feldbach"
+ },
+ {
+  "osm_id": "w31361466",
+  "name": "Liebmannsee",
+  "bezirk": "Südoststeiermark",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "graskarpfen",
+   "hecht",
+   "zander",
+   "wels"
+  ],
+  "preise": [],
+  "kartenverkauf": "Am Liebmannsee, Liebmannseestraße 17",
+  "bewirtschafter": "Liebmannsee (Familienbetrieb)",
+  "abschnitt": "",
+  "hinweis": "Keine Angelpreise auf der Seite.",
+  "beschreibung": "Bade- und Angelsee bei Bad Radkersburg.",
+  "url": "https://www.steiermark.com/de/Thermen-Vulkanland/Urlaub-planen/Ausflugsziele/Liebmann-See_isd_4164957",
+  "quelle": "steiermark.com",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Bad Radkersburg"
+ },
+ {
+  "osm_id": null,
+  "name": "Fischteich Sicheldorf",
+  "bezirk": "Südoststeiermark",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "schleie",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 13
+   }
+  ],
+  "kartenverkauf": "Haus beim Teich in Sicheldorf",
+  "bewirtschafter": "Privater Teich in Sicheldorf",
+  "abschnitt": "",
+  "hinweis": "Zwei Ruten, kein Raubfischangeln.",
+  "beschreibung": "Kleiner Dorfteich nahe der slowenischen Grenze.",
+  "url": "https://www.steiermark.com/de/Thermen-Vulkanland/Urlaub-planen/Ausflugsziele/Fischteich-Sicheldorf_isd_10706329",
+  "quelle": "steiermark.com",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Sicheldorf, Bad Radkersburg (Koordinaten von der Quellseite)",
+  "lat": 46.676065,
+  "lon": 16.032352
+ },
+ {
+  "osm_id": null,
+  "name": "Vulkanland Fischzentrum (Teiche Mühldorf)",
+  "bezirk": "Südoststeiermark",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "graskarpfen",
+   "wels",
+   "zander",
+   "hecht"
+  ],
+  "preise": [],
+  "kartenverkauf": "Vulkanland Fischzentrum, Mühldorf bei Feldbach",
+  "bewirtschafter": "Vulkanland Fischzentrum",
+  "abschnitt": "",
+  "hinweis": "Keine Preise auf der Seite. Auch Forellen (Art nicht genannt).",
+  "beschreibung": "Teichwirtschaft mit drei Angelteichen in Mühldorf.",
+  "url": "https://www.steiermark.com/de/Thermen-Vulkanland/Urlaub-planen/Ausflugsziele/Vulkanland-Fischzentrum_isd_4169022",
+  "quelle": "steiermark.com",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Mühldorf, Feldbach (Koordinaten von der Quellseite)",
+  "lat": 46.92434,
+  "lon": 15.899838
+ },
+ {
+  "osm_id": "w76236265",
+  "name": "Schattensee",
+  "bezirk": "Murau",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "hecht"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 25
+   },
+   {
+    "art": "Saisonkarte",
+    "euro": 250
+   }
+  ],
+  "kartenverkauf": "Gemeindeamt Krakau; Fischerhütte am Schattensee",
+  "bewirtschafter": "Gemeinde Krakau (Kartenstelle)",
+  "abschnitt": "",
+  "hinweis": "31. Mai bis 31. Oktober, 5 bis 21 Uhr.",
+  "beschreibung": "Ruhiger Moorsee in der Krakau.",
+  "url": "https://www.steiermark.com/de/Murau/Urlaub-planen/Ausflugsziele/Fischen-am-Schattensee_isd_69624489",
+  "quelle": "steiermark.com",
+  "stand": "2026",
+  "beleg_ort": "Krakau"
+ },
+ {
+  "osm_id": "w120328175",
+  "name": "Auerlingsee",
+  "bezirk": "Murau",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "zander",
+   "flussbarsch"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 25
+   },
+   {
+    "art": "Saisonkarte",
+    "euro": 230
+   }
+  ],
+  "kartenverkauf": "Am Vortag telefonisch bei der Aufsicht (Kontakt auf der Quellseite)",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "1. Mai bis 31. Oktober. Auch Forellen (Art nicht genannt).",
+  "beschreibung": "Waldsee am Fuß der Grebenzen.",
+  "url": "https://www.steiermark.com/de/Murau/Urlaub-planen/Ausflugsziele/Fischen-am-Auerlingsee_isd_8271221",
+  "quelle": "steiermark.com",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "St. Lambrecht"
+ },
+ {
+  "osm_id": "r9695315",
+  "name": "Rottenmanner Teich",
+  "bezirk": "Murau",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "graskarpfen",
+   "hecht",
+   "zander",
+   "wels"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 25
+   }
+  ],
+  "kartenverkauf": "Gasthof Mooswirt, Ranten; Gasthof Hirschenwirt, Schöder",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Auch Stör.",
+  "beschreibung": "3 Hektar großer Landschaftsteich in Ranten.",
+  "url": "https://www.steiermark.com/de/Murau/Urlaub-planen/Ausflugsziele/Fischen-am-Rottenmanner-Teich_isd_296974",
+  "quelle": "steiermark.com",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Ranten, Rottenmann 99"
+ },
+ {
+  "osm_id": "w60774463",
+  "name": "Furtnerteich",
+  "bezirk": "Murau",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 40
+   }
+  ],
+  "kartenverkauf": "Gasthof zur Linde, Mariahof",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Keine Fischarten genannt.",
+  "beschreibung": "Teich im Vogelschutzgebiet bei Mariahof.",
+  "url": "https://www.steiermark.com/de/Murau/Urlaub-planen/Ausflugsziele/Furtner-Teich_isd_298260",
+  "quelle": "steiermark.com",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Mariahof, Neumarkt"
+ },
+ {
+  "osm_id": "w89044011",
+  "name": "Kleiner Furtner",
+  "bezirk": "Murau",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 25
+   }
+  ],
+  "kartenverkauf": "Direkt am Teich bei der Fischereiaufsicht",
+  "bewirtschafter": "Marktgemeinde Neumarkt (Kontakt)",
+  "abschnitt": "",
+  "hinweis": "Keine Fischarten genannt.",
+  "beschreibung": "Kleiner Teich ohne Fischentnahme.",
+  "url": "https://www.steiermark.com/de/Murau/Urlaub-planen/Ausflugsziele/Fischen-am-kleinen-Furtner-Teich_isd_28091295",
+  "quelle": "steiermark.com",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Neumarkt"
+ },
+ {
+  "osm_id": "r21363577",
+  "name": "Grasluppteich",
+  "bezirk": "Murau",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 38
+   }
+  ],
+  "kartenverkauf": "Gasthof Fischerwirt, Zeutschach",
+  "bewirtschafter": "Gasthof Fischerwirt",
+  "abschnitt": "",
+  "hinweis": "Quelle erwähnt nur Störe (keine passende Art-ID).",
+  "beschreibung": "Angelteich bei Zeutschach ohne Fischentnahme.",
+  "url": "https://www.steiermark.com/de/Murau/Urlaub-planen/Ausflugsziele/Grasluppteich_isd_7016488",
+  "quelle": "steiermark.com",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Zeutschach, Neumarkt"
+ },
+ {
+  "osm_id": "w75897613",
+  "name": "Etrachsee",
+  "bezirk": "Murau",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Tageskarte Fliegenfischen",
+    "euro": 30
+   },
+   {
+    "art": "Tageskarte Hausgäste",
+    "euro": 20
+   }
+  ],
+  "kartenverkauf": "Betrieb in Krakauhintermühlen 18",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Keine Fischarten genannt.",
+  "beschreibung": "Bergsee zum Fliegenfischen ohne Entnahme.",
+  "url": "https://www.steiermark.com/de/Murau/Urlaub-planen/Ausflugsziele/Fliegenfischen-am-Etrachsee_isd_43827116",
+  "quelle": "steiermark.com",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Krakau"
+ },
+ {
+  "osm_id": null,
+  "name": "Fischteiche Reiter",
+  "bezirk": "Murau",
+  "status": "geprueft",
+  "fischarten": [
+   "regenbogenforelle"
+  ],
+  "preise": [
+   {
+    "art": "Regenbogenforelle ausgenommen je kg",
+    "euro": 20
+   }
+  ],
+  "kartenverkauf": "Direkt am Teich, Salchau 19, Oberwölz",
+  "bewirtschafter": "Fischteiche Reiter",
+  "abschnitt": "",
+  "hinweis": "Keine Fischerkarte nötig; Anfang Juni bis Mitte September.",
+  "beschreibung": "Forellenteich, abgerechnet nach Fanggewicht.",
+  "url": "https://www.steiermark.com/de/Murau/Urlaub-planen/Ausflugsziele/Fischteiche-Reiter_isd_28055794",
+  "quelle": "steiermark.com",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Salchau, Oberwölz (Koordinaten von der Quellseite)",
+  "lat": 47.222691,
+  "lon": 14.316758
+ },
+ {
+  "osm_id": null,
+  "name": "Freizeitteich Laßnitz",
+  "bezirk": "Murau",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen"
+  ],
+  "preise": [
+   {
+    "art": "Karpfen je kg",
+    "euro": 10
+   },
+   {
+    "art": "Forelle/Saibling je kg",
+    "euro": 20
+   },
+   {
+    "art": "Leihangel",
+    "euro": 5
+   }
+  ],
+  "kartenverkauf": "Freizeitwirt Laßnitz",
+  "bewirtschafter": "Freizeitwirt Laßnitz",
+  "abschnitt": "",
+  "hinweis": "Auch Forellen und Saiblinge (Art nicht genannt).",
+  "beschreibung": "Gasthausteich, an dem ohne Fischereiberechtigung geangelt werden kann.",
+  "url": "https://www.steiermark.com/de/Murau/Urlaub-planen/Ausflugsziele/Freizeitteich-Lassnitz_isd_19984956",
+  "quelle": "steiermark.com",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Steirisch Laßnitz, Murau (Koordinaten von der Quellseite)",
+  "lat": 47.057617,
+  "lon": 14.221131
+ },
+ {
+  "osm_id": "w75793854",
+  "name": "Großer Scheibelsee",
+  "bezirk": "Murtal",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen"
+  ],
+  "preise": [],
+  "kartenverkauf": "Fischereiverein, Tourismusbüro Hohentauern oder petripass.at",
+  "bewirtschafter": "Fischereiverein Hohentauern",
+  "abschnitt": "",
+  "hinweis": "Mai bis Oktober. Auch Forellen und Saiblinge (Art nicht genannt). Tageskarten je Rute, keine Preise auf der Seite.",
+  "beschreibung": "Angelgewässer des Fischereivereins Hohentauern.",
+  "url": "https://www.steiermark.com/de/Murtal/Aktivitaeten/Ausflugsziele/Fischereiverein-Hohentauern_isd_298486",
+  "quelle": "steiermark.com",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Hohentauern"
+ },
+ {
+  "osm_id": "w94998217",
+  "name": "Weberteich",
+  "bezirk": "Murtal",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen"
+  ],
+  "preise": [],
+  "kartenverkauf": "Fischereiverein, Tourismusbüro Hohentauern oder petripass.at",
+  "bewirtschafter": "Fischereiverein Hohentauern",
+  "abschnitt": "",
+  "hinweis": "Mai bis Oktober. Auch Forellen und Saiblinge (Art nicht genannt). Tageskarten je Rute, keine Preise auf der Seite.",
+  "beschreibung": "Angelgewässer des Fischereivereins Hohentauern.",
+  "url": "https://www.steiermark.com/de/Murtal/Aktivitaeten/Ausflugsziele/Fischereiverein-Hohentauern_isd_298486",
+  "quelle": "steiermark.com",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Hohentauern"
+ },
+ {
+  "osm_id": "w251377919",
+  "name": "Fischteich Richter",
+  "bezirk": "Bruck-Mürzzuschlag",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "graskarpfen",
+   "brachse",
+   "hecht",
+   "schleie",
+   "wels",
+   "zander"
+  ],
+  "preise": [],
+  "kartenverkauf": "Direkt am Teich",
+  "bewirtschafter": "Richters Fischteiche",
+  "abschnitt": "",
+  "hinweis": "Preise nur bei Reservierung. Auch Forellen (Art nicht genannt).",
+  "beschreibung": "Privat betriebener Angelteich nahe Turnau.",
+  "url": "https://www.steiermark.com/de/Hochsteiermark/Urlaub-planen/Ausflugsziele/Richter-s-Fischteiche_isd_289823",
+  "quelle": "steiermark.com",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Turnau"
  }
 ]

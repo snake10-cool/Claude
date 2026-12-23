@@ -1002,14 +1002,23 @@
    "regenbogenforelle",
    "aesche"
   ],
-  "preise": [],
+  "preise": [
+   {
+    "art": "Tageskarte mit Guiding (Piesting I/3 + Myrabach; Guiding getrennt verrechnet)",
+    "euro": 95
+   },
+   {
+    "art": "Jahreskarte Piesting I/3 + Myrabach",
+    "euro": 820
+   }
+  ],
   "kartenverkauf": "Büro Sportfischereiverein Baden, Am Krautgarten 2, Kottingbrunn",
   "bewirtschafter": "Sportfischereiverein Baden",
   "abschnitt": "FA I/3: Piesting von der Sägemühle in Oed bis zur Kohlhofmühle in Pernitz, dazu der Myrabach von der Mündung bis zum Stauweiher beim Karnerwirt in Muggendorf",
-  "hinweis": "Nur Fliegenfischen. Saison 16. März bis 31. Dezember. Auch Saiblinge (Art nicht genannt). Die Artenliste gilt für beide Gewässer gemeinsam. Keine öffentlichen Preise gefunden; der Landesfischereiverband verweist dafür an den Bewirtschafter.",
+  "hinweis": "Nur Fliegenfischen. Saison 16. März bis 31. Dezember. Auch Saiblinge (Art nicht genannt). Die Artenliste gilt für beide Gewässer gemeinsam. Tageskarten gibt es nur mit Guiding, das getrennt verrechnet wird. Preise laut Vereinswebsite, abgerufen 12/2026.",
   "beschreibung": "Fliegenrevier am Myrabach zwischen Pernitz und Muggendorf mit Forellen und Äschen. Tages- und Jahreskarten gibt der Sportfischereiverein Baden aus.",
-  "url": "https://www.noe-lfv.at/angelplaetze.php",
-  "quelle": "noe-lfv.at",
+  "url": "https://sportfischereiverein-baden.com/tageskarten/",
+  "quelle": "noe-lfv.at (Strecke, Arten); sportfischereiverein-baden.com (Preise: tageskarten, einfachlizenzen)",
   "stand": "abgerufen 12/2026",
   "beleg_ort": "Verband nennt Pernitz und Muggendorf; beide stehen beim OSM-Eintrag"
  },
@@ -1139,14 +1148,31 @@
    "aitel",
    "barbe"
   ],
-  "preise": [],
+  "preise": [
+   {
+    "art": "Tageskarte Schwechat I/1 + I/2 (ohne Sattelbach)",
+    "euro": 65
+   },
+   {
+    "art": "Tageskarte Schwechat II/2 (ohne Mühlbach)",
+    "euro": 55
+   },
+   {
+    "art": "Jahreskarte Schwechat I/1–I/3 + Sattelbach",
+    "euro": 670
+   },
+   {
+    "art": "Jahreskarte Schwechat II/2 + I/1a",
+    "euro": 480
+   }
+  ],
   "kartenverkauf": "Büro Sportfischereiverein Baden, Am Krautgarten 2, Kottingbrunn; Ottos Anglerstube, Weinberggasse 9, Traiskirchen; Gasthof Keller, Am Kanal 12, Gumpoldskirchen",
   "bewirtschafter": "Sportfischereiverein Baden",
   "abschnitt": "S I/1 bis S I/3: Helenental von der Wehr St. Helena in Baden aufwärts bis Klausen-Leopoldsdorf; S I/1a und S II/2: von der Helenenwehr abwärts bis zur Gemeindegrenze Achau",
-  "hinweis": "Oberhalb der Helenenwehr nur Fliegenfischen, dort nur Forellen angeführt. Tageskarten 1. Mai bis 15. September, nicht für S I/3 und S I/1a. Unterhalb auch Saiblinge (Art nicht genannt). Keine öffentlichen Preise gefunden; der Landesfischereiverband verweist dafür an den Bewirtschafter.",
+  "hinweis": "Oberhalb der Helenenwehr nur Fliegenfischen, dort nur Forellen angeführt. Tageskarten 1. Mai bis 15. September, nicht für S I/3 und S I/1a. Unterhalb auch Saiblinge (Art nicht genannt). Preise laut Vereinswebsite, abgerufen 12/2026.",
   "beschreibung": "Schwechat vom Wienerwald durch das Helenental bis in die Ebene. Oben ist sie reines Fliegenwasser, ab Baden kommen Aitel und Barben dazu.",
-  "url": "https://www.noe-lfv.at/angelplaetze.php",
-  "quelle": "noe-lfv.at",
+  "url": "https://sportfischereiverein-baden.com/tageskarten/",
+  "quelle": "noe-lfv.at (Strecke, Arten); sportfischereiverein-baden.com (Preise: tageskarten, einfachlizenzen)",
   "stand": "abgerufen 12/2026",
   "beleg_ort": "Verband nennt Baden, Klausen-Leopoldsdorf und Traiskirchen; die beiden letzten stehen beim OSM-Eintrag"
  },
@@ -1161,14 +1187,23 @@
    "aitel",
    "barbe"
   ],
-  "preise": [],
+  "preise": [
+   {
+    "art": "Tageskarte Schwechat II/2 (ohne Mühlbach)",
+    "euro": 55
+   },
+   {
+    "art": "Jahreskarte Schwechat II/2 + I/1a",
+    "euro": 480
+   }
+  ],
   "kartenverkauf": "Büro Sportfischereiverein Baden, Am Krautgarten 2, Kottingbrunn; Ottos Anglerstube, Weinberggasse 9, Traiskirchen; Gasthof Keller, Am Kanal 12, Gumpoldskirchen",
   "bewirtschafter": "Sportfischereiverein Baden",
   "abschnitt": "Schwechat S II/2: von der Gemeindegrenze Achau flussaufwärts Richtung Traiskirchen und Baden",
-  "hinweis": "Saison 16. März bis 31. Dezember, Tageskarten 1. Mai bis 15. September. Auch Saiblinge (Art nicht genannt). Für die Strecke in Achau selbst ist kein Bewirtschafter belegt. Keine öffentlichen Preise gefunden; der Landesfischereiverband verweist dafür an den Bewirtschafter.",
+  "hinweis": "Saison 16. März bis 31. Dezember, Tageskarten 1. Mai bis 15. September. Auch Saiblinge (Art nicht genannt). Für die Strecke in Achau selbst ist kein Bewirtschafter belegt. Preise laut Vereinswebsite, abgerufen 12/2026.",
   "beschreibung": "Schwechat in der Ebene oberhalb von Achau. Betreut wird sie vom Sportfischereiverein Baden.",
-  "url": "https://www.noe-lfv.at/angelplaetze.php",
-  "quelle": "noe-lfv.at",
+  "url": "https://sportfischereiverein-baden.com/tageskarten/",
+  "quelle": "noe-lfv.at (Strecke, Arten); sportfischereiverein-baden.com (Preise: tageskarten, einfachlizenzen)",
   "stand": "abgerufen 12/2026",
   "beleg_ort": "Untere Reviergrenze ist laut Verband die Gemeindegrenze Achau; Achau liegt im Bezirk Mödling und steht beim OSM-Eintrag"
  },
@@ -1438,14 +1473,39 @@
    "regenbogenforelle",
    "aitel"
   ],
-  "preise": [],
+  "preise": [
+   {
+    "art": "Tageskarte Triesting I/3 (ohne Further Bach)",
+    "euro": 65
+   },
+   {
+    "art": "Tageskarte Triesting I/4",
+    "euro": 65
+   },
+   {
+    "art": "Tageskarte Triesting I/4a (ohne Kanäle)",
+    "euro": 55
+   },
+   {
+    "art": "Jahreskarte Triesting I/3 + II/3 + Further Bach",
+    "euro": 830
+   },
+   {
+    "art": "Jahreskarte Triesting I/4",
+    "euro": 550
+   },
+   {
+    "art": "Jahreskarte Triesting I/4a",
+    "euro": 490
+   }
+  ],
   "kartenverkauf": "Büro Sportfischereiverein Baden, Am Krautgarten 2, Kottingbrunn; Angelsportzentrale, Bräunlichgasse 1c, Wiener Neustadt; Gasthof Keller, Am Kanal 12, Gumpoldskirchen; Trafik Hollogschwandtner, Hauptstraße 15, Weissenbach (I/3)",
   "bewirtschafter": "Sportfischereiverein Baden",
   "abschnitt": "I/3: Tasshof bis zur Gemeindegrenze Fahrafeld/Pottenstein; T I/4: Kupferhammerbrücke (Grenze Hirtenberg/Berndorf) bis zur Wehr Dornau bei Schönau; T I/4a: von dort Richtung Münchendorf",
-  "hinweis": "I/3 nur Fliegenfischen und ohne Aitel. Saison 16. März bis 31. Dezember, Tageskarten 1. Mai bis 15. September (ohne Werkskanäle). Auch Saiblinge (Art nicht genannt). Zwischen Pottenstein und Berndorf ist kein Revier belegt. Keine öffentlichen Preise gefunden; der Landesfischereiverband verweist dafür an den Bewirtschafter.",
+  "hinweis": "I/3 nur Fliegenfischen und ohne Aitel. Saison 16. März bis 31. Dezember, Tageskarten 1. Mai bis 15. September (ohne Werkskanäle). Auch Saiblinge (Art nicht genannt). Zwischen Pottenstein und Berndorf ist kein Revier belegt. Preise laut Vereinswebsite, abgerufen 12/2026.",
   "beschreibung": "Triesting vom Bergland bei Weissenbach bis in die Ebene bei Oberwaltersdorf. Drei Reviere betreut der Sportfischereiverein Baden.",
-  "url": "https://www.noe-lfv.at/angelplaetze.php",
-  "quelle": "noe-lfv.at",
+  "url": "https://sportfischereiverein-baden.com/tageskarten/",
+  "quelle": "noe-lfv.at (Strecke, Arten); sportfischereiverein-baden.com (Preise: tageskarten, einfachlizenzen)",
   "stand": "abgerufen 12/2026",
   "beleg_ort": "Verband nennt Weissenbach, Leobersdorf, Schönau und Oberwaltersdorf; die letzten drei stehen beim OSM-Eintrag"
  },
@@ -1459,14 +1519,23 @@
    "regenbogenforelle",
    "aitel"
   ],
-  "preise": [],
+  "preise": [
+   {
+    "art": "Tageskarte Triesting I/4a (ohne Kanäle)",
+    "euro": 55
+   },
+   {
+    "art": "Jahreskarte Triesting I/4a",
+    "euro": 490
+   }
+  ],
   "kartenverkauf": "Büro Sportfischereiverein Baden, Am Krautgarten 2, Kottingbrunn; Angelsportzentrale, Bräunlichgasse 1c, Wiener Neustadt; Gasthof Keller, Am Kanal 12, Gumpoldskirchen",
   "bewirtschafter": "Sportfischereiverein Baden",
   "abschnitt": "Triesting T I/4a: von der Gemeindegrenze Münchendorf/Achau aufwärts bis zur Wehr Dornau bei Schönau",
-  "hinweis": "Saison 16. März bis 31. Dezember, Tageskarten 1. Mai bis 15. September (ohne Werkskanäle). Auch Saiblinge (Art nicht genannt). Für die Strecke in Achau selbst ist kein Bewirtschafter belegt. Keine öffentlichen Preise gefunden; der Landesfischereiverband verweist dafür an den Bewirtschafter.",
+  "hinweis": "Saison 16. März bis 31. Dezember, Tageskarten 1. Mai bis 15. September (ohne Werkskanäle). Auch Saiblinge (Art nicht genannt). Für die Strecke in Achau selbst ist kein Bewirtschafter belegt. Preise laut Vereinswebsite, abgerufen 12/2026.",
   "beschreibung": "Untere Triesting bei Münchendorf mit Forellen und Aiteln. Karten gibt es beim Sportfischereiverein Baden und in Angelgeschäften.",
-  "url": "https://www.noe-lfv.at/angelplaetze.php",
-  "quelle": "noe-lfv.at",
+  "url": "https://sportfischereiverein-baden.com/tageskarten/",
+  "quelle": "noe-lfv.at (Strecke, Arten); sportfischereiverein-baden.com (Preise: tageskarten, einfachlizenzen)",
   "stand": "abgerufen 12/2026",
   "beleg_ort": "Untere Reviergrenze ist laut Verband die Gemeindegrenze Münchendorf/Achau, beide im Bezirk Mödling; Achau steht beim OSM-Eintrag"
  },
@@ -1479,14 +1548,19 @@
    "bachforelle",
    "regenbogenforelle"
   ],
-  "preise": [],
+  "preise": [
+   {
+    "art": "Jahreskarte Triesting I/3 + II/3 + Further Bach",
+    "euro": 830
+   }
+  ],
   "kartenverkauf": "Büro Sportfischereiverein Baden, Am Krautgarten 2, Kottingbrunn",
   "bewirtschafter": "Sportfischereiverein Baden",
   "abschnitt": "Furtherbach als Teil des Reviers Triesting I/3 bei Weissenbach an der Triesting",
-  "hinweis": "Nur Fliegenfischen und nur mit Jahreskarte, die Tageskarten gelten hier nicht. Saison 16. März bis 31. Dezember. Auch Saiblinge (Art nicht genannt). Keine öffentlichen Preise gefunden; der Landesfischereiverband verweist dafür an den Bewirtschafter.",
+  "hinweis": "Nur Fliegenfischen und nur mit Jahreskarte, die Tageskarten gelten hier nicht. Saison 16. März bis 31. Dezember. Auch Saiblinge (Art nicht genannt). Preise laut Vereinswebsite, abgerufen 12/2026.",
   "beschreibung": "Forellenbach, der bei Weissenbach in die Triesting mündet. Er ist an das Fliegenrevier Triesting I/3 angeschlossen.",
-  "url": "https://www.noe-lfv.at/angelplaetze.php",
-  "quelle": "noe-lfv.at",
+  "url": "https://sportfischereiverein-baden.com/einfachlizenzen/",
+  "quelle": "noe-lfv.at (Strecke, Arten); sportfischereiverein-baden.com (Preise: tageskarten, einfachlizenzen)",
   "stand": "abgerufen 12/2026",
   "beleg_ort": "Verband nennt Weissenbach an der Triesting; steht auch beim OSM-Eintrag"
  },
@@ -1506,7 +1580,7 @@
   "kartenverkauf": "Beim Bewirtschafter in Seitenstetten nach telefonischer Anmeldung (Kontakt auf der Verbandsseite)",
   "bewirtschafter": "Fischereigesellschaft Aschbach",
   "abschnitt": "Url B II/13: von der Einmündung der Zaucha bei Bubendorf bachabwärts bis zur ehemaligen Wehr der Neubrunnmühle; Tageskarten für 1,7 km mit 22 Staustufen",
-  "hinweis": "Saison 1. Mai bis 15. November, Fischen von 7 bis 19 Uhr (im Sommer ab 6 Uhr). Auch Halbjahres-, Jugend- und Familienkarten. Insgesamt rund 20 Fischarten, die übrigen sind nicht einzeln genannt. Keine öffentlichen Preise gefunden; der Landesfischereiverband verweist dafür an den Bewirtschafter.",
+  "hinweis": "Saison 1. Mai bis 15. November, Fischen von 7 bis 19 Uhr (im Sommer ab 6 Uhr). Auch Halbjahres-, Jugend- und Familienkarten. Insgesamt rund 20 Fischarten, die übrigen sind nicht einzeln genannt. Keine öffentlichen Preise gefunden; der Landesfischereiverband verweist dafür an den Bewirtschafter. Auch die Gemeindeseite Seitenstetten (Stand 2020) nennt keine Preise.",
   "beschreibung": "Kleiner Fluss im Mostviertel mit Forellen, Barben und Aiteln. Die Tageskartenstrecke ist durch viele kleine Staustufen gegliedert.",
   "url": "https://www.noe-lfv.at/angelplaetze.php",
   "quelle": "noe-lfv.at",
@@ -1529,14 +1603,19 @@
    "flussbarsch",
    "huchen"
   ],
-  "preise": [],
+  "preise": [
+   {
+    "art": "Jahreskarte Kanal D I/1 + D I/2 samt Kottingbrunner Teichen",
+    "euro": 660
+   }
+  ],
   "kartenverkauf": "Büro Sportfischereiverein Baden, Am Krautgarten 2, Kottingbrunn",
   "bewirtschafter": "Sportfischereiverein Baden",
   "abschnitt": "D I/2: Haltung 13 bei Tribuswinkel bis Haltung 35 bei Schönau",
-  "hinweis": "Tageskarten nur für D I/2, 1. Mai bis 15. September. Saison 16. März bis 31. Dezember. Auch Saiblinge (Art nicht genannt). Die Artenliste gilt für D I/1 und D I/2 gemeinsam. Keine öffentlichen Preise gefunden; der Landesfischereiverband verweist dafür an den Bewirtschafter.",
+  "hinweis": "Saison 16. März bis 31. Dezember. Auch Saiblinge (Art nicht genannt). Die Artenliste gilt für D I/1 und D I/2 gemeinsam. Auf der Tageskartenseite des Vereins ist für den Kanal derzeit keine Tageskarte angeführt. Preise laut Vereinswebsite, abgerufen 12/2026.",
   "beschreibung": "Historischer Schifffahrtskanal südlich von Wien, dessen Abschnitte zwischen den Schleusen „Haltungen“ heißen. Neben Forellen gibt es Karpfen und Raubfische.",
-  "url": "https://www.noe-lfv.at/angelplaetze.php",
-  "quelle": "noe-lfv.at",
+  "url": "https://sportfischereiverein-baden.com/einfachlizenzen/",
+  "quelle": "noe-lfv.at (Strecke, Arten); sportfischereiverein-baden.com (Preise: tageskarten, einfachlizenzen)",
   "stand": "abgerufen 12/2026",
   "beleg_ort": "Verband nennt Tribuswinkel, Kottingbrunn und Schönau; Kottingbrunn, Schönau und Traiskirchen stehen beim OSM-Eintrag"
  },
@@ -1556,14 +1635,19 @@
    "flussbarsch",
    "huchen"
   ],
-  "preise": [],
+  "preise": [
+   {
+    "art": "Jahreskarte Kanal D I/1 + D I/2 samt Kottingbrunner Teichen",
+    "euro": 660
+   }
+  ],
   "kartenverkauf": "Büro Sportfischereiverein Baden, Am Krautgarten 2, Kottingbrunn",
   "bewirtschafter": "Sportfischereiverein Baden",
   "abschnitt": "D I/1: Haltung 36 (Querung der B17) bis zum Kanalursprung beim EVN-Kraftwerk bei Wiener Neustadt",
-  "hinweis": "In D I/1 gelten keine Tageskarten. Saison 16. März bis 31. Dezember. Auch Saiblinge (Art nicht genannt). Die Artenliste gilt für D I/1 und D I/2 gemeinsam. Keine öffentlichen Preise gefunden; der Landesfischereiverband verweist dafür an den Bewirtschafter.",
+  "hinweis": "In D I/1 gelten keine Tageskarten. Saison 16. März bis 31. Dezember. Auch Saiblinge (Art nicht genannt). Die Artenliste gilt für D I/1 und D I/2 gemeinsam. Preise laut Vereinswebsite, abgerufen 12/2026.",
   "beschreibung": "Historischer Schifffahrtskanal südlich von Wien, dessen Abschnitte zwischen den Schleusen „Haltungen“ heißen. Neben Forellen gibt es Karpfen und Raubfische.",
-  "url": "https://www.noe-lfv.at/angelplaetze.php",
-  "quelle": "noe-lfv.at",
+  "url": "https://sportfischereiverein-baden.com/einfachlizenzen/",
+  "quelle": "noe-lfv.at (Strecke, Arten); sportfischereiverein-baden.com (Preise: tageskarten, einfachlizenzen)",
   "stand": "abgerufen 12/2026",
   "beleg_ort": "Revier schließt laut Verband südlich von Schönau (Haltung 35) an und reicht bis Wiener Neustadt; der OSM-Eintrag mit Sollenau und Eggendorf liegt dazwischen"
  },
@@ -1583,14 +1667,19 @@
    "flussbarsch",
    "huchen"
   ],
-  "preise": [],
+  "preise": [
+   {
+    "art": "Jahreskarte Kanal D I/1 + D I/2 samt Kottingbrunner Teichen",
+    "euro": 660
+   }
+  ],
   "kartenverkauf": "Büro Sportfischereiverein Baden, Am Krautgarten 2, Kottingbrunn",
   "bewirtschafter": "Sportfischereiverein Baden",
   "abschnitt": "D I/1: Haltung 36 (Querung der B17) bis zum Kanalursprung beim EVN-Kraftwerk bei Wiener Neustadt",
-  "hinweis": "In D I/1 gelten keine Tageskarten. Saison 16. März bis 31. Dezember. Auch Saiblinge (Art nicht genannt). Die Artenliste gilt für D I/1 und D I/2 gemeinsam. Keine öffentlichen Preise gefunden; der Landesfischereiverband verweist dafür an den Bewirtschafter.",
+  "hinweis": "In D I/1 gelten keine Tageskarten. Saison 16. März bis 31. Dezember. Auch Saiblinge (Art nicht genannt). Die Artenliste gilt für D I/1 und D I/2 gemeinsam. Preise laut Vereinswebsite, abgerufen 12/2026.",
   "beschreibung": "Historischer Schifffahrtskanal südlich von Wien, dessen Abschnitte zwischen den Schleusen „Haltungen“ heißen. Neben Forellen gibt es Karpfen und Raubfische.",
-  "url": "https://www.noe-lfv.at/angelplaetze.php",
-  "quelle": "noe-lfv.at",
+  "url": "https://sportfischereiverein-baden.com/einfachlizenzen/",
+  "quelle": "noe-lfv.at (Strecke, Arten); sportfischereiverein-baden.com (Preise: tageskarten, einfachlizenzen)",
   "stand": "abgerufen 12/2026",
   "beleg_ort": "Verband nennt den Kanalursprung bei Wiener Neustadt als Reviergrenze; der OSM-Eintrag ist der oberste Kanalteil in der Stadt"
  },
@@ -1614,15 +1703,28 @@
    "schneider",
    "stroemer"
   ],
-  "preise": [],
+  "preise": [
+   {
+    "art": "Tageskarte Opponitzer Reviere",
+    "euro": 150
+   },
+   {
+    "art": "2-Tageskarte Opponitzer Reviere",
+    "euro": 300
+   },
+   {
+    "art": "7-Tageskarte Opponitzer Reviere",
+    "euro": 930
+   }
+  ],
   "kartenverkauf": "Opponitz: Gemeindeamt, Hauslehen 21, auch online; B I/1: EVN Fischfreunde, online; B I/4: voestalpine Böhler Profil GmbH",
   "bewirtschafter": "EVN Fischfreunde (B I/1); voestalpine Böhler Profil GmbH (B I/4); Gemeinde Opponitz (B I/8-1, B II/7, B II/9)",
   "abschnitt": "B II/9 Stegerbrücke St. Georgen am Reith bis Lettenwagbrücke; B I/8-1 Hollenstein (4 km bis zum Quellbach); B II/7 Seeburg bis Gschirrgraben im Ofenloch; B I/4 Bruckbach bis Hilm (5,3 km); B I/1 Allersdorfer Brücke in Amstetten bis zur Brücke Matzendorf–Haslau-Mühle",
-  "hinweis": "Die Artenliste fasst alle Reviere zusammen: Hecht und Nase nur B I/1, Kleinfische, Barbe und Aitel nur B I/4. In B I/4 nur Fliegenfischen, Bachforelle ganzjährig geschont. Die Opponitzer Reviere haben nur Gast- und Tageskarten. Keine öffentlichen Preise gefunden; der Landesfischereiverband verweist dafür an den Bewirtschafter.",
+  "hinweis": "Die Artenliste fasst alle Reviere zusammen: Hecht und Nase nur B I/1, Kleinfische, Barbe und Aitel nur B I/4. In B I/4 nur Fliegenfischen, Bachforelle ganzjährig geschont. Die Opponitzer Reviere haben nur Gast- und Tageskarten. Preise ab 1.1.2027, nur für die Opponitzer Reviere (Ofenloch, Seeburg, Hollenstein, Blamau, St. Georgen/Reith, Opponitz); Jugendliche 50 %. Für B I/1 und B I/4 keine Preise gefunden.",
   "beschreibung": "Klarer Voralpenfluss von St. Georgen am Reith bis Amstetten. Oben ist die Ybbs Äschen- und Forellenwasser, bei Amstetten kommen Hecht und Nase dazu.",
-  "url": "https://www.noe-lfv.at/angelplaetze.php",
-  "quelle": "noe-lfv.at",
-  "stand": "abgerufen 12/2026",
+  "url": "https://opponitz.gv.at/fliegenfischen",
+  "quelle": "noe-lfv.at (Strecke, Arten); opponitz.gv.at (Preise)",
+  "stand": "2027",
   "beleg_ort": "Verband nennt St. Georgen am Reith, Hollenstein, Opponitz, Hilm und Amstetten; St. Georgen am Reith, Opponitz und Kematen stehen beim OSM-Eintrag"
  },
  {

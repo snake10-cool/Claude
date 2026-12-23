@@ -1,0 +1,1132 @@
+[
+ {
+  "osm_id": "w28281701",
+  "name": "Donaukanal",
+  "bezirk": "Wien",
+  "status": "geprueft",
+  "fischarten": [
+   "aal",
+   "aalrutte",
+   "aitel",
+   "barbe",
+   "flussbarsch",
+   "brachse",
+   "hecht",
+   "karpfen",
+   "laube",
+   "nase",
+   "rotauge",
+   "rapfen",
+   "schleie",
+   "wels",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte Gäste (1.5.–30.9.)",
+    "euro": 48
+   },
+   {
+    "art": "Tageskarte Mitglieder (1.5.–30.9.)",
+    "euro": 36
+   },
+   {
+    "art": "Jahreskarte Erwachsene",
+    "euro": 221
+   },
+   {
+    "art": "Jahreskarte Jugendliche",
+    "euro": 110
+   }
+  ],
+  "kartenverkauf": "VÖAFV, Verbandssekretariat in Wien (Lenaugasse 14, 1080); Revierseite auf fischundwasser.at",
+  "bewirtschafter": "VÖAFV (betreuender Verein: Donaukanal)",
+  "abschnitt": "Nußdorfer Spitz bis Ostbahnbrücke Simmering",
+  "hinweis": "Amtliche Wiener Fischerkarte bzw. Gastkarte nötig. Unterhalb der Ostbahnbrücke gehört der Kanal zum Revier Freudenau rechtes Ufer. Jahreskarte nur mit VÖAFV-Mitgliedschaft.",
+  "beschreibung": "Stadtrevier am Donaukanal mit je nach Wasserstand mäßiger bis starker Strömung.",
+  "url": "https://www.fischundwasser.at/reviere/donaukanal/",
+  "quelle": "fischundwasser.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Wien: Donaukanal vom Nußdorfer Spitz bis zur Ostbahnbrücke Simmering"
+ },
+ {
+  "osm_id": "w30680565",
+  "name": "Neue Donau",
+  "bezirk": "Wien",
+  "status": "geprueft",
+  "fischarten": [
+   "aal",
+   "aalrutte",
+   "aitel",
+   "graskarpfen",
+   "barbe",
+   "flussbarsch",
+   "brachse",
+   "hecht",
+   "karpfen",
+   "laube",
+   "nase",
+   "rotauge",
+   "rotfeder",
+   "schleie",
+   "wels",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte Erwachsene",
+    "euro": 241
+   },
+   {
+    "art": "Jahreskarte Jugendliche",
+    "euro": 120
+   }
+  ],
+  "kartenverkauf": "VÖAFV, Verbandssekretariat in Wien (Lenaugasse 14, 1080); Revierseite auf fischundwasser.at",
+  "bewirtschafter": "VÖAFV (betreuender Verein: Donaustadt)",
+  "abschnitt": "Schnellbahnbrücke bis Wehr I",
+  "hinweis": "Fischarten, Preise und Kartenangaben gelten nur für das VÖAFV-Revier Donaustadt I (Schnellbahnbrücke, Strom-km 1931,2, bis Wehr I, 1926,15), nicht für die übrige Neue Donau in Wien. Dort gelten andere Reviere. Amtliche Wiener Fischerkarte bzw. Gastkarte nötig. Laut Revierseite nur Jahreskarten, keine öffentlichen Tageskartenpreise. Sperrbereiche u. a. an der Reichsbrücke (Neue Donau) und an der Schifffahrtslände (rechtes Donauufer). Jahreskarte nur mit VÖAFV-Mitgliedschaft.",
+  "beschreibung": "Stadtnahes Donaurevier samt Neuer Donau, am linken Donauufer mit Seitenrinnen und Ausständen.",
+  "url": "https://www.fischundwasser.at/reviere/donaustadt-i/",
+  "quelle": "fischundwasser.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Wien: Donau samt Neuer Donau von der Schnellbahnbrücke (Strom-km 1931,2) bis Wehr I (1926,15)"
+ },
+ {
+  "osm_id": "w42369356",
+  "name": "Donau",
+  "bezirk": "Wien",
+  "status": "geprueft",
+  "fischarten": [
+   "aal",
+   "aalrutte",
+   "aitel",
+   "graskarpfen",
+   "barbe",
+   "flussbarsch",
+   "brachse",
+   "hecht",
+   "karpfen",
+   "laube",
+   "nase",
+   "rotauge",
+   "rotfeder",
+   "schleie",
+   "wels",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte Erwachsene",
+    "euro": 241
+   },
+   {
+    "art": "Jahreskarte Jugendliche",
+    "euro": 120
+   }
+  ],
+  "kartenverkauf": "VÖAFV, Verbandssekretariat in Wien (Lenaugasse 14, 1080); Revierseite auf fischundwasser.at",
+  "bewirtschafter": "VÖAFV (betreuender Verein: Donaustadt)",
+  "abschnitt": "Schnellbahnbrücke bis Wehr I",
+  "hinweis": "Fischarten, Preise und Kartenangaben gelten nur für das VÖAFV-Revier Donaustadt I (Schnellbahnbrücke, Strom-km 1931,2, bis Wehr I, 1926,15), nicht für die übrige Donau in Wien. Dort gelten andere Reviere. Amtliche Wiener Fischerkarte bzw. Gastkarte nötig. Laut Revierseite nur Jahreskarten, keine öffentlichen Tageskartenpreise. Sperrbereiche u. a. an der Reichsbrücke (Neue Donau) und an der Schifffahrtslände (rechtes Donauufer). Jahreskarte nur mit VÖAFV-Mitgliedschaft.",
+  "beschreibung": "Stadtnahes Donaurevier samt Neuer Donau, am linken Donauufer mit Seitenrinnen und Ausständen.",
+  "url": "https://www.fischundwasser.at/reviere/donaustadt-i/",
+  "quelle": "fischundwasser.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Wien: Donau samt Neuer Donau von der Schnellbahnbrücke (Strom-km 1931,2) bis Wehr I (1926,15)"
+ },
+ {
+  "osm_id": "w10593088",
+  "name": "Alberner Hafen",
+  "bezirk": "Wien",
+  "status": "geprueft",
+  "fischarten": [
+   "aalrutte",
+   "aitel",
+   "barbe",
+   "flussbarsch",
+   "brachse",
+   "hecht",
+   "karpfen",
+   "laube",
+   "nase",
+   "regenbogenforelle",
+   "rotauge",
+   "rotfeder",
+   "rapfen",
+   "schleie",
+   "wels",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte Gäste (1.5.–30.9.)",
+    "euro": 48
+   },
+   {
+    "art": "Tageskarte Mitglieder (1.5.–30.9.)",
+    "euro": 36
+   },
+   {
+    "art": "Jahreskarte Erwachsene",
+    "euro": 231
+   },
+   {
+    "art": "Jahreskarte Jugendliche",
+    "euro": 115
+   }
+  ],
+  "kartenverkauf": "VÖAFV, Verbandssekretariat in Wien (Lenaugasse 14, 1080); Revierseite auf fischundwasser.at",
+  "bewirtschafter": "VÖAFV (betreuender Verein: Albern)",
+  "abschnitt": "",
+  "hinweis": "Amtliche Wiener Fischerkarte bzw. Gastkarte nötig. Fischereiverbotstafeln im Hafen beachten. Jahreskarte nur mit VÖAFV-Mitgliedschaft.",
+  "beschreibung": "Hafenbecken an der Donau im Süden Wiens, Teil des Reviers Albern.",
+  "url": "https://www.fischundwasser.at/reviere/albern-wien/",
+  "quelle": "fischundwasser.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Wien, Revier Albern: nennt den Alberner Hafen"
+ },
+ {
+  "osm_id": "w186971946",
+  "name": "Blaues Wasser",
+  "bezirk": "Wien",
+  "status": "geprueft",
+  "fischarten": [
+   "aalrutte",
+   "aitel",
+   "barbe",
+   "flussbarsch",
+   "brachse",
+   "hecht",
+   "karpfen",
+   "laube",
+   "nase",
+   "regenbogenforelle",
+   "rotauge",
+   "rotfeder",
+   "rapfen",
+   "schleie",
+   "wels",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte Gäste (1.5.–30.9.)",
+    "euro": 48
+   },
+   {
+    "art": "Tageskarte Mitglieder (1.5.–30.9.)",
+    "euro": 36
+   },
+   {
+    "art": "Jahreskarte Erwachsene",
+    "euro": 231
+   },
+   {
+    "art": "Jahreskarte Jugendliche",
+    "euro": 115
+   }
+  ],
+  "kartenverkauf": "VÖAFV, Verbandssekretariat in Wien (Lenaugasse 14, 1080); Revierseite auf fischundwasser.at",
+  "bewirtschafter": "VÖAFV (betreuender Verein: Albern)",
+  "abschnitt": "",
+  "hinweis": "Amtliche Wiener Fischerkarte bzw. Gastkarte nötig. Jahreskarte nur mit VÖAFV-Mitgliedschaft.",
+  "beschreibung": "Donaualtarm im Landschaftsschutzgebiet, Teil des Reviers Albern.",
+  "url": "https://www.fischundwasser.at/reviere/albern-wien/",
+  "quelle": "fischundwasser.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Wien, Revier Albern: nennt das Blaue Wasser (Donaualtarm)"
+ },
+ {
+  "osm_id": "w26774734",
+  "name": "Donau-Oder-Kanal Becken II",
+  "bezirk": "Wien",
+  "status": "geprueft",
+  "fischarten": [
+   "aal",
+   "brachse",
+   "hecht",
+   "karpfen",
+   "laube",
+   "rotauge",
+   "rotfeder",
+   "rapfen",
+   "schleie",
+   "wels",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte Erwachsene",
+    "euro": 251
+   },
+   {
+    "art": "Jahreskarte Jugendliche",
+    "euro": 125
+   }
+  ],
+  "kartenverkauf": "VÖAFV, Verbandssekretariat in Wien (Lenaugasse 14, 1080); Revierseite auf fischundwasser.at",
+  "bewirtschafter": "VÖAFV (betreuender Verein: Lobau)",
+  "abschnitt": "",
+  "hinweis": "Amtliche Wiener Fischerkarte bzw. Gastkarte nötig. Laut Revierseite nur Jahreskarten, keine öffentlichen Tageskartenpreise. Jahreskarte nur mit VÖAFV-Mitgliedschaft.",
+  "beschreibung": "Rund 1,6 km langes, von Auwald umgebenes Kanalbecken.",
+  "url": "https://www.fischundwasser.at/reviere/donau-oder-kanal-ii/",
+  "quelle": "fischundwasser.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Wien: ausschließlich das DOK-Becken II, im Bereich des Nationalparks"
+ },
+ {
+  "osm_id": "w1211336553",
+  "name": "Donau-Oder-Kanal Becken I",
+  "bezirk": "Wien",
+  "status": "geprueft",
+  "fischarten": [
+   "aalrutte",
+   "aitel",
+   "graskarpfen",
+   "barbe",
+   "flussbarsch",
+   "brachse",
+   "hecht",
+   "karpfen",
+   "laube",
+   "nase",
+   "rotauge",
+   "rotfeder",
+   "rapfen",
+   "schleie",
+   "wels",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte Erwachsene",
+    "euro": 231
+   },
+   {
+    "art": "Jahreskarte Jugendliche",
+    "euro": 115
+   }
+  ],
+  "kartenverkauf": "VÖAFV, Verbandssekretariat in Wien (Lenaugasse 14, 1080); Revierseite auf fischundwasser.at",
+  "bewirtschafter": "VÖAFV (betreuender Verein: Albern)",
+  "abschnitt": "",
+  "hinweis": "Amtliche Wiener Fischerkarte bzw. Gastkarte nötig. Laut Revierseite nur Jahreskarten, keine öffentlichen Tageskartenpreise. Jahreskarte nur mit VÖAFV-Mitgliedschaft.",
+  "beschreibung": "Becken I des Donau-Oder-Kanals, gemeinsam mit dem untersten Teil der Neuen Donau lizenziert.",
+  "url": "https://www.fischundwasser.at/reviere/dok-i-inkl-neue-donau/",
+  "quelle": "fischundwasser.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Wien: Revier DOK I inkl. Neue Donau nennt Donau-Oder-Kanal Becken I"
+ },
+ {
+  "osm_id": "w148579561",
+  "name": "Ölhafen Lobau",
+  "bezirk": "Wien",
+  "status": "geprueft",
+  "fischarten": [
+   "aalrutte",
+   "aitel",
+   "graskarpfen",
+   "barbe",
+   "flussbarsch",
+   "brachse",
+   "hecht",
+   "karpfen",
+   "laube",
+   "nase",
+   "rotauge",
+   "rotfeder",
+   "rapfen",
+   "schleie",
+   "wels",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte Erwachsene",
+    "euro": 231
+   },
+   {
+    "art": "Jahreskarte Jugendliche",
+    "euro": 115
+   }
+  ],
+  "kartenverkauf": "VÖAFV, Verbandssekretariat in Wien (Lenaugasse 14, 1080); Revierseite auf fischundwasser.at",
+  "bewirtschafter": "VÖAFV (betreuender Verein: Albern)",
+  "abschnitt": "",
+  "hinweis": "Amtliche Wiener Fischerkarte bzw. Gastkarte nötig. Laut Revierseite nur Jahreskarten, keine öffentlichen Tageskartenpreise. Gefischt werden darf nur im freigegebenen Bereich, im eingezäunten Bereich ist es verboten; wo genau die Grenze liegt, sagt die Quelle nicht. Die Fischartenliste gilt für das ganze Revier DOK I inkl. Neue Donau. Jahreskarte nur mit VÖAFV-Mitgliedschaft.",
+  "beschreibung": "Ölhafen in der Lobau, nur im freigegebenen Bereich befischbar.",
+  "url": "https://www.fischundwasser.at/reviere/dok-i-inkl-neue-donau/",
+  "quelle": "fischundwasser.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Wien: Revierbeschreibung nennt den Ölhafen Lobau mit freigegebenem Bereich"
+ },
+ {
+  "osm_id": "r20781685",
+  "name": "Eberschüttwasser",
+  "bezirk": "Wien",
+  "status": "geprueft",
+  "fischarten": [
+   "flussbarsch",
+   "brachse",
+   "hecht",
+   "karpfen",
+   "laube",
+   "rotauge",
+   "rotfeder",
+   "rapfen",
+   "schleie",
+   "wels",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte Erwachsene",
+    "euro": 290
+   },
+   {
+    "art": "Jahreskarte Jugendliche",
+    "euro": 145
+   }
+  ],
+  "kartenverkauf": "VÖAFV, Verbandssekretariat in Wien (Lenaugasse 14, 1080); Revierseite auf fischundwasser.at",
+  "bewirtschafter": "VÖAFV (betreuender Verein: Lobau)",
+  "abschnitt": "bis Kreuzgrundtraverse",
+  "hinweis": "Amtliche Wiener Fischerkarte bzw. Gastkarte nötig. Laut Revierseite nur Jahreskarten, keine öffentlichen Tageskartenpreise. Jahreskarte nur mit VÖAFV-Mitgliedschaft.",
+  "beschreibung": "Stilles Auwaldgewässer in der Lobau, vom Ufer und vom Boot befischbar.",
+  "url": "https://www.fischundwasser.at/reviere/eberschuettwasser/",
+  "quelle": "fischundwasser.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Wien, Lobau: Eberschüttwasser am Groß-Enzersdorfer Arm"
+ },
+ {
+  "osm_id": "w23892181",
+  "name": "Schwarzes Loch",
+  "bezirk": "Wien",
+  "status": "geprueft",
+  "fischarten": [
+   "flussbarsch",
+   "brachse",
+   "hecht",
+   "karpfen",
+   "laube",
+   "rotauge",
+   "rotfeder",
+   "rapfen",
+   "schleie",
+   "wels",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte Erwachsene",
+    "euro": 290
+   },
+   {
+    "art": "Jahreskarte Jugendliche",
+    "euro": 145
+   }
+  ],
+  "kartenverkauf": "VÖAFV, Verbandssekretariat in Wien (Lenaugasse 14, 1080); Revierseite auf fischundwasser.at",
+  "bewirtschafter": "VÖAFV (betreuender Verein: Lobau)",
+  "abschnitt": "",
+  "hinweis": "Amtliche Wiener Fischerkarte bzw. Gastkarte nötig. Laut Revierseite nur Jahreskarten, keine öffentlichen Tageskartenpreise. Jahreskarte nur mit VÖAFV-Mitgliedschaft.",
+  "beschreibung": "Kleines Augewässer in der Lobau, zum Revier Eberschüttwasser gehörig.",
+  "url": "https://www.fischundwasser.at/reviere/eberschuettwasser/",
+  "quelle": "fischundwasser.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Wien, Lobau: Reviergrenzen Eberschüttwasser nennen das Schwarze Loch"
+ },
+ {
+  "osm_id": "r1773015",
+  "name": "Kühwörter Wasser",
+  "bezirk": "Wien",
+  "status": "geprueft",
+  "fischarten": [
+   "flussbarsch",
+   "brachse",
+   "hecht",
+   "karpfen",
+   "laube",
+   "rotauge",
+   "rotfeder",
+   "rapfen",
+   "schleie",
+   "wels",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte Erwachsene",
+    "euro": 280
+   },
+   {
+    "art": "Jahreskarte Jugendliche",
+    "euro": 140
+   }
+  ],
+  "kartenverkauf": "VÖAFV, Verbandssekretariat in Wien (Lenaugasse 14, 1080); Revierseite auf fischundwasser.at",
+  "bewirtschafter": "VÖAFV (betreuender Verein: Lobau)",
+  "abschnitt": "Mühlleitner Furt bis Gänshaufentraverse",
+  "hinweis": "Amtliche Wiener Fischerkarte bzw. Gastkarte nötig. Laut Revierseite nur Jahreskarten, keine öffentlichen Tageskartenpreise. Jahreskarte nur mit VÖAFV-Mitgliedschaft.",
+  "beschreibung": "Abgelegenes Augewässer in der Wiener Lobau.",
+  "url": "https://www.fischundwasser.at/reviere/kuehwoerther-wasser/",
+  "quelle": "fischundwasser.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Wiener Lobau: von der Mühlleitner Furt bis zur Gänshaufentraverse"
+ },
+ {
+  "osm_id": "r6408131",
+  "name": "Asperner See",
+  "bezirk": "Wien",
+  "status": "geprueft",
+  "fischarten": [
+   "hecht",
+   "karpfen",
+   "wels"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte Erwachsene",
+    "euro": 240
+   },
+   {
+    "art": "Jahreskarte Jugendliche",
+    "euro": 120
+   }
+  ],
+  "kartenverkauf": "VÖAFV, Verbandssekretariat in Wien (Lenaugasse 14, 1080); Revierseite auf fischundwasser.at",
+  "bewirtschafter": "VÖAFV (betreuender Verein: Lobau)",
+  "abschnitt": "",
+  "hinweis": "Amtliche Wiener Fischerkarte bzw. Gastkarte nötig. Laut Revierseite nur Jahreskarten, keine öffentlichen Tageskartenpreise. Jahreskarte nur mit VÖAFV-Mitgliedschaft.",
+  "beschreibung": "Rund 5 ha großer Teich in der Seestadt Aspern.",
+  "url": "https://www.fischundwasser.at/reviere/asperner-see/",
+  "quelle": "fischundwasser.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Wien: ca. 5 ha großer Teich in der Seestadt Aspern"
+ },
+ {
+  "osm_id": "r1425073",
+  "name": "Wienerbergteich",
+  "bezirk": "Wien",
+  "status": "geprueft",
+  "fischarten": [
+   "flussbarsch",
+   "brachse",
+   "hecht",
+   "karpfen",
+   "laube",
+   "rotauge",
+   "rotfeder",
+   "schleie",
+   "wels",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte Erwachsene",
+    "euro": 251
+   },
+   {
+    "art": "Jahreskarte Jugendliche",
+    "euro": 125
+   }
+  ],
+  "kartenverkauf": "VÖAFV, Verbandssekretariat in Wien (Lenaugasse 14, 1080); Revierseite auf fischundwasser.at",
+  "bewirtschafter": "VÖAFV (betreuender Verein: Wienerberg)",
+  "abschnitt": "",
+  "hinweis": "Amtliche Wiener Fischerkarte bzw. Gastkarte nötig. Laut Revierseite nur Jahreskarten, keine öffentlichen Tageskartenpreise. Limitierte Lizenzzahl. Jahreskarte nur mit VÖAFV-Mitgliedschaft.",
+  "beschreibung": "Großer Teich im Landschaftsschutzgebiet Wienerberg, beliebt bei Karpfen- und Raubfischanglern.",
+  "url": "https://www.fischundwasser.at/reviere/wienerberger-teich/",
+  "quelle": "fischundwasser.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Wien: ca. 12 ha, Teich zwischen Neilreichgasse und Triester Straße"
+ },
+ {
+  "osm_id": "r1665043",
+  "name": "Steinsee",
+  "bezirk": "Wien",
+  "status": "geprueft",
+  "fischarten": [
+   "flussbarsch",
+   "brachse",
+   "hecht",
+   "karpfen",
+   "laube",
+   "rotauge",
+   "rotfeder",
+   "schleie",
+   "wels",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte Erwachsene",
+    "euro": 241
+   },
+   {
+    "art": "Jahreskarte Jugendliche",
+    "euro": 120
+   }
+  ],
+  "kartenverkauf": "VÖAFV, Verbandssekretariat in Wien (Lenaugasse 14, 1080); Revierseite auf fischundwasser.at",
+  "bewirtschafter": "VÖAFV (betreuender Verein: Steinsee)",
+  "abschnitt": "",
+  "hinweis": "Amtliche Wiener Fischerkarte bzw. Gastkarte nötig. Laut Revierseite nur Jahreskarten, keine öffentlichen Tageskartenpreise. Limitierte Lizenzzahl. Jahreskarte nur mit VÖAFV-Mitgliedschaft. Die Teiche liegen in einer geschlossenen Kleingartensiedlung; ob Außenstehende Zugang erhalten, sagt die Quelle nicht (vorab beim VÖAFV klären).",
+  "beschreibung": "Zwei Teiche in einer geschlossenen Kleingartensiedlung.",
+  "url": "https://www.fischundwasser.at/reviere/steinsee/",
+  "quelle": "fischundwasser.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Wien (Revierliste Wien): Teichanlage in der Gartenanlage Steinsee"
+ },
+ {
+  "osm_id": "w8666125",
+  "name": "Schlosssee",
+  "bezirk": "Wien",
+  "status": "geprueft",
+  "fischarten": [
+   "flussbarsch",
+   "brachse",
+   "hecht",
+   "karpfen",
+   "laube",
+   "rotauge",
+   "rotfeder",
+   "schleie",
+   "wels",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte Erwachsene",
+    "euro": 236
+   },
+   {
+    "art": "Jahreskarte Jugendliche",
+    "euro": 118
+   }
+  ],
+  "kartenverkauf": "VÖAFV, Verbandssekretariat in Wien (Lenaugasse 14, 1080); Revierseite auf fischundwasser.at",
+  "bewirtschafter": "VÖAFV (betreuender Verein: Schloss-See)",
+  "abschnitt": "",
+  "hinweis": "Amtliche Wiener Fischerkarte bzw. Gastkarte nötig. Laut Revierseite nur Jahreskarten, keine öffentlichen Tageskartenpreise. Limitierte Lizenzzahl. Jahreskarte nur mit VÖAFV-Mitgliedschaft. Die Teiche liegen in einer geschlossenen Kleingartensiedlung; ob Außenstehende Zugang erhalten, sagt die Quelle nicht (vorab beim VÖAFV klären).",
+  "beschreibung": "Teichanlage in einer geschlossenen Kleingartensiedlung.",
+  "url": "https://www.fischundwasser.at/reviere/schloss-see/",
+  "quelle": "fischundwasser.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Wien (Revierliste Wien): Teichanlage in der Gartenanlage Schloss-See"
+ },
+ {
+  "osm_id": "w9167989",
+  "name": "Unteres Mühlwasser",
+  "bezirk": "Wien",
+  "status": "geprueft",
+  "fischarten": [
+   "aal",
+   "flussbarsch",
+   "brachse",
+   "hecht",
+   "karpfen",
+   "laube",
+   "rotauge",
+   "rotfeder",
+   "rapfen",
+   "schleie",
+   "wels",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte Erwachsene",
+    "euro": 251
+   },
+   {
+    "art": "Jahreskarte Jugendliche",
+    "euro": 125
+   }
+  ],
+  "kartenverkauf": "VÖAFV, Verbandssekretariat in Wien (Lenaugasse 14, 1080); Revierseite auf fischundwasser.at",
+  "bewirtschafter": "VÖAFV (betreuender Verein: Donaustadt)",
+  "abschnitt": "Stadlauer Ostbahnbrücke bis Kapellenwegbrücke",
+  "hinweis": "Amtliche Wiener Fischerkarte bzw. Gastkarte nötig. Laut Revierseite nur Jahreskarten, keine öffentlichen Tageskartenpreise. Jahreskarte nur mit VÖAFV-Mitgliedschaft.",
+  "beschreibung": "Naturnahes Augewässer mitten in der Donaustadt.",
+  "url": "https://www.fischundwasser.at/reviere/unteres-muehlwasser-stadlau/",
+  "quelle": "fischundwasser.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Wien: Unteres Mühlwasser Stadlau, Ostbahnbrücke bis Kapellenwegbrücke"
+ },
+ {
+  "osm_id": "w26555501",
+  "name": "Oberes Mühlwasser",
+  "bezirk": "Wien",
+  "status": "geprueft",
+  "fischarten": [
+   "aal",
+   "flussbarsch",
+   "brachse",
+   "hecht",
+   "karpfen",
+   "laube",
+   "rotauge",
+   "rotfeder",
+   "rapfen",
+   "schleie",
+   "wels",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte Erwachsene",
+    "euro": 251
+   },
+   {
+    "art": "Jahreskarte Jugendliche",
+    "euro": 125
+   }
+  ],
+  "kartenverkauf": "VÖAFV, Verbandssekretariat in Wien (Lenaugasse 14, 1080); Revierseite auf fischundwasser.at",
+  "bewirtschafter": "VÖAFV (betreuender Verein: Donaustadt)",
+  "abschnitt": "",
+  "hinweis": "Amtliche Wiener Fischerkarte bzw. Gastkarte nötig. Laut Revierseite nur Jahreskarten, keine öffentlichen Tageskartenpreise. Abschnitt Kaisermühlenstraße–Ostbahnbrücke ist Schongebiet. Jahreskarte nur mit VÖAFV-Mitgliedschaft.",
+  "beschreibung": "Naturnaher Altarm in Stadtlage nahe der Alten Donau.",
+  "url": "https://www.fischundwasser.at/reviere/oberes-muehlwasser-stadlau/",
+  "quelle": "fischundwasser.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Wien: Oberes Mühlwasser von der Stadlauer Ostbahnbrücke aufwärts, nahe Alter Donau"
+ },
+ {
+  "osm_id": "r1773402",
+  "name": "Groß-Enzersdorfer Arm",
+  "bezirk": "Wien",
+  "status": "geprueft",
+  "fischarten": [
+   "aal",
+   "aitel",
+   "flussbarsch",
+   "brachse",
+   "hecht",
+   "karpfen",
+   "laube",
+   "rotauge",
+   "rotfeder",
+   "rapfen",
+   "schleie",
+   "wels",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte Erwachsene",
+    "euro": 241
+   },
+   {
+    "art": "Jahreskarte Jugendliche",
+    "euro": 120
+   }
+  ],
+  "kartenverkauf": "VÖAFV, Verbandssekretariat in Wien (Lenaugasse 14, 1080); Revierseite auf fischundwasser.at",
+  "bewirtschafter": "VÖAFV (betreuender Verein: Lobau)",
+  "abschnitt": "Revier Mühlwasser Lobau: Lobaubrücke (Aspern) bis Uferhausfurt",
+  "hinweis": "Amtliche Wiener Fischerkarte bzw. Gastkarte nötig. Laut Revierseite nur Jahreskarten, keine öffentlichen Tageskartenpreise. Fischverbot im Revier von der Saltenstraße bis zur Esslinger Furt sowie ca. 100 m ab der Kasernbrücke Richtung Uferhausfurt. Fischarten gelten für das ganze Revier Mühlwasser Lobau. Jahreskarte nur mit VÖAFV-Mitgliedschaft.",
+  "beschreibung": "Teil des Mühlwassers Lobau im Nationalpark Donau-Auen.",
+  "url": "https://www.fischundwasser.at/reviere/muehlwasser-lobau/",
+  "quelle": "fischundwasser.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Wien, Lobau: Mühlwasser Lobau bis Uferhausfurt (Groß-Enzersdorf); Seite Eberschüttwasser nennt den Groß-Enzersdorfer Arm des Mühlwassers Lobau"
+ },
+ {
+  "osm_id": "w9886496",
+  "name": "Schillerwasser",
+  "bezirk": "Wien",
+  "status": "geprueft",
+  "fischarten": [
+   "aal",
+   "flussbarsch",
+   "brachse",
+   "hecht",
+   "karpfen",
+   "laube",
+   "rotauge",
+   "rotfeder",
+   "rapfen",
+   "schleie",
+   "wels",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte Erwachsene",
+    "euro": 301
+   },
+   {
+    "art": "Jahreskarte Jugendliche",
+    "euro": 150
+   }
+  ],
+  "kartenverkauf": "VÖAFV, Verbandssekretariat in Wien (Lenaugasse 14, 1080); Revierseite auf fischundwasser.at",
+  "bewirtschafter": "VÖAFV (betreuender Verein: Schillerwasser)",
+  "abschnitt": "",
+  "hinweis": "Amtliche Wiener Fischerkarte bzw. Gastkarte nötig. Laut Revierseite nur Jahreskarten, keine öffentlichen Tageskartenpreise. Jahreskarte nur mit VÖAFV-Mitgliedschaft.",
+  "beschreibung": "Donau-Altarm mit teilweisem Auwaldufer.",
+  "url": "https://www.fischundwasser.at/reviere/schillerwasser/",
+  "quelle": "fischundwasser.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Wien: Schillerwasser östlich des Bahndamms der Station Lobau"
+ },
+ {
+  "osm_id": "w9886406",
+  "name": "Kleines Schilloch",
+  "bezirk": "Wien",
+  "status": "geprueft",
+  "fischarten": [
+   "aal",
+   "flussbarsch",
+   "brachse",
+   "hecht",
+   "karpfen",
+   "laube",
+   "rotauge",
+   "rotfeder",
+   "rapfen",
+   "schleie",
+   "wels",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte Erwachsene",
+    "euro": 301
+   },
+   {
+    "art": "Jahreskarte Jugendliche",
+    "euro": 150
+   }
+  ],
+  "kartenverkauf": "VÖAFV, Verbandssekretariat in Wien (Lenaugasse 14, 1080); Revierseite auf fischundwasser.at",
+  "bewirtschafter": "VÖAFV (betreuender Verein: Schillerwasser)",
+  "abschnitt": "",
+  "hinweis": "Amtliche Wiener Fischerkarte bzw. Gastkarte nötig. Laut Revierseite nur Jahreskarten, keine öffentlichen Tageskartenpreise. Jahreskarte nur mit VÖAFV-Mitgliedschaft.",
+  "beschreibung": "Kleines Augewässer, Teil des Reviers Schillerwasser.",
+  "url": "https://www.fischundwasser.at/reviere/schillerwasser/",
+  "quelle": "fischundwasser.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Wien: Reviergrenzen Schillerwasser nennen Kleines und Großes Schillloch"
+ },
+ {
+  "osm_id": "w4598317",
+  "name": "Freudenauer Hafen",
+  "bezirk": "Wien",
+  "status": "geprueft",
+  "fischarten": [
+   "aalrutte",
+   "aitel",
+   "barbe",
+   "flussbarsch",
+   "brachse",
+   "hecht",
+   "karpfen",
+   "laube",
+   "nase",
+   "regenbogenforelle",
+   "rotauge",
+   "rotfeder",
+   "rapfen",
+   "schleie",
+   "wels",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte Gäste (1.5.–30.9.)",
+    "euro": 48
+   },
+   {
+    "art": "Tageskarte Mitglieder (1.5.–30.9.)",
+    "euro": 36
+   },
+   {
+    "art": "Jahreskarte Erwachsene",
+    "euro": 241
+   },
+   {
+    "art": "Jahreskarte Jugendliche",
+    "euro": 120
+   }
+  ],
+  "kartenverkauf": "VÖAFV, Verbandssekretariat in Wien (Lenaugasse 14, 1080); Revierseite auf fischundwasser.at",
+  "bewirtschafter": "VÖAFV (betreuender Verein: Freudenau)",
+  "abschnitt": "",
+  "hinweis": "Amtliche Wiener Fischerkarte bzw. Gastkarte nötig. Jahreskarte nur mit VÖAFV-Mitgliedschaft.",
+  "beschreibung": "Winterhafen an der Donau, gut für Fried- und Raubfische.",
+  "url": "https://www.fischundwasser.at/reviere/freudenau-rechtes-ufer/",
+  "quelle": "fischundwasser.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Wien: Revier Freudenau rechtes Ufer nennt den Freudenauer Winterhafen"
+ },
+ {
+  "osm_id": "w27103399",
+  "name": "Liesing",
+  "bezirk": "Wien",
+  "status": "geprueft",
+  "fischarten": [
+   "aitel",
+   "bachforelle",
+   "regenbogenforelle"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte Erwachsene",
+    "euro": 350
+   },
+   {
+    "art": "Jahreskarte Jugendliche",
+    "euro": 185
+   }
+  ],
+  "kartenverkauf": "VÖAFV, Verbandssekretariat in Wien (Lenaugasse 14, 1080); Revierseite auf fischundwasser.at",
+  "bewirtschafter": "VÖAFV (betreuender Verein: Wiental)",
+  "abschnitt": "Landesgrenze bis Meisgeyergasse (ca. 7 km)",
+  "hinweis": "Amtliche Wiener Fischerkarte bzw. Gastkarte nötig. Laut Revierseite nur Jahreskarten, keine öffentlichen Tageskartenpreise. Nur Fliegenfischen. Jahreskarte nur mit VÖAFV-Mitgliedschaft. Angaben gelten nur für den genannten Abschnitt.",
+  "beschreibung": "Kleines Fliegenfischerrevier an der Liesing, oben renaturiert.",
+  "url": "https://www.fischundwasser.at/reviere/liesingbach/",
+  "quelle": "fischundwasser.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Wien: Liesing von der Landesgrenze bei Breitenfurt bis Meisgeyergasse (Atzgersdorf)"
+ },
+ {
+  "osm_id": "w989692474",
+  "name": "Wien",
+  "bezirk": "Wien",
+  "status": "geprueft",
+  "fischarten": [
+   "aitel",
+   "bachforelle",
+   "flussbarsch",
+   "hecht",
+   "karpfen",
+   "regenbogenforelle"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte Erwachsene",
+    "euro": 200
+   },
+   {
+    "art": "Jahreskarte Jugendliche",
+    "euro": 115
+   }
+  ],
+  "kartenverkauf": "VÖAFV, Verbandssekretariat in Wien (Lenaugasse 14, 1080); Revierseite auf fischundwasser.at",
+  "bewirtschafter": "VÖAFV (betreuender Verein: Wiental)",
+  "abschnitt": "Landesgrenze bis Hütteldorfer Brücke",
+  "hinweis": "Amtliche Wiener Fischerkarte bzw. Gastkarte nötig. Laut Revierseite nur Jahreskarten, keine öffentlichen Tageskartenpreise. Limitierte Lizenzzahl; Rückhaltebecken III–VII ausgenommen. Jahreskarte nur mit VÖAFV-Mitgliedschaft. Angaben gelten nur für den genannten Abschnitt.",
+  "beschreibung": "Stadtnahes Fliegenfischerrevier am Oberlauf des Wienflusses in Wien.",
+  "url": "https://www.fischundwasser.at/reviere/wienfluss-inkl-mauerbach/",
+  "quelle": "fischundwasser.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Wien: Wienfluss von der Landesgrenze NÖ/Wien bis Hütteldorfer Brücke (Penzing)"
+ },
+ {
+  "osm_id": "w26324661",
+  "name": "Mauerbach",
+  "bezirk": "Wien",
+  "status": "geprueft",
+  "fischarten": [
+   "aitel",
+   "bachforelle",
+   "flussbarsch",
+   "hecht",
+   "karpfen",
+   "regenbogenforelle"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte Erwachsene",
+    "euro": 200
+   },
+   {
+    "art": "Jahreskarte Jugendliche",
+    "euro": 115
+   }
+  ],
+  "kartenverkauf": "VÖAFV, Verbandssekretariat in Wien (Lenaugasse 14, 1080); Revierseite auf fischundwasser.at",
+  "bewirtschafter": "VÖAFV (betreuender Verein: Wiental)",
+  "abschnitt": "Hainbachmündung bis Mündung in den Wienfluss",
+  "hinweis": "Amtliche Wiener Fischerkarte bzw. Gastkarte nötig. Laut Revierseite nur Jahreskarten, keine öffentlichen Tageskartenpreise. Limitierte Lizenzzahl. Jahreskarte nur mit VÖAFV-Mitgliedschaft. Angaben gelten nur für den genannten Abschnitt.",
+  "beschreibung": "Zubringer des Wienflusses, gemeinsam mit diesem als Fliegenrevier lizenziert.",
+  "url": "https://www.fischundwasser.at/reviere/wienfluss-inkl-mauerbach/",
+  "quelle": "fischundwasser.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Wien: Mauerbach ab Hainbachmündung bis zum Wienfluss"
+ },
+ {
+  "osm_id": "r75",
+  "name": "Untere Alte Donau",
+  "bezirk": "Wien",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "hecht",
+   "zander",
+   "wels"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte 2026 (nur Mitglieder)",
+    "euro": 500
+   },
+   {
+    "art": "Tageskarte 2026 (nur Mitglieder, 1.6.–30.9.)",
+    "euro": 60
+   }
+  ],
+  "kartenverkauf": "Österreichische Fischereigesellschaft gegr. 1880 (ÖFG) in Wien, nur an Mitglieder",
+  "bewirtschafter": "Österreichische Fischereigesellschaft gegr. 1880",
+  "abschnitt": "",
+  "hinweis": "Jahres- und Tageskarten nur für ÖFG-Mitglieder, keine Tageskarten für Nichtmitglieder. Amtliche Wiener Fischerkarte nötig. Preise aus der ÖFG-Preisliste 2026 (oefg1880.at/preisliste/).",
+  "beschreibung": "Ehemalige Donauschlinge mit ausgedehnten Wasserpflanzenfeldern und Schilfzonen.",
+  "url": "https://www.oefg1880.at/reviere/raub-und-friedfischreviere/alte-donau-wien/",
+  "quelle": "oefg1880.at",
+  "stand": "2026",
+  "beleg_ort": "Seite nennt die Alte Donau in Wien, ca. 160 ha, von der U-Bahn gequert"
+ },
+ {
+  "osm_id": "r30218",
+  "name": "Obere Alte Donau",
+  "bezirk": "Wien",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "hecht",
+   "zander",
+   "wels"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte 2026 (nur Mitglieder)",
+    "euro": 500
+   },
+   {
+    "art": "Tageskarte 2026 (nur Mitglieder, 1.6.–30.9.)",
+    "euro": 60
+   }
+  ],
+  "kartenverkauf": "Österreichische Fischereigesellschaft gegr. 1880 (ÖFG) in Wien, nur an Mitglieder",
+  "bewirtschafter": "Österreichische Fischereigesellschaft gegr. 1880",
+  "abschnitt": "",
+  "hinweis": "Jahres- und Tageskarten nur für ÖFG-Mitglieder, keine Tageskarten für Nichtmitglieder. Amtliche Wiener Fischerkarte nötig. Preise aus der ÖFG-Preisliste 2026 (oefg1880.at/preisliste/).",
+  "beschreibung": "Ehemalige Donauschlinge mit ausgedehnten Wasserpflanzenfeldern und Schilfzonen.",
+  "url": "https://www.oefg1880.at/reviere/raub-und-friedfischreviere/alte-donau-wien/",
+  "quelle": "oefg1880.at",
+  "stand": "2026",
+  "beleg_ort": "Seite nennt die Alte Donau in Wien, ca. 160 ha, von der U-Bahn gequert"
+ },
+ {
+  "osm_id": "w38071402",
+  "name": "Pinka",
+  "bezirk": "Güssing",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Jahreskarte Erwachsene",
+    "euro": 290
+   },
+   {
+    "art": "Jahreskarte Jugendliche",
+    "euro": 145
+   }
+  ],
+  "kartenverkauf": "VÖAFV, Verbandssekretariat in Wien (Lenaugasse 14, 1080); Revierseite auf fischundwasser.at",
+  "bewirtschafter": "VÖAFV (betreuender Verein: Deutsch Schützen)",
+  "abschnitt": "KG Gaas, Moschendorf, Luising",
+  "hinweis": "Revierseite nennt keine Fischarten.",
+  "beschreibung": "",
+  "url": "https://www.fischundwasser.at/reviere/pinka/",
+  "quelle": "fischundwasser.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Pinka in den KG Gaas, Moschendorf und rechtes Ufer KG Luising"
+ },
+ {
+  "osm_id": "r28066",
+  "name": "Neusiedler See / Fertő",
+  "bezirk": "Neusiedl am See",
+  "status": "offen",
+  "fischarten": [
+   "hecht",
+   "karpfen",
+   "wels",
+   "zander"
+  ],
+  "preise": [],
+  "kartenverkauf": "ARGE Neusiedler See-Fischerei, online unter fischen-am-see.at (Angabe von 2023)",
+  "bewirtschafter": "ARGE Neusiedler See-Fischerei (Zusammenschluss der Grundeigentümer)",
+  "abschnitt": "österreichischer Teil",
+  "hinweis": "Quelle ist eine Pressemeldung von 01/2023; aktueller Stand und Preise nicht geprüft, weil fischen-am-see.at in dieser Sitzung nicht erreichbar war. Amtliche burgenländische Fischereikarte oder Gastkarte nötig.",
+  "beschreibung": "Großer Steppensee mit breitem Schilfgürtel und rund 30 Fischarten.",
+  "url": "https://esterhazy.at/presse/neue-arge-neusiedler-see-fischerei",
+  "quelle": "esterhazy.at",
+  "stand": "2023",
+  "beleg_ort": "Meldung nennt den Neusiedler See im Burgenland"
+ },
+ {
+  "osm_id": "w684948200",
+  "name": "Leitha",
+  "bezirk": "Eisenstadt-Umgebung",
+  "status": "offen",
+  "fischarten": [
+   "huchen",
+   "aesche",
+   "bachforelle",
+   "regenbogenforelle",
+   "barbe",
+   "aitel",
+   "nase",
+   "karpfen"
+  ],
+  "preise": [],
+  "kartenverkauf": "Österreichische Fischereigesellschaft gegr. 1880",
+  "bewirtschafter": "Österreichische Fischereigesellschaft gegr. 1880",
+  "abschnitt": "Deutsch-Brodersdorf, linkes (niederösterreichisches) Ufer",
+  "hinweis": "Revier gilt laut Quelle nur für die niederösterreichische Seite (Landesgrenze in Flussmitte, NÖ-Fischerkarte); für die burgenländische Seite nichts belegt.",
+  "beschreibung": "Grenzstrecke der Leitha mit Salmoniden und Barben.",
+  "url": "https://www.oefg1880.at/reviere/salmoniden-reviere/leitha-deutsch-brodersdorf/",
+  "quelle": "oefg1880.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Deutsch-Brodersdorf, Grenzfluss zwischen NÖ und Burgenland"
+ },
+ {
+  "osm_id": "w3870694",
+  "name": "Kaiserwasser",
+  "bezirk": "Wien",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "Österreichische Fischereigesellschaft gegr. 1880",
+  "bewirtschafter": "Österreichische Fischereigesellschaft gegr. 1880",
+  "abschnitt": "",
+  "hinweis": "Fischereiordnung nennt Kaiserwasser samt Kanälen als ÖFG-Lizenzgewässer (teils gemeinsam mit der Alten Donau geregelt); eigene Fischartenliste und Preise nicht gefunden.",
+  "beschreibung": "Kleines Gewässer neben der Alten Donau.",
+  "url": "https://www.oefg1880.at/fileadmin/user_upload/pdf/Fischereiordnung_aktuelle_Auflage.pdf",
+  "quelle": "oefg1880.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Wien, Abschnitt Alte Donau der ÖFG-Fischereiordnung"
+ },
+ {
+  "osm_id": "w3870688",
+  "name": "Schießstattlacke",
+  "bezirk": "Wien",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "Österreichische Fischereigesellschaft gegr. 1880",
+  "bewirtschafter": "Österreichische Fischereigesellschaft gegr. 1880",
+  "abschnitt": "",
+  "hinweis": "Laut Fischereiordnung eigene ÖFG-Lizenz nötig; Fischarten und Preise nicht gefunden.",
+  "beschreibung": "Kleines Gewässer neben der Alten Donau.",
+  "url": "https://www.oefg1880.at/fileadmin/user_upload/pdf/Fischereiordnung_aktuelle_Auflage.pdf",
+  "quelle": "oefg1880.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Wien, Abschnitt Alte Donau der ÖFG-Fischereiordnung"
+ }
+]

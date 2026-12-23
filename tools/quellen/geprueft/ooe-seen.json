@@ -15,18 +15,25 @@
    "rotauge",
    "rotfeder",
    "schleie",
-   "seeforelle"
+   "seeforelle",
+   "zander",
+   "kaulbarsch",
+   "seesaibling",
+   "perlfisch",
+   "seelaube",
+   "hasel",
+   "russnase"
   ],
   "preise": [],
-  "kartenverkauf": "BP-Tankstelle Hollerweger (Nußdorf am Attersee); SAB (Vöcklabruck, Gmundner Straße 75)",
+  "kartenverkauf": "Turmöl Seestüberl (Nußdorf am Attersee); Charly's Angelbedarf (Vöcklamarkt); SAB (Vöcklabruck, Gmundner Straße 75)",
   "bewirtschafter": "Fischereirevier Attersee",
   "abschnitt": "",
-  "hinweis": "Keine aktuellen öffentlichen Preise gefunden. Betriebsordnung beachten, Fangliste führen.",
+  "hinweis": "Keine öffentlichen Preise auf den gelesenen Seiten. Lizenz nur mit OÖ Jahresfischerkarte; die Gastfischerkarte gilt am Attersee nicht. Saison laut Tourismusseite meist 1. April bis 20. November.",
   "beschreibung": "Größter ganz in Österreich gelegener See mit Schwerpunkt auf Reinanke, Hecht und Seeforelle.",
-  "url": "https://www.lfvooe.at/reviere-und-gewaesser/attersee-2/attersee/",
-  "quelle": "lfvooe.at",
-  "stand": "2023",
-  "beleg_ort": "LFV-Seite „Attersee“, Ausgabestelle in Nußdorf am Attersee; passt zur Gemeinde Nußdorf"
+  "url": "https://attersee-attergau.salzkammergut.at/erleben/sport-und-gesundheit/wassersport/fischen/artikel/detail/2867/fischen-am-attersee.html",
+  "quelle": "attersee-attergau.salzkammergut.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Attersee, Ausgabestelle in Nußdorf am Attersee; Fischarten laut Schwesterseite „Fischarten im Attersee“, ergänzt um lfvooe.at"
  },
  {
   "osm_id": "w3868930",
@@ -47,7 +54,12 @@
    "schleie",
    "seeforelle",
    "seesaibling",
-   "zander"
+   "zander",
+   "kaulbarsch",
+   "elritze",
+   "koppe",
+   "schmerle",
+   "wels"
   ],
   "preise": [
    {
@@ -67,8 +79,12 @@
     "euro": 142
    },
    {
-    "art": "Saisonkarte",
+    "art": "Saisonkarte Ufer",
     "euro": 266
+   },
+   {
+    "art": "Bootsjahreskarte (nur mit Ufersaisonkarte)",
+    "euro": 302
    },
    {
     "art": "Jugend Wochenkarte",
@@ -83,15 +99,15 @@
     "euro": 77
    }
   ],
-  "kartenverkauf": "Robert's Cafe & Bistro (Kaufpark Mondsee); Tankstelle Edtmayer (Loibichl)",
-  "bewirtschafter": "Fischereiverein Mondsee",
+  "kartenverkauf": "Robert's Cafe & Bistro (Mondsee, Salzburgerstraße 7); Tankstelle Edtmayer (Loibichl, Maierhof 2)",
+  "bewirtschafter": "Bewirtschaftergemeinschaft Mondsee (Fischereirevier Mondsee); Fischereiverein Mondsee",
   "abschnitt": "",
-  "hinweis": "Preise 2025. Laut Tourismusseite dürfen Saiblinge nicht entnommen werden, höchstens 4 Reinanken pro Tag. Bootslizenz 302 €, nur zusammen mit der Saisonlizenz.",
+  "hinweis": "Preise 2026. Tages-, Zweitages- und Wochenkarte erst ab 1. Juni. Zusätzlich OÖ Jahresfischerkarte (32 €) oder Gastfischerkarte (20 €, 3 Wochen) nötig. Laut Tourismusseite dürfen Saiblinge nicht entnommen werden, höchstens 4 Reinanken pro Tag.",
   "beschreibung": "Warmer Salzkammergutsee mit großer Artenvielfalt, von Reinanke und Seesaibling bis Zander und Karpfen.",
-  "url": "https://www.lfvooe.at/reviere-und-gewaesser/mondsee-2/mondsee/",
-  "quelle": "lfvooe.at",
-  "stand": "2025",
-  "beleg_ort": "LFV-Seite „Mondsee“, Ausgabestellen in Mondsee und Loibichl am See"
+  "url": "https://www.mondseefischer.at/angelfischerei/mondsee-lizenzpreise/",
+  "quelle": "mondseefischer.at",
+  "stand": "2026",
+  "beleg_ort": "Fischereiverein Mondsee, Ausgabestellen in Mondsee und Loibichl"
  },
  {
   "osm_id": "r21485",
@@ -157,16 +173,33 @@
    "wels",
    "zander"
   ],
-  "preise": [],
-  "kartenverkauf": "Trafik Lettner (Zell am Moos, Kirchenplatz 4); SAB (Vöcklabruck, Gmundner Straße 75)",
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 104
+   },
+   {
+    "art": "Wochenkarte",
+    "euro": 233
+   },
+   {
+    "art": "Jugend-Tageskarte",
+    "euro": 21
+   },
+   {
+    "art": "Jugend-Wochenkarte",
+    "euro": 58
+   }
+  ],
+  "kartenverkauf": "Trafik (Zell am Moos); Campingplatz Maier (Zell am Moos); SAB (Vöcklabruck, Gmundner Straße 75)",
   "bewirtschafter": "Fischereirevier Zeller-(Irr-)See",
   "abschnitt": "",
-  "hinweis": "Keine aktuellen öffentlichen Preise gefunden. Höchstens 3 Ruten; Maräne (Reinanke) vom 1. November bis 31. Jänner geschont. Fischarten Stand 2022, Ausgabestellen Stand 2026.",
+  "hinweis": "Preise für Nichtmitglieder laut Tourismusseite ohne Jahresangabe, Änderungen vorbehalten; der hohe Tagespreis sollte vor dem Kauf bei der Ausgabestelle bestätigt werden. Höchstens 3 Ruten; Maräne (Reinanke) vom 1. November bis 31. Jänner geschont. Fischarten laut LFV (Stand 2022).",
   "beschreibung": "Rund 347 ha großer, warmer Moorsee, beliebt für Karpfen, Hecht und Zander.",
-  "url": "https://www.lfvooe.at/reviere-und-gewaesser/revier_zeller-irr-see/zeller-irr-see/",
-  "quelle": "lfvooe.at",
-  "stand": "2022",
-  "beleg_ort": "LFV: „Zeller (Irr-)See“, Ausgabestelle in Zell am Moos"
+  "url": "https://mondsee.salzkammergut.at/erleben/sommer/fischen/artikel/detail/8944/linzenzausgabestelle-fischen-irrsee-salzkammergut.html",
+  "quelle": "mondsee.salzkammergut.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Irrsee, Ausgabestellen in Zell am Moos"
  },
  {
   "osm_id": "w3868954",

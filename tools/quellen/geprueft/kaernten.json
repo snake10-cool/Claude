@@ -161,7 +161,7 @@
   "kartenverkauf": "Weissensee Information Techendorf, Hotel Neusacherhof (Neusach 1), Gasthaus Wassermann (Stockenboi); online für Inhaber der Kärntner Jahresfischerkarte",
   "bewirtschafter": "Agrargemeinschaft und Weissensee Information, Techendorf 78",
   "abschnitt": "",
-  "hinweis": "Preise 2027 als Fischergastkarte inklusive Landesabgabe. Saison 2027 vom 1. Mai bis 20. November. Fischarten aus den Richtlinien 2026 und der Fischereiseite auf weissensee.com.",
+  "hinweis": "Preise 2027 als Fischergastkarte inklusive Landesabgabe. Saison 2027 vom 1. Mai bis 20. November. Fischarten aus den Richtlinien 2026, der Fischereiseite und der Broschüre „Erfolgreich Angeln“ auf weissensee.com.",
   "beschreibung": "Eine Karte gilt für den ganzen See, Reviergrenzen gibt es nicht. Laut Betreibern leben hier 22 Fischarten.",
   "url": "https://www.weissensee.com/PDFs/WS/Fischerkartenpreise_2027.pdf",
   "quelle": "weissensee.com",
@@ -287,7 +287,7 @@
   "kartenverkauf": "Vereinslokal Cafe am Eck, Rosentalstraße 12, 9586 Fürnitz (Montag bis Samstag 9–16 Uhr)",
   "bewirtschafter": "VÖAFV, Verein Gail-Ost",
   "abschnitt": "Beide Ufer von der Gemeindegrenze Arnoldstein/Finkenstein (KG Hart/Fürnitz) bis zur alten Müllnerer Straßenbrücke, etwa 3,5 km, ohne Seitengewässer",
-  "hinweis": "Nur Fliegenfischen, kein Nachtfischen, Huchen dürfen nicht entnommen werden. Tageskarten von Mitte April bis 30. November.",
+  "hinweis": "Nur Fliegenfischen (im unteren Abschnitt mit Jahreskarte zusätzlich eingeschränkt Spinnfischen), kein Nachtfischen. Mit der Tageskarte ist das Fischen auf Huchen verboten. Tageskarten vom 15. April bis 30. November. Verkaufsstelle laut Vereinsseite auf fischundwasser.at.",
   "beschreibung": "Salmonidenstrecke an der unteren Gail bei Fürnitz. Sie gehört dem Verband der Österreichischen Arbeiter-Fischerei-Vereine.",
   "url": "https://www.fischundwasser.at/reviere/gail-ost-salmoniden/",
   "quelle": "fischundwasser.at",
@@ -301,7 +301,6 @@
   "status": "geprueft",
   "fischarten": [
    "reinanke",
-   "seesaibling",
    "hecht",
    "karpfen",
    "seeforelle",
@@ -312,7 +311,7 @@
   "kartenverkauf": "Ausgabestellen rund um den See; digital über renke.at",
   "bewirtschafter": "Fischereiverband Millstätter See (Pächter der ÖBf für den größeren Teil), Fischerei Soravia und weitere private Seelehen",
   "abschnitt": "Karten von Fischereiverband und Fischerei Soravia gelten zusammen für rund 70 % der Seefläche",
-  "hinweis": "Der See ist in Seelehen geteilt, die Karte gilt nicht überall. Es gibt Tages-, 2-Tages-, Wochen-, 2-Wochen- und Saisonkarten; aktuelle Preise waren in den gelesenen Seiten nicht angegeben. Fischarten aus weiteren meinbezirk.at-Berichten (2017, 2019, 2023).",
+  "hinweis": "Der See ist in Seelehen geteilt, die Karte gilt nicht überall. Es gibt Tages-, 2-Tages-, Wochen-, 2-Wochen- und Saisonkarten; aktuelle Preise wurden nicht gefunden. Fischarten und digitaler Kauf laut meinbezirk.at 2019 (Artikel a3357003) und 2023 (a6256875). Seeforellen werden wiederangesiedelt; ein Bericht von 2015 nennt für sie ein Fangverbot.",
   "beschreibung": "Bis zu 142 m tiefer See mit der Renke als Hauptfisch. Verpachtet ist er in mehreren Seelehen.",
   "url": "https://www.meinbezirk.at/spittal/c-wirtschaft/keine-preiserhoehung-der-erlaubnisscheine_a5953024",
   "quelle": "meinbezirk.at",
@@ -333,14 +332,14 @@
    "wels"
   ],
   "preise": [],
-  "kartenverkauf": "Hauptkasse der Freizeitanlage St. Andräer See, Tageskarten zuletzt täglich um 9 und 16 Uhr (2024)",
+  "kartenverkauf": "Hauptkasse der Freizeitanlage St. Andräer See (Stand 2022)",
   "bewirtschafter": "Freizeitanlage St. Andräer See, Stadtgemeinde St. Andrä",
   "abschnitt": "",
-  "hinweis": "Aktuelle Preise nicht gefunden (die letzten bekannten sind von 2023). Karte oder Anmeldung ist vor dem Fischen nötig. Auch Störe sind besetzt. Fischarten aus 2022, Kartenverkauf aus einem Bericht vom Februar 2024.",
+  "hinweis": "Aktuelle Preise nicht gefunden (die Quelle von 2022 ist dafür zu alt). Karte vor dem Fischen an der Freizeitanlage holen. Auch Störe sind besetzt. Fischarten und Kartenverkauf laut Bericht von 2022.",
   "beschreibung": "Badesee der Stadtgemeinde mit Karpfen, Zander und Wels. Tages- und Jahreskarten gibt es direkt an der Anlage.",
   "url": "https://www.meinbezirk.at/lavanttal/c-lokales/petrijuenger-koennen-ihre-ruten-wieder-auswerfen_a5149513",
   "quelle": "meinbezirk.at",
-  "stand": "2024",
+  "stand": "2022",
   "beleg_ort": "St. Andrä im Lavanttal"
  },
  {
@@ -392,14 +391,31 @@
    "zander",
    "forellenbarsch"
   ],
-  "preise": [],
-  "kartenverkauf": "Tourismusbüro Keutschach am See",
+  "preise": [
+   {
+    "art": "Tageskarte (24 Stunden)",
+    "euro": 38
+   },
+   {
+    "art": "Wochenkarte",
+    "euro": 76
+   },
+   {
+    "art": "Monatskarte",
+    "euro": 120
+   },
+   {
+    "art": "Jahreskarte",
+    "euro": 270
+   }
+  ],
+  "kartenverkauf": "FKK-Großgelände Sabotnik (Dobein), FKK-Camping Müllerhof (Dobein), Strandcamping Süd (Dobeinitz), Gerti's Strandbad und Schlossstadel Keutschach",
   "bewirtschafter": "",
   "abschnitt": "",
-  "hinweis": "Preise in den gelesenen Quellen nicht gefunden. Kartenstelle laut kaernten.at, Fischarten laut Wikipedia-Artikel Keutschacher See. Die Fischereirechte sind privat.",
-  "beschreibung": "Größter See im Keutschacher Seental mit 19 nachgewiesenen Fischarten. Die Fischerkarte gibt es im Tourismusbüro.",
-  "url": "https://www.kaernten.at/seen/keutschacher-seen-tal/",
-  "quelle": "kaernten.at",
+  "hinweis": "Preise und Verkaufsstellen laut woerthersee.com; Bootsgebühren kommen extra, ebenso die behördliche Fischergastkarte. Fischarten laut Wikipedia-Artikel und Besatzliste.",
+  "beschreibung": "Größter See im Keutschacher Seental mit 19 nachgewiesenen Fischarten. Die Karten gibt es bei Camping- und Badebetrieben rund um den See.",
+  "url": "https://www.woerthersee.com/dc-neu/detail/Artikel/angeln-am-woerthersee-und-keutschacher-seental",
+  "quelle": "woerthersee.com",
   "stand": "abgerufen 12/2026",
   "beleg_ort": "Keutschach am See"
  },
@@ -407,35 +423,72 @@
   "osm_id": "w22725795",
   "name": "Hafnersee",
   "bezirk": "Klagenfurt-Land",
-  "status": "offen",
-  "fischarten": [],
-  "preise": [],
-  "kartenverkauf": "Tourismusbüro Keutschach am See",
+  "status": "geprueft",
+  "fischarten": [
+   "graskarpfen",
+   "flussbarsch",
+   "brachse",
+   "forellenbarsch",
+   "hecht",
+   "karpfen",
+   "schleie",
+   "silberkarpfen",
+   "wels",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte (24 Stunden)",
+    "euro": 28
+   },
+   {
+    "art": "Wochenkarte",
+    "euro": 80
+   }
+  ],
+  "kartenverkauf": "Gemeinde/Tourismusbüro Keutschach, Hotel Allesch (Plescherken)",
   "bewirtschafter": "",
   "abschnitt": "",
-  "hinweis": "Laut kaernten.at 19 Fischarten, aber ohne Liste. Es fehlt die Artenliste.",
-  "beschreibung": "",
-  "url": "https://www.kaernten.at/seen/keutschacher-seen-tal/",
-  "quelle": "kaernten.at",
+  "hinweis": "Laut Quelle auch Stör im Besatz; es gilt eine eigene Fischereiordnung. Die behördliche Fischergastkarte kommt dazu. Arten laut Besatzliste.",
+  "beschreibung": "Kleiner See im Keutschacher Seental mit Hecht, Zander, Wels und Karpfenartigen.",
+  "url": "https://www.woerthersee.com/dc-neu/detail/Artikel/angeln-am-woerthersee-und-keutschacher-seental",
+  "quelle": "woerthersee.com",
   "stand": "abgerufen 12/2026",
-  "beleg_ort": "Keutschach am See"
+  "beleg_ort": "Keutschacher Seental, Gemeinde Keutschach am See"
  },
  {
   "osm_id": "w20576571",
   "name": "Rauschelesee",
   "bezirk": "Klagenfurt-Land",
-  "status": "offen",
-  "fischarten": [],
-  "preise": [],
-  "kartenverkauf": "Tourismusbüro Keutschach am See",
+  "status": "geprueft",
+  "fischarten": [
+   "hecht",
+   "zander",
+   "schleie",
+   "wels",
+   "karpfen",
+   "aitel",
+   "rotfeder"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte (24 Stunden)",
+    "euro": 25
+   },
+   {
+    "art": "Wochenkarte",
+    "euro": 80
+   }
+  ],
+  "kartenverkauf": "Gemeinde/Tourismusbüro Keutschach, Gasthof Maria (Höflein)",
   "bewirtschafter": "",
   "abschnitt": "",
-  "hinweis": "Fischarten und Preise nicht belegt. Es fehlt die Artenliste.",
-  "beschreibung": "",
-  "url": "https://www.kaernten.at/seen/keutschacher-seen-tal/",
-  "quelle": "kaernten.at",
+  "hinweis": "Gemeinsame Karte für Rauschelesee und Oberen Spintikteich. Die behördliche Fischergastkarte kommt dazu. Arten laut Besatzliste.",
+  "beschreibung": "Flacher See im Keutschacher Seental mit Hecht, Zander und Wels.",
+  "url": "https://www.woerthersee.com/dc-neu/detail/Artikel/angeln-am-woerthersee-und-keutschacher-seental",
+  "quelle": "woerthersee.com",
   "stand": "abgerufen 12/2026",
-  "beleg_ort": "Keutschach am See"
+  "beleg_ort": "Keutschacher Seental, Gemeinde Keutschach am See"
  },
  {
   "osm_id": "w200400407",
@@ -529,7 +582,7 @@
   "osm_id": "r17284687",
   "name": "Forstsee",
   "bezirk": "Klagenfurt-Land",
-  "status": "offen",
+  "status": "geprueft",
   "fischarten": [
    "hecht",
    "wels",
@@ -543,15 +596,15 @@
    "flussbarsch"
   ],
   "preise": [],
-  "kartenverkauf": "",
+  "kartenverkauf": "Fischertreff/Camping Falle in Villach oder Klagenfurt",
   "bewirtschafter": "Fischereigemeinschaft Forstsee",
   "abschnitt": "",
-  "hinweis": "Kein Kartenverkauf für Gäste belegt.",
-  "beschreibung": "",
-  "url": "https://de.wikipedia.org/wiki/Forstsee",
-  "quelle": "de.wikipedia.org",
+  "hinweis": "Keine öffentlichen Preise gefunden. Kartenverkauf laut woerthersee.com, Fischarten laut Wikipedia.",
+  "beschreibung": "Kleiner See oberhalb des Wörthersees bei Techelsberg mit Hecht, Zander, Wels und Karpfen.",
+  "url": "https://www.woerthersee.com/dc-neu/detail/Artikel/angeln-am-woerthersee-und-keutschacher-seental",
+  "quelle": "woerthersee.com",
   "stand": "abgerufen 12/2026",
-  "beleg_ort": "Techelsberg am Wörther See"
+  "beleg_ort": "Techelsberg am Wörthersee"
  },
  {
   "osm_id": "w29879844",
@@ -626,15 +679,15 @@
    "hecht"
   ],
   "preise": [],
-  "kartenverkauf": "",
+  "kartenverkauf": "Laut visitvillach.at Tourismusinformationen (z. B. Faak am See, Drobollach) und Fischertreff Falle in Villach",
   "bewirtschafter": "Fischerverein Forelle",
   "abschnitt": "",
-  "hinweis": "Verein und Fischarten aus Berichten von 2018 und 2021. Kartenstelle für Gäste und Preise fehlen.",
+  "hinweis": "Fischarten aus meinbezirk.at-Berichten von 2018 und 2021. visitvillach.at nennt die Kartenstellen nur allgemein für die Region, nicht ausdrücklich für den Faaker See; keine Preise.",
   "beschreibung": "",
-  "url": "https://www.meinbezirk.at/villach-land/c-lokales/fischen-ist-erlaubt-feiern-weiterhin-nicht_a4597052",
-  "quelle": "meinbezirk.at",
-  "stand": "2021",
-  "beleg_ort": "Faaker See"
+  "url": "https://www.visitvillach.at/de/naturerlebnis-angeln.html",
+  "quelle": "visitvillach.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Faaker See, Region Villach"
  },
  {
   "osm_id": "w124416908",
@@ -785,5 +838,178 @@
   "quelle": "meinbezirk.at",
   "stand": "2021",
   "beleg_ort": "St. Veit an der Glan"
+ },
+ {
+  "osm_id": "r301560",
+  "name": "Wörthersee",
+  "bezirk": "Klagenfurt-Land",
+  "status": "geprueft",
+  "fischarten": [
+   "reinanke",
+   "hecht"
+  ],
+  "preise": [],
+  "kartenverkauf": "Pizzeria Moro in Velden (nur für das Revier Westbucht)",
+  "bewirtschafter": "Fischereirevier Moro (Wörthersee Westbucht)",
+  "abschnitt": "Nur Westbucht bei Velden (Revier Moro, ca. 2,7 km²)",
+  "hinweis": "Der See ist in Reviere geteilt; diese Angaben gelten nur für das Revier Westbucht, die Tages- und Wochenkarten ebenfalls. Für dieses Revier wurden keine öffentlichen Preise gefunden. Genannt sind nur die Hauptfischarten.",
+  "beschreibung": "Größter See Kärntens, in mehrere Fischereireviere geteilt. Das Revier in der Westbucht nennt Reinanke und Hecht als Hauptfische.",
+  "url": "https://www.woerthersee.com/dc-neu/detail/POI/cafe-bar-moro-fischereilizenzausgabe-3",
+  "quelle": "woerthersee.com",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Velden am Wörthersee, Westbucht"
+ },
+ {
+  "osm_id": "w22921847",
+  "name": "Oberer Spintikteich",
+  "bezirk": "Klagenfurt-Land",
+  "status": "geprueft",
+  "fischarten": [
+   "hecht",
+   "zander",
+   "schleie",
+   "wels",
+   "karpfen",
+   "aitel",
+   "rotfeder"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte (24 Stunden)",
+    "euro": 25
+   },
+   {
+    "art": "Wochenkarte",
+    "euro": 80
+   }
+  ],
+  "kartenverkauf": "Gemeinde/Tourismusbüro Keutschach, Gasthof Maria (Höflein)",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Gemeinsame Karte für Rauschelesee und Oberen Spintikteich. Die behördliche Fischergastkarte kommt dazu. Arten laut Besatzliste.",
+  "beschreibung": "Teich im Keutschacher Seental mit Hecht, Zander und Wels.",
+  "url": "https://www.woerthersee.com/dc-neu/detail/Artikel/angeln-am-woerthersee-und-keutschacher-seental",
+  "quelle": "woerthersee.com",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Keutschacher Seental, Gemeinde Keutschach am See"
+ },
+ {
+  "osm_id": "w83805037",
+  "name": "Ausgleichsbecken Rottau",
+  "bezirk": "Spittal an der Drau",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "aesche",
+   "huchen"
+  ],
+  "preise": [],
+  "kartenverkauf": "Online buchbar über das Fischereirevier Möll – Stausee Rottau (Sitz in Kolbnitz)",
+  "bewirtschafter": "Fischereirevier Möll – Stausee Rottau",
+  "abschnitt": "Speicher (ca. 30 ha) in einem rund 6 km langen Möll-Revier",
+  "hinweis": "Keine öffentlichen Preise gefunden. Bachforelle und Äsche dürfen nicht entnommen werden; Huchen ist Teil eines Wiederansiedlungsprojekts.",
+  "beschreibung": "Ausgleichsspeicher der Möll mit sich selbst vermehrendem Wildfischbestand, ohne Besatz bewirtschaftet.",
+  "url": "https://www.woerthersee.com/dc-neu/detail/POI/fischereirevier-moell-stausee-rottau-kaernten-fam-gradnitzer",
+  "quelle": "woerthersee.com",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Kolbnitz im Mölltal, Ausgleichsspeicher Rottau"
+ },
+ {
+  "osm_id": "w1234932989",
+  "name": "Freibacher Stausee",
+  "bezirk": "Klagenfurt-Land",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "Gasthof Kaiser-Stauseewirt",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Fischarten und Preise nicht belegt.",
+  "beschreibung": "",
+  "url": "https://www.woerthersee.com/dc-neu/detail/Artikel/angeln-am-woerthersee-und-keutschacher-seental",
+  "quelle": "woerthersee.com",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Rosental"
+ },
+ {
+  "osm_id": "w30899369",
+  "name": "Ferlacher Stausee",
+  "bezirk": "Klagenfurt-Land",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "Fischereirevier Hollenburg, Maria Rain",
+  "bewirtschafter": "Fischereirevier Hollenburg (Forst- und Rentamt, Maria Rain)",
+  "abschnitt": "",
+  "hinweis": "Fischarten und Preise nicht belegt.",
+  "beschreibung": "",
+  "url": "https://www.woerthersee.com/dc-neu/detail/Artikel/angeln-am-woerthersee-und-keutschacher-seental",
+  "quelle": "woerthersee.com",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Carnica-Rosental"
+ },
+ {
+  "osm_id": "w30266636",
+  "name": "Feistritzer Stausee",
+  "bezirk": "Klagenfurt-Land",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "Fischereirevier Hollenburg, Maria Rain",
+  "bewirtschafter": "Fischereirevier Hollenburg (Forst- und Rentamt, Maria Rain)",
+  "abschnitt": "",
+  "hinweis": "Fischarten und Preise nicht belegt.",
+  "beschreibung": "",
+  "url": "https://www.woerthersee.com/dc-neu/detail/Artikel/angeln-am-woerthersee-und-keutschacher-seental",
+  "quelle": "woerthersee.com",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Carnica-Rosental"
+ },
+ {
+  "osm_id": "r2940525",
+  "name": "Mitterteich",
+  "bezirk": "Klagenfurt-Land",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 25
+   },
+   {
+    "art": "Wochenkarte",
+    "euro": 80
+   },
+   {
+    "art": "2-Wochenkarte",
+    "euro": 120
+   }
+  ],
+  "kartenverkauf": "Moosburg-Service (Gemeinde), Restaurant Dammwirt",
+  "bewirtschafter": "Sport- und Zuchtfischerverein Villach",
+  "abschnitt": "",
+  "hinweis": "Fischarten nicht belegt.",
+  "beschreibung": "",
+  "url": "https://www.woerthersee.com/dc-neu/detail/Artikel/angeln-am-woerthersee-und-keutschacher-seental",
+  "quelle": "woerthersee.com",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Moosburg"
+ },
+ {
+  "osm_id": "w27446051",
+  "name": "Ossiacher See",
+  "bezirk": "Feldkirchen",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "Tourist Information Sattendorf (Revier Marktgemeinde Treffen); Seehaus des Fischereivereins Äsche (Ossiach); Fischertreff Falle Villach",
+  "bewirtschafter": "Marktgemeinde Treffen; Villacher Fischereiverein Äsche",
+  "abschnitt": "",
+  "hinweis": "Fischarten und Preise auf visitvillach.at nicht angegeben.",
+  "beschreibung": "",
+  "url": "https://www.visitvillach.at/de/sattendorf/info/fischerkarten-ausgabestelle-sattendorf.html",
+  "quelle": "visitvillach.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Sattendorf und Ossiach am Ossiacher See"
  }
 ]

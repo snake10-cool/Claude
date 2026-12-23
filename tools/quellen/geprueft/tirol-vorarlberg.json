@@ -1450,23 +1450,26 @@
   "osm_id": "w607846469",
   "name": "Bochra See",
   "bezirk": "Schwaz",
-  "status": "offen",
-  "fischarten": [],
+  "status": "geprueft",
+  "fischarten": [
+   "regenbogenforelle",
+   "karpfen"
+  ],
   "preise": [
    {
     "art": "Tageskarte inkl. 10 € Fisch",
     "euro": 18
    }
   ],
-  "kartenverkauf": "Am Teich, Zillerweg, Stumm",
-  "bewirtschafter": "",
+  "kartenverkauf": "Direkt am Bochra See, Stumm im Zillertal",
+  "bewirtschafter": "Betreiber des Bochra Sees",
   "abschnitt": "",
-  "hinweis": "Nur „Forellen“ und „Saiblinge“ ohne genaue Art belegt.",
-  "beschreibung": "",
+  "hinweis": "Geöffnet Mittwoch bis Sonntag, 8 bis 19 Uhr. Leihgerät 5 €. Zusätzlicher Fang: Forellen 13 €/kg. Auch „Saiblinge“ ohne genaue Art genannt. Preisseite ohne Datum.",
+  "beschreibung": "Rund ein Hektar großer Angelteich in Stumm im Zillertal mit Forellen und Karpfen.",
   "url": "https://www.tiroler-fischereiverband.at/fischerei/angelteiche/bezirk-schwaz/",
-  "quelle": "",
+  "quelle": "tiroler-fischereiverband.at",
   "stand": "abgerufen 12/2026",
-  "beleg_ort": ""
+  "beleg_ort": "Angelteiche Bezirk Schwaz, Kontaktadresse in 6275 Stumm"
  },
  {
   "osm_id": "w159153360",
@@ -1489,18 +1492,22 @@
   "osm_id": "w226679773",
   "name": "Lech",
   "bezirk": "Reutte",
-  "status": "offen",
-  "fischarten": [],
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "regenbogenforelle",
+   "aesche"
+  ],
   "preise": [],
   "kartenverkauf": "Stanzach: Tourismusverband Lechtal; Höfen: 1. Ausserferner Fischereiverein; Pflach: Gemeindeamt",
-  "bewirtschafter": "",
+  "bewirtschafter": "Je nach Revier: Tourismusverband Lechtal, 1. Ausserferner Fischereiverein, Gemeinde Pflach",
   "abschnitt": "Reviere 7008 Stanzach, 7009 Höfen, 7015 Pflach",
-  "hinweis": "Fischarten für dieses Gewässer nicht belegt.",
-  "beschreibung": "",
+  "hinweis": "Keine öffentlichen Preise gefunden. Fischarten aus Befischungen am Tiroler Lech bis 2014; nicht für jedes Revier einzeln belegt.",
+  "beschreibung": "Tiroler Lech mit Revieren bei Stanzach, Höfen und Pflach. Belegt sind Forellen und Äschen.",
   "url": "https://www.tiroler-fischereiverband.at/fischerei/fischen-in-tageslizenzgewaesser/",
-  "quelle": "tiroler-fischereiverband.at",
+  "quelle": "tiroler-fischereiverband.at; Fischarten: https://www.tiroler-fischereiverband.at/wp-content/uploads/2023/02/Alpaesch_BOKU_Management.pdf",
   "stand": "abgerufen 12/2026",
-  "beleg_ort": ""
+  "beleg_ort": "Reviere 7008 Lech/Stanzach, 7009 Höfen, 7015 Pflach; Studie: Lech in Tirol (Hägerau bis Obergrünau, Weißhaus)"
  },
  {
   "osm_id": "w30275473",
@@ -1523,18 +1530,20 @@
   "osm_id": "w197180052",
   "name": "Fagge",
   "bezirk": "Landeck",
-  "status": "offen",
-  "fischarten": [],
+  "status": "geprueft",
+  "fischarten": [
+   "aesche"
+  ],
   "preise": [],
-  "kartenverkauf": "Haus Alpina, Feichten (Oberlauf); Fischereiverein Prutz (Unterlauf)",
-  "bewirtschafter": "",
-  "abschnitt": "Reviere 6012 und 6014",
-  "hinweis": "Fischarten für dieses Gewässer nicht belegt.",
-  "beschreibung": "",
+  "kartenverkauf": "Unterlauf: Ausgabestelle des Fischereivereins Prutz; Oberlauf: Kontakt in Feichten, Kaunertal",
+  "bewirtschafter": "Unterlauf: Fischereiverein Prutz",
+  "abschnitt": "Reviere 6012 (Oberlauf) und 6014 (Unterlauf)",
+  "hinweis": "Keine öffentlichen Preise gefunden. Äsche laut Studie durch Einwanderung vom Inn her belegt, also eher im Unterlauf.",
+  "beschreibung": "Gebirgsbach aus dem Kaunertal, mündet bei Prutz in den Inn.",
   "url": "https://www.tiroler-fischereiverband.at/fischerei/fischen-in-tageslizenzgewaesser/",
-  "quelle": "tiroler-fischereiverband.at",
+  "quelle": "tiroler-fischereiverband.at; Fischarten: https://www.tiroler-fischereiverband.at/wp-content/uploads/2023/02/Alpaesch_BOKU_Management.pdf",
   "stand": "abgerufen 12/2026",
-  "beleg_ort": ""
+  "beleg_ort": "Faggenbach, Reviere 6012 und 6014, Bezirk Landeck"
  },
  {
   "osm_id": "w29783486",
@@ -1574,18 +1583,20 @@
   "osm_id": "w154740725",
   "name": "Drau",
   "bezirk": "Lienz",
-  "status": "offen",
-  "fischarten": [],
+  "status": "geprueft",
+  "fischarten": [
+   "aesche"
+  ],
   "preise": [],
-  "kartenverkauf": "Große Drau (Revier 9051): hejfish.com",
-  "bewirtschafter": "",
-  "abschnitt": "Reviere 9001, 9500, 9051",
-  "hinweis": "Fischarten für dieses Gewässer nicht belegt.",
-  "beschreibung": "",
+  "kartenverkauf": "Revierabhängig: Kontakte Reviere 9001 (Sillian), 9050 (Lienz) und 9051 Große Drau laut Tiroler Fischereiverband",
+  "bewirtschafter": "Pächter der Reviere 9001, 9050/9500 und 9051",
+  "abschnitt": "Osttiroler Drau: Reviere 9001, 9050 und 9051",
+  "hinweis": "Keine öffentlichen Preise gefunden. Nur die Äsche ist belegt (Befischung bei Nikolsdorf), es kommen sicher nicht nur diese Fische in Frage: vor Ort fragen.",
+  "beschreibung": "Die Drau in Osttirol ist auf großen Strecken Äschenwasser.",
   "url": "https://www.tiroler-fischereiverband.at/fischerei/fischen-in-tageslizenzgewaesser/",
-  "quelle": "tiroler-fischereiverband.at",
+  "quelle": "tiroler-fischereiverband.at; Fischarten: https://www.tiroler-fischereiverband.at/wp-content/uploads/2023/02/Alpaesch_BOKU_Management.pdf",
   "stand": "abgerufen 12/2026",
-  "beleg_ort": ""
+  "beleg_ort": "Drau in Osttirol, Bezirk Lienz"
  },
  {
   "osm_id": "w148801697",
@@ -1793,18 +1804,18 @@
   "osm_id": "w217756383",
   "name": "Inn",
   "bezirk": "Imst",
-  "status": "offen",
+  "status": "geprueft",
   "fischarten": [
    "bachforelle",
    "regenbogenforelle",
    "aesche"
   ],
   "preise": [],
-  "kartenverkauf": "",
-  "bewirtschafter": "",
-  "abschnitt": "Reviere 3001 und 3005",
-  "hinweis": "Jahreslizenzen für die Reviere 3001 Mils–Imst und 3005 Stams–Rietz angeboten; Bewirtschafter nicht genannt.",
-  "beschreibung": "",
+  "kartenverkauf": "Jahreslizenzen Saison 2027: Anfrage laut Liste freier Jahreslizenzen des Tiroler Fischereiverbands",
+  "bewirtschafter": "Bewirtschafter der Reviere 3001 Mils–Imst und 3005 Stams–Rietz",
+  "abschnitt": "Reviere 3001 Mils–Imst und 3005 Stams–Rietz",
+  "hinweis": "Keine öffentlichen Preise gefunden. Nur Jahreslizenzen belegt, keine Tageskarten.",
+  "beschreibung": "Innstrecke im Oberinntal zwischen Mils und Rietz.",
   "url": "https://www.tiroler-fischereiverband.at/fischerei/freie-jahreslizenzen/",
   "quelle": "tiroler-fischereiverband.at",
   "stand": "abgerufen 12/2026",
@@ -1815,15 +1826,18 @@
   "name": "Sill",
   "bezirk": "Innsbruck-Land",
   "status": "offen",
-  "fischarten": [],
+  "fischarten": [
+   "bachforelle",
+   "koppe"
+  ],
   "preise": [],
   "kartenverkauf": "",
   "bewirtschafter": "",
   "abschnitt": "",
-  "hinweis": "Die Fischereigesellschaft Innsbruck vergibt Jahreslizenzen für ein Sillrevier; Strecke und Fischarten nicht belegt.",
+  "hinweis": "Offen: Strecke des Sillreviers der Fischereigesellschaft Innsbruck nicht belegt. Bachforelle und Koppe laut Tiroler Fischereiverband in der Sill.",
   "beschreibung": "",
   "url": "https://www.meinbezirk.at/innsbruck/c-lokales/fischereigesellschaft-innsbruck-feiert-150-jahr-jubilaeum_a9017877",
-  "quelle": "meinbezirk.at",
+  "quelle": "meinbezirk.at; Fischarten: https://www.tiroler-fischereiverband.at/news/umweltkatastrophe-an-der-sill/",
   "stand": "2026",
   "beleg_ort": ""
  },
@@ -1831,18 +1845,22 @@
   "osm_id": "w166823320",
   "name": "Gurglbach",
   "bezirk": "Imst",
-  "status": "offen",
-  "fischarten": [],
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "aesche",
+   "koppe"
+  ],
   "preise": [],
-  "kartenverkauf": "",
-  "bewirtschafter": "",
-  "abschnitt": "",
-  "hinweis": "Jahreslizenz für Revier 3007 „Piger-Gurglbach“ angeboten. Fischarten für dieses Gewässer nicht belegt.",
-  "beschreibung": "",
+  "kartenverkauf": "Jahreslizenzen Saison 2027: Anfrage laut Liste freier Jahreslizenzen des Tiroler Fischereiverbands",
+  "bewirtschafter": "Bewirtschafter des Reviers 3007 Piger-Gurglbach",
+  "abschnitt": "Revier 3007 Piger-Gurglbach",
+  "hinweis": "Keine öffentlichen Preise gefunden. Nur Jahreslizenzen belegt. Fischarten aus einer Befischung 2014.",
+  "beschreibung": "Bach im Gurgltal mit gutem Bachforellenbestand und Äschen.",
   "url": "https://www.tiroler-fischereiverband.at/fischerei/freie-jahreslizenzen/",
-  "quelle": "tiroler-fischereiverband.at",
-  "stand": "abgerufen 12/2026",
-  "beleg_ort": ""
+  "quelle": "tiroler-fischereiverband.at; Fischarten: https://www.tiroler-fischereiverband.at/wp-content/uploads/2023/02/Alpaesch_BOKU_Management.pdf",
+  "stand": "2027",
+  "beleg_ort": "Revier 3007, Gurglbach im Bezirk Imst"
  },
  {
   "osm_id": "w846411628",

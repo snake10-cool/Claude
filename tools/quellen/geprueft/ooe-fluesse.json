@@ -84,16 +84,12 @@
    {
     "art": "Wochenkarte Allgemeine Strecke",
     "euro": 118
-   },
-   {
-    "art": "Tageskarte Neufelden",
-    "euro": 25
    }
   ],
-  "kartenverkauf": "Informationsbüro Aigen-Schlägl; für die Strecke Neufelden: Gemeindeamt Neufelden, Hotel Mühltalhof, Weitgasser (Leonding), Angelsport Eigner (Hartkirchen)",
+  "kartenverkauf": "Informationsbüro Aigen-Schlägl (Lizenzen der Böhmerwald-Strecken)",
   "bewirtschafter": "nicht genannt (Lizenzausgabe: Erlebnisregion Böhmerwald)",
   "abschnitt": "Allgemeine Strecke: Schlägler Wehr bis Brücke in den Bruckhäuseln (2,6 km); Fliegenstrecke: von dort bis zur Stangler Brücke bei Ulrichsberg (4,5 km)",
-  "hinweis": "Auf der Fliegenstrecke sind Bachforelle und Äsche geschont, auf der allgemeinen Strecke die Äsche. Die Preise der Böhmerwald-Strecken stehen ohne Datum auf der Tourismusseite. Neufelden (2,7 km ab Staumauer Langhalsen, Stand 2025) hat zusätzlich Stillwasserarten wie Hecht, Zander und Karpfen. Weitere eigene Strecken: Hotel Bärnsteinhof (Aigen-Schlägl), Klaffer am Hochficht und Untermühl.",
+  "hinweis": "Auf der Fliegenstrecke sind Bachforelle und Äsche geschont, auf der allgemeinen Strecke die Äsche. Die Preise der Böhmerwald-Strecken stehen ohne Datum auf der Tourismusseite. Die Preise der allgemeinen Strecke stehen auf der eigenen Seite dazu (oberoesterreich.at, POI 430002048). Der Stausee Neufelden ist ein eigenes Gewässer mit eigener Karte. Weitere eigene Strecken: Hotel Bärnsteinhof (Aigen-Schlägl), Klaffer am Hochficht und Untermühl.",
   "beschreibung": "Klarer Mühlviertler Forellenfluss, 10 bis 25 m breit und großteils von beiden Ufern befischbar. Offen ab 1. Mai, auf der Fliegenstrecke bis 30. September, auf der allgemeinen bis 15. September.",
   "url": "https://www.oberoesterreich.at/oesterreich-poi/detail/430002047/fliegenstrecke-in-der-grossen-muehl.html",
   "quelle": "oberoesterreich.at",
@@ -169,18 +165,40 @@
   "osm_id": "w29605472",
   "name": "Mattig",
   "bezirk": "Braunau",
-  "status": "offen",
-  "fischarten": [],
-  "preise": [],
-  "kartenverkauf": "",
-  "bewirtschafter": "",
-  "abschnitt": "",
-  "hinweis": "Verbandsseite beschreibt nur das Revier; Lizenzstelle bzw. Bewirtschafter für dieses Gewässer fehlt.",
-  "beschreibung": "",
-  "url": "https://www.lfvooe.at/reviere-und-gewaesser/mattig/",
-  "quelle": "lfvooe.at",
-  "stand": "",
-  "beleg_ort": ""
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "regenbogenforelle",
+   "aesche",
+   "aitel"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte (SAC Mattig, Mattig I/II)",
+    "euro": 30
+   },
+   {
+    "art": "Tageskarte für Mitglieder (SAC Mattig)",
+    "euro": 20
+   },
+   {
+    "art": "Tageskarte (SAC Schalchen)",
+    "euro": 20
+   },
+   {
+    "art": "Tageskarte für Mitglieder (SAC Schalchen)",
+    "euro": 16
+   }
+  ],
+  "kartenverkauf": "SAC Mattig: Firma Hauser (Braunau, Salzburger Straße 5) und online; SAC Schalchen: Fotostudio Fesl (Mattighofen), Fischerhütte am Baggersee Pfaffstätt",
+  "bewirtschafter": "SAC Mattig Braunau; Schalchner Angler Club (je eigene Strecken)",
+  "abschnitt": "SAC Mattig: Mattig I in Braunau-Dietfurt (ca. 2 km) und Mattig II bei Burgkirchen-St. Georgen (ca. 2,5 km). SAC Schalchen: Strecken zwischen Pfaffstätt, Mattighofen, Schalchen und Uttendorf.",
+  "hinweis": "Jede Karte gilt nur für die Strecken des ausgebenden Vereins. SAC Mattig: Fliege mit Schonhaken, Saison 16. März bis 31. Oktober. Die Preise des SAC Mattig sind die Liste 2027; die Seite des SAC Schalchen nennt eine Preisanpassung ab 2024.",
+  "beschreibung": "Nebenfluss des Inn, im Unterlauf ein Forellen- und Äschenwasser mit Rieselstrecken, Gumpen und Wehren.",
+  "url": "https://sac-mattig.at/gewaesser/mattig-i/",
+  "quelle": "sac-mattig.at",
+  "stand": "2027",
+  "beleg_ort": "Vereinsseiten nennen Braunau-Dietfurt, Burgkirchen, Pfaffstätt, Mattighofen, Schalchen und Uttendorf, alle an der Mattig im Bezirk Braunau"
  },
  {
   "osm_id": "w360248958",
@@ -192,7 +210,7 @@
   ],
   "preise": [],
   "kartenverkauf": "Starhemberg'sche Forstverwaltung (Eferding)",
-  "bewirtschafter": "Starhemberg'sche Forstverwaltung",
+  "bewirtschafter": "nicht genannt (Lizenzausgabe: Starhemberg'sche Forstverwaltung)",
   "abschnitt": "Straßenbrücke in Zwettl an der Rodl flussaufwärts bis zur Straßenbrücke Bad Leonfelden Richtung Schenkenfelden",
   "hinweis": "Laut Quelle nur Jahreslizenz, keine öffentlichen Preise. Als Leitfisch nennt der Verband für die Fließgewässer des Reviers ausdrücklich die Bachforelle, eine vollständige Artenliste fehlt.",
   "beschreibung": "Mühlviertler Fluss der Forellenregion. Für die Oberlaufstrecke zwischen Zwettl und Bad Leonfelden werden Jahreslizenzen vergeben.",
@@ -216,7 +234,7 @@
   "kartenverkauf": "FIB Grieskirchen (Gallspach)",
   "bewirtschafter": "FIB Grieskirchen",
   "abschnitt": "Stadtwasser bei Tollet: oberhalb des Mühlbacheinflusses bis zur Kirschnermühle sowie von der Haberfellnerwehr bis zur Gföllnerwehr",
-  "hinweis": "Lizenzen nur für Vereinsmitglieder; veröffentlichte Preise sind von 2021 und deshalb weggelassen. Flussabwärts schließt eine eigene Fliegenstrecke desselben Vereins an. Die Angaben können älter sein (Stand 2021).",
+  "hinweis": "Lizenzen nur für Vereinsmitglieder; veröffentlichte Preise sind von 2021 und deshalb weggelassen. Die Angaben können älter sein (Stand 2021).",
   "beschreibung": "Kleiner Niederungsfluss mit Forellen und Äschen. Gefischt wird mit Schonhaken an höchstens zwei Tagen pro Woche.",
   "url": "https://www.lfvooe.at/reviere-und-gewaesser/innbach/trattnach-bei-tollet/",
   "quelle": "lfvooe.at",
@@ -239,7 +257,7 @@
   "bewirtschafter": "Fischzucht Johann Haider",
   "abschnitt": "Waldaist in den Gemeinden Gutau und Bad Zell",
   "hinweis": "Keine aktuellen öffentlichen Preise gefunden. Die Angaben können älter sein (Stand 2021).",
-  "beschreibung": "Fluss der Forellenregion im Natura-2000-Gebiet Waldaist-Naarn, Saison von 16. März bis 31. Oktober.",
+  "beschreibung": "Fluss der Forellenregion, Saison von 16. März bis 31. Oktober.",
   "url": "https://www.lfvooe.at/reviere-und-gewaesser/freistadt/waldaist/",
   "quelle": "lfvooe.at",
   "stand": "2021",
@@ -277,20 +295,12 @@
    {
     "art": "Tageskarte Goiserer Traun",
     "euro": 90
-   },
-   {
-    "art": "Tageskarte Gäste Ebenseer Traun",
-    "euro": 85
-   },
-   {
-    "art": "3-Tageskarte Gäste Ebenseer Traun",
-    "euro": 175
    }
   ],
-  "kartenverkauf": "Goiserer Traun: Büchsenmacher Struger (Bad Goisern); Ebenseer Traun: Fischereiverein Salzkammergut, Fish-On (Lambach)",
-  "bewirtschafter": "Goiserer Traun: nicht genannt (Lizenzausgabe siehe Kartenverkauf); Ebenseer Traun: Fischereiverein Salzkammergut",
+  "kartenverkauf": "Lizenzausgabe Struger, Wartburggasse 5 (Bad Goisern)",
+  "bewirtschafter": "nicht genannt (Lizenzausgabe siehe Kartenverkauf)",
   "abschnitt": "Goiserer Traun: Holzwehr beim Steegwirt am Hallstätter See bis 100 m oberhalb der Goiserer Brücke",
-  "hinweis": "Fischarten und Regeln gelten für die Goiserer Traun; ihr Preis steht auf einer Tourismusseite ohne Datum. Die Preise der Ebenseer Traun sind von 2026 (fischereiverein-salzkammergut.at). Die Strecke bei Bad Ischl hat eine eigene Lizenz, dazu wurde keine lesbare Quelle gefunden.",
+  "hinweis": "Der Preis steht auf einer Tourismusseite ohne Datum. Die Ebenseer Traun und die Strecke bei Bad Ischl sind eigene Abschnitte mit eigenen Lizenzen.",
   "beschreibung": "Abwechslungsreicher Salzkammergut-Fluss mit tiefen Pools und langen Rieselstrecken. In der Goiserer Traun ist nur Fliegenfischen ohne Widerhaken erlaubt, Saison von 15. März bis 31. Dezember.",
   "url": "https://www.oberoesterreich.at/oesterreich-poi/detail/201048/fischen-in-der-goiserer-traun.html",
   "quelle": "oberoesterreich.at",
@@ -310,7 +320,7 @@
    "regenbogenforelle"
   ],
   "preise": [],
-  "kartenverkauf": "Fischereiverein Traunsee, Angelsport Sams (Bad Ischl)",
+  "kartenverkauf": "Fischereiverein Traunsee (Pächter; Verkaufsstellen nennt die Verbandsseite nicht)",
   "bewirtschafter": "Fischereiverein Traunsee (Pächter)",
   "abschnitt": "Unterlauf ab Rüstorf flussabwärts",
   "hinweis": "Preise stehen nur auf der Vereinsseite, die nicht gelesen werden konnte. Der Oberlauf (Attersee bis Schwanenstadt) hat andere Bewirtschafter im Revier Vöckla-Ager. Die Angaben können älter sein (Stand 2021).",
@@ -358,9 +368,9 @@
    }
   ],
   "kartenverkauf": "Tourismusbüro Almtal (Grünau), Campinganlage Schatzlmühle (Scharnstein)",
-  "bewirtschafter": "Fischereiverein Almtal",
+  "bewirtschafter": "nicht ausgeschrieben genannt (Kombikarte nennt „Alm FVA“)",
   "abschnitt": "Kirchmühlerwehr in Grünau bis zur Steinbachbrücke",
-  "hinweis": "Tageskarten bekommen Gäste nur bei mindestens drei Übernachtungen. Die Preise stehen auf einer Tourismusseite ohne Datum, vor dem Kauf bitte nachfragen. Seiten- und Mühlbäche dürfen nicht befischt werden. Weiter unten bei Vorchdorf gibt es ein eigenes Revier von rund 4 km (StroblWasser).",
+  "hinweis": "Tageskarten bekommen Gäste nur bei mindestens drei Übernachtungen. Die Preise stehen auf einer Tourismusseite ohne Datum, vor dem Kauf bitte nachfragen. Weiter unten bei Vorchdorf gibt es ein eigenes Revier von rund 4 km (StroblWasser).",
   "beschreibung": "Weitgehend naturbelassener Voralpenfluss mit Wehren und Schotterbänken. Tageskarten gibt es von Mai bis September.",
   "url": "https://www.oberoesterreich.at/oesterreich-poi/detail/430025857/fliegenfischen-in-der-alm.html",
   "quelle": "oberoesterreich.at",
@@ -435,11 +445,11 @@
     "euro": 62
    }
   ],
-  "kartenverkauf": "Österreichische Bundesforste (Fischerei, Forstbetrieb Steyrtal in Molln)",
+  "kartenverkauf": "Österreichische Bundesforste (Lizenzkauf laut Angebotsseite bundesforste.at)",
   "bewirtschafter": "Österreichische Bundesforste",
   "abschnitt": "Seebachbrücke bei Windischgarsten bis zur Brücke in St. Pankraz (ca. 10,5 km)",
   "hinweis": "Die Quelle nennt nur einen „ab“-Preis; es gibt Tages-, Mehrtages- und Jahreslizenzen zum Fliegenfischen. Die Streckengrenzen stammen von der Verbandsseite (Stand 2021) und können älter sein.",
-  "beschreibung": "Salmonidenwasser mit sehr guter Wasserqualität. Gefischt wird mit der Fliege und Schonhaken, Saison Mai bis Mitte September.",
+  "beschreibung": "Salmonidenwasser mit Forellen und Äschen, von den Bundesforsten als Fliegenwasser geführt.",
   "url": "https://www.bundesforste.at/leistungen/fischerei/angebote.html",
   "quelle": "bundesforste.at",
   "stand": "abgerufen 12/2026",
@@ -504,12 +514,12 @@
   "fischarten": [],
   "preise": [],
   "kartenverkauf": "",
-  "bewirtschafter": "",
+  "bewirtschafter": "Schalchner Angler Club (Teilstrecke)",
   "abschnitt": "",
-  "hinweis": "Verbandsseite beschreibt nur das Revier; Lizenzstelle bzw. Bewirtschafter für dieses Gewässer fehlt.",
+  "hinweis": "Der Schalchner Angler Club hat eine Strecke von Furth bis Uttendorf, nur für Jahreskarten (Erwachsene 350 € inklusive Mitgliedsbeitrag), nennt dafür aber keine Fischarten.",
   "beschreibung": "",
-  "url": "https://www.lfvooe.at/reviere-und-gewaesser/mattig/",
-  "quelle": "lfvooe.at",
+  "url": "https://www.sac-schalchen.com/bestimmungen-tageskarten-und-preise/schwemmbach-scheiterbach/",
+  "quelle": "sac-schalchen.com",
   "stand": "",
   "beleg_ort": ""
  },
@@ -560,7 +570,7 @@
   "kartenverkauf": "Fischereiverein Traunsee",
   "bewirtschafter": "Fischereiverein Traunsee (Pächter)",
   "abschnitt": "Traun im Bereich Lambach",
-  "hinweis": "Verkaufsstellen und Preise stehen nur auf der Vereinsseite, die nicht gelesen werden konnte. Dass die Traun an den Verein verpachtet ist, bestätigt das Stift Lambach (abgerufen 12/2026). Bei Marchtrenk gibt es ein eigenes Revier (Stand November 2026: Tageskarte 20 €, Halbjahreskarte 140 €, Jahreskarte 250 €; Verkauf u. a. Trafik Reisinger in Marchtrenk und Anglerwelt Wels). Die Angaben können älter sein (Stand 2021).",
+  "hinweis": "Verkaufsstellen und Preise stehen nur auf der Vereinsseite, die nicht gelesen werden konnte. Bei Marchtrenk gibt es ein eigenes Revier. Die Angaben können älter sein (Stand 2021).",
   "beschreibung": "Im Raum Lambach wechseln Fließstrecken mit Forellen und Äschen und gestaute Bereiche mit Karpfen, Hechten und einzelnen Welsen.",
   "url": "https://www.lfvooe.at/reviere-und-gewaesser/obere-traun-lambach/traun-stift-lambach/",
   "quelle": "lfvooe.at",
@@ -612,7 +622,7 @@
     "euro": 200
    }
   ],
-  "kartenverkauf": "Trafik Lettner (Au an der Donau), Hafenwirt (Au an der Donau), Tierecke (Enns), Angelsport Loibl (Ernsthofen), Weitgasser (Leonding)",
+  "kartenverkauf": "Ausgabestellen in Au an der Donau und Naarn, Tierecke (Enns), Angelsport Loibl (Ernsthofen), Weitgasser (Leonding)",
   "bewirtschafter": "Koppelfischereirecht Au/Donau",
   "abschnitt": "Linkes Ufer, Strom-km 2108,75 bis 2102 bei Au an der Donau, samt Altarm II, Kriegauerlacke und Aistmündung",
   "hinweis": "Raubfischfang ist von 1. Februar bis 31. Mai gesperrt. Preise gelten für Lizenzen bis 31.12.2027. Weitere Donaureviere im Bezirk: Steiningerrecht bei Luftenberg und Donau bei Saxen (Fischereiverein Saxen).",
@@ -635,7 +645,7 @@
   ],
   "preise": [],
   "kartenverkauf": "Weitgasser und Fisherman´s Partner (Linz), Jagd & Fischerei Höller (Gmunden), Ausgabestelle in Molln; Voranmeldung nötig",
-  "bewirtschafter": "Energie AG Oberösterreich",
+  "bewirtschafter": "nicht ausdrücklich genannt (Jahreskarten nur über die Energie AG)",
   "abschnitt": "Kraftwerk Agonitz bis zur Mündung des Rinnerbergerbachs (ca. 5 km)",
   "hinweis": "Keine aktuellen Preise: Verband (2024) und Tourismusseite (ohne Datum) nennen verschiedene Beträge. Bei Grünburg gibt es ein eigenes, 5,1 km langes Revier (Haunoldmühle bis Humplmühle), Karten im Café Pension Rafaela. Jahreskarten nur über die Energie AG, streng limitiert. Die Angaben können älter sein (Stand 2024).",
   "beschreibung": "Schluchtstrecke im Konglomeratgestein mit tiefen Kolken, reines Fliegenwasser. Äschen sind ganzjährig geschont.",
@@ -660,7 +670,7 @@
     "euro": 28
    }
   ],
-  "kartenverkauf": "Österreichische Bundesforste, Forstbetrieb Traun-Innviertel (Ebensee)",
+  "kartenverkauf": "Österreichische Bundesforste (Lizenzkauf laut Angebotsseite bundesforste.at)",
   "bewirtschafter": "Österreichische Bundesforste",
   "abschnitt": "Aurach Oberlauf (genaue Reviergrenzen nicht angegeben)",
   "hinweis": "Die Quelle nennt nur einen „ab“-Preis, nicht für welche Lizenz er gilt. Gilt nur für den Oberlauf, nicht für den Lauf bei Pinsdorf und Ohlsdorf.",
@@ -900,21 +910,21 @@
    },
    {
     "art": "Wochenkarte",
-    "euro": 44
+    "euro": 45
    },
    {
     "art": "Bootslizenz",
-    "euro": 36
+    "euro": 38
    }
   ],
-  "kartenverkauf": "Herbi`s Anglerladen (Kirchdorf am Inn), Fa. Hauser (Braunau)",
+  "kartenverkauf": "Herbi`s Anglerladen (Kirchdorf am Inn), Firma Hauser (Braunau)",
   "bewirtschafter": "Koppelfischereirecht im Fischereirevier Inn-Braunau",
   "abschnitt": "Salzachmündung flussabwärts (Koppelrecht bis Obernberg)",
-  "hinweis": "Jahreskarten je nach Strecke 44 bis 94 €. Für die Fangliste werden 20 € Kaution verlangt.",
+  "hinweis": "Preise nach der Liste 2027 des SAC Mattig Braunau (sac-mattig.at/karten/preise/); die Verbandsseite (2025) nennt noch 44 € Woche und 36 € Boot. Jahreskarten je nach Strecke 44 bis 94 €. Für die Fangliste werden laut Verband 20 € Kaution verlangt.",
   "beschreibung": "Von Kraftwerken geprägter Fluss mit großen Altwässern und Buchten. Bachforelle, Huchen, Hecht, Zander und viele Weißfische kommen vor.",
   "url": "https://www.lfvooe.at/reviere-und-gewaesser/inn-braunau/innfluss-bei-braunau/",
   "quelle": "lfvooe.at",
-  "stand": "2025",
+  "stand": "2027",
   "beleg_ort": "Quelle: Inn von der Salzachmündung bis zur Antiesenmündung, „bei Braunau“"
  },
  {
@@ -1021,21 +1031,21 @@
    },
    {
     "art": "Wochenkarte",
-    "euro": 44
+    "euro": 45
    },
    {
     "art": "Bootslizenz",
-    "euro": 36
+    "euro": 38
    }
   ],
-  "kartenverkauf": "Herbi`s Anglerladen (Kirchdorf am Inn), Fa. Hauser (Braunau)",
+  "kartenverkauf": "Herbi`s Anglerladen (Kirchdorf am Inn), Firma Hauser (Braunau)",
   "bewirtschafter": "Koppelfischereirecht im Fischereirevier Inn-Braunau",
   "abschnitt": "Bezirksteil bis zur Antiesenmündung; Tages- und Wochenkarte gelten nur bis Obernberg",
-  "hinweis": "Jahreskarten je nach Strecke 44 bis 94 €. Für die Fangliste werden 20 € Kaution verlangt.",
-  "beschreibung": "Stauräume, Lacken und Flussmündungen bei Mühlheim, Kirchdorf und Obernberg. Beliebt ist der Achspitz an der Mündung der Ache.",
+  "hinweis": "Preise nach der Liste 2027 des SAC Mattig Braunau (sac-mattig.at/karten/preise/); die Verbandsseite (2025) nennt noch 44 € Woche und 36 € Boot. Jahreskarten je nach Strecke 44 bis 94 €. Für die Fangliste werden laut Verband 20 € Kaution verlangt.",
+  "beschreibung": "Stauräume, Lacken und Flussmündungen bei Mühlheim, Kirchdorf und Obernberg.",
   "url": "https://www.lfvooe.at/reviere-und-gewaesser/inn-braunau/innfluss-bei-braunau/",
   "quelle": "lfvooe.at",
-  "stand": "2025",
+  "stand": "2027",
   "beleg_ort": "Quelle: Inn bis zur Antiesenmündung, Verkaufsstelle in Kirchdorf am Inn, Grenze Obernberg; laut Revierseite auch Bezirk Ried"
  },
  {
@@ -1064,7 +1074,7 @@
   ],
   "preise": [],
   "kartenverkauf": "Marktgemeindeamt Engelhartszell, SPAR-Markt Mayr (Engelhartszell), Gasthof Zur blauen Donau (Wesenufer)",
-  "bewirtschafter": "Fischwasser Engelhartszell",
+  "bewirtschafter": "nicht genannt (Fischwasser Engelhartszell, Revier Donau-Rohrbach)",
   "abschnitt": "Rechtes Ufer, Strom-km 2201,770 bis 2206,080 (ca. 4,3 km)",
   "hinweis": "Letzte veröffentlichte Preise sind von 2024 und deshalb weggelassen. Ab km 2201,7 flussabwärts gilt die Lizenz „Obere Donau“ (2026: Tageskarte 20 €). Die Angaben können älter sein (Stand 2024).",
   "beschreibung": "Rechtsufriger Donauabschnitt bei Engelhartszell, gefischt wird nur vom Ufer aus. Nachtfischen ist im April und Mai verboten.",
@@ -1193,10 +1203,10 @@
    "seeforelle"
   ],
   "preise": [],
-  "kartenverkauf": "Jagd & Fischerei Höller und Jagd & Fischerei Struger (Gmunden), Angelsport Sams (Bad Ischl), Jagd und Angelsport Mayer (Vöcklabruck)",
+  "kartenverkauf": "Fischereiverein Traunsee (Ausgabestellen laut Verbandsseite auf der Vereinsseite)",
   "bewirtschafter": "Fischereiverein Traunsee",
   "abschnitt": "Scherrerwasser 1 und 2: Traunsee-Ausfluss bis zum Kraftwerk Gmunden",
-  "hinweis": "Die Vereinsseite war nicht lesbar; die Preise auf der Tourismusseite sind offenbar veraltet und deshalb weggelassen. Vom Kraftwerk Gmunden bis zum Traunfall sind die Freunde der Gmundner Traun Pächter (Fliegenfischen). Die Angaben können älter sein (Stand 2021).",
+  "hinweis": "Die Vereinsseite war nicht lesbar; keine aktuellen Preise gelesen. Vom Kraftwerk Gmunden bis zum Traunfall sind die Freunde der Gmundner Traun Pächter (Fliegenfischen). Die Angaben können älter sein (Stand 2021).",
   "beschreibung": "Seeausfluss mitten in Gmunden mit Forellen, Hechten und Karpfen. Im Bereich der beiden Brücken ist nur Fliegenfischen erlaubt.",
   "url": "https://www.lfvooe.at/reviere-und-gewaesser/obere-traun-lambach/traun-bei-gmunden-scherrerwasser/",
   "quelle": "lfvooe.at",
@@ -1438,7 +1448,7 @@
   "bewirtschafter": "Benediktinerstift Lambach",
   "abschnitt": "Jahreskarte: Mündung in die Traun bis Fluss-km 8,54; Tageskarte: Mündung bis Fluss-km 6,6",
   "hinweis": "Keine öffentlichen Preise gefunden. Nur Fliegenfischen, Saison von 1. April bis 30. November.",
-  "beschreibung": "Landschaftlich reizvoller Unterlauf, teils Natura-2000-Gebiet. Äschen und Huchen müssen zurückgesetzt werden.",
+  "beschreibung": "Landschaftlich reizvoller Unterlauf, teils Schutzgebiet.",
   "url": "https://www.salzkammergut.at/en/oesterreich-poi/detail/430029421/fishing-at-the-kroetzlteich-and-at-the-alm-lambach-abbey.html",
   "quelle": "salzkammergut.at",
   "stand": "abgerufen 12/2026",
@@ -1519,11 +1529,11 @@
     "euro": 55
    }
   ],
-  "kartenverkauf": "Trafik Lettner (Au an der Donau), Hafenwirt (Au an der Donau), Tierecke (Enns), Angelsport Loibl (Ernsthofen), Weitgasser (Leonding)",
+  "kartenverkauf": "Ausgabestellen in Au an der Donau und Naarn, Tierecke (Enns), Angelsport Loibl (Ernsthofen), Weitgasser (Leonding)",
   "bewirtschafter": "Koppelfischereirecht Au/Donau",
   "abschnitt": "Ca. 30 m oberhalb der Straßenbrücke Seebern bis zur Mündung in die Donau",
-  "hinweis": "Die Artenliste gilt für das ganze Koppelrecht samt Donau. Der Fischereiverein Schwertberg vergibt für seine Aiststrecke nur Jahreskarten.",
-  "beschreibung": "Der Mündungsabschnitt der Aist gehört zur Donaulizenz Au/Donau. Weiter oben ist die Aist ein Wasser der Barbenregion.",
+  "hinweis": "Die Artenliste gilt für das ganze Koppelrecht samt Donau.",
+  "beschreibung": "Der Mündungsabschnitt der Aist gehört zur Donaulizenz Au/Donau.",
   "url": "https://www.lfvooe.at/reviere-und-gewaesser/donau-perg/koppelrecht-audonau/",
   "quelle": "lfvooe.at",
   "stand": "2026",
@@ -1656,7 +1666,7 @@
   "osm_id": "w542728758",
   "name": "Traun",
   "bezirk": "Linz",
-  "status": "geprueft",
+  "status": "offen",
   "fischarten": [
    "aitel",
    "bachforelle",
@@ -1667,10 +1677,10 @@
    "regenbogenforelle"
   ],
   "preise": [],
-  "kartenverkauf": "Auskunft und Karten über stroblwasser.at",
-  "bewirtschafter": "stroblwasser.at",
+  "kartenverkauf": "",
+  "bewirtschafter": "",
   "abschnitt": "Stammwasser: Ebelsberger Brücke flussabwärts bis zur neuen Eisenbahnbrücke (ca. 1,2 km)",
-  "hinweis": "Keine aktuellen öffentlichen Preise gefunden. Oberhalb, von der Autobahnbrücke bis zur Ebelsberger Brücke, liegt eine 2,8 km lange Fliegenstrecke desselben Bewirtschafters. Die Angaben können älter sein (Stand 2021).",
+  "hinweis": "Offen: Die Verbandsseite (2021) nennt weder Bewirtschafter noch Kartenverkauf, sie verweist nur für Informationen auf stroblwasser.at; diese Seite ist gesperrt und wurde nicht gelesen. Keine aktuellen öffentlichen Preise gefunden. Oberhalb, von der Autobahnbrücke bis zur Ebelsberger Brücke, liegt eine 2,8 km lange Fliegenstrecke desselben Stammwassers. Die Angaben können älter sein (Stand 2021).",
   "beschreibung": "Unterlauf der Traun bei Ebelsberg mit Barben, Nasen, Karpfen und Hechten. Zum Revier gehören auch Kanal und Freindorfer Mühlbach.",
   "url": "https://www.lfvooe.at/reviere-und-gewaesser/traun-linz/traun-bei-ebelsberg-kast-wasser/",
   "quelle": "lfvooe.at",
@@ -1726,7 +1736,7 @@
   "bewirtschafter": "nicht genannt (Ausgabe über die Marktgemeinde Leopoldschlag)",
   "abschnitt": "Maltsch im Gemeindegebiet Leopoldschlag",
   "hinweis": "Keine aktuellen öffentlichen Preise gefunden. Die Angaben können älter sein (Stand 2021).",
-  "beschreibung": "Grenzfluss zu Tschechien in einem Europaschutzgebiet, Saison von 1. Mai bis 15. September.",
+  "beschreibung": "Grenzfluss zu Tschechien, Saison von 1. Mai bis 15. September.",
   "url": "https://www.lfvooe.at/reviere-und-gewaesser/freistadt/maltsch/",
   "quelle": "lfvooe.at",
   "stand": "2021",
@@ -1844,12 +1854,12 @@
   "kartenverkauf": "",
   "bewirtschafter": "",
   "abschnitt": "",
-  "hinweis": "Verbandsseite beschreibt nur das Revier; Lizenzstelle bzw. Bewirtschafter für dieses Gewässer fehlt.",
+  "hinweis": "Laut Tourismusseite gibt es Fliegenfischen an der Mühlheimer Ache in Altheim (Kontakt Stadtamt Altheim). Fischarten und Preise für diese Strecke nennt sie nicht; die dort verlinkte Hotelseite war nicht abrufbar.",
   "beschreibung": "",
-  "url": "https://www.lfvooe.at/reviere-und-gewaesser/ache-altheim/",
-  "quelle": "lfvooe.at",
+  "url": "https://www.oberoesterreich.at/oesterreich-poi/detail/171296/fliegenfischen-muehlheimer-ache.html",
+  "quelle": "oberoesterreich.at",
   "stand": "",
-  "beleg_ort": ""
+  "beleg_ort": "Quelle nennt Altheim"
  },
  {
   "osm_id": "w251621848",
@@ -2014,7 +2024,7 @@
     "euro": 62
    }
   ],
-  "kartenverkauf": "Österreichische Bundesforste (Fischerei, Forstbetrieb Steyrtal in Molln)",
+  "kartenverkauf": "Österreichische Bundesforste (Lizenzkauf laut Angebotsseite bundesforste.at)",
   "bewirtschafter": "Österreichische Bundesforste",
   "abschnitt": "Fraitgraben bis zur Mündung in die Teichl (ca. 4,5 km)",
   "hinweis": "Die Quelle nennt nur einen „ab“-Preis; es gibt Tages-, Mehrtages- und Jahreslizenzen zum Fliegenfischen. Die Streckengrenzen stammen von der Verbandsseite (Stand 2021) und können älter sein.",
@@ -2220,10 +2230,10 @@
   "kartenverkauf": "",
   "bewirtschafter": "",
   "abschnitt": "",
-  "hinweis": "Lizenz gilt nur für die 1,5 km in Schalchen; dafür gibt es den eigenen OSM-Eintrag „Schalchener Brunnbach“.",
+  "hinweis": "Der Schalchner Angler Club befischt den Brunnbach (Furtherbach) ab Furth bis kurz vor die Mattig, nur mit Jahreskarte; Fischarten nennt die Seite nicht. Der Abschnitt in Schalchen steht als „Schalchener Brunnbach“ extra.",
   "beschreibung": "",
-  "url": "https://www.lfvooe.at/reviere-und-gewaesser/mattig/schalchner-brunnbach/",
-  "quelle": "lfvooe.at",
+  "url": "https://www.sac-schalchen.com/bestimmungen-tageskarten-und-preise/brunnbach-furtherbach/",
+  "quelle": "sac-schalchen.com",
   "stand": "",
   "beleg_ort": ""
  },
@@ -2373,7 +2383,7 @@
   "kartenverkauf": "Salzburger Sportfischerei-Verein (Ausgabestellen des Vereins)",
   "bewirtschafter": "Salzburger Sportfischerei-Verein",
   "abschnitt": "Untere Moosache: Wehr Bleimlachmühle bis zur Mündung in die Salzach (ca. 4,5 km)",
-  "hinweis": "Laut Verband gelten Fischarten und Fangmethoden wie an der Salzach Teil I. Keine öffentlichen Preise gelesen.",
+  "hinweis": "Laut Verband gelten Fischarten und Fangmethoden wie an der Salzach Teil I. Die Artenliste steht auf der Seite Salzach (Teil I). Keine öffentlichen Preise gelesen.",
   "beschreibung": "Unterlauf der Moosache mit ähnlichem Fischbestand wie die Salzach, dazu die Riedersbacher Lacken.",
   "url": "https://www.lfvooe.at/reviere-und-gewaesser/salzach/",
   "quelle": "lfvooe.at",
@@ -2410,7 +2420,7 @@
    "regenbogenforelle"
   ],
   "preise": [],
-  "kartenverkauf": "Fischereiverein Traunsee, Angelsport Sams (Bad Ischl)",
+  "kartenverkauf": "Fischereiverein Traunsee (Pächter; Verkaufsstellen nennt die Verbandsseite nicht)",
   "bewirtschafter": "Fischereiverein Traunsee (Pächter)",
   "abschnitt": "Unterlauf bis zur Mündung in die Traun bei Lambach",
   "hinweis": "Preise stehen nur auf der Vereinsseite, die nicht gelesen werden konnte. Die Angaben können älter sein (Stand 2021).",
@@ -2472,7 +2482,7 @@
   "bewirtschafter": "StroblWasser (Linz)",
   "abschnitt": "Laudach II: Unterlauf ab Vorchdorf (Bezirksteil bis zur Mündung in die Alm)",
   "hinweis": "Keine aktuellen öffentlichen Preise gefunden. Nur Fliegenfischen, Saison von 1. April bis 30. November. Bachforellen sind ganzjährig geschont, Äschen kommen nur vereinzelt vor.",
-  "beschreibung": "Kleiner Niederungsbach mit Prallufern und kleinen Wehren. Es gibt getrennte Tageskarten für Oberlauf und Unterlauf.",
+  "beschreibung": "Kleiner Niederungsbach mit Prallufern und kleinen Wehren. Die Strecke ist in Laudach I und Laudach II geteilt.",
   "url": "https://traunsee-almtal.salzkammergut.at/oesterreich-poi/detail/430025849/fliegenfischen-in-der-alm-und-laudach.html",
   "quelle": "salzkammergut.at",
   "stand": "abgerufen 12/2026",
@@ -2511,7 +2521,7 @@
     "euro": 40
    }
   ],
-  "kartenverkauf": "Österreichische Bundesforste, Forstbetrieb Traun-Innviertel (Ebensee)",
+  "kartenverkauf": "Österreichische Bundesforste (Lizenzkauf laut Angebotsseite bundesforste.at)",
   "bewirtschafter": "Österreichische Bundesforste",
   "abschnitt": "Langbathbach bei Ebensee (genaue Reviergrenzen nicht angegeben)",
   "hinweis": "Die Quelle nennt nur einen „ab“-Preis, nicht für welche Lizenz er gilt. Die Langbathseen haben eigene Lizenzen.",
@@ -2525,7 +2535,7 @@
   "osm_id": "w26523652",
   "name": "Krems",
   "bezirk": "Linz",
-  "status": "geprueft",
+  "status": "offen",
   "fischarten": [
    "aitel",
    "aesche",
@@ -2534,10 +2544,10 @@
    "regenbogenforelle"
   ],
   "preise": [],
-  "kartenverkauf": "Auskunft und Karten über stroblwasser.at",
-  "bewirtschafter": "stroblwasser.at",
+  "kartenverkauf": "",
+  "bewirtschafter": "",
   "abschnitt": "400 m oberhalb der Autobahnbrücke bis zur Mündung in die Traun (ca. 2,2 km)",
-  "hinweis": "Keine aktuellen öffentlichen Preise gefunden. Eine kurze Teilstrecke von rund 250 m gehört nicht dazu. Die Angaben können älter sein (Stand 2021).",
+  "hinweis": "Offen: Die Verbandsseite (2021) nennt weder Bewirtschafter noch Kartenverkauf, sie verweist nur für Informationen auf stroblwasser.at; diese Seite ist gesperrt und wurde nicht gelesen. Keine aktuellen öffentlichen Preise gefunden. Eine kurze Teilstrecke von rund 250 m gehört nicht dazu. Die Angaben können älter sein (Stand 2021).",
   "beschreibung": "Kaum regulierter Unterlauf in einem Natura-2000-Gebiet, nur zum Fliegenfischen. Bei Normalwasser großteils bewatbar.",
   "url": "https://www.lfvooe.at/reviere-und-gewaesser/traun-linz/krems-im-unterlauf-fliegenstrecke/",
   "quelle": "lfvooe.at",
@@ -2737,7 +2747,7 @@
   "bewirtschafter": "StroblWasser (Linz)",
   "abschnitt": "Laudach I: Bäckermühlbrücke in Kirchham bis Vorchdorf; Laudach II: ab Vorchdorf",
   "hinweis": "Keine aktuellen öffentlichen Preise gefunden. Nur Fliegenfischen, Saison von 1. April bis 30. November. Bachforellen sind ganzjährig geschont, Äschen kommen nur vereinzelt vor.",
-  "beschreibung": "Kleiner Niederungsbach mit Prallufern und kleinen Wehren. Es gibt getrennte Tageskarten für Oberlauf und Unterlauf.",
+  "beschreibung": "Kleiner Niederungsbach mit Prallufern und kleinen Wehren. Die Strecke ist in Laudach I und Laudach II geteilt.",
   "url": "https://traunsee-almtal.salzkammergut.at/oesterreich-poi/detail/430025849/fliegenfischen-in-der-alm-und-laudach.html",
   "quelle": "salzkammergut.at",
   "stand": "abgerufen 12/2026",
@@ -2809,7 +2819,7 @@
   "osm_id": "w28100769",
   "name": "Freindorfer Mühlbach",
   "bezirk": "Linz",
-  "status": "geprueft",
+  "status": "offen",
   "fischarten": [
    "aitel",
    "bachforelle",
@@ -2820,10 +2830,10 @@
    "regenbogenforelle"
   ],
   "preise": [],
-  "kartenverkauf": "Auskunft und Karten über stroblwasser.at",
-  "bewirtschafter": "stroblwasser.at",
+  "kartenverkauf": "",
+  "bewirtschafter": "",
   "abschnitt": "50 m unterhalb der Stauberbrücke bis zur Mündung in die Traun (ca. 1,8 km)",
-  "hinweis": "Keine aktuellen öffentlichen Preise gefunden. Die Artenliste gilt gemeinsam für Traun, Kanal und Mühlbach. Die Angaben können älter sein (Stand 2021).",
+  "hinweis": "Offen: Die Verbandsseite (2021) nennt weder Bewirtschafter noch Kartenverkauf, sie verweist nur für Informationen auf stroblwasser.at; diese Seite ist gesperrt und wurde nicht gelesen. Keine aktuellen öffentlichen Preise gefunden. Die Artenliste gilt gemeinsam für Traun, Kanal und Mühlbach. Die Angaben können älter sein (Stand 2021).",
   "beschreibung": "Der Mühlbach gehört zum Stammwasser an der Traun bei Ebelsberg und wird mit derselben Lizenz befischt.",
   "url": "https://www.lfvooe.at/reviere-und-gewaesser/traun-linz/traun-bei-ebelsberg-kast-wasser/",
   "quelle": "lfvooe.at",
@@ -2846,7 +2856,7 @@
   "bewirtschafter": "Bachfischerei Baumgartner",
   "abschnitt": "Sensenwerk in Erlach bis Schalchen (ca. 1,5 km), samt Altarm",
   "hinweis": "Der Preis auf der Tourismusseite ist ohne Datum und vermutlich alt, deshalb weggelassen. Die Zahl der Karten ist begrenzt, Saison von 1. April bis 30. November. Die Streckengrenzen stammen von der Verbandsseite (2021).",
-  "beschreibung": "Quellbach, der das ganze Jahr klar bleibt. Nur Trockenfliege mit Schonhaken, alle Fische werden zurückgesetzt.",
+  "beschreibung": "Quellbach, der das ganze Jahr klar bleibt. Nur Trockenfliege mit Schonhaken.",
   "url": "https://www.oberoesterreich.at/oesterreich-poi/detail/201082/brunnbach-in-schalchen.html",
   "quelle": "oberoesterreich.at",
   "stand": "abgerufen 12/2026",
@@ -2868,5 +2878,111 @@
   "quelle": "oberoesterreich.at",
   "stand": "",
   "beleg_ort": "Bad Goisern am Hallstättersee"
+ },
+ {
+  "osm_id": "w303048474",
+  "name": "Enknach",
+  "bezirk": "Braunau",
+  "status": "geprueft",
+  "fischarten": [
+   "aesche",
+   "bachforelle",
+   "regenbogenforelle",
+   "hecht",
+   "aitel",
+   "karpfen",
+   "schleie",
+   "schneider",
+   "koppe",
+   "steinbeisser",
+   "flussbarsch"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 25
+   },
+   {
+    "art": "Tageskarte für Mitglieder",
+    "euro": 15
+   }
+  ],
+  "kartenverkauf": "Firma Hauser (Braunau, Salzburger Straße 5) und online",
+  "bewirtschafter": "SAC Mattig Braunau",
+  "abschnitt": "Von Schützing bis Ranshofen (ca. 15 km)",
+  "hinweis": "Saison 16. März bis 30. November, Preisliste 2027. Kein Grundfischen, keine Köderfische, Einzelhaken ohne Widerhaken, Äschen ganzjährig geschont. Die Quelle nennt außerdem Saiblinge ohne nähere Art.",
+  "beschreibung": "Mäandernder Wiesen- und Mühlbach mit Wehrgumpen und großer Artenvielfalt, auch zum Spinnfischen.",
+  "url": "https://sac-mattig.at/gewaesser/enknachbach/",
+  "quelle": "sac-mattig.at",
+  "stand": "2027",
+  "beleg_ort": "Quelle: Schützing, Neukirchen und Ranshofen; passt zu Neukirchen an der Enknach und Braunau am Inn"
+ },
+ {
+  "osm_id": "w259113107",
+  "name": "Mettmacher Ache",
+  "bezirk": "Braunau",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "regenbogenforelle",
+   "aesche",
+   "aitel"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 25
+   },
+   {
+    "art": "Tageskarte für Mitglieder",
+    "euro": 15
+   }
+  ],
+  "kartenverkauf": "Firma Hauser (Braunau, Salzburger Straße 5) und online",
+  "bewirtschafter": "SAC Mattig Braunau",
+  "abschnitt": "Bei Pirat, Heufahrtbrücke bis Schacherbauerwehr (ca. 2,5 km)",
+  "hinweis": "Saison 16. März bis 31. Oktober, Preisliste 2027. Fliege, Blinker, Spinner und Wobbler nur mit Einzelhaken.",
+  "beschreibung": "Ruhiger, teils stark verwachsener Forellenbach mit Kaskaden und Gumpen bei Altheim.",
+  "url": "https://sac-mattig.at/gewaesser/mettmacher-ache/",
+  "quelle": "sac-mattig.at",
+  "stand": "2027",
+  "beleg_ort": "Quelle: nahe Altheim, Ortschaft Pirat in St. Veit im Innkreis; passt zur Gemeinde St. Veit"
+ },
+ {
+  "osm_id": "w109262849",
+  "name": "Kühbach",
+  "bezirk": "Braunau",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "aesche",
+   "regenbogenforelle",
+   "hecht",
+   "flussbarsch",
+   "aitel"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte (mit Moserweiher)",
+    "euro": 40
+   },
+   {
+    "art": "Tageskarte für Mitglieder",
+    "euro": 30
+   },
+   {
+    "art": "Tageskarte Jugend",
+    "euro": 20
+   }
+  ],
+  "kartenverkauf": "Fotostudio Fesl (Mattighofen), Fischerhütte am Baggersee Pfaffstätt",
+  "bewirtschafter": "Schalchner Angler Club",
+  "abschnitt": "Kühbach beim Moserweiher in Schalchen/Mattighofen",
+  "hinweis": "Gemeinsame Karte des Schalchner Angler Clubs für Moserweiher und Kühbach, vorwiegend Fliegenfischen. Die Preisliste ist ohne Jahresangabe (Preisanpassung ab 2024). Ein weiterer Abschnitt gehört laut oberoesterreich.at zum 1. Mattighofner Angelsportverein. Die Vereinsseite nennt auch „Saibling“ ohne Art. Preise: sac-schalchen.com, Seite Kartenpreise.",
+  "beschreibung": "Klares Quellgewässer, in dem vor allem Bachforellen und Äschen leben.",
+  "url": "https://www.sac-schalchen.com/gewässer/moserweiher-und-kühbach/",
+  "quelle": "sac-schalchen.com",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Verein aus Schalchen; Seite zeigt den Kühbach bei Mattighofen, passt zu den OSM-Gemeinden"
  }
 ]
