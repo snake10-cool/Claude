@@ -86,7 +86,7 @@
   "kartenverkauf": "Robert's Cafe & Bistro (Kaufpark Mondsee); Tankstelle Edtmayer (Loibichl)",
   "bewirtschafter": "Fischereiverein Mondsee",
   "abschnitt": "",
-  "hinweis": "Preise 2025. Bootslizenz 302 €, nur zusammen mit der Saisonlizenz.",
+  "hinweis": "Preise 2025. Laut Tourismusseite dürfen Saiblinge nicht entnommen werden, höchstens 4 Reinanken pro Tag. Bootslizenz 302 €, nur zusammen mit der Saisonlizenz.",
   "beschreibung": "Warmer Salzkammergutsee mit großer Artenvielfalt, von Reinanke und Seesaibling bis Zander und Karpfen.",
   "url": "https://www.lfvooe.at/reviere-und-gewaesser/mondsee-2/mondsee/",
   "quelle": "lfvooe.at",
@@ -583,16 +583,25 @@
    "seesaibling",
    "zander"
   ],
-  "preise": [],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 110
+   },
+   {
+    "art": "Jugend-Tageskarte",
+    "euro": 70
+   }
+  ],
   "kartenverkauf": "Gasthaus Seebauer am Gleinkersee",
-  "bewirtschafter": "",
+  "bewirtschafter": "Seebauer am Gleinkersee",
   "abschnitt": "",
-  "hinweis": "Keine aktuellen öffentlichen Preise gefunden. Nur Fliegenfischen, höchstens 2 Lizenzen pro Tag, Saison 1. Juni bis 31. Dezember.",
+  "hinweis": "Nur Fliegenfischen, höchstens 2 Lizenzen pro Tag, Ruderboot inbegriffen. Saison 1. Juni bis 31. Dezember; an einer Stelle der Seite steht 1. April. Jahreskarte auf Anfrage. Fischarten laut Landesfischereiverband.",
   "beschreibung": "Ruhiger Bergsee bei Windischgarsten, nur für Fliegenfischer.",
-  "url": "https://www.lfvooe.at/reviere-und-gewaesser/steyr-i/gleinkersee/",
-  "quelle": "lfvooe.at",
-  "stand": "2021",
-  "beleg_ort": "LFV: „Gleinkersee (Spital)“ bei Windischgarsten; passt zu Spital am Pyhrn"
+  "url": "https://www.oberoesterreich.at/oesterreich-poi/detail/430011000/fliegenfischen-am-gleinkersee.html",
+  "quelle": "oberoesterreich.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "LFV: „Gleinkersee (Spital)“; Tourismusseite: bei Windischgarsten, rund 15 ha; passt zu 13,6 ha an der Gemeindegrenze Spital am Pyhrn/Roßleithen"
  },
  {
   "osm_id": "w260076993",
@@ -644,7 +653,7 @@
   "bewirtschafter": "Gemeinde Franking (Ansprechstelle)",
   "abschnitt": "",
   "hinweis": "Preise 2027. Mehrtageskarten schließen das Nachtfischen ein. Fischarten laut Landesfischereiverband.",
-  "beschreibung": "Moorsee zwischen Schilf und Wald, ganzjährig befischbar und bekannt für Wels und Karpfen.",
+  "beschreibung": "Moorsee zwischen Schilf und Moor, ganzjährig befischbar und bekannt für Wels und Karpfen.",
   "url": "https://www.oberoesterreich.at/oesterreich-poi/detail/202761/angeln-am-holzoestersee.html",
   "quelle": "oberoesterreich.at",
   "stand": "2027",
@@ -1121,7 +1130,7 @@
   "osm_id": "r13974299",
   "name": "Märchenteich",
   "bezirk": "Urfahr-Umgebung",
-  "status": "geprueft",
+  "status": "offen",
   "fischarten": [
    "karpfen",
    "zander"
@@ -1135,7 +1144,8 @@
   "url": "https://www.lfvooe.at/reviere-und-gewaesser/freistadt/maerchenteich/",
   "quelle": "lfvooe.at",
   "stand": "2021",
-  "beleg_ort": "LFV „Märchenteich“ im Revier Freistadt; Name in der Kandidatenliste einmalig (Schenkenfelden)"
+  "beleg_ort": "LFV „Märchenteich“ im Revier Freistadt; Name in der Kandidatenliste einmalig (Schenkenfelden)",
+  "offen_weil": "Lage nur über den Namen zugeordnet"
  },
  {
   "osm_id": "w341842415",
@@ -1346,7 +1356,7 @@
   "osm_id": "w8062105",
   "name": "Elisabethsee",
   "bezirk": "Kirchdorf",
-  "status": "offen",
+  "status": "geprueft",
   "fischarten": [
    "karpfen",
    "hecht"
@@ -1357,15 +1367,15 @@
     "euro": 35
    }
   ],
-  "kartenverkauf": "Camping Obermayr",
-  "bewirtschafter": "",
+  "kartenverkauf": "Camping Obermayr am See (nach Vereinbarung)",
+  "bewirtschafter": "Camping Obermayr, Elisabethsee",
   "abschnitt": "",
-  "hinweis": "Tageskarte über Camping Obermayr, während der Badezeit eingeschränkt. Quelle nennt St. Pankraz (Kniewas), OSM ordnet den See Klaus zu; Forellen und Saiblinge ohne genaue Art.",
-  "beschreibung": "",
+  "hinweis": "Während des Badebetriebs nur von 6 bis 10 Uhr und ab 18 Uhr. Laut Quelle auch Forellen und Saiblinge, ohne genaue Art.",
+  "beschreibung": "Warmer Badesee neben dem Klauser Stausee, von diesem nur durch einen Damm getrennt.",
   "url": "https://www.oberoesterreich.at/oesterreich-poi/detail/430001544/angeln-am-elisabethsee.html",
   "quelle": "oberoesterreich.at",
   "stand": "abgerufen 12/2026",
-  "beleg_ort": "Kniewas, St. Pankraz (Nachbargemeinde von Klaus)"
+  "beleg_ort": "Tourismusseite: Kniewas, St. Pankraz; tips.at: neben dem Klauser Stausee, nur durch einen Damm getrennt. OSM ordnet ihn der Nachbargemeinde Klaus zu"
  },
  {
   "osm_id": "w30359720",
@@ -2020,8 +2030,8 @@
   "abschnitt": "",
   "hinweis": "Auf Verbands- oder Vereinsseite vorhanden, nicht in der Kandidatenliste, keine Koordinaten.",
   "beschreibung": "",
-  "url": "https://www.lfvooe.at/reviere-und-gewaesser/",
-  "quelle": "lfvooe.at",
+  "url": "https://www.oberoesterreich.at/oesterreich-poi/detail/430008938/fischen-im-schlossteich-reichenthal.html",
+  "quelle": "oberoesterreich.at",
   "stand": "abgerufen 12/2026",
   "beleg_ort": ""
  },
@@ -2041,5 +2051,208 @@
   "quelle": "sac-schalchen.com",
   "stand": "abgerufen 12/2026",
   "beleg_ort": ""
+ },
+ {
+  "osm_id": "w25843636",
+  "name": "Prameter Badesee",
+  "bezirk": "Ried",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "hecht",
+   "schleie",
+   "wels",
+   "sterlet",
+   "reinanke",
+   "zander",
+   "graskarpfen"
+  ],
+  "preise": [],
+  "kartenverkauf": "Gemeindeamt Pramet",
+  "bewirtschafter": "Gemeinde Pramet (Ansprechstelle)",
+  "abschnitt": "",
+  "hinweis": "Keine Preise auf der Seite angegeben. Saison 1. April bis 30. November. Laut Quelle auch Forellen, ohne genaue Art.",
+  "beschreibung": "Badesee der Gemeinde Pramet mit gemischtem Besatz von Karpfen bis Wels.",
+  "url": "https://www.oberoesterreich.at/oesterreich-poi/detail/200611/angel-badesee.html",
+  "quelle": "oberoesterreich.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Seite: Badesee Pramet, Windischhub"
+ },
+ {
+  "osm_id": "w329270874",
+  "name": "Baggersee",
+  "bezirk": "Vöcklabruck",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "Fischerverein Traunsee",
+  "abschnitt": "",
+  "hinweis": "Tourismusseite nennt „Baggersee Regau“ mit Tageslizenz (ganzjährig), aber keine Fischarten; Preis undatiert und offenbar alt.",
+  "beschreibung": "",
+  "url": "https://traunsee-almtal.salzkammergut.at/oesterreich-poi/detail/430001826/angeln-und-angellizenzen-traun-u-scherrerwasser-1-2.html",
+  "quelle": "traunsee-almtal.salzkammergut.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Regau"
+ },
+ {
+  "osm_id": "w262851475",
+  "name": "Angler-Paradies-Strasser",
+  "bezirk": "Vöcklabruck",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "Anglerparadies Strasser",
+  "abschnitt": "",
+  "hinweis": "Lage und Betreiber passen (Mösendorf, rund 5.000 m²), Saison 5. April bis 27. Oktober. Fischarten und Preise stehen nur auf der gesperrten Betreiberseite.",
+  "beschreibung": "",
+  "url": "https://www.salzkammergut.at/oesterreich-poi/detail/430024372/anglerparadies-strasser.html",
+  "quelle": "salzkammergut.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Mösendorf, Vöcklamarkt"
+ },
+ {
+  "osm_id": "w37795980",
+  "name": "Stausee Vordertal",
+  "bezirk": "Gmunden",
+  "status": "offen",
+  "fischarten": [
+   "aesche",
+   "bachforelle",
+   "bachsaibling",
+   "regenbogenforelle",
+   "seesaibling"
+  ],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "Energie AG Oberösterreich",
+  "abschnitt": "",
+  "hinweis": "Vermutlich das Staubecken Klaushof des LFV-Loses Gosaubach (Tageskarte 40 €, Energie AG); die Quellen setzen beide Namen nicht ausdrücklich gleich.",
+  "beschreibung": "",
+  "url": "https://www.lfvooe.at/reviere-und-gewaesser/oberes-salzkammergut/gosaubach-inkl-stauseen-gosauschmied-und-klaushof/",
+  "quelle": "lfvooe.at",
+  "stand": "2025",
+  "beleg_ort": "Gosau"
+ },
+ {
+  "osm_id": null,
+  "name": "Krötzlteich",
+  "bezirk": "Wels-Land",
+  "status": "offen",
+  "fischarten": [
+   "karpfen",
+   "hecht",
+   "regenbogenforelle",
+   "zander"
+  ],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "Stift Lambach",
+  "abschnitt": "",
+  "hinweis": "Lizenzdaten vorhanden, keine Koordinaten.",
+  "beschreibung": "",
+  "url": "https://www.salzkammergut.at/oesterreich-poi/detail/430029421/fischen-am-kroetzlteich-und-an-der-alm-stift-lambach.html",
+  "quelle": "salzkammergut.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Lambach, rund 8.000 m²"
+ },
+ {
+  "osm_id": null,
+  "name": "Enser's Karpfenparadies",
+  "bezirk": "Grieskirchen",
+  "status": "offen",
+  "fischarten": [
+   "karpfen",
+   "brachse",
+   "graskarpfen"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 8
+   },
+   {
+    "art": "Halbtageskarte",
+    "euro": 5
+   },
+   {
+    "art": "Jahreskarte",
+    "euro": 150
+   },
+   {
+    "art": "Kinder-Tageskarte",
+    "euro": 4
+   }
+  ],
+  "kartenverkauf": "",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Lizenzdaten vorhanden, keine Koordinaten.",
+  "beschreibung": "",
+  "url": "https://www.oberoesterreich.at/oesterreich-poi/detail/430028213/enser-s-karpfenparadies.html",
+  "quelle": "oberoesterreich.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Paschallern 3, Grieskirchen"
+ },
+ {
+  "osm_id": null,
+  "name": "Kirchdorfer Teich",
+  "bezirk": "Kirchdorf",
+  "status": "offen",
+  "fischarten": [
+   "karpfen"
+  ],
+  "preise": [],
+  "kartenverkauf": "Jet-Tankstelle Kirchdorf; direkt am Teich",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Zwei Teiche (Karpfen, Forellen), zusammen 1,2 ha; keine Koordinaten.",
+  "beschreibung": "",
+  "url": "https://www.oberoesterreich.at/oesterreich-poi/detail/430028416/fischen-am-kirchdorfer-teich.html",
+  "quelle": "oberoesterreich.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Am Kirchdorfer Teich 1, Kirchdorf an der Krems"
+ },
+ {
+  "osm_id": null,
+  "name": "Rannabadesee",
+  "bezirk": "Rohrbach",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 15
+   }
+  ],
+  "kartenverkauf": "Gemeindeamt Oberkappel",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Tageskarte 15 € am Gemeindeamt Oberkappel (österreichisches Ufer); keine Koordinaten.",
+  "beschreibung": "",
+  "url": "https://www.oberoesterreich.at/oesterreich-poi/detail/430025764/angeln-im-rannatal.html",
+  "quelle": "oberoesterreich.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Oberkappel"
+ },
+ {
+  "osm_id": null,
+  "name": "Florianer Stiftsteiche",
+  "bezirk": "Linz-Land",
+  "status": "offen",
+  "fischarten": [
+   "karpfen"
+  ],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Zwei Angelteiche für Forellen und Karpfen, keine Preise, keine Koordinaten.",
+  "beschreibung": "",
+  "url": "https://www.oberoesterreich.at/oesterreich-poi/detail/430035380/florianer-stiftsteiche.html",
+  "quelle": "oberoesterreich.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Bachgasse 23, St. Florian"
  }
 ]
