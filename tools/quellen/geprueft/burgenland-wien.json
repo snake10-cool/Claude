@@ -972,22 +972,22 @@
   ],
   "preise": [
    {
-    "art": "Jahreskarte 2026 (nur Mitglieder)",
-    "euro": 500
+    "art": "Jahreskarte 2027 (nur Mitglieder)",
+    "euro": 520
    },
    {
-    "art": "Tageskarte 2026 (nur Mitglieder, 1.6.–30.9.)",
+    "art": "Tageskarte 2027 (nur Mitglieder, 1.6.–30.9.)",
     "euro": 60
    }
   ],
   "kartenverkauf": "Österreichische Fischereigesellschaft gegr. 1880 (ÖFG) in Wien, nur an Mitglieder",
   "bewirtschafter": "Österreichische Fischereigesellschaft gegr. 1880",
   "abschnitt": "",
-  "hinweis": "Jahres- und Tageskarten nur für ÖFG-Mitglieder, keine Tageskarten für Nichtmitglieder. Amtliche Wiener Fischerkarte nötig. Preise aus der ÖFG-Preisliste 2026 (oefg1880.at/preisliste/).",
+  "hinweis": "Jahres- und Tageskarten nur für ÖFG-Mitglieder, keine Tageskarten für Nichtmitglieder. Amtliche Wiener Fischerkarte nötig. Preise aus der ÖFG-Preisliste 2027 (oefg1880.at, Preisliste_2027_-_TKBEST.pdf).",
   "beschreibung": "Ehemalige Donauschlinge mit ausgedehnten Wasserpflanzenfeldern und Schilfzonen.",
   "url": "https://www.oefg1880.at/reviere/raub-und-friedfischreviere/alte-donau-wien/",
   "quelle": "oefg1880.at",
-  "stand": "2026",
+  "stand": "2027",
   "beleg_ort": "Seite nennt die Alte Donau in Wien, ca. 160 ha, von der U-Bahn gequert"
  },
  {
@@ -1003,22 +1003,22 @@
   ],
   "preise": [
    {
-    "art": "Jahreskarte 2026 (nur Mitglieder)",
-    "euro": 500
+    "art": "Jahreskarte 2027 (nur Mitglieder)",
+    "euro": 520
    },
    {
-    "art": "Tageskarte 2026 (nur Mitglieder, 1.6.–30.9.)",
+    "art": "Tageskarte 2027 (nur Mitglieder, 1.6.–30.9.)",
     "euro": 60
    }
   ],
   "kartenverkauf": "Österreichische Fischereigesellschaft gegr. 1880 (ÖFG) in Wien, nur an Mitglieder",
   "bewirtschafter": "Österreichische Fischereigesellschaft gegr. 1880",
   "abschnitt": "",
-  "hinweis": "Jahres- und Tageskarten nur für ÖFG-Mitglieder, keine Tageskarten für Nichtmitglieder. Amtliche Wiener Fischerkarte nötig. Preise aus der ÖFG-Preisliste 2026 (oefg1880.at/preisliste/).",
+  "hinweis": "Jahres- und Tageskarten nur für ÖFG-Mitglieder, keine Tageskarten für Nichtmitglieder. Amtliche Wiener Fischerkarte nötig. Preise aus der ÖFG-Preisliste 2027 (oefg1880.at, Preisliste_2027_-_TKBEST.pdf).",
   "beschreibung": "Ehemalige Donauschlinge mit ausgedehnten Wasserpflanzenfeldern und Schilfzonen.",
   "url": "https://www.oefg1880.at/reviere/raub-und-friedfischreviere/alte-donau-wien/",
   "quelle": "oefg1880.at",
-  "stand": "2026",
+  "stand": "2027",
   "beleg_ort": "Seite nennt die Alte Donau in Wien, ca. 160 ha, von der U-Bahn gequert"
  },
  {

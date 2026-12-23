@@ -1,0 +1,166 @@
+[
+ {
+  "osm_id": "w30336181",
+  "name": "Stausee",
+  "bezirk": "Güssing",
+  "status": "geprueft",
+  "fischarten": [
+   "zander",
+   "brachse",
+   "karpfen",
+   "wels"
+  ],
+  "preise": [],
+  "kartenverkauf": "Gasthaus Lang, Gemeindeamt Rauchwart oder Fischereiverein Rauchwart (Angabe von 2018)",
+  "bewirtschafter": "Fischereiverein Rauchwart",
+  "abschnitt": "",
+  "hinweis": "Keine öffentlichen Preise gefunden (Vereinsseite nicht lesbar). Verkaufsstellen laut Artikel von 2018 (https://www.meinbezirk.at/guessing/c-lokales/mit-dominik-zach-auf-rundgang-durch-rauchwart_a2746544), vor Ort nachfragen. Im September 2025 Fischsterben durch Sauerstoffmangel.",
+  "beschreibung": "Stausee in Rauchwart hinter dem Badesee, vom örtlichen Fischereiverein betreut.",
+  "url": "https://www.meinbezirk.at/guessing/c-lokales/massives-fischsterben-im-rauchwarter-teich_a7576810",
+  "quelle": "meinbezirk.at",
+  "stand": "2025",
+  "beleg_ort": "Stausee Rauchwart, Bezirk Güssing"
+ },
+ {
+  "osm_id": "r28066",
+  "name": "Neusiedler See / Fertő",
+  "bezirk": "Neusiedl am See",
+  "status": "offen",
+  "fischarten": [
+   "hecht",
+   "karpfen",
+   "wels",
+   "zander"
+  ],
+  "preise": [],
+  "kartenverkauf": "ARGE Neusiedler See-Fischerei, online unter fischen-am-see.at (Angabe von 2023)",
+  "bewirtschafter": "ARGE Neusiedler See-Fischerei (Zusammenschluss der Grundeigentümer)",
+  "abschnitt": "österreichischer Teil",
+  "hinweis": "Quelle ist eine Pressemeldung von 01/2023; aktueller Stand und Preise nicht geprüft, weil fischen-am-see.at in dieser Sitzung nicht erreichbar war. Amtliche burgenländische Fischereikarte oder Gastkarte nötig.",
+  "beschreibung": "Großer Steppensee mit breitem Schilfgürtel und rund 30 Fischarten.",
+  "url": "https://esterhazy.at/presse/neue-arge-neusiedler-see-fischerei",
+  "quelle": "esterhazy.at",
+  "stand": "2023",
+  "beleg_ort": "Meldung nennt den Neusiedler See im Burgenland"
+ },
+ {
+  "osm_id": "w38071402",
+  "name": "Pinka",
+  "bezirk": "Güssing",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Jahreskarte Erwachsene",
+    "euro": 290
+   },
+   {
+    "art": "Jahreskarte Jugendliche",
+    "euro": 145
+   }
+  ],
+  "kartenverkauf": "VÖAFV, Verbandssekretariat in Wien (Lenaugasse 14, 1080); Revierseite auf fischundwasser.at",
+  "bewirtschafter": "VÖAFV (betreuender Verein: Deutsch Schützen)",
+  "abschnitt": "KG Gaas, Moschendorf, Luising",
+  "hinweis": "Revierseite nennt keine Fischarten.",
+  "beschreibung": "",
+  "url": "https://www.fischundwasser.at/reviere/pinka/",
+  "quelle": "fischundwasser.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Pinka in den KG Gaas, Moschendorf und rechtes Ufer KG Luising"
+ },
+ {
+  "osm_id": "w684948200",
+  "name": "Leitha",
+  "bezirk": "Eisenstadt-Umgebung",
+  "status": "offen",
+  "fischarten": [
+   "huchen",
+   "aesche",
+   "bachforelle",
+   "regenbogenforelle",
+   "barbe",
+   "aitel",
+   "nase",
+   "karpfen"
+  ],
+  "preise": [],
+  "kartenverkauf": "Österreichische Fischereigesellschaft gegr. 1880",
+  "bewirtschafter": "Österreichische Fischereigesellschaft gegr. 1880",
+  "abschnitt": "Deutsch-Brodersdorf, linkes (niederösterreichisches) Ufer",
+  "hinweis": "Revier gilt laut Quelle nur für die niederösterreichische Seite (Landesgrenze in Flussmitte, NÖ-Fischerkarte); für die burgenländische Seite nichts belegt.",
+  "beschreibung": "Grenzstrecke der Leitha mit Salmoniden und Barben.",
+  "url": "https://www.oefg1880.at/reviere/salmoniden-reviere/leitha-deutsch-brodersdorf/",
+  "quelle": "oefg1880.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Deutsch-Brodersdorf, Grenzfluss zwischen NÖ und Burgenland"
+ },
+ {
+  "osm_id": null,
+  "name": "Fischteich Kalkgruben",
+  "bezirk": "Oberpullendorf",
+  "status": "offen",
+  "fischarten": [
+   "graskarpfen",
+   "hecht",
+   "karpfen",
+   "wels",
+   "zander"
+  ],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "Fischerverein Kalkgruben",
+  "abschnitt": "",
+  "hinweis": "Kein passender OSM-Kandidat und keine Koordinaten; Verkaufsstelle und Preise nicht gefunden. Laut Artikel auch Störe (keine eindeutige Art-ID) und Saisonkarten.",
+  "beschreibung": "",
+  "url": "https://www.meinbezirk.at/oberpullendorf/c-leute/der-fischteich-kalkgruben-startet-in-die-neue-saison_a8545234",
+  "quelle": "meinbezirk.at",
+  "stand": "2026",
+  "beleg_ort": "Kalkgruben, Bezirk Oberpullendorf"
+ },
+ {
+  "osm_id": null,
+  "name": "Fischteich Baumgarten",
+  "bezirk": "Mattersburg",
+  "status": "offen",
+  "fischarten": [
+   "karpfen"
+  ],
+  "preise": [],
+  "kartenverkauf": "Gasthaus Franschitz und Vereinshaus am Teich, Tageskarten an Wochenenden und Feiertagen (Angabe von 2016)",
+  "bewirtschafter": "Fischereiverein Baumgarten",
+  "abschnitt": "",
+  "hinweis": "Kein passender OSM-Kandidat und keine Koordinaten; Angaben alt, Preise nicht gefunden.",
+  "beschreibung": "",
+  "url": "https://www.meinbezirk.at/mattersburg/c-freizeit/ein-kleines-paradies-in-baumgarten_a1759293",
+  "quelle": "meinbezirk.at",
+  "stand": "2016",
+  "beleg_ort": "Baumgarten im Burgenland, Bereich Stierwiese"
+ },
+ {
+  "osm_id": null,
+  "name": "Maroni Teiche",
+  "bezirk": "Oberwart",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Jahreskarte Erwachsene",
+    "euro": 370
+   },
+   {
+    "art": "Jahreskarte Jugendliche",
+    "euro": 185
+   }
+  ],
+  "kartenverkauf": "VÖAFV, Verbandssekretariat in Wien (Lenaugasse 14, 1080)",
+  "bewirtschafter": "VÖAFV (betreuender Verein: Deutsch Schützen)",
+  "abschnitt": "",
+  "hinweis": "Revierseite nennt keine Fischarten; kein OSM-Kandidat.",
+  "beschreibung": "",
+  "url": "https://www.fischundwasser.at/reviere/maroni-teich/",
+  "quelle": "fischundwasser.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Zwei Teiche in der KG Deutsch Schützen"
+ }
+]

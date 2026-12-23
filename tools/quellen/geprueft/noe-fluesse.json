@@ -980,15 +980,23 @@
    {
     "art": "Tageskarte Piesting-Felixdorf",
     "euro": 70
+   },
+   {
+    "art": "Jahreskarte FA I/3 + Myrabach",
+    "euro": 820
+   },
+   {
+    "art": "Tageskarte FA I/3 + Myrabach (Guiding getrennt verrechnet)",
+    "euro": 95
    }
   ],
   "kartenverkauf": "Büro Sportfischereiverein Baden, Am Krautgarten 2, Kottingbrunn; ÖFG-Büro, Kienmayergasse 9, 1140 Wien",
   "bewirtschafter": "Sportfischereiverein Baden; Österreichische Fischereigesellschaft gegr. 1880 (ÖFG)",
   "abschnitt": "FA I/3: Piesting von der Sägemühle in Oed bis zur Kohlhofmühle in Pernitz, dazu der Myrabach von der Mündung bis zum Stauweiher beim Karnerwirt in Muggendorf. ÖFG Wöllersdorf: Zimperbrücke bei Markt Piesting bis zur Querung der Hochquellenleitung; ÖFG Felixdorf: von dort bis zur Brücke des Wiener Neustädter Kanals",
-  "hinweis": "In FA I/3 nur Fliegenfischen, Saison 16. März bis 31. Dezember. Auch Saiblinge (Art nicht genannt). Die Artenliste gilt für beide Gewässer gemeinsam. Preise gelten nur für die ÖFG-Reviere; für FA I/3 keine öffentlichen Preise gefunden. ÖFG-Jahreskarten nur für Mitglieder, Tageskartenpreise hier für Nichtmitglieder. ÖFG-Tageskarten 1. Mai bis 15. September. Wöllersdorf nur Fliegenrute, Felixdorf auch andere Kunstköder; Aitel nur für Felixdorf genannt.",
+  "hinweis": "In FA I/3 nur Fliegenfischen, Saison 16. März bis 31. Dezember. Auch Saiblinge (Art nicht genannt). Die Artenliste gilt für beide Gewässer gemeinsam. In FA I/3 gibt es Tageskarten nur mit getrennt verrechnetem Guiding. ÖFG-Jahreskarten nur für Mitglieder, Tageskartenpreise hier für Nichtmitglieder. ÖFG-Tageskarten 1. Mai bis 15. September. Wöllersdorf nur Fliegenrute, Felixdorf auch andere Kunstköder; Aitel nur für Felixdorf genannt.",
   "beschreibung": "Fliegenrevier im oberen Piestingtal mit Forellen und Äschen. Tages- und Jahreskarten gibt der Sportfischereiverein Baden aus.",
   "url": "https://www.noe-lfv.at/angelplaetze.php",
-  "quelle": "noe-lfv.at, oefg1880.at (Preisliste und Fischereiordnung 2027)",
+  "quelle": "noe-lfv.at, oefg1880.at (Preisliste und Fischereiordnung 2027), sportfischereiverein-baden.com",
   "stand": "abgerufen 12/2026",
   "beleg_ort": "Verband nennt Oed und Pernitz; Pernitz und Waldegg stehen beim OSM-Eintrag"
  },
@@ -1045,15 +1053,23 @@
    {
     "art": "Tageskarte ÖFG Piesting-Schranawand",
     "euro": 50
+   },
+   {
+    "art": "Jahreskarte Piesting FA I/8",
+    "euro": 370
+   },
+   {
+    "art": "Tageskarte Piesting FA I/8",
+    "euro": 45
    }
   ],
   "kartenverkauf": "Büro Sportfischereiverein Baden, Am Krautgarten 2, Kottingbrunn; Ottos Anglerstube, Weinberggasse 9, Traiskirchen; Angelsportzentrale, Bräunlichgasse 1c, Wiener Neustadt; ÖFG-Büro, Kienmayergasse 9, 1140 Wien (Schranawand)",
   "bewirtschafter": "Sportfischereiverein Baden; Österreichische Fischereigesellschaft gegr. 1880 (ÖFG)",
   "abschnitt": "Piesting FA I/8: Gemeindegrenze Schranawand bis zur Querung der A3 bei Ebreichsdorf. ÖFG Schranawand: ehemalige Gemeindegrenze Ebreichsdorf/Schranawand bis zur Grenze Schranawand/Moosbrunn",
-  "hinweis": "Saison 16. März bis 31. Dezember, Tageskarten 1. Mai bis 15. September. Auch Saiblinge (Art nicht genannt). Preise gelten nur für Schranawand; für FA I/8 keine öffentlichen Preise gefunden. ÖFG-Jahreskarten nur für Mitglieder, Tageskartenpreise hier für Nichtmitglieder. Äsche nur für Schranawand genannt und dort ganzjährig geschont.",
+  "hinweis": "Saison 16. März bis 31. Dezember, Tageskarten 1. Mai bis 15. September. Auch Saiblinge (Art nicht genannt). Preise für FA I/8 laut Vereinswebsite, abgerufen 12/2026. ÖFG-Jahreskarten nur für Mitglieder, Tageskartenpreise hier für Nichtmitglieder. Äsche nur für Schranawand genannt und dort ganzjährig geschont.",
   "beschreibung": "Untere Piesting bei Ebreichsdorf mit Forellen und Aiteln. Tageskarten gibt es in mehreren Angelgeschäften der Umgebung.",
   "url": "https://www.noe-lfv.at/angelplaetze.php",
-  "quelle": "noe-lfv.at, oefg1880.at (Preisliste und Fischereiordnung 2027)",
+  "quelle": "noe-lfv.at, oefg1880.at (Preisliste und Fischereiordnung 2027), sportfischereiverein-baden.com",
   "stand": "abgerufen 12/2026",
   "beleg_ort": "Verband nennt Ebreichsdorf; steht auch beim OSM-Eintrag"
  },
@@ -1394,7 +1410,7 @@
     "euro": 25
    },
    {
-    "art": "Jugendkarte I/25",
+    "art": "Jugendkarte I/25 (nur zu bestehender Saisonkarte eines Familienmitglieds)",
     "euro": 110
    },
    {

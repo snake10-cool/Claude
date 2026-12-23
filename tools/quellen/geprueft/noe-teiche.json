@@ -1,0 +1,241 @@
+[
+ {
+  "osm_id": "w13501959",
+  "name": "Himmelteich",
+  "bezirk": "Zwettl",
+  "status": "offen",
+  "fischarten": [
+   "karpfen",
+   "hecht",
+   "schleie",
+   "zander"
+  ],
+  "preise": [],
+  "kartenverkauf": "Auskunft zu Jahres-, Wochen- und Tageskarten laut Artikel beim Gemeindeamt Ottenschlag",
+  "bewirtschafter": "Marktgemeinde Ottenschlag",
+  "abschnitt": "",
+  "hinweis": "Keine Preise im Artikel; Verkaufsstelle nicht ausdrücklich genannt. Fangsaison laut Artikel 1.4. bis 15.10.",
+  "beschreibung": "Von Waldquellen gespeister Gemeindeteich bei Neuhof.",
+  "url": "https://www.meinbezirk.at/zwettl/c-freizeit/himmelteich-ein-fischerparadies-bei-ottenschlag_a4855966",
+  "quelle": "meinbezirk.at",
+  "stand": "2021",
+  "beleg_ort": "Teich in Neuhof bei Ottenschlag (Artikel: 6,7 ha, OSM 4,6 ha)"
+ },
+ {
+  "osm_id": "w27419446",
+  "name": "Edelwehrteich",
+  "bezirk": "Gmünd",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "Rasthof Stefanie, Edelwehrgasse 8, 3860 Heidenreichstein (Angabe von 2014)",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Fischarten, Bewirtschafter und Preise nicht belegt; Angabe alt.",
+  "beschreibung": "Teich nahe dem Ortskern von Heidenreichstein.",
+  "url": "https://www.meinbezirk.at/gmuend/c-lokales/edelwehr-in-heidenreichstein_a842807",
+  "quelle": "meinbezirk.at",
+  "stand": "2014",
+  "beleg_ort": "Edelwehrteich in Heidenreichstein"
+ },
+ {
+  "osm_id": "w16757968",
+  "name": "Stierhübelteich",
+  "bezirk": "Gmünd",
+  "status": "offen",
+  "fischarten": [
+   "karpfen",
+   "bachforelle",
+   "schleie"
+  ],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "Karlstifter Hobbyfischer",
+  "abschnitt": "",
+  "hinweis": "Keine Angaben zu Karten oder Preisen. Fischarten laut Besatz 2011 (dazu nicht näher bestimmte Saiblinge). Schreibweise in der Quelle: Stierhüblteich.",
+  "beschreibung": "Teich bei Karlstift, von örtlichen Hobbyfischern besetzt.",
+  "url": "https://www.meinbezirk.at/gmuend/c-lokales/stierhueblteich-besetzt_a75081",
+  "quelle": "meinbezirk.at",
+  "stand": "2011",
+  "beleg_ort": "Stierhüblteich, Karlstift (Gemeinde Bad Großpertholz)"
+ },
+ {
+  "osm_id": "w121948666",
+  "name": "Mühlteich",
+  "bezirk": "Gmünd",
+  "status": "offen",
+  "fischarten": [
+   "hecht",
+   "karpfen",
+   "schleie"
+  ],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "Sportfischereiverein Eggern",
+  "abschnitt": "",
+  "hinweis": "Halbtages-, Tages-, Wochen- und Jahreskarten erwähnt, aber keine Verkaufsstelle und keine Preise; Angabe von 2010. Fischarten für die Vereinsteiche gemeinsam genannt.",
+  "beschreibung": "Teich des Fischereivereins in Eggern.",
+  "url": "https://www.meinbezirk.at/gmuend/c-lokales/der-fischereiverein-eggern-seit-1978-gibt-es-den-fischereiverein-eggern-das-ist-rekordverdaechtig_a18171",
+  "quelle": "meinbezirk.at",
+  "stand": "2010",
+  "beleg_ort": "Mühlteich des Vereins in Eggern, Bezirk Gmünd"
+ },
+ {
+  "osm_id": "w1466761095",
+  "name": "Thomasteich",
+  "bezirk": "Gmünd",
+  "status": "offen",
+  "fischarten": [
+   "hecht",
+   "karpfen",
+   "schleie"
+  ],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "Sportfischereiverein Eggern",
+  "abschnitt": "",
+  "hinweis": "Halbtages-, Tages-, Wochen- und Jahreskarten erwähnt, aber keine Verkaufsstelle und keine Preise; Angabe von 2010. Fischarten für die Vereinsteiche gemeinsam genannt.",
+  "beschreibung": "Teich des Fischereivereins in Eggern.",
+  "url": "https://www.meinbezirk.at/gmuend/c-lokales/der-fischereiverein-eggern-seit-1978-gibt-es-den-fischereiverein-eggern-das-ist-rekordverdaechtig_a18171",
+  "quelle": "meinbezirk.at",
+  "stand": "2010",
+  "beleg_ort": "Thomasteich des Vereins in Eggern, Bezirk Gmünd"
+ },
+ {
+  "osm_id": "r77229",
+  "name": "Ebersdorfer See",
+  "bezirk": "St. Pölten",
+  "status": "offen",
+  "fischarten": [
+   "karpfen",
+   "wels"
+  ],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "Fischereisportverein Ober-Grafendorf",
+  "abschnitt": "",
+  "hinweis": "Keine Angaben zu Karten oder Preisen.",
+  "beschreibung": "Badesee, an dem auch geangelt wird; Fischerhütte am Ufer.",
+  "url": "https://www.meinbezirk.at/pielachtal/c-leute/fischen-ist-fuer-mich-ruhe-pur_a2044645",
+  "quelle": "meinbezirk.at",
+  "stand": "2017",
+  "beleg_ort": "Ebersdorfer See in Ober-Grafendorf"
+ },
+ {
+  "osm_id": "w12151467",
+  "name": "Rinketeich",
+  "bezirk": "Mödling",
+  "status": "offen",
+  "fischarten": [
+   "karpfen"
+  ],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "SFV Ocean (Veranstalter eines Preisfischens)",
+  "abschnitt": "",
+  "hinweis": "Nur ein Preisfischen 2021 belegt; keine regulären Karten oder Preise, Bewirtschaftung nicht ausdrücklich genannt.",
+  "beschreibung": "Kleiner Teich in Guntramsdorf.",
+  "url": "https://www.meinbezirk.at/moedling/c-freizeit/1-wettkampf-preisfischen-am-rinke-teich_a4825864",
+  "quelle": "meinbezirk.at",
+  "stand": "2021",
+  "beleg_ort": "Rinke Teich in Guntramsdorf"
+ },
+ {
+  "osm_id": "w30515370",
+  "name": "Achtersee",
+  "bezirk": "Wiener Neustadt (Stadt)",
+  "status": "offen",
+  "fischarten": [
+   "karausche"
+  ],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "1. Wiener Neustädter Fischereiverein",
+  "abschnitt": "",
+  "hinweis": "Keine Angaben zu Karten oder Preisen. Karausche nur aus einem älteren Bericht über ein Fischsterben; laut Artikel 2026 niedriger Wasserstand und Sauerstoffmangel.",
+  "beschreibung": "Grundwassergespeister Baggersee in Wiener Neustadt.",
+  "url": "https://www.meinbezirk.at/tag/achtersee",
+  "quelle": "meinbezirk.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Achtersee in Wiener Neustadt"
+ },
+ {
+  "osm_id": "w62214524",
+  "name": "Schönauer Teich",
+  "bezirk": "Gmünd",
+  "status": "offen",
+  "fischarten": [
+   "aal"
+  ],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Nur ein Fang (Aal) und ein Fischereiklub (fischereiklub.at) erwähnt; keine Karten oder Preise.",
+  "beschreibung": "Teich bei Litschau.",
+  "url": "https://www.meinbezirk.at/gmuend/c-leute/petri-heil-an-werner-hoellerschmied-der-einen-103cm-aal-im-schoenauer-teich-litschau-gefangen-hat-naechste-veranstaltung-des-fischereiklubs-ist-das-herrensee-nachtfischen-am-1207-wwwfischereiklubat_a999060",
+  "quelle": "meinbezirk.at",
+  "stand": "2014",
+  "beleg_ort": "Schönauer Teich, Litschau"
+ },
+ {
+  "osm_id": "r2191737",
+  "name": "Geißbachteich",
+  "bezirk": "Gmünd",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "Fischereiverein Geißbachteich",
+  "abschnitt": "",
+  "hinweis": "Fischarten, Karten und Preise nicht belegt.",
+  "beschreibung": "Teich, an dem ein örtlicher Fischereiverein Kinderfischen anbietet.",
+  "url": "https://www.meinbezirk.at/gmuend/c-lokales/grosser-spass-beim-kinderfischen-am-geissbachteich_a7452889",
+  "quelle": "meinbezirk.at",
+  "stand": "2025",
+  "beleg_ort": "Geißbachteich, Verein aus Amaliendorf-Aalfang (Nachbargemeinde von Heidenreichstein; Zuordnung prüfen)"
+ },
+ {
+  "osm_id": null,
+  "name": "Teiche Theiß",
+  "bezirk": "Krems",
+  "status": "offen",
+  "fischarten": [
+   "aalrutte",
+   "aitel",
+   "bachforelle",
+   "barbe",
+   "flussbarsch",
+   "brachse",
+   "hecht",
+   "karpfen",
+   "nase",
+   "regenbogenforelle",
+   "rotauge",
+   "rotfeder",
+   "rapfen",
+   "schleie",
+   "wels",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte (Revier inkl. Teiche)",
+    "euro": 321
+   },
+   {
+    "art": "Jahreskarte Jugend",
+    "euro": 160
+   }
+  ],
+  "kartenverkauf": "VÖAFV-Verein Krems und Umgebung bzw. Verbandssekretariat, Lenaugasse 14, 1080 Wien",
+  "bewirtschafter": "VÖAFV, Verein Krems und Umgebung",
+  "abschnitt": "",
+  "hinweis": "Kein passender OSM-Eintrag in der Kandidatenliste, keine Koordinaten. Fischarten und Jahreskarte gelten für das gesamte Revier samt Donau; Tageskarten nur ohne Teiche.",
+  "beschreibung": "Teiche nahe dem Kremsfluss, Teil eines Donaureviers.",
+  "url": "https://www.fischundwasser.at/reviere/linke-donau-theiss-inkl-teiche-theiss/",
+  "quelle": "fischundwasser.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Teiche Theiß nahe Kremsfluss"
+ }
+]

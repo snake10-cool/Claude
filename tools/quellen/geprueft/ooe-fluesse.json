@@ -1443,15 +1443,24 @@
    "bachforelle",
    "regenbogenforelle"
   ],
-  "preise": [],
+  "preise": [
+   {
+    "art": "Jahreskarte (Mündung bis Fluss-km 8,54)",
+    "euro": 1250
+   },
+   {
+    "art": "Tageskarte (Mündung bis Fluss-km 6,6)",
+    "euro": 90
+   }
+  ],
   "kartenverkauf": "Tageskarten online; Jahreskarten beim Benediktinerstift Lambach",
   "bewirtschafter": "Benediktinerstift Lambach",
   "abschnitt": "Jahreskarte: Mündung in die Traun bis Fluss-km 8,54; Tageskarte: Mündung bis Fluss-km 6,6",
-  "hinweis": "Keine öffentlichen Preise gefunden. Nur Fliegenfischen, Saison von 1. April bis 30. November.",
+  "hinweis": "Preise laut Ansuchenformular 2027 des Stifts Lambach; die Tageskarte gilt nicht für die Gesamtstrecke. Schülerpreise auf Anfrage. Nur Fliegenfischen, Saison 2027 laut Stift von 1. April bis 31. Oktober.",
   "beschreibung": "Landschaftlich reizvoller Unterlauf, teils Schutzgebiet.",
-  "url": "https://www.salzkammergut.at/en/oesterreich-poi/detail/430029421/fishing-at-the-kroetzlteich-and-at-the-alm-lambach-abbey.html",
-  "quelle": "salzkammergut.at",
-  "stand": "abgerufen 12/2026",
+  "url": "https://www.stift-lambach.at/wp-content/uploads/2026/11/Ansuchen_Fischereilizenz_2027_ALM.pdf",
+  "quelle": "stift-lambach.at",
+  "stand": "2027",
   "beleg_ort": "Quelle: Stift Lambach, Alm von der Mündung in die Traun bis Haresau (Vorchdorf); laut Verbandsseite mündet die Alm bei Edt (Bezirk Wels-Land)"
  },
  {
@@ -2379,16 +2388,25 @@
    "schleie",
    "zander"
   ],
-  "preise": [],
+  "preise": [
+   {
+    "art": "Tageskarte Gäste",
+    "euro": 35
+   },
+   {
+    "art": "Tageskarte Mitglieder",
+    "euro": 25
+   }
+  ],
   "kartenverkauf": "Salzburger Sportfischerei-Verein (Ausgabestellen des Vereins)",
   "bewirtschafter": "Salzburger Sportfischerei-Verein",
   "abschnitt": "Untere Moosache: Wehr Bleimlachmühle bis zur Mündung in die Salzach (ca. 4,5 km)",
-  "hinweis": "Laut Verband gelten Fischarten und Fangmethoden wie an der Salzach Teil I. Die Artenliste steht auf der Seite Salzach (Teil I). Keine öffentlichen Preise gelesen.",
+  "hinweis": "Laut Verband gelten Fischarten und Fangmethoden wie an der Salzach Teil I. Die Artenliste steht auf der Seite Salzach (Teil I). Preise 2026 laut Salzburger Sportfischerei-Verein, zusätzlich ist die gesetzliche Fischerkarte nötig.",
   "beschreibung": "Unterlauf der Moosache mit ähnlichem Fischbestand wie die Salzach, dazu die Riedersbacher Lacken.",
-  "url": "https://www.lfvooe.at/reviere-und-gewaesser/salzach/",
-  "quelle": "lfvooe.at",
+  "url": "https://ssfv.at/gewaesser/untere-moosach",
+  "quelle": "ssfv.at",
   "stand": "2026",
-  "beleg_ort": "Quelle: Untere Moosache bis Salzachmündung beim Ort Riedersbach, Revier Salzach; OSM-Bach „Moosach“ in St. Pantaleon"
+  "beleg_ort": "Quelle: Untere Moosache bis Salzachmündung beim Ort Riedersbach, Revier Salzach; OSM-Bach „Moosach“ in St. Pantaleon; Preise und Gewässer auch auf der Vereinsseite „Untere Moosach“"
  },
  {
   "osm_id": "w29222993",

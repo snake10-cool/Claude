@@ -1,0 +1,235 @@
+[
+ {
+  "osm_id": "w59586166",
+  "name": "Schwechat",
+  "bezirk": "Bruck an der Leitha",
+  "status": "geprueft",
+  "fischarten": [
+   "aalrutte",
+   "aitel",
+   "bachforelle",
+   "barbe",
+   "flussbarsch",
+   "brachse",
+   "hecht",
+   "karpfen",
+   "laube",
+   "nase",
+   "regenbogenforelle",
+   "rotauge",
+   "rapfen",
+   "schleie",
+   "wels",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte",
+    "euro": 231
+   }
+  ],
+  "kartenverkauf": "VÖAFV, Lenaugasse 14, 1080 Wien",
+  "bewirtschafter": "Verband Österreichischer Arbeiter-Fischerei-Vereine (VÖAFV)",
+  "abschnitt": "Revier Schwechatbach: ab der Kanzelmühle in Lanzendorf flussabwärts bis zur Donau, samt Werkskanälen, Zurinnen und Altarmen",
+  "hinweis": "Begrenzte Lizenzzahl. Kein öffentlicher Tageskartenpreis gefunden. Linkes Ufer unterhalb der Zainethbrücke ausgenommen.",
+  "beschreibung": "Unterlauf der Schwechat vom Forellenwasser bis zu den Auen an der Donaumündung.",
+  "url": "https://www.fischundwasser.at/reviere/schwechatbach/",
+  "quelle": "fischundwasser.at, noe-lfv.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Quelle nennt Lanzendorf und Schwechat (Bezirk Bruck an der Leitha)"
+ },
+ {
+  "osm_id": "w26927481",
+  "name": "Schwechater Werksbach",
+  "bezirk": "Bruck an der Leitha",
+  "status": "geprueft",
+  "fischarten": [
+   "aalrutte",
+   "aitel",
+   "bachforelle",
+   "barbe",
+   "flussbarsch",
+   "brachse",
+   "hecht",
+   "karpfen",
+   "laube",
+   "nase",
+   "regenbogenforelle",
+   "rotauge",
+   "rapfen",
+   "schleie",
+   "wels",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte",
+    "euro": 231
+   }
+  ],
+  "kartenverkauf": "VÖAFV, Lenaugasse 14, 1080 Wien",
+  "bewirtschafter": "Verband Österreichischer Arbeiter-Fischerei-Vereine (VÖAFV)",
+  "abschnitt": "Revier Schwechatbach: ab der Kanzelmühle in Lanzendorf flussabwärts bis zur Donau, samt Werkskanälen, Zurinnen und Altarmen",
+  "hinweis": "Die Quelle zählt alle Werkskanäle im Revierbereich mit, nennt diesen Werksbach aber nicht namentlich.",
+  "beschreibung": "Werksbach im Bereich des VÖAFV-Reviers an der unteren Schwechat.",
+  "url": "https://www.fischundwasser.at/reviere/schwechatbach/",
+  "quelle": "fischundwasser.at, noe-lfv.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Quelle nennt Lanzendorf und Schwechat (Bezirk Bruck an der Leitha)"
+ },
+ {
+  "osm_id": "w469076951",
+  "name": "Kamp",
+  "bezirk": "Zwettl",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle"
+  ],
+  "preise": [],
+  "kartenverkauf": "Fischereigesellschaft Rappottenstein (Tages- und Jahreslizenzen, Kontakt über noe-lfv.at)",
+  "bewirtschafter": "Fischereigesellschaft Rappottenstein",
+  "abschnitt": "Großer Kamp II/1: von Ritterkamp (Brücke B124) bis zum Feuranzer Steg, rund 11 km",
+  "hinweis": "Keine öffentlichen Preise gefunden. Saison 1. April bis 15. September, nur Fliege oder Kunstköder mit Einzelhaken ohne Widerhaken.",
+  "beschreibung": "Forellenstrecke des oberen Kamp bei Rappottenstein.",
+  "url": "https://www.noe-lfv.at/angelplaetze.php",
+  "quelle": "noe-lfv.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Verband nennt Rappottenstein, Groß Gerungs, Arbesbach und Zwettl"
+ },
+ {
+  "osm_id": "w50464206",
+  "name": "Kamp",
+  "bezirk": "Zwettl",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "hecht",
+   "flussbarsch",
+   "karpfen",
+   "schleie",
+   "regenbogenforelle",
+   "reinanke"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 41
+   },
+   {
+    "art": "Wochenkarte",
+    "euro": 103
+   },
+   {
+    "art": "Monatskarte",
+    "euro": 242
+   }
+  ],
+  "kartenverkauf": "Verkaufsstellen rund um den Stausee, u. a. beim Bootsverleih in Krumau am Kamp",
+  "bewirtschafter": "Österreichische Fischereigesellschaft gegr. 1880 (ÖFG)",
+  "abschnitt": "Revier Stausee Thurnberg: vom E-Werk oberhalb von Krumau bis zur Einmündung des Töbernitzbachs in Wegscheid",
+  "hinweis": "Preise laut ÖFG-Preisliste 2027. Die Quelle nennt Maränen (hier als Reinanke geführt) und Weißfische ohne Artangabe. Bezirkszugehörigkeit des Abschnitts bitte per Geometrie prüfen: Krumau liegt im Bezirk Krems.",
+  "beschreibung": "Fjordartiges Revier mit Stausee und Fließstrecken; im Fluss vor allem Bachforellen, im See starke Hechte.",
+  "url": "https://www.oefg1880.at/reviere/raub-und-friedfischreviere/stausee-thurnberg/",
+  "quelle": "oefg1880.at (Revierseite, Preisliste 2027)",
+  "stand": "2027",
+  "beleg_ort": "Quelle nennt Krumau und Wegscheid am Kamp; OSM-Eintrag Pölla"
+ },
+ {
+  "osm_id": "w702103230",
+  "name": "Unrechttraisen",
+  "bezirk": "Lilienfeld",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "regenbogenforelle",
+   "aesche"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte",
+    "euro": 920
+   },
+   {
+    "art": "Tageskarte",
+    "euro": 105
+   }
+  ],
+  "kartenverkauf": "Tageskarten: Monster-Fish, Kranzbichlerstraße 39-41, St. Pölten; Klejch Fly Fishing, Thaliastraße 112, 1160 Wien",
+  "bewirtschafter": "Österreichische Fischereigesellschaft gegr. 1880 (ÖFG)",
+  "abschnitt": "Unrechttraisen B I/1 und B I/2: Brücke beim Gasthof Pirkfellner in St. Aegyd am Neuwalde bis rund 150 m unter die Mündung des Andersbachs bei Furthof (Hohenberg), rund 12 km",
+  "hinweis": "ÖFG-Jahreskarten nur für Mitglieder, Tageskartenpreise hier für Nichtmitglieder. Tageskarten 16. März bis 30. November, begrenzte Zahl. Nur Fliegenrute. Alle Nebenbäche sind Schongebiet.",
+  "beschreibung": "Gut begehbarer Forellenbach im oberen Traisental mit starkem natürlichem Bachforellenbestand.",
+  "url": "https://www.oefg1880.at/reviere/salmoniden-reviere/unrecht-traisen/",
+  "quelle": "oefg1880.at (Revierseite, Preisliste 2027, Fischereiordnung 2027)",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Quelle und Revierkarte nennen St. Aegyd am Neuwalde und Hohenberg; beide stehen beim OSM-Eintrag"
+ },
+ {
+  "osm_id": "w30534611",
+  "name": "Kamp",
+  "bezirk": "Tulln",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Großer Kamp I/11 (Forstverwaltung Grafenegg, ab oberhalb der Kampbrücke Jettsdorf bis Grafenwörth/St. Johann): Verband nennt nur 'typische Fischarten der Barbenregion', keine Arten.",
+  "beschreibung": "",
+  "url": "https://www.noe-lfv.at/angelplaetze.php",
+  "quelle": "noe-lfv.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": ""
+ },
+ {
+  "osm_id": "w7601186",
+  "name": "Große Tulln",
+  "bezirk": "Tulln",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Die Stadt Tulln nennt die Große Tulln als Teil der Lizenz (Revier Donau I/1, Mündung). Fischarten für dieses Gewässer und aktuelle Preise nicht belegt.",
+  "beschreibung": "",
+  "url": "https://www.tulln.at/en/experience/nature-exercise/sports/fishing-1",
+  "quelle": "tulln.at (nur Suchergebnis)",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": ""
+ },
+ {
+  "osm_id": "w185324419",
+  "name": "Seebach",
+  "bezirk": "Scheibbs",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Revier Seebach B I/10 ist laut Verband als 'Lunzer See' beschrieben; ob der Bachlauf dazugehört, ist nicht belegt.",
+  "beschreibung": "",
+  "url": "https://www.noe-lfv.at/angelplaetze.php",
+  "quelle": "noe-lfv.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": ""
+ },
+ {
+  "osm_id": "w268231956",
+  "name": "Mühlbach",
+  "bezirk": "St. Pölten",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "ÖFG-Revier Traisen-Einöd umfasst Werkskanäle zwischen Herzogenburg und Traismauer; der Mühlbach wird nicht namentlich genannt.",
+  "beschreibung": "",
+  "url": "https://www.oefg1880.at/reviere/salmoniden-reviere/traisen-einoed/",
+  "quelle": "oefg1880.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": ""
+ }
+]

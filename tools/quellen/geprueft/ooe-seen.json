@@ -10,7 +10,6 @@
    "brachse",
    "flussbarsch",
    "hecht",
-   "karpfen",
    "reinanke",
    "rotauge",
    "rotfeder",
@@ -25,7 +24,7 @@
    "russnase"
   ],
   "preise": [],
-  "kartenverkauf": "Turmöl Seestüberl (Nußdorf am Attersee); Charly's Angelbedarf (Vöcklamarkt); SAB (Vöcklabruck, Gmundner Straße 75)",
+  "kartenverkauf": "Turmöl Seestüberl (Nußdorf am Attersee); Charly's Angelbedarf (Vöcklamarkt)",
   "bewirtschafter": "Fischereirevier Attersee",
   "abschnitt": "",
   "hinweis": "Keine öffentlichen Preise auf den gelesenen Seiten. Lizenz nur mit OÖ Jahresfischerkarte; die Gastfischerkarte gilt am Attersee nicht. Saison laut Tourismusseite meist 1. April bis 20. November.",
@@ -33,7 +32,7 @@
   "url": "https://attersee-attergau.salzkammergut.at/erleben/sport-und-gesundheit/wassersport/fischen/artikel/detail/2867/fischen-am-attersee.html",
   "quelle": "attersee-attergau.salzkammergut.at",
   "stand": "abgerufen 12/2026",
-  "beleg_ort": "Attersee, Ausgabestelle in Nußdorf am Attersee; Fischarten laut Schwesterseite „Fischarten im Attersee“, ergänzt um lfvooe.at"
+  "beleg_ort": "Attersee, Ausgabestelle in Nußdorf am Attersee; Fischarten laut Schwesterseite „Fischarten im Attersee“, Reinanke laut Bundesforste-Teilbericht „Attersee“ (bundesforste.at, Daten 2009)"
  },
  {
   "osm_id": "w3868930",
@@ -58,7 +57,6 @@
    "kaulbarsch",
    "elritze",
    "koppe",
-   "schmerle",
    "wels"
   ],
   "preise": [
@@ -103,11 +101,11 @@
   "bewirtschafter": "Bewirtschaftergemeinschaft Mondsee (Fischereirevier Mondsee); Fischereiverein Mondsee",
   "abschnitt": "",
   "hinweis": "Preise 2026. Tages-, Zweitages- und Wochenkarte erst ab 1. Juni. Zusätzlich OÖ Jahresfischerkarte (32 €) oder Gastfischerkarte (20 €, 3 Wochen) nötig. Laut Tourismusseite dürfen Saiblinge nicht entnommen werden, höchstens 4 Reinanken pro Tag.",
-  "beschreibung": "Warmer Salzkammergutsee mit großer Artenvielfalt, von Reinanke und Seesaibling bis Zander und Karpfen.",
+  "beschreibung": "Salzkammergutsee mit großer Artenvielfalt, von Reinanke und Seesaibling bis Zander und Karpfen.",
   "url": "https://www.mondseefischer.at/angelfischerei/mondsee-lizenzpreise/",
   "quelle": "mondseefischer.at",
   "stand": "2026",
-  "beleg_ort": "Fischereiverein Mondsee, Ausgabestellen in Mondsee und Loibichl"
+  "beleg_ort": "Fischereiverein Mondsee, Ausgabestellen in Mondsee und Loibichl; Fischarten laut Vereinsseite „Situation der Fischerei am Mondsee“"
  },
  {
   "osm_id": "r21485",
@@ -148,14 +146,14 @@
    }
   ],
   "kartenverkauf": "Fischerei Struger (Bad Goisern); Angelgeräte Sams (Bad Ischl)",
-  "bewirtschafter": "Österreichische Bundesforste, Forstbetrieb Inneres Salzkammergut (Bad Goisern)",
+  "bewirtschafter": "Österreichische Bundesforste",
   "abschnitt": "",
-  "hinweis": "Zusätzlich Lizenzbuch 25 € einmal pro Jahr. Saison ab 1. Mai; Ende laut Tourismusseite 15. November, laut Bundesforsten 30. November. Höchstens 3 Salmoniden (davon 2 Reinanken) und 5 Aalrutten pro Tag; Sperrgebiete beachten. Fischen vom Boot laut Bundesforsten nicht erlaubt.",
+  "hinweis": "Zusätzlich Lizenzbuch 25 € einmal pro Jahr. Saison laut Tourismusseite 1. Mai bis 15. November. Höchstens 3 Salmoniden (davon 2 Reinanken) und 5 Aalrutten pro Tag; Sperrgebiete beachten.",
   "beschreibung": "Tiefer, fjordartiger Alpensee am Dachstein, bekannt für seinen guten Reinankenbestand.",
   "url": "https://www.salzkammergut.at/oesterreich-poi/detail/200471/fischen-im-hallstaettersee.html",
   "quelle": "salzkammergut.at",
   "stand": "abgerufen 12/2026",
-  "beleg_ort": "See mit den Gemeinden Bad Goisern, Obertraun und Hallstatt; Bundesforste-Seite nennt 47.5786/13.6612, passt zu Hallstatt"
+  "beleg_ort": "See mit den Gemeinden Bad Goisern, Obertraun und Hallstatt; Seeforelle laut lfvooe.at, Regenbogenforelle laut Angebotsseite der Bundesforste"
  },
  {
   "osm_id": "w3868873",
@@ -194,12 +192,12 @@
   "kartenverkauf": "Trafik (Zell am Moos); Campingplatz Maier (Zell am Moos); SAB (Vöcklabruck, Gmundner Straße 75)",
   "bewirtschafter": "Fischereirevier Zeller-(Irr-)See",
   "abschnitt": "",
-  "hinweis": "Preise für Nichtmitglieder laut Tourismusseite ohne Jahresangabe, Änderungen vorbehalten; der hohe Tagespreis sollte vor dem Kauf bei der Ausgabestelle bestätigt werden. Höchstens 3 Ruten; Maräne (Reinanke) vom 1. November bis 31. Jänner geschont. Fischarten laut LFV (Stand 2022).",
-  "beschreibung": "Rund 347 ha großer, warmer Moorsee, beliebt für Karpfen, Hecht und Zander.",
+  "hinweis": "Preise für Nichtmitglieder laut Tourismusseite ohne Jahresangabe, Änderungen vorbehalten. Achtung: Die LFV-Seite (Stand 2022) nennt nur 25 € pro Tag und 70 € pro Woche; Preis vor dem Kauf bei der Ausgabestelle bestätigen. Höchstens 3 Ruten; Maräne (Reinanke) vom 1. November bis 31. Jänner geschont. Fischarten laut LFV (Stand 2022).",
+  "beschreibung": "Rund 350 ha großer Voralpensee unter Naturschutz mit Karpfen, Hecht, Zander und Reinanke.",
   "url": "https://mondsee.salzkammergut.at/erleben/sommer/fischen/artikel/detail/8944/linzenzausgabestelle-fischen-irrsee-salzkammergut.html",
   "quelle": "mondsee.salzkammergut.at",
   "stand": "abgerufen 12/2026",
-  "beleg_ort": "Irrsee, Ausgabestellen in Zell am Moos"
+  "beleg_ort": "Irrsee, Ausgabestellen in Zell am Moos; SAB als Kontakt laut Seite „Fischen am Irrsee“ (salzkammergut.at)"
  },
  {
   "osm_id": "w3868954",
@@ -316,7 +314,7 @@
     "euro": 285
    }
   ],
-  "kartenverkauf": "Fischereiverein Salzkammergut (VÖAFV); Fish On Fischereifachhandel (Lambach)",
+  "kartenverkauf": "Fischereiverein Salzkammergut (VÖAFV)",
   "bewirtschafter": "VÖAFV, betreuender Verein Salzkammergut",
   "abschnitt": "",
   "hinweis": "Tageskarten vom 16. April bis 30. November. Zum Revier gehört auch der Langbathbach bis zum Gasthof Zur Kreh; der Zufluss vom Hinteren See ist gesperrt.",
@@ -505,7 +503,7 @@
   "url": "https://www.lfvooe.at/reviere-und-gewaesser/rohrbach/stausee-neufelden/",
   "quelle": "lfvooe.at",
   "stand": "2025",
-  "beleg_ort": "LFV und Tourismusseite nennen den Stausee Neufelden bei Langhalsen; passt zu „Stausee Langhalsen“, Neufelden"
+  "beleg_ort": "LFV nennt den Stausee Neufelden bei Langhalsen; passt zu „Stausee Langhalsen“, Neufelden"
  },
  {
   "osm_id": "w26693916",
@@ -570,7 +568,7 @@
   "kartenverkauf": "Anglershop Aschach (Aschach an der Donau); Angelsport Plöckinger (Hartkirchen)",
   "bewirtschafter": "",
   "abschnitt": "",
-  "hinweis": "Tages- und Jahreskarten, Preis nur auf Anfrage. Fischarten aus den Fangbestimmungen, dort auch Forellen ohne genaue Art. 2 Ruten; Raubfischangeln von Februar bis Mai verboten; nur vom Ufer; Biotopbereiche gesperrt.",
+  "hinweis": "Tages- und Jahreskarten, Preis nur auf Anfrage. Fischarten aus den Fangbestimmungen, dort auch Forellen ohne genaue Art. 2 Ruten; Spinnfischen und Köderfische von Februar bis Mai verboten; nur vom Ufer; Biotopbereiche gesperrt.",
   "beschreibung": "Badesee III (Wasserskilift) in Feldkirchen, fast ganzjährig befischbar, Nachtfischen außer im Mai erlaubt.",
   "url": "https://www.oberoesterreich.at/oesterreich-poi/detail/430033053/fischen-in-der-gemeinde-feldkirchen-an-der-donau.html",
   "quelle": "oberoesterreich.at",
@@ -592,7 +590,7 @@
   "kartenverkauf": "Anglershop Aschach (Aschach an der Donau); Angelsport Plöckinger (Hartkirchen)",
   "bewirtschafter": "",
   "abschnitt": "",
-  "hinweis": "Tages- und Jahreskarten, Preis nur auf Anfrage. Fischarten aus den Fangbestimmungen, dort auch Forellen ohne genaue Art. 2 Ruten; Raubfischangeln von Februar bis Mai verboten; nur vom Ufer; Biotopbereiche gesperrt.",
+  "hinweis": "Tages- und Jahreskarten, Preis nur auf Anfrage. Fischarten aus den Fangbestimmungen, dort auch Forellen ohne genaue Art. 2 Ruten; Spinnfischen und Köderfische von Februar bis Mai verboten; nur vom Ufer; Biotopbereiche gesperrt.",
   "beschreibung": "Badesee IV (Surfsee) in Feldkirchen, fast ganzjährig befischbar, Nachtfischen außer im Mai erlaubt.",
   "url": "https://www.oberoesterreich.at/oesterreich-poi/detail/430033053/fischen-in-der-gemeinde-feldkirchen-an-der-donau.html",
   "quelle": "oberoesterreich.at",
@@ -808,7 +806,7 @@
   "bewirtschafter": "",
   "abschnitt": "",
   "hinweis": "Keine aktuellen öffentlichen Preise gefunden. Tageskarte nur als Friedfischkarte von Juni bis September.",
-  "beschreibung": "Etwa 10 ha großer Badesee südwestlich von Traun.",
+  "beschreibung": "Etwa 10 ha großer Grundwassersee südwestlich von Traun.",
   "url": "https://www.lfvooe.at/reviere-und-gewaesser/traun-linz/oedtsee-bei-traun/",
   "quelle": "lfvooe.at",
   "stand": "2023",
@@ -818,7 +816,7 @@
   "osm_id": "r4633494",
   "name": "Nussensee",
   "bezirk": "Gmunden",
-  "status": "geprueft",
+  "status": "offen",
   "fischarten": [
    "bachforelle",
    "hecht",
@@ -829,10 +827,10 @@
    "seesaibling"
   ],
   "preise": [],
-  "kartenverkauf": "Fischerclub Nussensee – Bad Ischl",
+  "kartenverkauf": "",
   "bewirtschafter": "Fischerclub Nussensee – Bad Ischl",
   "abschnitt": "",
-  "hinweis": "Keine aktuellen öffentlichen Preise gefunden. Achtung: Laut Wikipedia seit 26. Juli 2026 wegen Munitionsfunden behördlich gesperrt. Vor dem Besuch beim Club nachfragen.",
+  "hinweis": "Keine Verkaufsstelle und keine Preise auf der gelesenen Seite. Laut Wikipedia im Sommer 2026 stark abgesunken und seit 26. Juli 2026 wegen Munitionsfunden behördlich gesperrt.",
   "beschreibung": "Kleiner Waldsee westlich von Bad Ischl mit Reinanke, Seesaibling und Hecht.",
   "url": "https://www.lfvooe.at/reviere-und-gewaesser/oberes-salzkammergut/nussensee/",
   "quelle": "lfvooe.at",
@@ -912,10 +910,10 @@
   ],
   "preise": [],
   "kartenverkauf": "Trafik Ulrichsberg; Mühlfunviertel am Urlsee; Fischerhütte am See (Sonn- und Feiertag früh)",
-  "bewirtschafter": "Anglerzentrum Böhmerwald",
+  "bewirtschafter": "",
   "abschnitt": "",
   "hinweis": "Keine aktuellen öffentlichen Preise gefunden. Saison 1. April bis 31. Oktober, mit Tageskarte nur bei Tageslicht.",
-  "beschreibung": "Badesee am Fuß des Hochficht mit Karpfen und Zander.",
+  "beschreibung": "Rund 6 ha großer See bei Klaffer am Hochficht mit Karpfen und Zander, ohne Badebetrieb.",
   "url": "https://www.lfvooe.at/reviere-und-gewaesser/rohrbach/urlsee-bei-klaffer-am-hochficht/",
   "quelle": "lfvooe.at",
   "stand": "2024",
@@ -994,10 +992,10 @@
    }
   ],
   "kartenverkauf": "Anglerwelt Wels (Eferdinger Straße 8)",
-  "bewirtschafter": "ASKÖ Fischerklub Wikinger Stadt Traun",
+  "bewirtschafter": "",
   "abschnitt": "",
   "hinweis": "Mit der Tageskarte ist Raubfischangeln nicht erlaubt.",
-  "beschreibung": "Rund 3,5 ha großer Vereinsteich bei Marchtrenk mit vielen Karpfenarten.",
+  "beschreibung": "Rund 2,7 ha großer Teich bei Marchtrenk mit Friedfischen und Raubfischen.",
   "url": "https://www.lfvooe.at/reviere-und-gewaesser/untere-traun-wels/aumayrteich-bei-marchtrenk/",
   "quelle": "lfvooe.at",
   "stand": "2025",
@@ -1019,7 +1017,7 @@
   "kartenverkauf": "Erwin's Metzgerei (Tarsdorf 126)",
   "bewirtschafter": "Coloradosee Tarsdorf",
   "abschnitt": "",
-  "hinweis": "Keine aktuellen öffentlichen Preise gefunden. 3 Forellen pro Tageskarte; Setzkescher und Karpfensack verboten; Reservierung empfohlen.",
+  "hinweis": "Keine aktuellen öffentlichen Preise gefunden. 3 Forellen pro Tageskarte; Setzkescher und Karpfensack verboten.",
   "beschreibung": "Gepflegter Angelsee im Innviertel mit Forellen und großen Karpfen.",
   "url": "https://www.lfvooe.at/reviere-und-gewaesser/salzach/coloradosee-tarsdorf/",
   "quelle": "lfvooe.at",
@@ -1129,12 +1127,12 @@
   "kartenverkauf": "Marktgemeinde Liebenau; Moortreff am Teich; Moserwirt (Unterweißenbach); Ulli's Tankstelle",
   "bewirtschafter": "Marktgemeinde Liebenau",
   "abschnitt": "",
-  "hinweis": "Saison ab 1. Mai; Ende laut Fischereiverband 31. Oktober, laut Tourismusseite September. 5 Fische pro Tag.",
-  "beschreibung": "Moorteich neben dem Tanner Moor, rund 2 ha groß und bis 8 m tief.",
+  "hinweis": "Saison 1. Mai bis 31. Oktober, 4 Fische pro Fischerkarte.",
+  "beschreibung": "Rund 2 ha großer Teich bei Liebenau, bis 8 m tief.",
   "url": "https://www.lfvooe.at/reviere-und-gewaesser/naarn-koenigswiesen/rubener-teich/",
   "quelle": "lfvooe.at",
   "stand": "2026",
-  "beleg_ort": "LFV und Tourismusseite: Rubener Teich, Geierschlag, Liebenau"
+  "beleg_ort": "LFV: Rubener Teich bei Liebenau, Ausgabestellen in Liebenau"
  },
  {
   "osm_id": "w104022170",
@@ -1204,7 +1202,7 @@
   "osm_id": "w24465394",
   "name": "Stadtgutteich",
   "bezirk": "Steyr",
-  "status": "geprueft",
+  "status": "offen",
   "fischarten": [
    "aal",
    "brachse",
@@ -1215,10 +1213,10 @@
    "zander"
   ],
   "preise": [],
-  "kartenverkauf": "ASV Steyr 1923",
+  "kartenverkauf": "",
   "bewirtschafter": "ASV Steyr 1923",
   "abschnitt": "",
-  "hinweis": "Keine aktuellen öffentlichen Preise gefunden. Höchstens 8 Fische pro Tag. Angabe gilt für die drei Stadtgutteiche.",
+  "hinweis": "Verkaufsstelle und Preise auf der LFV-Seite (Stand 2018) nicht genannt. Laut tips.at (5. August 2026) trockneten die Stadtgutteiche aus und wurden abgefischt; aktueller Zustand unbekannt.",
   "beschreibung": "Einer der Stadtgutteiche am Stadtrand von Steyr Richtung Dietach.",
   "url": "https://www.lfvooe.at/reviere-und-gewaesser/enns-steyr/stadtgutteiche/",
   "quelle": "lfvooe.at",
@@ -1404,11 +1402,11 @@
   "bewirtschafter": "Camping Obermayr, Elisabethsee",
   "abschnitt": "",
   "hinweis": "Während des Badebetriebs nur von 6 bis 10 Uhr und ab 18 Uhr. Laut Quelle auch Forellen und Saiblinge, ohne genaue Art.",
-  "beschreibung": "Warmer Badesee neben dem Klauser Stausee, von diesem nur durch einen Damm getrennt.",
+  "beschreibung": "Badesee in Kniewas in der Region Pyhrn-Priel, mit eingeschränkter Angelzeit während des Badebetriebs.",
   "url": "https://www.oberoesterreich.at/oesterreich-poi/detail/430001544/angeln-am-elisabethsee.html",
   "quelle": "oberoesterreich.at",
   "stand": "abgerufen 12/2026",
-  "beleg_ort": "Tourismusseite: Kniewas, St. Pankraz; tips.at: neben dem Klauser Stausee, nur durch einen Damm getrennt. OSM ordnet ihn der Nachbargemeinde Klaus zu"
+  "beleg_ort": "Tourismusseite: Kniewas, St. Pankraz. OSM ordnet ihn der Nachbargemeinde Klaus zu"
  },
  {
   "osm_id": "w30359720",
@@ -1451,8 +1449,8 @@
   "kartenverkauf": "Weitgasser (Leonding); Fischereiverein Unteres Mühlviertel",
   "bewirtschafter": "Fischereiverein Unteres Mühlviertel",
   "abschnitt": "",
-  "hinweis": "Keine aktuellen öffentlichen Preise gefunden. Im April nur Karpfen, sonst Juni bis 31. Oktober. Zufahrt zu den Teichen verboten, Parkplatz am Imbiss Rosenhof.",
-  "beschreibung": "Mooriger ehemaliger Schwemmteich beim Schloss Rosenhof, auch als Badeteich genutzt.",
+  "hinweis": "Keine aktuellen öffentlichen Preise gefunden. Im April nur Karpfen, sonst Juni bis 31. Oktober.",
+  "beschreibung": "Ehemaliger Schwemmteich beim Schloss Rosenhof, auch als Badeteich genutzt.",
   "url": "https://www.lfvooe.at/reviere-und-gewaesser/freistadt/kleiner-rosenhoferteich/",
   "quelle": "lfvooe.at",
   "stand": "2021",
@@ -2089,7 +2087,7 @@
   "osm_id": "w25843636",
   "name": "Prameter Badesee",
   "bezirk": "Ried",
-  "status": "geprueft",
+  "status": "offen",
   "fischarten": [
    "karpfen",
    "hecht",
@@ -2101,10 +2099,10 @@
    "graskarpfen"
   ],
   "preise": [],
-  "kartenverkauf": "Gemeindeamt Pramet",
+  "kartenverkauf": "",
   "bewirtschafter": "Gemeinde Pramet (Ansprechstelle)",
   "abschnitt": "",
-  "hinweis": "Keine Preise auf der Seite angegeben. Saison 1. April bis 30. November. Laut Quelle auch Forellen, ohne genaue Art.",
+  "hinweis": "Keine Kartenverkaufsstelle und keine Preise auf der Seite angegeben (Gemeindeamt nur als Kontakt). Saison 1. April bis 30. November. Laut Quelle auch Forellen, ohne genaue Art.",
   "beschreibung": "Badesee der Gemeinde Pramet mit gemischtem Besatz von Karpfen bis Wels.",
   "url": "https://www.oberoesterreich.at/oesterreich-poi/detail/200611/angel-badesee.html",
   "quelle": "oberoesterreich.at",

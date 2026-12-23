@@ -1,0 +1,185 @@
+[
+ {
+  "osm_id": "w30533246",
+  "name": "Ödensee",
+  "bezirk": "Liezen",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "regenbogenforelle",
+   "karpfen",
+   "hecht"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte Spinnfischen Erwachsene",
+    "euro": 35
+   },
+   {
+    "art": "Tageskarte Jugend 6-14",
+    "euro": 15
+   },
+   {
+    "art": "3-Tageskarte Erwachsene",
+    "euro": 80
+   },
+   {
+    "art": "Saisonkarte Erwachsene",
+    "euro": 350
+   }
+  ],
+  "kartenverkauf": "Tages- und 3-Tageskarten online über hejfish, Tageskarten ausnahmsweise am See (Aufseher oder Kohlröserlhütte, 15 % Zuschlag); Saisonkarten beim örtlichen Kartenausgeber laut Preisliste",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Saison 1. Mai bis 15. September, Entnahme 3 Fische; Fischerkarte oder Gastkarte Steiermark nötig. Die Fischereiordnung nennt auch Saiblinge (Art nicht angegeben). Preise 2026: https://www.steiermark.com/download/asset?id=6333407",
+  "beschreibung": "Waldumrandeter Moorsee zwischen Bad Aussee und Bad Mitterndorf. Gefischt wird mit Blinker oder natürlichen Ködern, lebende Köderfische sind verboten.",
+  "url": "https://www.steiermark.com/de/Ausseerland-Salzkammergut/Urlaub-planen/Ausflugsziele/Fischen-am-Oedensee_isd_3419881",
+  "quelle": "steiermark.com",
+  "stand": "2026",
+  "beleg_ort": "steiermark.com: Ödensee zwischen Bad Aussee und Bad Mitterndorf, rund 20 ha."
+ },
+ {
+  "osm_id": "w42158393",
+  "name": "Winzendorfer Teiche (Terler-Teiche)",
+  "bezirk": "Hartberg-Fürstenfeld",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "wels",
+   "graskarpfen",
+   "schleie",
+   "zander",
+   "hecht"
+  ],
+  "preise": [],
+  "kartenverkauf": "Angelzentrum Terler, Winzendorf 36, Pöllau",
+  "bewirtschafter": "Angelzentrum Terler",
+  "abschnitt": "",
+  "hinweis": "Keine Preise auf der gelesenen Seite; dort werden außerdem Störe und Kois genannt. www.angeln-winzendorf.at",
+  "beschreibung": "Alte Teichanlage mit rund 5 ha bei Pöllau, befischbar von Ende März bis Mitte November. Am Wasser gibt es Unterkünfte und Zeltplätze.",
+  "url": "https://www.steiermark.com/de/Oststeiermark/Urlaub-planen/Ausflugsziele/Fischen-Winzendorfer-Teiche_isd_303818",
+  "quelle": "steiermark.com",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "steiermark.com: Winzendorfer Teiche, Winzendorf, 8225 Pöllau (Angelzentrum Terler)."
+ },
+ {
+  "osm_id": "w30564510",
+  "name": "Grafenteich",
+  "bezirk": "Voitsberg",
+  "status": "geprueft",
+  "fischarten": [
+   "zander",
+   "hecht",
+   "karpfen",
+   "schleie",
+   "hausen"
+  ],
+  "preise": [],
+  "kartenverkauf": "Fischerverein Preschan (Karten für Tagesgäste und Mitglieder), Grafenteich, Voitsberg",
+  "bewirtschafter": "Fischerverein Preschan",
+  "abschnitt": "",
+  "hinweis": "Preisliste nur auf der Vereinsseite verlinkt, dort nicht gelesen. Auch Koi, Löffel- und Belugastör (hier als Hausen) genannt.",
+  "beschreibung": "2,5 ha großer, bis 5 m tiefer Teich unterhalb von Schloss Greißenegg in Voitsberg mit Gastwirtschaft am Ufer.",
+  "url": "https://www.steiermark.com/de/Region-Graz/Region/Kultur-und-Ausflugsziele/Ausflugsziele/Fischerparadies-Grafenteich-Fischerverein-Preschan_isd_294155",
+  "quelle": "steiermark.com",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "steiermark.com: Grafenteich in Voitsberg, am Fuß des Schlosses Greißenegg."
+ },
+ {
+  "osm_id": "r15066386",
+  "name": "Fischteich Passail",
+  "bezirk": "Weiz",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "schleie",
+   "zander"
+  ],
+  "preise": [],
+  "kartenverkauf": "Fischverein Passail, Fischteichweg, Passail",
+  "bewirtschafter": "Fischverein Passail",
+  "abschnitt": "",
+  "hinweis": "Keine Preise auf der Seite (Auskunft bei der Marktgemeinde Passail). Laut Seite ist keine BH-Fischerkarte nötig.",
+  "beschreibung": "Kleiner, ruhig gelegener Teich in Passail mit Quellwasser, befischbar etwa von April bis Oktober.",
+  "url": "https://www.steiermark.com/en/Oststeiermark/Plan-your-holiday/Excursion-destinations/Fishing-at-the-Fischteich-Passail_isd_6076103",
+  "quelle": "steiermark.com",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "steiermark.com: Fischteich in Passail (0,5 ha, Fischteichweg, 8162 Passail)."
+ },
+ {
+  "osm_id": "w1119850508",
+  "name": "Teichalmsee",
+  "bezirk": "Weiz",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "regenbogenforelle"
+  ],
+  "preise": [],
+  "kartenverkauf": "Almgasthof Hotel Teichwirt, Teichalm 41 (auch Gästekarten)",
+  "bewirtschafter": "Almgasthof Hotel Teichwirt (Auskunft)",
+  "abschnitt": "",
+  "hinweis": "BH-Fischerkarte oder Gastkarte nötig; keine Preise auf der Seite. Auch Saiblinge genannt (Art nicht angegeben).",
+  "beschreibung": "Bergsee mit rund 5,5 ha auf der Teichalm, in dem vor allem Forellen und Saiblinge schwimmen.",
+  "url": "https://www.steiermark.com/de/Oststeiermark/Urlaub-planen/Ausflugsziele/Angeln-am-Fischteich-Teichalm_isd_6076130",
+  "quelle": "steiermark.com",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "steiermark.com: Teichalmsee, Gemeinde Fladnitz an der Teichalm."
+ },
+ {
+  "osm_id": "w10045843",
+  "name": "Turracher See",
+  "bezirk": "Murau",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 35
+   }
+  ],
+  "kartenverkauf": "Seehotel Jägerwirt oder Hotel Hochschober, Turracher Höhe",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Offen, weil die gelesenen Seiten keine Fischarten nennen. Saison Mitte Mai bis Mitte Oktober, Fanglimit 4 Fische.",
+  "beschreibung": "Hochgelegener, 18 ha großer Bergsee auf der Turracher Höhe mit weitgehend baumfreien Ufern.",
+  "url": "https://www.steiermark.com/de/Murau/Urlaub-planen/Ausflugsziele/Fischen-am-Turracher-See_isd_19764030",
+  "quelle": "steiermark.com",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "steiermark.com: Turracher See, Stadl-Predlitz (Murau)."
+ },
+ {
+  "osm_id": "w93724396",
+  "name": "Kleiner Scheibelsee",
+  "bezirk": "Murtal",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "Edelrautehütte (laut Seite mit Geräteverleih)",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Fischarten, Kartenausgabe und Preise für den Kleinen Scheibelsee nicht belegt.",
+  "beschreibung": "Bergsee bei der Edelrautehütte in Hohentauern.",
+  "url": "https://www.steiermark.com/en/Murtal/Activities/Excursions/Edelrautehutte_isd_297991",
+  "quelle": "steiermark.com",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "steiermark.com (Edelrautehütte, Hohentauern): Fischen am Großen und Kleinen Scheiblsee."
+ },
+ {
+  "osm_id": "r2174934",
+  "name": "Schwarzlsee",
+  "bezirk": "Graz-Umgebung",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "Schwarzl Freizeitzentrum",
+  "abschnitt": "",
+  "hinweis": "Fischen wird nur als Aktivität genannt; Karten, Preise und Fischarten nicht belegt.",
+  "beschreibung": "Großer Badesee mit Freizeitzentrum südlich von Graz.",
+  "url": "https://www.steiermark.com/de/Region-Graz/Urlaub-planen/Ausflugsziele/Schwarzl-Freizeitzentrum_isd_26690020",
+  "quelle": "steiermark.com",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "steiermark.com: Schwarzl Freizeitzentrum, Premstätten."
+ }
+]

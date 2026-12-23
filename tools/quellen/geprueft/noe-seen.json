@@ -139,29 +139,29 @@
   "preise": [
    {
     "art": "Tageskarte",
-    "euro": 40
+    "euro": 41
    },
    {
     "art": "Wochenkarte",
-    "euro": 100
+    "euro": 103
    },
    {
     "art": "Monatskarte",
-    "euro": 235
+    "euro": 242
    },
    {
     "art": "Jahreskarte",
-    "euro": 550
+    "euro": 565
    }
   ],
   "kartenverkauf": "Krumau am Kamp: Marktgemeinde (Jahreskarten), Gasthaus Zum Goldenen Kreuz, Seestüberl-Camping; Monster-Fish St. Pölten",
   "bewirtschafter": "Österreichische Fischereigesellschaft gegr. 1880",
   "abschnitt": "",
-  "hinweis": "Preise laut ÖFG-Preisliste 2026.",
+  "hinweis": "Preise laut ÖFG-Preisliste 2027.",
   "beschreibung": "Unterster der drei Kampstauseen, ganzjährig befischbar.",
   "url": "https://www.oefg1880.at/reviere/raub-und-friedfischreviere/stausee-thurnberg/",
   "quelle": "oefg1880.at",
-  "stand": "2026",
+  "stand": "2027",
   "beleg_ort": "Stausee am Kamp, Ausgabestellen in Krumau am Kamp und Idolsberg"
  },
  {
@@ -184,17 +184,17 @@
    },
    {
     "art": "Jahreskarte",
-    "euro": 500
+    "euro": 515
    }
   ],
   "kartenverkauf": "Monster-Fish, St. Pölten; ÖFG-Büro, Kienmayergasse 9, 1140 Wien",
   "bewirtschafter": "Österreichische Fischereigesellschaft gegr. 1880",
   "abschnitt": "",
-  "hinweis": "Saison 15. April bis 31. Dezember. Preise laut ÖFG-Preisliste 2026.",
+  "hinweis": "Saison 15. April bis 31. Dezember. Preise laut ÖFG-Preisliste 2027.",
   "beschreibung": "Rund 4,5 ha großer Teich an der Straße von Langenlois nach Kronsegg.",
   "url": "https://www.oefg1880.at/reviere/raub-und-friedfischreviere/kronsegger-teich/",
   "quelle": "oefg1880.at",
-  "stand": "2026",
+  "stand": "2027",
   "beleg_ort": "Teich an der Straße Langenlois–Kronsegg, 4,5 ha"
  },
  {
@@ -219,11 +219,11 @@
   "kartenverkauf": "ÖFG-Büro, Kienmayergasse 9, 1140 Wien",
   "bewirtschafter": "Österreichische Fischereigesellschaft gegr. 1880",
   "abschnitt": "",
-  "hinweis": "Bei der ÖFG heißt das Revier Mühlteich. Die Tageskarte ist eine Gasttageskarte (für Gäste von Jahreskarteninhabern), Ausgabe ab 1. Juni. Preise laut ÖFG-Preisliste 2026.",
+  "hinweis": "Bei der ÖFG heißt das Revier Mühlteich. Die Tageskarte ist eine Gasttageskarte (für Gäste von Jahreskarteninhabern), Ausgabe ab 1. Juni. Preise laut ÖFG-Preisliste 2027.",
   "beschreibung": "Großer Karpfenteich direkt am nördlichen Ortsrand von Reingers.",
   "url": "https://www.oefg1880.at/reviere/raub-und-friedfischreviere/teiche-waldviertel/",
   "quelle": "oefg1880.at",
-  "stand": "2026",
+  "stand": "2027",
   "beleg_ort": "Mühlteich in Reingers, rund 10 ha; Form und Lage am Ortsrand auf der ÖFG-Revierkarte stimmen mit dem OSM-Teich „Müllerteich“ überein"
  },
  {
@@ -238,21 +238,21 @@
   "preise": [
    {
     "art": "Gasttageskarte",
-    "euro": 60
+    "euro": 70
    },
    {
     "art": "Jahreskarte",
-    "euro": 620
+    "euro": 640
    }
   ],
   "kartenverkauf": "ÖFG-Büro, Kienmayergasse 9, 1140 Wien",
   "bewirtschafter": "Österreichische Fischereigesellschaft gegr. 1880",
   "abschnitt": "",
-  "hinweis": "Gasttageskarte nur für Gäste von Jahreskarteninhabern anfragen. Preise laut ÖFG-Preisliste 2026.",
+  "hinweis": "Gasttageskarte nur für Gäste von Jahreskarteninhabern anfragen. In der Preisliste als „Fürstenteiche“ geführt. Preise laut ÖFG-Preisliste 2027.",
   "beschreibung": "Großer und Kleiner Fürstenteich, zwei Schotterseen südlich von Wienerherberg.",
   "url": "https://www.oefg1880.at/reviere/raub-und-friedfischreviere/fuerstenwasser/",
   "quelle": "oefg1880.at",
-  "stand": "2026",
+  "stand": "2027",
   "beleg_ort": "Revierkarte: Teiche zwischen Wienerherberg, Ebergassing und Götzendorf"
  },
  {
@@ -269,21 +269,21 @@
   "preise": [
    {
     "art": "Gasttageskarte",
-    "euro": 55
+    "euro": 60
    },
    {
     "art": "Jahreskarte",
-    "euro": 450
+    "euro": 465
    }
   ],
   "kartenverkauf": "ÖFG-Büro, Kienmayergasse 9, 1140 Wien",
   "bewirtschafter": "Österreichische Fischereigesellschaft gegr. 1880",
   "abschnitt": "",
-  "hinweis": "Frei erhältlich ist nur die Jahreskarte; die Gasttageskarte gibt es nur für Gäste von Jahreskarteninhabern. Der nördlichste Teil ist laut Revierplan Anrainern vorbehalten. Preise laut ÖFG-Preisliste 2026.",
+  "hinweis": "Frei erhältlich ist nur die Jahreskarte; die Gasttageskarte gibt es nur für Gäste von Jahreskarteninhabern. Der nördlichste Teil ist laut Revierplan Anrainern vorbehalten. Preise laut ÖFG-Preisliste 2027.",
   "beschreibung": "Früherer Mündungslauf der Traisen, heute Badesee; die ÖFG nennt ihn Traisensee.",
   "url": "https://www.oefg1880.at/reviere/raub-und-friedfischreviere/traisen-see/",
   "quelle": "oefg1880.at",
-  "stand": "2026",
+  "stand": "2027",
   "beleg_ort": "Revierkarte R 087: See neben Marina und Donaustraße in Traismauer, Lage und Form passen"
  },
  {
@@ -1003,21 +1003,21 @@
   "preise": [
    {
     "art": "Gasttageskarte",
-    "euro": 57
+    "euro": 60
    },
    {
     "art": "Jahreskarte",
-    "euro": 860
+    "euro": 880
    }
   ],
   "kartenverkauf": "ÖFG-Büro, Kienmayergasse 9, 1140 Wien",
   "bewirtschafter": "Österreichische Fischereigesellschaft gegr. 1880",
   "abschnitt": "",
-  "hinweis": "Gewässer fehlt in der Kandidatenliste und die Quelle nennt keine Koordinaten.",
+  "hinweis": "Gewässer fehlt in der Kandidatenliste und die Quelle nennt keine Koordinaten. Preise laut ÖFG-Preisliste 2027.",
   "beschreibung": "",
   "url": "https://www.oefg1880.at/reviere/raub-und-friedfischreviere/teich-neustift/",
   "quelle": "oefg1880.at",
-  "stand": "2026",
+  "stand": "2027",
   "beleg_ort": "Bei Neustift im Felde, Kirchberg am Wagram"
  },
  {
@@ -1035,6 +1035,10 @@
     "euro": 40
    },
    {
+    "art": "Tageskarte Mitglieder",
+    "euro": 35
+   },
+   {
     "art": "Jahreskarte",
     "euro": 400
    }
@@ -1042,11 +1046,11 @@
   "kartenverkauf": "ÖFG-Büro, Kienmayergasse 9, 1140 Wien",
   "bewirtschafter": "Österreichische Fischereigesellschaft gegr. 1880",
   "abschnitt": "",
-  "hinweis": "Gewässer fehlt in der Kandidatenliste und die Quelle nennt keine Koordinaten.",
+  "hinweis": "Gewässer fehlt in der Kandidatenliste und die Quelle nennt keine Koordinaten. Preise laut ÖFG-Preisliste 2027.",
   "beschreibung": "",
   "url": "https://www.oefg1880.at/reviere/raub-und-friedfischreviere/teiche-waldviertel/",
   "quelle": "oefg1880.at",
-  "stand": "2026",
+  "stand": "2027",
   "beleg_ort": "Reingers, direkt südlich des Mühlteichs"
  },
  {
@@ -1066,17 +1070,17 @@
    },
    {
     "art": "Jahreskarte",
-    "euro": 530
+    "euro": 550
    }
   ],
   "kartenverkauf": "Naturparkzentrum Ötscher-Basis Wienerbruck",
   "bewirtschafter": "Österreichische Fischereigesellschaft gegr. 1880",
   "abschnitt": "",
-  "hinweis": "Die Quelle nennt keine Fischarten.",
+  "hinweis": "Die Quelle nennt keine Fischarten. Preise laut ÖFG-Preisliste 2027.",
   "beschreibung": "",
   "url": "https://www.oefg1880.at/reviere/salmoniden-reviere/stausee-wienerbruck-lassingbach/",
   "quelle": "oefg1880.at",
-  "stand": "2026",
+  "stand": "2027",
   "beleg_ort": "Wienerbruck, Annaberg"
  },
  {

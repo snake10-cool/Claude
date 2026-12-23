@@ -1,0 +1,403 @@
+[
+ {
+  "osm_id": "w23637585",
+  "name": "Salzach",
+  "bezirk": "Zell am See",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "aesche",
+   "bachsaibling",
+   "regenbogenforelle",
+   "koppe"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte Fliegenstrecke Wald–Niedernsill (Bräurup)",
+    "euro": 50
+   },
+   {
+    "art": "Jugendtageskarte bis 15 Jahre (Bräurup)",
+    "euro": 38
+   }
+  ],
+  "kartenverkauf": "Krimml bis Niedernsill: Fischereigeschäft Hotel Bräurup, Kirchgasse 9, Mittersill. Abschnitte bei Bruck und Taxenbach: VÖAFV Bruck bzw. Sportfischerverein Taxenbach",
+  "bewirtschafter": "Je Strecke verschieden: Hotel Bräurup, VÖAFV Bruck, Sportfischerverein Taxenbach",
+  "abschnitt": "Krimml bis Niedernsill (ca. 45 km); Kapruner Acheneinmündung bis Mayreinödbrücke und Stauraum Gries; Bahnhof Taxenbach bis Dientnerbrücke Lend",
+  "hinweis": "Die Preise gelten nur für Wald bis Niedernsill: Fliege ohne Entnahme, ganzjährig, im Winter Watverbot. Dazu kommt die Gastfischerkarte des Landesverbands (10 € je Tag). Für die Strecken bei Bruck und Taxenbach keine aktuellen Preise. Die Fischarten sind für Krimml bis Niedernsill genannt.",
+  "beschreibung": "Oberlauf der Salzach vom Gebirgsbach bis zum breiten Talfluss. Die Fischerei ist in mehrere Lizenzstrecken geteilt.",
+  "url": "https://fischen.fischereiverband.at/node/57",
+  "quelle": "fischen.fischereiverband.at",
+  "stand": "2026",
+  "beleg_ort": "Seite „Salzach Oberpinzgau – Krimml bis Niedernsill“ nennt Neukirchen und Mittersill; weitere Strecken laut node/138 (Bruck) und node/123 (Taxenbach); Preise laut Bräurup-Preisliste 2026. Preisliste 2026 auch unter https://www.zillertalarena.com/fileadmin/userdaten/docs/04-wald-koenigsleiten/Preisliste-Fischen.pdf"
+ },
+ {
+  "osm_id": "w26250548",
+  "name": "Salzach",
+  "bezirk": "St. Johann im Pongau",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "regenbogenforelle",
+   "bachsaibling"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte Nichtmitglieder (zzgl. 10 € Umlage)",
+    "euro": 39
+   },
+   {
+    "art": "Tageskarte Mitglieder (zzgl. 10 € Umlage)",
+    "euro": 28
+   },
+   {
+    "art": "Jahreskarte (nur Mitglieder)",
+    "euro": 295
+   }
+  ],
+  "kartenverkauf": "Tourismusverband Schwarzach oder Tourismusverband St. Johann (Tages- und Wochenkarten)",
+  "bewirtschafter": "Sportfischerverein Schwarzach",
+  "abschnitt": "Alte Mautbrücke bis Kraftwerk Grafenhof (ca. 6 km)",
+  "hinweis": "Tages- und Wochenkarten nur 1. Mai bis 30. September, höchstens 5 Salmoniden am Tag. Von der Mautbrücke bis zum Eisensteg nur Fliege. Weiter flussab (Bischofshofen bis Tenneck) gibt es ein eigenes Revier der Fischerei Laimböck in Pfarrwerfen.",
+  "beschreibung": "Vereinsstrecke der Salzach bei Schwarzach mit Fließwasser und zwei Staubereichen.",
+  "url": "https://fischen.fischereiverband.at/node/46",
+  "quelle": "fischen.fischereiverband.at",
+  "stand": "2025",
+  "beleg_ort": "Seite „Salzach bei Schwarzach“, Kontakt in St. Johann im Pongau"
+ },
+ {
+  "osm_id": "w108149325",
+  "name": "Salzach",
+  "bezirk": "Hallein",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "regenbogenforelle",
+   "aesche"
+  ],
+  "preise": [],
+  "kartenverkauf": "Angelshop Kuchl (Sport Wimmer); online über hejfish",
+  "bewirtschafter": "Privatgewässer (Golling–Kuchl); ab Brücke Kuchl flussab Fischereiverein Hallein",
+  "abschnitt": "Golling bis Kuchl (4 km)",
+  "hinweis": "Keine Preise auf der Seite. Begrenzte Kartenausgabe. Oktober und November nur Fliege. Die Fischarten gelten für die Strecke Golling–Kuchl; das Vereinsrevier ab Kuchl (node/43) nennt keine Arten.",
+  "beschreibung": "Schnell fließende Äschenstrecke der Salzach zwischen Golling und Kuchl.",
+  "url": "https://fischen.fischereiverband.at/node/157",
+  "quelle": "fischen.fischereiverband.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Seite „Salzach Golling – Kuchl“, Bezirk Tennengau"
+ },
+ {
+  "osm_id": "w60821284",
+  "name": "Saalach",
+  "bezirk": "Zell am See",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "aesche",
+   "bachsaibling",
+   "regenbogenforelle",
+   "koppe"
+  ],
+  "preise": [],
+  "kartenverkauf": "Forellenstube Lofer; in Saalfelden Revier Reichsöllner",
+  "bewirtschafter": "Hinterseer (Forellenstube Lofer); in Saalfelden Revier Reichsöllner",
+  "abschnitt": "St. Martin (Stoffenbrücke) bis Unken (Reitherbrücke), ca. 13 km; Saalfelden vom Zusammenfluss mit Urslau und Leoganger Ache bis Euringbrücke (1,5 km)",
+  "hinweis": "Keine öffentlichen Preise auf den Seiten. Tageskarten bei Lofer 1. Mai bis 15. September, 2 Fische am Tag. Für die Strecke Saalfelden ist die Kartenausgabe seit dem Todesfall der Berechtigten (Ende 2025) ungewiss.",
+  "beschreibung": "Naturbelassener Gebirgsfluss im Pinzgau mit Schluchtstrecke zwischen St. Martin und Unken.",
+  "url": "https://fischen.fischereiverband.at/node/147",
+  "quelle": "fischen.fischereiverband.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Seite „Saalach (St. Martin – Unken)“; Saalfelden laut node/133"
+ },
+ {
+  "osm_id": "w707960783",
+  "name": "Saalach",
+  "bezirk": "Salzburg",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "regenbogenforelle",
+   "aesche",
+   "bachsaibling",
+   "aalrutte",
+   "barbe"
+  ],
+  "preise": [],
+  "kartenverkauf": "Kuratorium der Peter-Pfenninger-Schenkung, Törringstraße 2, Salzburg",
+  "bewirtschafter": "Peter-Pfenninger-Schenkung Liefering",
+  "abschnitt": "Untere Saalach: rechtes Ufer ab oberhalb der Eisenbahnbrücke bis zur Salzachmündung (3,4 km)",
+  "hinweis": "Keine Preise auf der Seite. Karten nur mit gültiger Jahresfischerkarte, Jahreslizenzen nur auf Antrag. Höchstens 4 Fische am Tag.",
+  "beschreibung": "Mündungsstrecke der Saalach in Liefering.",
+  "url": "https://fischen.fischereiverband.at/node/34",
+  "quelle": "fischen.fischereiverband.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Seite „Untere Saalach“, Bezirk Salzburg Stadt"
+ },
+ {
+  "osm_id": "w29878101",
+  "name": "Felber Bach",
+  "bezirk": "Zell am See",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "aesche",
+   "bachsaibling",
+   "regenbogenforelle",
+   "koppe"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte Fliege (mit Hintersee, Stubach, Salzach Mittersill–Hollersbach und Stausee Hollersbach)",
+    "euro": 50
+   },
+   {
+    "art": "Jugendtageskarte bis 15 Jahre",
+    "euro": 38
+   }
+  ],
+  "kartenverkauf": "Fischereigeschäft Hotel Bräurup, Kirchgasse 9, Mittersill",
+  "bewirtschafter": "Hotel Bräurup",
+  "abschnitt": "Felbertal bis Mittersill",
+  "hinweis": "Kombikarte: nur Fliege, 1. Mai bis 30. September, im Felberbach ohne Entnahme. Dazu kommt die Gastfischerkarte des Landesverbands (10 € je Tag).",
+  "beschreibung": "Gebirgsbach aus dem Hintersee, der bei Mittersill in die Salzach mündet.",
+  "url": "https://fischen.fischereiverband.at/node/53",
+  "quelle": "fischen.fischereiverband.at",
+  "stand": "2026",
+  "beleg_ort": "Seite „Felberbach – Mittersill“; Preise laut Bräurup-Preisliste 2026. Preisliste 2026 auch unter https://www.zillertalarena.com/fileadmin/userdaten/docs/04-wald-koenigsleiten/Preisliste-Fischen.pdf"
+ },
+ {
+  "osm_id": "w127069089",
+  "name": "Felber Bach",
+  "bezirk": "Zell am See",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "aesche",
+   "bachsaibling",
+   "regenbogenforelle",
+   "koppe"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte Fliege (mit Hintersee, Stubach, Salzach Mittersill–Hollersbach und Stausee Hollersbach)",
+    "euro": 50
+   },
+   {
+    "art": "Jugendtageskarte bis 15 Jahre",
+    "euro": 38
+   }
+  ],
+  "kartenverkauf": "Fischereigeschäft Hotel Bräurup, Kirchgasse 9, Mittersill",
+  "bewirtschafter": "Hotel Bräurup",
+  "abschnitt": "Felbertal bis Mittersill",
+  "hinweis": "Kombikarte: nur Fliege, 1. Mai bis 30. September, im Felberbach ohne Entnahme. Dazu kommt die Gastfischerkarte des Landesverbands (10 € je Tag).",
+  "beschreibung": "Unterer Lauf des Felberbachs in Mittersill.",
+  "url": "https://fischen.fischereiverband.at/node/53",
+  "quelle": "fischen.fischereiverband.at",
+  "stand": "2026",
+  "beleg_ort": "Seite „Felberbach – Mittersill“; Preise laut Bräurup-Preisliste 2026. Preisliste 2026 auch unter https://www.zillertalarena.com/fileadmin/userdaten/docs/04-wald-koenigsleiten/Preisliste-Fischen.pdf"
+ },
+ {
+  "osm_id": "w1347051234",
+  "name": "Krimmler Ache",
+  "bezirk": "Zell am See",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "aesche",
+   "bachsaibling"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 110
+   },
+   {
+    "art": "3-Tageskarte",
+    "euro": 290
+   },
+   {
+    "art": "Wochenkarte",
+    "euro": 600
+   },
+   {
+    "art": "Jugendtageskarte bis 15 Jahre",
+    "euro": 80
+   }
+  ],
+  "kartenverkauf": "Fischereigeschäft Hotel Bräurup, Kirchgasse 9, Mittersill",
+  "bewirtschafter": "Hotel Bräurup",
+  "abschnitt": "Obere und untere Ache bei Krimml",
+  "hinweis": "Nur Fliege ohne Entnahme, 1. Mai bis 30. September. Der obere Teil ist nur zu Fuß oder mit dem Nationalparktaxi erreichbar. Dazu kommt die Gastfischerkarte des Landesverbands (10 € je Tag).",
+  "beschreibung": "Klarer Gebirgsbach ober- und unterhalb der Krimmler Wasserfälle.",
+  "url": "https://fischen.fischereiverband.at/node/56",
+  "quelle": "fischen.fischereiverband.at",
+  "stand": "2026",
+  "beleg_ort": "Seite „Krimmler Ache – Krimml“; Preise laut Bräurup-Preisliste 2026. Preisliste 2026 auch unter https://www.zillertalarena.com/fileadmin/userdaten/docs/04-wald-koenigsleiten/Preisliste-Fischen.pdf"
+ },
+ {
+  "osm_id": "w176342562",
+  "name": "Stubache",
+  "bezirk": "Zell am See",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "aesche",
+   "bachsaibling",
+   "regenbogenforelle"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte Fliegenstrecke (Bräurup)",
+    "euro": 26
+   },
+   {
+    "art": "Jugendtageskarte bis 15 Jahre (Bräurup)",
+    "euro": 23
+   }
+  ],
+  "kartenverkauf": "Sport 2000 Günther; Hochfilzer Sägewerk & Kraftwerk KG; Fischereigeschäft Hotel Bräurup, Kirchgasse 9, Mittersill",
+  "bewirtschafter": "Fischereigemeinschaft Stubach; Teilstrecke Hotel Bräurup (eigene Lizenz)",
+  "abschnitt": "Fellererbrücke (Schneiderau) bis Stubachbrücke bei Sagmühl (ca. 7 km)",
+  "hinweis": "Der Preis gilt nur für die Bräurup-Strecke (Fliege ohne Entnahme). Für die Strecke der Fischereigemeinschaft Stubach keine Preise gefunden. Dazu kommt die Gastfischerkarte des Landesverbands (10 € je Tag).",
+  "beschreibung": "Gebirgsbach im Stubachtal bei Uttendorf.",
+  "url": "https://fischen.fischereiverband.at/node/166",
+  "quelle": "fischen.fischereiverband.at",
+  "stand": "2026",
+  "beleg_ort": "Seite „Stubach & Mühlbach“, Pinzgau (www.stubach.at); Preise laut Bräurup-Preisliste 2026. Preisliste 2026 auch unter https://www.zillertalarena.com/fileadmin/userdaten/docs/04-wald-koenigsleiten/Preisliste-Fischen.pdf"
+ },
+ {
+  "osm_id": "w122460403",
+  "name": "Loferbach",
+  "bezirk": "Zell am See",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "aesche",
+   "bachsaibling",
+   "regenbogenforelle",
+   "koppe"
+  ],
+  "preise": [],
+  "kartenverkauf": "Forellenstube Lofer",
+  "bewirtschafter": "Hinterseer (Forellenstube Lofer)",
+  "abschnitt": "ca. 4 km bei Lofer",
+  "hinweis": "Keine öffentlichen Preise. Nur Jahreskarten und Hausgäste der Forellenstube, keine Entnahme.",
+  "beschreibung": "Klarer Bach aus dem Pillersee, der bei Lofer fischbar ist.",
+  "url": "https://fischen.fischereiverband.at/node/148",
+  "quelle": "fischen.fischereiverband.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Seite „Loferbach“, Pinzgau"
+ },
+ {
+  "osm_id": "w116586063",
+  "name": "Lammer",
+  "bezirk": "Hallein",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Keine aktuelle Quelle mit Fischarten und Lizenzstelle gelesen. Laut Salzburgs Fischerei 1/2025 wurde das Fischereirecht in Abtenau und Annaberg ab 2025 neu verpachtet; der Pächter ist nicht genannt. Die Tennengau-Broschüre „Petri Heil“ lag auf gesperrten Seiten.",
+  "beschreibung": "",
+  "url": "https://www.fischereiverband.at/public_html/SaFisch_1-2025/",
+  "quelle": "fischereiverband.at",
+  "stand": "2025",
+  "beleg_ort": ""
+ },
+ {
+  "osm_id": "w54050330",
+  "name": "Enns",
+  "bezirk": "St. Johann im Pongau",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Weder Bewirtschafter noch Fischarten für Flachau/Radstadt gefunden.",
+  "beschreibung": "",
+  "url": "",
+  "quelle": "",
+  "stand": "",
+  "beleg_ort": ""
+ },
+ {
+  "osm_id": "w81536603",
+  "name": "Gasteiner Ache",
+  "bezirk": "St. Johann im Pongau",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Die Seite des Tourismusverbands Gastein zur Strecke Bad Gastein–Böckstein war gesperrt und wurde nicht gelesen. Keine gelesene Quelle mit Fischarten.",
+  "beschreibung": "",
+  "url": "",
+  "quelle": "",
+  "stand": "",
+  "beleg_ort": ""
+ },
+ {
+  "osm_id": "w159073370",
+  "name": "Großarler Ache",
+  "bezirk": "St. Johann im Pongau",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Nur eine alte Broschüre (2020) in der Suche, nicht lesbar. Keine Fischarten belegt.",
+  "beschreibung": "",
+  "url": "",
+  "quelle": "",
+  "stand": "",
+  "beleg_ort": ""
+ },
+ {
+  "osm_id": "w61704547",
+  "name": "Nördliche Taurach",
+  "bezirk": "St. Johann im Pongau",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Keine gelesene Quelle mit Fischarten und Kartenstelle; die Seite aus Obertauern war gesperrt.",
+  "beschreibung": "",
+  "url": "",
+  "quelle": "",
+  "stand": "",
+  "beleg_ort": ""
+ },
+ {
+  "osm_id": "w39244959",
+  "name": "Habach",
+  "bezirk": "Zell am See",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 28
+   },
+   {
+    "art": "Jugendtageskarte bis 15 Jahre",
+    "euro": 24
+   }
+  ],
+  "kartenverkauf": "Fischereigeschäft Hotel Bräurup, Kirchgasse 9, Mittersill",
+  "bewirtschafter": "Hotel Bräurup",
+  "abschnitt": "",
+  "hinweis": "Preis und Verkaufsstelle belegt, Fischarten nicht genannt (nur Mischgewässer mit 3 Stück Entnahme).",
+  "beschreibung": "",
+  "url": "https://www.zillertalarena.com/fileadmin/userdaten/docs/04-wald-koenigsleiten/Preisliste-Fischen.pdf",
+  "quelle": "zillertalarena.com",
+  "stand": "2026",
+  "beleg_ort": "Preisliste des Hotels Bräurup Mittersill"
+ }
+]
