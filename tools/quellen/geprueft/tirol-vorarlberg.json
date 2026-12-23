@@ -1107,7 +1107,7 @@
   "osm_id": "w26277595",
   "name": "Obersee",
   "bezirk": "Lienz",
-  "status": "geprueft",
+  "status": "offen",
   "fischarten": [
    "seesaibling",
    "bachforelle",
@@ -1124,7 +1124,8 @@
   "url": "https://www.tiroler-fischereiverband.at/fischerei/fischen-in-tageslizenzgewaesser/",
   "quelle": "tiroler-fischereiverband.at; https://www.tiroler-fischereiverband.at/fischerei/pacht-verkaufsangebote/; Fischarten: https://de.wikipedia.org/wiki/Obersee_(Osttirol)",
   "stand": "abgerufen 12/2026",
-  "beleg_ort": "Revier 9290 Obersee am Staller Sattel, St. Jakob in Defereggen"
+  "beleg_ort": "Revier 9290 Obersee am Staller Sattel, St. Jakob in Defereggen",
+  "offen_weil": "Revier 2026 neu zur Pacht ausgeschrieben"
  },
  {
   "osm_id": "w159037214",

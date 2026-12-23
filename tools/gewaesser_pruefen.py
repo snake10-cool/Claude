@@ -31,11 +31,11 @@ NOMINATIM = 'https://nominatim.openstreetmap.org/lookup?'
 
 
 def geometrien(ids):
-    """OSM-Geometrien holen: 40 pro Anfrage, höchstens 1 Anfrage pro Sekunde."""
+    """OSM-Geometrien holen: 20 pro Anfrage, mit Pause."""
     da = json.loads(SPEICHER.read_text()) if SPEICHER.exists() else {}
     fehlt = [i for i in ids if i not in da]
-    for n in range(0, len(fehlt), 40):
-        teil = fehlt[n:n + 40]
+    for n in range(0, len(fehlt), 20):
+        teil = fehlt[n:n + 20]
         url = NOMINATIM + urllib.parse.urlencode({
             'osm_ids': ','.join(i.upper() for i in teil),
             'format': 'jsonv2', 'polygon_geojson': 1,
@@ -49,7 +49,7 @@ def geometrien(ids):
         for i in teil:
             da.setdefault(i, None)  # OSM kennt den Eintrag dort nicht
         SPEICHER.write_text(json.dumps(da, ensure_ascii=False))
-        time.sleep(1.5)
+        time.sleep(5)
     return da
 
 

@@ -105,7 +105,7 @@ const gewaesserListe = <Gewaesser>[
     typ: GewaesserTyp.teich,
     land: Bundesland.ooe,
     ort: 'Pfaffstätt',
-    position: LatLng(48.075, 13.170),
+    position: LatLng(48.06363, 13.14308),
     beschreibung: 'Baggersee des Schalchner Angler Clubs, beliebt für '
         'Karpfen.',
     fischarten: ['karpfen', 'hecht', 'zander', 'schleie', 'flussbarsch',
