@@ -1,0 +1,49 @@
+name: Teiche ohne Namen holen
+
+# Sucht in OpenStreetMap (Geofabrik) Wasserflächen ohne Namen und Angelplätze,
+# damit geprüfte Teiche eine genaue Lage bekommen (tools/quellen/teiche.json.gz).
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'tools/teiche_holen.py'
+      - '.github/workflows/teiche.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: teiche-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  holen:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Werkzeuge
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq osmium-tool
+          pip install shapely
+      - name: OSM-Daten laden und filtern
+        run: |
+          curl -sSL --retry 3 -o austria.osm.pbf https://download.geofabrik.de/europe/austria-latest.osm.pbf
+          osmium tags-filter austria.osm.pbf \
+            wr/natural=water wr/landuse=reservoir nwr/leisure=fishing \
+            nwr/club=fishing nwr/fishing=yes -o teiche.osm.pbf
+          osmium export teiche.osm.pbf -f geojsonseq -a type,id \
+            --geometry-types=point,polygon -o teiche.geojsonseq
+          python tools/teiche_holen.py teiche.geojsonseq tools/quellen/teiche.json.gz
+      - name: Ins Repo übernehmen
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add tools/quellen/teiche.json.gz
+          git diff --cached --quiet && { echo "Keine Änderungen"; exit 0; }
+          git commit -m "Teiche ohne Namen aus OpenStreetMap [skip ci]"
+          git pull --rebase
+          git push
