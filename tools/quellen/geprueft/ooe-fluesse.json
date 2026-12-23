@@ -1675,26 +1675,49 @@
   "osm_id": "w542728758",
   "name": "Traun",
   "bezirk": "Linz",
-  "status": "offen",
+  "status": "geprueft",
   "fischarten": [
    "aitel",
+   "aesche",
    "bachforelle",
    "barbe",
    "hecht",
    "karpfen",
    "nase",
-   "regenbogenforelle"
+   "regenbogenforelle",
+   "seeforelle"
   ],
-  "preise": [],
-  "kartenverkauf": "",
-  "bewirtschafter": "",
-  "abschnitt": "Stammwasser: Ebelsberger Brücke flussabwärts bis zur neuen Eisenbahnbrücke (ca. 1,2 km)",
-  "hinweis": "Offen: Die Verbandsseite (2021) nennt weder Bewirtschafter noch Kartenverkauf, sie verweist nur für Informationen auf stroblwasser.at; diese Seite ist gesperrt und wurde nicht gelesen. Keine aktuellen öffentlichen Preise gefunden. Oberhalb, von der Autobahnbrücke bis zur Ebelsberger Brücke, liegt eine 2,8 km lange Fliegenstrecke desselben Stammwassers. Die Angaben können älter sein (Stand 2021).",
-  "beschreibung": "Unterlauf der Traun bei Ebelsberg mit Barben, Nasen, Karpfen und Hechten. Zum Revier gehören auch Kanal und Freindorfer Mühlbach.",
-  "url": "https://www.lfvooe.at/reviere-und-gewaesser/traun-linz/traun-bei-ebelsberg-kast-wasser/",
-  "quelle": "lfvooe.at",
-  "stand": "2021",
-  "beleg_ort": "Quelle: Traun bei Ebelsberg, laut Nachbarseite Linzer Stadtgebiet"
+  "preise": [
+   {
+    "art": "Jahreskarte Stammwasser ohne Fliegenstrecke",
+    "euro": 410
+   },
+   {
+    "art": "Jahreskarte Stammwasser mit 8 Tagen Fliegenstrecke",
+    "euro": 525
+   },
+   {
+    "art": "Jugend-Jahreskarte Stammwasser ohne Fliegenstrecke",
+    "euro": 190
+   },
+   {
+    "art": "Jahreskarte Fliegenstrecke Traun",
+    "euro": 540
+   },
+   {
+    "art": "Schnupper-Tageskarte Fliegenstrecke Traun",
+    "euro": 70
+   }
+  ],
+  "kartenverkauf": "StroblWasser, Linz-Ebelsberg (Kartenversand bzw. Reservierung laut stroblwasser.at)",
+  "bewirtschafter": "Fischrecht „Strobl-Wasser“ (StroblWasser, Linz-Ebelsberg)",
+  "abschnitt": "Fliegenstrecke: ca. 200 m oberhalb der Kremsmündung bis Ebelsberger Straßenbrücke (ca. 1 km); Stammwasser: Ebelsberger Brücke bis neue Eisenbahnbrücke (ca. 1,2 km)",
+  "hinweis": "Jahreskarten Stand 2026, Tageskarte Stand 2025. Die Tageskarte gilt nur für die Fliegenstrecke, ohne Fischentnahme und auf Anfrage. Broschüre (2016) und Verbandsseite (2021) geben die Fliegenstrecke noch mit 2,8 km ab der Autobahnbrücke an; hier gilt die aktuelle Seite des Bewirtschafters.",
+  "beschreibung": "Unterlauf der Traun bei Ebelsberg mit Forellen, Äschen, Barben und Hechten. Oberhalb der Ebelsberger Brücke liegt eine reine Fliegenstrecke.",
+  "url": "https://www.stroblwasser.at/3683_Fischereilizenzen_",
+  "quelle": "stroblwasser.at",
+  "stand": "2026",
+  "beleg_ort": "Quelle: Traun im Linzer Stadtgebiet, Ebelsberger Brücke (Seiten „Traun“ und „Stammwasser“); Sitz in Linz-Ebelsberg"
  },
  {
   "osm_id": "w29201948",
@@ -2575,7 +2598,7 @@
   "kartenverkauf": "",
   "bewirtschafter": "",
   "abschnitt": "400 m oberhalb der Autobahnbrücke bis zur Mündung in die Traun (ca. 2,2 km)",
-  "hinweis": "Offen: Die Verbandsseite (2021) nennt weder Bewirtschafter noch Kartenverkauf, sie verweist nur für Informationen auf stroblwasser.at; diese Seite ist gesperrt und wurde nicht gelesen. Keine aktuellen öffentlichen Preise gefunden. Eine kurze Teilstrecke von rund 250 m gehört nicht dazu. Die Angaben können älter sein (Stand 2021).",
+  "hinweis": "Offen: Die aktuelle Seite stroblwasser.at führt die Krems nicht mehr als Gewässer und nennt keine Karte dafür; sie erwähnt sie nur bei der Äschenschonung. Karten für die Krems nennt nur eine Broschüre von 2016. Die Verbandsseite (2021) nennt weder Bewirtschafter noch Kartenverkauf. Eine kurze Teilstrecke von rund 250 m gehört nicht zum Revier.",
   "beschreibung": "Kaum regulierter Unterlauf in einem Natura-2000-Gebiet, nur zum Fliegenfischen. Bei Normalwasser großteils bewatbar.",
   "url": "https://www.lfvooe.at/reviere-und-gewaesser/traun-linz/krems-im-unterlauf-fliegenstrecke/",
   "quelle": "lfvooe.at",
@@ -2847,9 +2870,10 @@
   "osm_id": "w28100769",
   "name": "Freindorfer Mühlbach",
   "bezirk": "Linz",
-  "status": "offen",
+  "status": "geprueft",
   "fischarten": [
    "aitel",
+   "aesche",
    "bachforelle",
    "barbe",
    "hecht",
@@ -2857,16 +2881,29 @@
    "nase",
    "regenbogenforelle"
   ],
-  "preise": [],
-  "kartenverkauf": "",
-  "bewirtschafter": "",
-  "abschnitt": "50 m unterhalb der Stauberbrücke bis zur Mündung in die Traun (ca. 1,8 km)",
-  "hinweis": "Offen: Die Verbandsseite (2021) nennt weder Bewirtschafter noch Kartenverkauf, sie verweist nur für Informationen auf stroblwasser.at; diese Seite ist gesperrt und wurde nicht gelesen. Keine aktuellen öffentlichen Preise gefunden. Die Artenliste gilt gemeinsam für Traun, Kanal und Mühlbach. Die Angaben können älter sein (Stand 2021).",
+  "preise": [
+   {
+    "art": "Jahreskarte Stammwasser ohne Fliegenstrecke",
+    "euro": 410
+   },
+   {
+    "art": "Jahreskarte Stammwasser mit 8 Tagen Fliegenstrecke",
+    "euro": 525
+   },
+   {
+    "art": "Jugend-Jahreskarte Stammwasser ohne Fliegenstrecke",
+    "euro": 190
+   }
+  ],
+  "kartenverkauf": "StroblWasser, Linz-Ebelsberg (Kartenversand bzw. Reservierung laut stroblwasser.at)",
+  "bewirtschafter": "Fischrecht „Strobl-Wasser“ (StroblWasser, Linz-Ebelsberg)",
+  "abschnitt": "50 m unterhalb der Stauberbrücke bis zur Mündung in die Traun (ca. 1,6 km)",
+  "hinweis": "Teil des Stammwassers, Jahreskarten Stand 2026. Keine eigene Tageskarte für den Mühlbach genannt. Die Artenliste gilt gemeinsam für Traun, Mühlbach und Aumüllerbach.",
   "beschreibung": "Der Mühlbach gehört zum Stammwasser an der Traun bei Ebelsberg und wird mit derselben Lizenz befischt.",
-  "url": "https://www.lfvooe.at/reviere-und-gewaesser/traun-linz/traun-bei-ebelsberg-kast-wasser/",
-  "quelle": "lfvooe.at",
-  "stand": "2021",
-  "beleg_ort": "Quelle: Freindorfer Mühlbach bis zur Mündung in die Traun bei Ebelsberg (Linz)"
+  "url": "https://www.stroblwasser.at/3697_Gew%c3%a4sser_Stammwasser",
+  "quelle": "stroblwasser.at",
+  "stand": "2026",
+  "beleg_ort": "Quelle: Freindorfer Mühlbach bis zur Mündung in die Traun, Stammwasser bei Linz-Ebelsberg"
  },
  {
   "osm_id": "w53646219",

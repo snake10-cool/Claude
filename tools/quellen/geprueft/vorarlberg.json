@@ -69,12 +69,16 @@
    {
     "art": "Saisonkarte digital, sonstiger Wohnsitz (begrenzt auf 25 Stück)",
     "euro": 570
+   },
+   {
+    "art": "Tageskarte untere Bolgenach (Revier 23, nur Gäste mit Gästekarte, Preis 2027, zzgl. 20 € Kaution)",
+    "euro": 35
    }
   ],
-  "kartenverkauf": "Bürgerservice Gemeinde Hittisau, Platz 370, 6952 Hittisau (ab 1. April); auch digitale Karte",
+  "kartenverkauf": "Bürgerservice Gemeinde Hittisau, Platz 370, 6952 Hittisau (ab 1. April); auch digitale Karte; untere Bolgenach (Revier 23): Gemeindeamt Riefensberg",
   "bewirtschafter": "Gemeinde Hittisau",
-  "abschnitt": "Revier 24 der Gemeinde Hittisau: Stausee und Fluss bis Ließenbachbrücke bzw. Völkenbrücke; andere Strecken (Bolgenach 1) sind eigene Reviere",
-  "hinweis": "Revier 24. Nur mit Fischerprüfung bzw. Unterweisung (Kinder). Tageskarten nur für Einheimische und Gäste mit Gästekarte (mind. 2 Nächte). Max. 4 Fische/Tag, 60/Saison, nur Einfachhaken ohne Widerhaken, keine lebenden Köderfische. Preise laut https://www.hittisau.at/fileadmin/media/Urlaub_und_Freizeit/Sommer/Fischen/Fischerkarten_Preise_2026.pdf Saison 1. April bis 30. September.",
+  "abschnitt": "Revier 24 der Gemeinde Hittisau: Stausee und Fluss bis Ließenbachbrücke bzw. Völkenbrücke. Untere Strecke: Revier 23 (Bolgenach 1), Mündung in die Weißach bis Tosbecken des Bolgenachstausees.",
+  "hinweis": "Revier 24. Nur mit Fischerprüfung bzw. Unterweisung (Kinder). Tageskarten nur für Einheimische und Gäste mit Gästekarte (mind. 2 Nächte). Max. 4 Fische/Tag, 60/Saison, nur Einfachhaken ohne Widerhaken, keine lebenden Köderfische. Preise laut https://www.hittisau.at/fileadmin/media/Urlaub_und_Freizeit/Sommer/Fischen/Fischerkarten_Preise_2026.pdf Saison 1. April bis 30. September. Untere Bolgenach (Revier 23, https://bolgenach.at/verordnungen-an-der-bolgenach/): eigene Regeln, nur Fliegenfischen für Gäste, Tageskarten 1. Mai bis 31. August, Gästekarte ab 3 Nächten, max. 2 Fische/Tag; Saisonkarten 200 € (Anrainergemeinden) bzw. 250 €, max. 16 Stück; Äsche ganzjährig geschont. Die übrigen Preise gelten für Revier 24.",
   "beschreibung": "Forellenstrecke der Bolgenach im Gemeinderevier Hittisau, zusammen mit dem Stausee vergeben.",
   "url": "https://www.hittisau.at/urlaub-freizeit/natur-erleben/sommer/fischen",
   "quelle": "hittisau.at",
@@ -85,18 +89,31 @@
   "osm_id": "w29475394",
   "name": "Bregenzer Ach",
   "bezirk": "Bregenz",
-  "status": "offen",
-  "fischarten": [],
-  "preise": [],
-  "kartenverkauf": "Fischereiverein Bregenzerwald, flyfish Bregenzerwald (Egg), Käsehaus Andelsbuch, Gemeindeämter Egg, Lingenau, Hittisau, Sibratsgfäll u. a.; unterer Abschnitt: Fischereiverein Bregenz und Gemeindeämter",
-  "bewirtschafter": "",
-  "abschnitt": "Mehrere Reviere: Kennelbach–Lingenau, Egg, Andelsbuch–Bezau, Bezau–Mellau, Mellau, Schnepfau, Au, Schoppernau, Schröcken",
-  "hinweis": "Keine Fischarten für genau dieses Gewässer belegt (Quelle nennt nur allgemein für alle Reviere: Bachforelle, vereinzelt Regenbogenforelle und Äsche). Tageskarten ca. 15–60 € (keine Einzelpreise). Je Abschnitt eigene Ausgabestellen und Regeln.",
-  "beschreibung": "",
-  "url": "https://www.bregenzerwald.at/aktivitaet/fischreviere-im-bregenzerwald/",
-  "quelle": "bregenzerwald.at",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "barbe",
+   "aitel"
+  ],
+  "preise": [
+   {
+    "art": "Tagesrevierkarte (ein Revier, zzgl. 10 € Kaution)",
+    "euro": 50
+   },
+   {
+    "art": "Tagesgeneralkarte (alle Reviere, zzgl. 10 € Kaution)",
+    "euro": 60
+   }
+  ],
+  "kartenverkauf": "Gemeindeämter Lingenau, Hittisau, Sibratsgfäll, Egg, Andelsbuch, Reuthe, Bizau, Schnepfau; Käsehaus Andelsbuch; Tourismusbüro Bezau; Flyfish Bregenzerwald (Egg)",
+  "bewirtschafter": "Fischereiverein Bregenzerwald",
+  "abschnitt": "Revier Bregenzerach 3: Egg, von der Einmündung der Subersach bis ca. 50 m oberhalb der Brücke beim Tennisplatz (Gemeindegrenze Egg–Andelsbuch). Tageskarten auch für Bregenzerach 4, 5 und 7.",
+  "hinweis": "Fischarten belegt nur für Revier 3 (nur Fliegenfischen). Tageskarten 1. Mai bis 30. September, max. 3 Fische/Tag, Haken ohne Widerhaken, Äsche ganzjährig geschont. Unterhalb liegende Abschnitte (Fischereiverein Bregenz) und Reviere oberhalb Schnepfau sind hier nicht erfasst. Preise laut https://fv-bregenzerwald.at/tageskarten/",
+  "beschreibung": "Forellenfluss im Bregenzerwald; im Revier bei Egg auch Barben und Döbel.",
+  "url": "https://fv-bregenzerwald.at/bregenzerach-3/",
+  "quelle": "fv-bregenzerwald.at",
   "stand": "abgerufen 12/2026",
-  "beleg_ort": "Revierliste Bregenzerwald Tourismus"
+  "beleg_ort": "Fischereiverein Bregenzerwald: Revier Bregenzerach 3 in Egg"
  },
  {
   "osm_id": "w157909627",
@@ -104,16 +121,25 @@
   "bezirk": "Bregenz",
   "status": "offen",
   "fischarten": [],
-  "preise": [],
-  "kartenverkauf": "Fischereiverein Bregenzerwald, flyfish Bregenzerwald (Egg), Käsehaus Andelsbuch, Gemeindeämter Egg, Lingenau, Hittisau, Sibratsgfäll u. a.",
-  "bewirtschafter": "",
-  "abschnitt": "Subersach 1+2",
-  "hinweis": "Saison laut Liste 1.4.–31.8.. Keine Fischarten für genau dieses Gewässer belegt (Quelle nennt nur allgemein für alle Reviere: Bachforelle, vereinzelt Regenbogenforelle und Äsche). Tageskarten ca. 15–60 € (keine Einzelpreise). Fliegenfischen, in Sibratsgfäll auch Blinker.",
+  "preise": [
+   {
+    "art": "Tagesrevierkarte (ein Revier, zzgl. 10 € Kaution)",
+    "euro": 50
+   },
+   {
+    "art": "Tagesgeneralkarte (alle Reviere, zzgl. 10 € Kaution)",
+    "euro": 60
+   }
+  ],
+  "kartenverkauf": "Gemeindeämter Lingenau, Hittisau, Sibratsgfäll, Egg, Andelsbuch, Reuthe, Bizau, Schnepfau; Käsehaus Andelsbuch; Tourismusbüro Bezau; Flyfish Bregenzerwald (Egg)",
+  "bewirtschafter": "Fischereiverein Bregenzerwald",
+  "abschnitt": "Subersach 1 (Mündung bis Einmündung Rubach) und Subersach 2 (bis Ursprung)",
+  "hinweis": "Keine Fischarten für genau dieses Gewässer belegt. Tageskarten 1. Mai bis 30. September, Schonmaß 23 cm. Subersach 2 nur Fliegenfischen (Ausnahme Flötzersee), Subersach 1 auch Blinker ohne Widerhaken.",
   "beschreibung": "",
-  "url": "https://www.bregenzerwald.at/aktivitaet/fischreviere-im-bregenzerwald/",
-  "quelle": "bregenzerwald.at",
+  "url": "https://fv-bregenzerwald.at/tageskarten/",
+  "quelle": "fv-bregenzerwald.at",
   "stand": "abgerufen 12/2026",
-  "beleg_ort": "Revierliste Bregenzerwald Tourismus"
+  "beleg_ort": "Fischereiverein Bregenzerwald: Reviere Subersach 1 und 2"
  },
  {
   "osm_id": "w323278856",
@@ -153,18 +179,48 @@
   "osm_id": "w25307239",
   "name": "Bizauer Bach",
   "bezirk": "Bregenz",
-  "status": "offen",
-  "fischarten": [],
-  "preise": [],
-  "kartenverkauf": "Fischereiverein Bregenzerwald, flyfish Bregenzerwald (Egg), Käsehaus Andelsbuch, Gemeindeämter Egg, Lingenau, Hittisau, Sibratsgfäll u. a.",
-  "bewirtschafter": "",
-  "abschnitt": "",
-  "hinweis": "Saison laut Liste 1.4.–31.8.. Keine Fischarten für genau dieses Gewässer belegt (Quelle nennt nur allgemein für alle Reviere: Bachforelle, vereinzelt Regenbogenforelle und Äsche). Tageskarten ca. 15–60 € (keine Einzelpreise). ",
-  "beschreibung": "",
-  "url": "https://www.bregenzerwald.at/aktivitaet/fischreviere-im-bregenzerwald/",
-  "quelle": "bregenzerwald.at",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle"
+  ],
+  "preise": [
+   {
+    "art": "Tagesrevierkarte (ein Revier, zzgl. 10 € Kaution)",
+    "euro": 50
+   },
+   {
+    "art": "Tagesgeneralkarte (alle Reviere, zzgl. 10 € Kaution)",
+    "euro": 60
+   }
+  ],
+  "kartenverkauf": "Gemeindeämter Lingenau, Hittisau, Sibratsgfäll, Egg, Andelsbuch, Reuthe, Bizau, Schnepfau; Käsehaus Andelsbuch; Tourismusbüro Bezau; Flyfish Bregenzerwald (Egg)",
+  "bewirtschafter": "Fischereiverein Bregenzerwald",
+  "abschnitt": "Von der Mündung in die Bregenzerach bis zum Ursprung in Schönenbach (Fluss-km 0–10,5)",
+  "hinweis": "Fliegenfischen sowie Blinker, Natur- und Kunstköder mit Einfachhaken ohne Widerhaken. Tageskarten 1. Mai bis 30. September, max. 3 Fische/Tag, Schonmaß 25 cm. Preise laut https://fv-bregenzerwald.at/tageskarten/",
+  "beschreibung": "Klarer Gebirgsbach bei Bizau mit Bachforellen, gut vom Dorf und von der Schönenbacher Straße aus erreichbar.",
+  "url": "https://fv-bregenzerwald.at/bizauer-bach/",
+  "quelle": "fv-bregenzerwald.at",
   "stand": "abgerufen 12/2026",
-  "beleg_ort": "Revierliste Bregenzerwald Tourismus"
+  "beleg_ort": "Fischereiverein Bregenzerwald: Bizauer Bach, Mündung in die Bregenzerach bis Schönenbach"
+ },
+ {
+  "osm_id": "w219097941",
+  "name": "Brühlbach",
+  "bezirk": "Bregenz",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle"
+  ],
+  "preise": [],
+  "kartenverkauf": "Keine Tageskarten; Jahreskarten nur für Mitglieder des Fischereivereins Bregenzerwald",
+  "bewirtschafter": "Fischereiverein Bregenzerwald",
+  "abschnitt": "Von der Mündung in die Bregenzerach bis zum Ursprung beim Fußballplatz Andelsbuch",
+  "hinweis": "Nicht in der Tageskartenliste des Vereins, daher keine Gastkarten. Fliegenfischen sowie Blinker, Natur- und Kunstköder mit Einfachhaken ohne Widerhaken.",
+  "beschreibung": "Kleiner Bach in Andelsbuch mit Bachforellen und Wasserfällen, Vereinsrevier.",
+  "url": "https://fv-bregenzerwald.at/bruehlbach/",
+  "quelle": "fv-bregenzerwald.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Fischereiverein Bregenzerwald: Brühlbach in Andelsbuch"
  },
  {
   "osm_id": "w1250210438",
@@ -295,7 +351,7 @@
   "kartenverkauf": "",
   "bewirtschafter": "",
   "abschnitt": "",
-  "hinweis": "Zweite Runde: nur als Angelgewässer belegt; Fischarten, Kartenverkauf und Preise fehlen. alleangeln.de (Nutzerangaben) nennt Regenbogenforelle, Bachforelle, See- und Bachsaibling; nicht gewertet. Die freigegebene Seite www.illwerke.at leitet auf eine gesperrte Domain (www.illwerkevkw.at) weiter.",
+  "hinweis": "Nur als Angelgewässer belegt; Fischarten, Kartenverkauf und Preise fehlen. Die Seite der illwerke vkw zum Lünersee enthält nichts zur Fischerei. luenersee.at und montafon.at leiten auf nicht freigegebene www-Adressen um.",
   "beschreibung": "",
   "url": "https://de.wikipedia.org/wiki/L%C3%BCnersee",
   "quelle": "de.wikipedia.org",
@@ -306,35 +362,51 @@
   "osm_id": "w8597039",
   "name": "Silvretta-Stausee",
   "bezirk": "Bludenz",
-  "status": "offen",
-  "fischarten": [],
-  "preise": [],
-  "kartenverkauf": "Lizenz laut Wikipedia an den Mautstellen (Silvretta-Hochalpenstraße)",
+  "status": "geprueft",
+  "fischarten": [
+   "regenbogenforelle",
+   "bachforelle"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 30
+   }
+  ],
+  "kartenverkauf": "Fa. Keckeis Jagd und Fischerei (Bludenz), Fischerheim Roter Stein, Silvretta-Haus, Hotel Piz Buin, Bäckerei Kurz (Galtür), Online-Shop",
   "bewirtschafter": "",
   "abschnitt": "",
-  "hinweis": "Zweite Runde: Angeln mit Lizenz belegt, aber keine Fischarten und keine Preise auf einer gelesenen Seite. www.illwerke.at und www.paznaun-ischgl.com leiten auf gesperrte Domains weiter (www.illwerkevkw.at, www.ischgl.com).",
-  "beschreibung": "",
-  "url": "https://de.wikipedia.org/wiki/Silvretta-Stausee",
-  "quelle": "de.wikipedia.org",
+  "hinweis": "Außerdem nennt die Quelle Elsässer Saibling (Kreuzung, keiner Fisch-ID zugeordnet). Max. 6 Fische je Tageskarte, eine Karte pro Person; Jugendkarte ab 12 Jahren nur mit Erwachsenen. Saison Mitte Juni bis Ende Oktober, keine lebenden Köder, keine Haken mit Widerhaken (Quelle nennt eine Ausnahme für die künstliche Fliege), Kescherpflicht; laut https://www.ischgl.com/de/aktivitaeten/fischen-und-angeln-im-paznaun_activity_100178233",
+  "beschreibung": "Hochalpiner Speichersee auf der Bielerhöhe mit Forellen. Tageskarten gibt es unter anderem im Silvretta-Haus.",
+  "url": "https://www.silvretta-bielerhoehe.at/de/erlebnisse/fischen",
+  "quelle": "silvretta-bielerhoehe.at",
   "stand": "abgerufen 12/2026",
-  "beleg_ort": "Wikipedia: Stausee an der Bielerhöhe, Kategorien: Gaschurn, Bezirk Bludenz"
+  "beleg_ort": "Silvretta-Bielerhöhe (Partenen): Silvrettasee auf der Bielerhöhe"
  },
  {
   "osm_id": "w25559092",
   "name": "Stausee Kops",
   "bezirk": "Bludenz",
-  "status": "offen",
-  "fischarten": [],
-  "preise": [],
-  "kartenverkauf": "",
+  "status": "geprueft",
+  "fischarten": [
+   "regenbogenforelle",
+   "bachforelle"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 30
+   }
+  ],
+  "kartenverkauf": "Fa. Keckeis Jagd und Fischerei (Bludenz), Fischerheim Roter Stein, Silvretta-Haus, Hotel Piz Buin, Bäckerei Kurz (Galtür), Online-Shop",
   "bewirtschafter": "",
   "abschnitt": "",
-  "hinweis": "Zweite Runde: Wikipedia-Artikel ohne Angaben zur Fischerei; andere Quellen nicht erreichbar. www.illwerke.at und www.paznaun-ischgl.com leiten auf gesperrte Domains weiter (www.illwerkevkw.at, www.ischgl.com).",
-  "beschreibung": "",
-  "url": "",
-  "quelle": "",
-  "stand": "",
-  "beleg_ort": ""
+  "hinweis": "Außerdem nennt die Quelle Elsässer Saibling (Kreuzung, keiner Fisch-ID zugeordnet). Max. 6 Fische je Tageskarte, eine Karte pro Person; Jugendkarte ab 12 Jahren nur mit Erwachsenen. Saison Mitte Juni bis Ende Oktober, keine lebenden Köder, keine Haken mit Widerhaken (Quelle nennt eine Ausnahme für die künstliche Fliege), Kescherpflicht; laut https://www.ischgl.com/de/aktivitaeten/fischen-und-angeln-im-paznaun_activity_100178233",
+  "beschreibung": "Speichersee im Gebiet der Silvretta-Bielerhöhe auf rund 2.000 m, befischt auf Forellen.",
+  "url": "https://www.silvretta-bielerhoehe.at/de/erlebnisse/fischen",
+  "quelle": "silvretta-bielerhoehe.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Silvretta-Bielerhöhe (Partenen): Kopssee; ischgl.com führt Kops und Silvretta unter Galtür"
  },
  {
   "osm_id": "w26663090",
@@ -346,7 +418,7 @@
   "kartenverkauf": "",
   "bewirtschafter": "",
   "abschnitt": "",
-  "hinweis": "Quellseiten in dieser Sitzung nicht erreichbar (Netzfreigabe); nur Suchtreffer, nicht gewertet. www.illwerke.at leitet auf eine gesperrte Domain (www.illwerkevkw.at) weiter.",
+  "hinweis": "Keine Angaben zur Fischerei gefunden: weder auf der Seite der illwerke vkw zum Vermuntsee noch auf der Angelseite der Silvretta-Bielerhöhe. luenersee.at und montafon.at leiten auf nicht freigegebene www-Adressen um.",
   "beschreibung": "",
   "url": "",
   "quelle": "",

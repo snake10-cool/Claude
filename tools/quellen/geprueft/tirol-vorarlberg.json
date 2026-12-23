@@ -881,13 +881,13 @@
     "euro": 54
    }
   ],
-  "kartenverkauf": "Fischerverein Kössen (Vereinshütte), Kössen; hejfish.com",
+  "kartenverkauf": "BP Tankstelle Kössen, Hütte 15 (reservieren, nur bar); laut Verein auch online über hejfish.com",
   "bewirtschafter": "Fischerverein Kössen",
   "abschnitt": "Revier 4016 Kohl- und Weißenbach, Kössen",
-  "hinweis": "Tiroler Fischerkarte oder Gastfischerkarte nötig. Nur Fliegenfischen. Auch „Saibling“ ohne genaue Art genannt.",
+  "hinweis": "Tiroler Fischerkarte oder Gastfischerkarte nötig. Nur Fliegenfischen, höchstens 3 Tageskarten pro Tag, Äsche ganzjährig geschont. Die Vereinsseite zum Gewässer nennt 36 € und nur noch Catch & Release, ihre Seite mit den Fangbedingungen kennt aber auch eine Karte mit Entnahme von 2 Fischen: vorher nachfragen. Auch „Saibling“ ohne genaue Art genannt.",
   "beschreibung": "Bach bei Kössen für Fliegenfischer, mit Forellen, Äschen und Huchen. Eine Karte gilt für Kohlenbach und Weißenbach.",
-  "url": "https://www.kitzbueheler-alpen.com/media/alle-angelmoeglichkeiten-in-der-umgebung-von-kitzbuehel-kufstein-und-pinzgau.pdf",
-  "quelle": "kitzbueheler-alpen.com (Stand Aug. 2026); https://www.tiroler-fischereiverband.at/fischerei/fischen-in-tageslizenzgewaesser/",
+  "url": "https://www.fischerverein-koessen.at/kohl-und-weisenbach/",
+  "quelle": "fischerverein-koessen.at; kitzbueheler-alpen.com (Stand Aug. 2026); https://www.tiroler-fischereiverband.at/fischerei/fischen-in-tageslizenzgewaesser/; https://www.kitzbueheler-alpen.com/media/alle-angelmoeglichkeiten-in-der-umgebung-von-kitzbuehel-kufstein-und-pinzgau.pdf; https://www.fischerverein-koessen.at/fangbedingungen-fliessgewaesser-2018/",
   "stand": "2026",
   "beleg_ort": "Kohl- und Weißenbach, Kössen"
  },
@@ -912,13 +912,13 @@
     "euro": 54
    }
   ],
-  "kartenverkauf": "Fischerverein Kössen (Vereinshütte), Kössen; hejfish.com",
+  "kartenverkauf": "BP Tankstelle Kössen, Hütte 15 (reservieren, nur bar); laut Verein auch online über hejfish.com",
   "bewirtschafter": "Fischerverein Kössen",
   "abschnitt": "Revier 4016 Kohl- und Weißenbach, Kössen",
-  "hinweis": "Tiroler Fischerkarte oder Gastfischerkarte nötig. Nur Fliegenfischen. Auch „Saibling“ ohne genaue Art genannt.",
+  "hinweis": "Tiroler Fischerkarte oder Gastfischerkarte nötig. Nur Fliegenfischen, höchstens 3 Tageskarten pro Tag, Äsche ganzjährig geschont. Die Vereinsseite zum Gewässer nennt 36 € und nur noch Catch & Release, ihre Seite mit den Fangbedingungen kennt aber auch eine Karte mit Entnahme von 2 Fischen: vorher nachfragen. Auch „Saibling“ ohne genaue Art genannt.",
   "beschreibung": "Bach bei Kössen für Fliegenfischer, mit Forellen, Äschen und Huchen. Eine Karte gilt für Kohlenbach und Weißenbach.",
-  "url": "https://www.kitzbueheler-alpen.com/media/alle-angelmoeglichkeiten-in-der-umgebung-von-kitzbuehel-kufstein-und-pinzgau.pdf",
-  "quelle": "kitzbueheler-alpen.com (Stand Aug. 2026); https://www.tiroler-fischereiverband.at/fischerei/fischen-in-tageslizenzgewaesser/",
+  "url": "https://www.fischerverein-koessen.at/kohl-und-weisenbach/",
+  "quelle": "fischerverein-koessen.at; kitzbueheler-alpen.com (Stand Aug. 2026); https://www.tiroler-fischereiverband.at/fischerei/fischen-in-tageslizenzgewaesser/; https://www.kitzbueheler-alpen.com/media/alle-angelmoeglichkeiten-in-der-umgebung-von-kitzbuehel-kufstein-und-pinzgau.pdf; https://www.fischerverein-koessen.at/fangbedingungen-fliessgewaesser-2018/",
   "stand": "2026",
   "beleg_ort": "Kohl- und Weißenbach, Kössen"
  },
@@ -1723,10 +1723,10 @@
   "kartenverkauf": "",
   "bewirtschafter": "",
   "abschnitt": "",
-  "hinweis": "Kann der Aufeldteich oder einer der Bichlacher Angelteiche sein: beide liegen in Bichlach, Kössen.",
+  "hinweis": "Kann der Aufeldteich des Fischervereins Kössen oder einer der Bichlacher Angelteiche sein. Die Karte auf der Vereinsseite zeigt den Verein rund 200 m westlich dieses Teichs, das reicht nicht für eine sichere Zuordnung.",
   "beschreibung": "",
   "url": "https://www.kitzbueheler-alpen.com/media/alle-angelmoeglichkeiten-in-der-umgebung-von-kitzbuehel-kufstein-und-pinzgau.pdf",
-  "quelle": "kitzbueheler-alpen.com (Stand Aug. 2026)",
+  "quelle": "kitzbueheler-alpen.com (Stand Aug. 2026); https://www.fischerverein-koessen.at/anfahrt/",
   "stand": "2026",
   "beleg_ort": ""
  },

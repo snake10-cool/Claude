@@ -25,23 +25,38 @@
   "osm_id": "r28066",
   "name": "Neusiedler See / Fertő",
   "bezirk": "Neusiedl am See",
-  "status": "offen",
+  "status": "geprueft",
   "fischarten": [
+   "aal",
    "hecht",
    "karpfen",
+   "schleie",
    "wels",
    "zander"
   ],
-  "preise": [],
-  "kartenverkauf": "ARGE Neusiedler See-Fischerei, online unter fischen-am-see.at (Angabe von 2023)",
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 23
+   },
+   {
+    "art": "Wochenkarte",
+    "euro": 58
+   },
+   {
+    "art": "Jahreskarte",
+    "euro": 399
+   }
+  ],
+  "kartenverkauf": "Online im Webshop von pan.event (tickets.panevent.at) oder im Ticketbüro pan.event in Eisenstadt",
   "bewirtschafter": "ARGE Neusiedler See-Fischerei (Zusammenschluss der Grundeigentümer)",
-  "abschnitt": "österreichischer Teil",
-  "hinweis": "Quelle ist eine Pressemeldung von 01/2023; aktueller Stand und Preise nicht geprüft, weil fischen-am-see.at in dieser Sitzung nicht erreichbar war. Amtliche burgenländische Fischereikarte oder Gastkarte nötig.",
-  "beschreibung": "Großer Steppensee mit breitem Schilfgürtel und rund 30 Fischarten.",
-  "url": "https://esterhazy.at/presse/neue-arge-neusiedler-see-fischerei",
-  "quelle": "esterhazy.at",
-  "stand": "2023",
-  "beleg_ort": "Meldung nennt den Neusiedler See im Burgenland"
+  "abschnitt": "österreichischer Teil, nur Flächen der ARGE (ohne Mörbisch am See)",
+  "hinweis": "Preise gelten laut Quelle nur bis 31.12.2026. Lizenz nur zusammen mit amtlicher Fischereikarte oder Fischergastkarte; gilt für höchstens 2 Ruten, Nachtangeln verboten. Mörbisch am See ist nicht inkludiert.",
+  "beschreibung": "Großer Steppensee mit breitem Schilfgürtel. Die Grundeigentümer bewirtschaften ihre Fischereiflächen gemeinsam.",
+  "url": "https://www.fischen-am-see.at/lizenzen",
+  "quelle": "fischen-am-see.at",
+  "stand": "2026",
+  "beleg_ort": "Neusiedler See; Flächen u. a. von Neusiedl am See, Jois, Podersdorf, Rust und Oggau (Seiten lizenzen, faq, über-uns)"
  },
  {
   "osm_id": "w38071402",

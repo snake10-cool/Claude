@@ -74,16 +74,17 @@
   "status": "geprueft",
   "fischarten": [
    "bachforelle",
-   "seesaibling",
    "seeforelle",
+   "regenbogenforelle",
+   "seesaibling",
+   "bachsaibling",
+   "aesche",
+   "aitel",
    "flussbarsch",
    "rotauge",
-   "aesche",
-   "regenbogenforelle",
-   "bachsaibling",
+   "rotfeder",
    "elritze",
-   "koppe",
-   "rotfeder"
+   "koppe"
   ],
   "preise": [
    {
@@ -99,15 +100,15 @@
     "euro": 450
    }
   ],
-  "kartenverkauf": "Hotel Fischerwirt (Hinterseestraße 101) und Landhaus Seereith (Hinterseestraße 124), Faistenau; online über hejfish",
+  "kartenverkauf": "Tageskarten: Gasthof Fischerwirt (Hinterseestraße 101) und Landhaus Seereith (Hinterseestraße 124) in Faistenau, Putz Angelsport (Hallein), Fisherman’s Partner (Seekirchen); online über hejfish",
   "bewirtschafter": "Fischereiverein Hintersee",
   "abschnitt": "Ganzer See",
-  "hinweis": "Saison 1. April bis 30. September, 4 Salmoniden pro Tag, Würmer als Köder verboten. Preise aus Salzburgs Fischerei 1/2026, S. 53.",
+  "hinweis": "Tageskarte 1. April bis 30. September, Sonnenaufgang bis Sonnenuntergang, nur vom Ufer, 2 Ruten, 4 Salmoniden pro Tag. Alle Würmer und Anfüttern verboten. Äsche und Elritze ganzjährig geschont. Parken am See 4 € pro Tag. Preise aus Salzburgs Fischerei 1/2026, S. 53.",
   "beschreibung": "Bergsee bei Faistenau, vom Fischereiverein Hintersee als Forellen- und Saiblingsgewässer betreut.",
-  "url": "https://www.salzkammergut.at/oesterreich-poi/detail/430002575/fischen-am-hintersee.html",
-  "quelle": "salzkammergut.at",
+  "url": "https://www.hinterseefischer.at/Unser-Hintersee/Unsere-Fischarten-im-See/",
+  "quelle": "hinterseefischer.at",
   "stand": "2026",
-  "beleg_ort": "Seite nennt Faistenau, Hinterseestraße; nicht der Hintersee im Felbertal bei Mittersill"
+  "beleg_ort": "Fischereiverein Hintersee, Ausgabestellen in 5324 Faistenau, Hinterseestraße; nicht der Hintersee im Felbertal bei Mittersill"
  },
  {
   "osm_id": "w300349322",
@@ -708,22 +709,52 @@
   "status": "geprueft",
   "fischarten": [
    "reinanke",
+   "seeforelle",
    "hecht",
    "zander",
    "karpfen",
    "schleie",
-   "brachse"
+   "brachse",
+   "flussbarsch",
+   "aitel",
+   "rotauge",
+   "wels"
   ],
-  "preise": [],
-  "kartenverkauf": "Zwei Ausgabestellen in Mattsee (Anzing) und Lochen (Stein); Anschriften auf der Verbandsseite",
+  "preise": [
+   {
+    "art": "Tageskarte (2026)",
+    "euro": 20
+   },
+   {
+    "art": "Wochenkarte (2026)",
+    "euro": 60
+   },
+   {
+    "art": "14-Tageskarte (2026)",
+    "euro": 80
+   },
+   {
+    "art": "Saisonkarte (2026)",
+    "euro": 230
+   },
+   {
+    "art": "Kombi-Saisonkarte Mattsee und Obertrumer See (2026)",
+    "euro": 300
+   },
+   {
+    "art": "Friedfischkarte 12 bis 15 Jahre, Saison (2026)",
+    "euro": 30
+   }
+  ],
+  "kartenverkauf": "Ausgabestellen in Mattsee (Anzing 5) und Seeham (Seeleiten 1); online über hejfish",
   "bewirtschafter": "Fischerinnung Mattsee",
   "abschnitt": "Ufer von Obertrumer See und Mattsee",
-  "hinweis": "Keine aktuellen öffentlichen Preise gefunden (die Verbandsseite zeigt nur die Liste von 2020). Nur Uferfischen, Karten begrenzt. Fischarten laut Fangbeschränkung; weitere Arten sind nicht belegt.",
+  "hinweis": "Preise 2026, Geltung 1. Mai bis 31. Oktober. Nur vom Ufer, 2 Ruten; Mai, September und Oktober 6 bis 20 Uhr, Juni bis August 6 bis 24 Uhr. Pro Tag 6 Reinanken, 3 Hechte oder Zander, 3 Karpfen oder Schleien, 10 Brachsen. Karten begrenzt. Zusätzlich braucht man eine Jahresfischerkarte Salzburg oder eine Gastfischerkarte (1 Tag 10 €, 7 Tage 25 €, 14 Tage 34 €).",
   "beschreibung": "Salzburger Seenland-See bei Mattsee und Obertrum, befischt wird vom Ufer aus.",
-  "url": "https://fischen.fischereiverband.at/node/79",
-  "quelle": "fischen.fischereiverband.at",
-  "stand": "abgerufen 12/2026",
-  "beleg_ort": "Obertrumer See, Flachgau (Trumerseen)"
+  "url": "https://www.fischerinnung-mattsee.at/",
+  "quelle": "fischerinnung-mattsee.at",
+  "stand": "2026",
+  "beleg_ort": "Fischerinnung Mattsee (Sitz in Mattsee) nennt Mattsee und Obertrumer See, Trumer Seen nördlich der Stadt Salzburg"
  },
  {
   "osm_id": "w337928374",
@@ -732,22 +763,52 @@
   "status": "geprueft",
   "fischarten": [
    "reinanke",
+   "seeforelle",
    "hecht",
    "zander",
    "karpfen",
    "schleie",
-   "brachse"
+   "brachse",
+   "flussbarsch",
+   "aitel",
+   "rotauge",
+   "wels"
   ],
-  "preise": [],
-  "kartenverkauf": "Zwei Ausgabestellen in Mattsee (Anzing) und Lochen (Stein); Anschriften auf der Verbandsseite",
+  "preise": [
+   {
+    "art": "Tageskarte (2026)",
+    "euro": 20
+   },
+   {
+    "art": "Wochenkarte (2026)",
+    "euro": 60
+   },
+   {
+    "art": "14-Tageskarte (2026)",
+    "euro": 80
+   },
+   {
+    "art": "Saisonkarte (2026)",
+    "euro": 230
+   },
+   {
+    "art": "Kombi-Saisonkarte Mattsee und Obertrumer See (2026)",
+    "euro": 300
+   },
+   {
+    "art": "Friedfischkarte 12 bis 15 Jahre, Saison (2026)",
+    "euro": 30
+   }
+  ],
+  "kartenverkauf": "Ausgabestellen in Mattsee (Anzing 5) und Lochen (Stein 7); online über hejfish",
   "bewirtschafter": "Fischerinnung Mattsee",
   "abschnitt": "Ufer von Obertrumer See und Mattsee",
-  "hinweis": "Keine aktuellen öffentlichen Preise gefunden (die Verbandsseite zeigt nur die Liste von 2020). Nur Uferfischen, Karten begrenzt. Fischarten laut Fangbeschränkung; weitere Arten sind nicht belegt.",
+  "hinweis": "Preise 2026, Geltung 1. Mai bis 31. Oktober. Nur vom Ufer, 2 Ruten; Mai, September und Oktober 6 bis 20 Uhr, Juni bis August 6 bis 24 Uhr. Pro Tag 6 Reinanken, 3 Hechte oder Zander, 3 Karpfen oder Schleien, 10 Brachsen. Karten begrenzt. Zusätzlich braucht man eine Jahresfischerkarte Salzburg oder eine Gastfischerkarte (1 Tag 10 €, 7 Tage 25 €, 14 Tage 34 €).",
   "beschreibung": "Auch Niedertrumer See genannt. Uferfischen auf Renke, Hecht, Zander und Karpfen.",
-  "url": "https://fischen.fischereiverband.at/node/93",
-  "quelle": "fischen.fischereiverband.at",
-  "stand": "abgerufen 12/2026",
-  "beleg_ort": "Mattsee, Flachgau (Trumerseen)"
+  "url": "https://www.fischerinnung-mattsee.at/",
+  "quelle": "fischerinnung-mattsee.at",
+  "stand": "2026",
+  "beleg_ort": "Fischerinnung Mattsee (Sitz in Mattsee) nennt Mattsee und Obertrumer See, Trumer Seen nördlich der Stadt Salzburg"
  },
  {
   "osm_id": "w3868927",

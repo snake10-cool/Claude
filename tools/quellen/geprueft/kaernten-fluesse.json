@@ -89,41 +89,57 @@
   "osm_id": "w64690374",
   "name": "Drau",
   "bezirk": "Villach",
-  "status": "offen",
+  "status": "geprueft",
   "fischarten": [
+   "bachforelle",
+   "regenbogenforelle",
+   "aesche",
    "huchen"
   ],
-  "preise": [],
-  "kartenverkauf": "Laut Tourismusregion Villach allgemein: Tourismusinformationen und Fischertreff Falle in Villach-Maria Gail",
-  "bewirtschafter": "Villacher Fischereivereine (Äsche; Sport- und Zucht-Fischereiverein), jeweils Teilstrecken",
-  "abschnitt": "",
-  "hinweis": "Vereinsstrecken laut Bericht von 2021 (meinbezirk.at); Grenzen, Gastkarten und Preise nicht belegt.",
-  "beschreibung": "",
-  "url": "https://www.visitvillach.at/de/naturerlebnis-angeln.html",
-  "quelle": "visitvillach.at",
-  "stand": "abgerufen 12/2026",
-  "beleg_ort": "Drau in der Region Villach",
-  "offen_weil": "Strecke und Gastkarten nicht belegt"
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 35
+   },
+   {
+    "art": "Huchen-Gastkarte Tag (Winter 2026/27)",
+    "euro": 100
+   }
+  ],
+  "kartenverkauf": "Büro Fischereiverein Äsche, Reitschulgasse 7, 9500 Villach; Falle Fischertreff, Maria Gailer Straße 59, Villach; Angelsport Freithofer, Bambergerplatz 13, Feldkirchen. Huchenkarten laut Verein bei Falle in Villach und Klagenfurt.",
+  "bewirtschafter": "Villacher Fischereiverein Äsche",
+  "abschnitt": "Vereinsstrecke in Villach: links von 100 m unterhalb der Firma Omya bis vor den Seebach-Einfluss, rechts ab Grenze Rauschenbach bis zum Gailspitz",
+  "hinweis": "Gilt nur für diese Strecke; Sperr- und Schongebiet beim Kraftwerk Villach beachten. Zusätzlich Gastfischerkarte des Landes (8 € je Woche). Huchen 01.11.2026 bis 31.01.2027 nur Fangen und Zurücksetzen. Streckengrenzen laut Vereinskarte von 2008.",
+  "beschreibung": "Die Drau im Stadtgebiet von Villach, befischt vom Verein Äsche, mit Tageskarten für Gäste und Huchenfischen im Winter.",
+  "url": "https://aesche.at/wp/wissenswertes/",
+  "quelle": "aesche.at",
+  "stand": "2026",
+  "beleg_ort": "Revierkarte des Vereins (aesche.at/wp/wissenswertes/stadtgewasser/): Drau im Stadtgebiet Villach; Saibling ebenfalls in der Fangregel genannt (Art nicht näher bezeichnet)"
  },
  {
   "osm_id": "w162156631",
   "name": "Gail",
   "bezirk": "Villach",
-  "status": "offen",
+  "status": "geprueft",
   "fischarten": [
-   "bachforelle"
+   "bachforelle",
+   "huchen"
   ],
-  "preise": [],
-  "kartenverkauf": "",
-  "bewirtschafter": "Fischereiverein Äsche Villach (Teilstrecke)",
-  "abschnitt": "",
-  "hinweis": "Die Äsche Villach fischt an der Gail (Bericht 2021); die Bachforelle nennt der Vereinsvorstand 2026. Strecke, Gastkarten und Preise nicht belegt.",
-  "beschreibung": "",
-  "url": "https://www.meinbezirk.at/villach/c-lokales/villacher-fische-muessen-immer-tiefer-abtauchen_a8801703",
-  "quelle": "meinbezirk.at",
+  "preise": [
+   {
+    "art": "Tageskarte Fliegenrevier",
+    "euro": 60
+   }
+  ],
+  "kartenverkauf": "Büro Fischereiverein Äsche, Reitschulgasse 7, 9500 Villach; Falle Fischertreff, Maria Gailer Straße 59, Villach und Völkermarkter Straße 144, Klagenfurt; Angelsport Freithofer, Feldkirchen",
+  "bewirtschafter": "Villacher Fischereiverein Äsche",
+  "abschnitt": "Fliegenrevier in Villach: beidseitig von rund 80 m unterhalb der Müllnerner Brücke bis zur Maria Gailer Brücke",
+  "hinweis": "Zusätzlich Gastfischerkarte des Landes (8 € je Woche). Laut Verein ab 01.11.2026 Gail nur für Mitglieder, keine Tageskarten (Meldung zum Huchenfischen bis 31.01.2027). Bachforelle laut meinbezirk.at 2026, Huchen laut Verein. Streckengrenzen laut Vereinskarte von 2008.",
+  "beschreibung": "Fliegenfischerstrecke an der Gail in Villach, bewirtschaftet vom Verein Äsche.",
+  "url": "https://aesche.at/wp/wissenswertes/",
+  "quelle": "aesche.at",
   "stand": "2026",
-  "beleg_ort": "Gail bei Villach",
-  "offen_weil": "Strecke und Kartenverkauf nicht belegt"
+  "beleg_ort": "Revierkarte des Vereins (aesche.at/wp/wissenswertes/stadtgewasser/): Fliegenfischerrevier Gail im Stadtgebiet Villach; Huchen laut aesche.at/wp/huchenfischen-01-11-2026-31-01-2027/"
  },
  {
   "osm_id": "w163859025",
