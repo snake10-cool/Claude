@@ -39,8 +39,7 @@ const gewaesserListe = <Gewaesser>[
         'Landesfischereiverbands.',
     fischarten: ['bachforelle', 'regenbogenforelle', 'aesche', 'aitel',
       'barbe', 'koppe'],
-    preise: [Preis('Tageskarte', 25), Preis('Tageskarte SAC-Mitglieder', 20),
-      Preis('Tageskarte Jugend', 16)],
+    preise: [Preis('Tageskarte', 20), Preis('Tageskarte SAC-Mitglieder', 16)],
     kartenverkauf: 'Fotostudio Fesl in Mattighofen (Sa geschlossen), am '
         'Baggersee Pfaffstätt oder online über hejfish.',
     quelle: 'lfvooe.at / sac-schalchen.com',
@@ -74,7 +73,7 @@ const gewaesserListe = <Gewaesser>[
     beschreibung: 'Kleiner Salmonidenbach, der bei Braunau-Ranshofen in den '
         'Inn mündet.',
     fischarten: ['bachforelle', 'regenbogenforelle', 'aitel', 'koppe'],
-    preise: [Preis('Tageskarte', 20), Preis('Tageskarte Mitglieder', 12)],
+    preise: [Preis('Tageskarte', 25), Preis('Tageskarte Mitglieder', 15)],
     kartenverkauf: 'SAC Mattig: Fa. Hauser, Braunau – oder online über '
         'hejfish.',
     quelle: 'sac-mattig.at / hejfish.com',
@@ -92,7 +91,7 @@ const gewaesserListe = <Gewaesser>[
         'und Hecht, auch für Anfänger.',
     fischarten: ['karpfen', 'schleie', 'hecht', 'zander', 'rotauge',
       'rotfeder', 'flussbarsch'],
-    preise: [Preis('Tageskarte', 25), Preis('Tageskarte Mitglieder', 15)],
+    preise: [Preis('Tageskarte', 28), Preis('Tageskarte Mitglieder', 18)],
     kartenverkauf: 'SAC Mattig: Fa. Hauser, Braunau – oder online über '
         'hejfish.',
     quelle: 'sac-mattig.at / hejfish.com',
@@ -282,7 +281,7 @@ const gewaesserListe = <Gewaesser>[
         'Braunau in den Inn. Ab Mattighofen Forellen- und Äschenregion.',
     fischarten: ['bachforelle', 'regenbogenforelle', 'aesche', 'aitel',
       'barbe', 'koppe'],
-    preise: [Preis('Tageskarte', 28), Preis('Tageskarte Mitglieder', 17)],
+    preise: [Preis('Tageskarte', 30), Preis('Tageskarte Mitglieder', 20)],
     kartenverkauf: 'SAC Mattig: Fa. Hauser, Salzburgerstraße 5, Braunau – '
         'oder online über hejfish.',
     quelle: 'sac-mattig.at / hejfish.com',
