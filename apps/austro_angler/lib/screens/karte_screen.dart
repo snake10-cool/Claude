@@ -1,4 +1,5 @@
 import 'dart:io' show Platform;
+import 'dart:ui' as ui;
 
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
@@ -8,6 +9,7 @@ import 'package:url_launcher/url_launcher.dart';
 import '../main.dart';
 import '../models/gewaesser.dart';
 import '../services/alle_gewaesser.dart';
+import '../services/karten_gruppen.dart';
 import 'gewaesser_screen.dart';
 import '../services/fern_konfig.dart';
 import 'widgets.dart';
@@ -33,12 +35,15 @@ class KarteScreen extends StatefulWidget {
 class _KarteScreenState extends State<KarteScreen> {
   static const _braunau = LatLng(48.258, 13.040);
 
-  /// Mehr Punkte auf einmal machen die Karte langsam und unübersichtlich.
-  static const _maxPunkte = 250;
-
   GoogleMapController? _karte;
   Set<Marker> _punkte = const {};
-  bool _zuViele = false;
+  double _zoom = 11;
+
+  /// Zählt die Durchläufe: Nur der neueste darf die Karte ändern.
+  int _lauf = 0;
+
+  /// Fertige Kreis-Bilder je Zahl und Farbe.
+  static final _kreise = <(String, bool, double), Future<BitmapDescriptor>>{};
 
   /// Sichtbare Gruppen (Filter-Knöpfe).
   final _zeigen = <_Art>{..._Art.values};
@@ -71,46 +76,96 @@ class _KarteScreenState extends State<KarteScreen> {
   Future<void> _punkteFuerAusschnitt() async {
     final karte = _karte;
     if (karte == null || !mounted) return;
+    final lauf = ++_lauf;
+    final dichte = MediaQuery.devicePixelRatioOf(context);
     final b = await karte.getVisibleRegion();
-    bool drin(Gewaesser g) =>
-        g.position.latitude >= b.southwest.latitude &&
-        g.position.latitude <= b.northeast.latitude &&
-        g.position.longitude >= b.southwest.longitude &&
-        g.position.longitude <= b.northeast.longitude;
-    final sichtbar = alleGewaesser.liste
-        .where((g) => _zeigen.contains(_art(g)) && drin(g))
-        .toList()
-      // Geprüfte zuerst, dann die größten.
-      ..sort((a, c) {
-        if (a.ausOsm != c.ausOsm) return a.ausOsm ? 1 : -1;
-        return (c.groesse ?? 0).compareTo(a.groesse ?? 0);
-      });
-    final auswahl = [
-      ...sichtbar.take(_maxPunkte),
-      if (_gewaehlt case final g? when !sichtbar.take(_maxPunkte).contains(g)) g,
-    ];
-    if (!mounted) return;
-    setState(() {
-      _zuViele = sichtbar.length > _maxPunkte;
-      _punkte = {
-        for (final g in auswahl)
-          Marker(
-            markerId: MarkerId(g.id),
-            position: LatLng(g.position.latitude, g.position.longitude),
-            icon: BitmapDescriptor.defaultMarkerWithHue(_art(g).farbton),
-            infoWindow: InfoWindow(
-              title: g.ausOsm ? g.anzeigeName : '✅ ${g.anzeigeName}',
-              snippet: [
-                g.typ.name,
-                if (g.bezirk.isNotEmpty) trx('Bezirk {}', [g.bezirk]),
-                'Antippen für Details',
-              ].join(' · '),
-              onTap: () => Navigator.of(context).push(
-                  MaterialPageRoute(builder: (_) => GewaesserDetail(g))),
-            ),
-          ),
-      };
-    });
+    if (!mounted || lauf != _lauf) return;
+    final gewaehlt = _gewaehlt;
+    final gruppen = kartenGruppen(
+      alleGewaesser.liste
+          .where((g) => _zeigen.contains(_art(g)) && g.id != gewaehlt?.id),
+      ort: (g) => (g.position.latitude, g.position.longitude),
+      zoom: _zoom,
+      sued: b.southwest.latitude,
+      west: b.southwest.longitude,
+      nord: b.northeast.latitude,
+      ost: b.northeast.longitude,
+    );
+    final punkte = {
+      for (final x in gruppen)
+        x.einzeln ? _pin(x.punkte.first) : await _kreis(x, dichte),
+      if (gewaehlt != null) _pin(gewaehlt),
+    };
+    if (!mounted || lauf != _lauf) return;
+    // Gleiche Punkte wie vorher: nichts neu zeichnen.
+    final vorher = {for (final m in _punkte) (m.markerId, m.position)};
+    if (vorher.length == punkte.length &&
+        punkte.every((m) => vorher.contains((m.markerId, m.position)))) {
+      return;
+    }
+    setState(() => _punkte = punkte);
+  }
+
+  Marker _pin(Gewaesser g) => Marker(
+        markerId: MarkerId(g.id),
+        position: LatLng(g.position.latitude, g.position.longitude),
+        icon: BitmapDescriptor.defaultMarkerWithHue(_art(g).farbton),
+        infoWindow: InfoWindow(
+          title: g.ausOsm ? g.anzeigeName : '✅ ${g.anzeigeName}',
+          snippet: [
+            g.typ.name,
+            if (g.bezirk.isNotEmpty) trx('Bezirk {}', [g.bezirk]),
+            'Antippen für Details',
+          ].join(' · '),
+          onTap: () => Navigator.of(context).push(
+              MaterialPageRoute(builder: (_) => GewaesserDetail(g))),
+        ),
+      );
+
+  /// Kreis mit Anzahl; Antippen zoomt hinein. Grün, wenn geprüfte dabei sind.
+  Future<Marker> _kreis(KartenGruppe<Gewaesser> x, double dichte) async {
+    final n = x.punkte.length;
+    final text = n < 1000 ? '$n' : '${n ~/ 1000}k+';
+    final geprueft = x.punkte.any((g) => !g.ausOsm);
+    final ziel = LatLng(x.lat, x.lon);
+    return Marker(
+      markerId: MarkerId('${x.id}${geprueft ? 'p' : ''}'),
+      position: ziel,
+      anchor: const Offset(0.5, 0.5),
+      consumeTapEvents: true,
+      icon: await _kreise.putIfAbsent((text, geprueft, dichte),
+          () => _kreisBild(text, geprueft, dichte)),
+      onTap: () => _karte?.animateCamera(CameraUpdate.newLatLngZoom(
+          ziel, (_zoom + 2).clamp(0, zoomOhneGruppen.toDouble()))),
+    );
+  }
+
+  static Future<BitmapDescriptor> _kreisBild(
+      String text, bool geprueft, double dichte) async {
+    const groesse = 44.0;
+    const mitte = Offset(groesse / 2, groesse / 2);
+    final rekorder = ui.PictureRecorder();
+    final farbe =
+        geprueft ? const Color(0xFF2E7D32) : const Color(0xFF1565C0);
+    final maler = Canvas(rekorder)
+      ..scale(dichte)
+      ..drawCircle(mitte, 21, Paint()..color = farbe.withValues(alpha: 0.35))
+      ..drawCircle(mitte, 17, Paint()..color = Colors.white)
+      ..drawCircle(mitte, 15.5, Paint()..color = farbe);
+    final schrift = TextPainter(
+      text: TextSpan(
+          text: text,
+          style: const TextStyle(
+              color: Colors.white, fontSize: 13, fontWeight: FontWeight.bold)),
+      textDirection: TextDirection.ltr,
+    )..layout();
+    schrift.paint(
+        maler, mitte - Offset(schrift.width / 2, schrift.height / 2));
+    final px = (groesse * dichte).ceil();
+    final bild = await rekorder.endRecording().toImage(px, px);
+    final png = await bild.toByteData(format: ui.ImageByteFormat.png);
+    return BitmapDescriptor.bytes(png!.buffer.asUint8List(),
+        imagePixelRatio: dichte);
   }
 
   /// Gewässer aus der Suche anfliegen und seine Sprechblase zeigen.
@@ -191,6 +246,7 @@ class _KarteScreenState extends State<KarteScreen> {
                     _karte = c;
                     _punkteFuerAusschnitt();
                   },
+                  onCameraMove: (c) => _zoom = c.zoom,
                   onCameraIdle: _punkteFuerAusschnitt,
                 ),
                 Positioned(
@@ -221,17 +277,6 @@ class _KarteScreenState extends State<KarteScreen> {
                             ),
                         ],
                       ),
-                      if (_zuViele)
-                        Card(
-                          child: Padding(
-                            padding: const EdgeInsets.all(8),
-                            child: T(
-                              'Viele Gewässer hier – hineinzoomen, um alle zu sehen.',
-                              textAlign: TextAlign.center,
-                              style: Theme.of(context).textTheme.bodySmall,
-                            ),
-                          ),
-                        ),
                     ],
                   ),
                 ),
