@@ -1,0 +1,2045 @@
+[
+ {
+  "osm_id": "r1751615",
+  "name": "Attersee",
+  "bezirk": "Vöcklabruck",
+  "status": "geprueft",
+  "fischarten": [
+   "aal",
+   "aitel",
+   "brachse",
+   "flussbarsch",
+   "hecht",
+   "karpfen",
+   "reinanke",
+   "rotauge",
+   "rotfeder",
+   "schleie",
+   "seeforelle"
+  ],
+  "preise": [],
+  "kartenverkauf": "BP-Tankstelle Hollerweger (Nußdorf am Attersee); SAB (Vöcklabruck, Gmundner Straße 75)",
+  "bewirtschafter": "Fischereirevier Attersee",
+  "abschnitt": "",
+  "hinweis": "Keine aktuellen öffentlichen Preise gefunden. Betriebsordnung beachten, Fangliste führen.",
+  "beschreibung": "Größter ganz in Österreich gelegener See mit Schwerpunkt auf Reinanke, Hecht und Seeforelle.",
+  "url": "https://www.lfvooe.at/reviere-und-gewaesser/attersee-2/attersee/",
+  "quelle": "lfvooe.at",
+  "stand": "2023",
+  "beleg_ort": "LFV-Seite „Attersee“, Ausgabestelle in Nußdorf am Attersee; passt zur Gemeinde Nußdorf"
+ },
+ {
+  "osm_id": "w3868930",
+  "name": "Mondsee",
+  "bezirk": "Vöcklabruck",
+  "status": "geprueft",
+  "fischarten": [
+   "aal",
+   "aalrutte",
+   "aitel",
+   "brachse",
+   "flussbarsch",
+   "hecht",
+   "karpfen",
+   "reinanke",
+   "rotauge",
+   "rotfeder",
+   "schleie",
+   "seeforelle",
+   "seesaibling",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 29
+   },
+   {
+    "art": "2-Tageskarte",
+    "euro": 47
+   },
+   {
+    "art": "Wochenkarte",
+    "euro": 83
+   },
+   {
+    "art": "Monatskarte",
+    "euro": 142
+   },
+   {
+    "art": "Saisonkarte",
+    "euro": 266
+   },
+   {
+    "art": "Jugend Wochenkarte",
+    "euro": 26
+   },
+   {
+    "art": "Jugend Monatskarte",
+    "euro": 44
+   },
+   {
+    "art": "Jugend Saisonkarte",
+    "euro": 77
+   }
+  ],
+  "kartenverkauf": "Robert's Cafe & Bistro (Kaufpark Mondsee); Tankstelle Edtmayer (Loibichl)",
+  "bewirtschafter": "Fischereiverein Mondsee",
+  "abschnitt": "",
+  "hinweis": "Preise 2025. Bootslizenz 302 €, nur zusammen mit der Saisonlizenz.",
+  "beschreibung": "Warmer Salzkammergutsee mit großer Artenvielfalt, von Reinanke und Seesaibling bis Zander und Karpfen.",
+  "url": "https://www.lfvooe.at/reviere-und-gewaesser/mondsee-2/mondsee/",
+  "quelle": "lfvooe.at",
+  "stand": "2025",
+  "beleg_ort": "LFV-Seite „Mondsee“, Ausgabestellen in Mondsee und Loibichl am See"
+ },
+ {
+  "osm_id": "r21485",
+  "name": "Hallstätter See",
+  "bezirk": "Gmunden",
+  "status": "geprueft",
+  "fischarten": [
+   "aalrutte",
+   "seesaibling",
+   "seeforelle",
+   "bachforelle",
+   "reinanke",
+   "hecht",
+   "regenbogenforelle",
+   "aesche",
+   "flussbarsch"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 35
+   },
+   {
+    "art": "Wochenkarte",
+    "euro": 200
+   },
+   {
+    "art": "Saisonkarte",
+    "euro": 600
+   },
+   {
+    "art": "Hecht-Tageskarte",
+    "euro": 25
+   },
+   {
+    "art": "Kinder-Saisonkarte (12–14 J.)",
+    "euro": 100
+   }
+  ],
+  "kartenverkauf": "Fischerei Struger (Bad Goisern); Angelgeräte Sams (Bad Ischl)",
+  "bewirtschafter": "Österreichische Bundesforste, Forstbetrieb Inneres Salzkammergut (Bad Goisern)",
+  "abschnitt": "",
+  "hinweis": "Zusätzlich Lizenzbuch 25 € einmal pro Jahr. Saison ab 1. Mai; Ende laut Tourismusseite 15. November, laut Bundesforsten 30. November. Höchstens 3 Salmoniden (davon 2 Reinanken) und 5 Aalrutten pro Tag; Sperrgebiete beachten. Fischen vom Boot laut Bundesforsten nicht erlaubt.",
+  "beschreibung": "Tiefer, fjordartiger Alpensee am Dachstein, bekannt für seinen guten Reinankenbestand.",
+  "url": "https://www.salzkammergut.at/oesterreich-poi/detail/200471/fischen-im-hallstaettersee.html",
+  "quelle": "salzkammergut.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "See mit den Gemeinden Bad Goisern, Obertraun und Hallstatt; Bundesforste-Seite nennt 47.5786/13.6612, passt zu Hallstatt"
+ },
+ {
+  "osm_id": "w3868873",
+  "name": "Irrsee",
+  "bezirk": "Vöcklabruck",
+  "status": "geprueft",
+  "fischarten": [
+   "aal",
+   "aitel",
+   "brachse",
+   "hecht",
+   "karpfen",
+   "reinanke",
+   "schleie",
+   "wels",
+   "zander"
+  ],
+  "preise": [],
+  "kartenverkauf": "Trafik Lettner (Zell am Moos, Kirchenplatz 4); SAB (Vöcklabruck, Gmundner Straße 75)",
+  "bewirtschafter": "Fischereirevier Zeller-(Irr-)See",
+  "abschnitt": "",
+  "hinweis": "Keine aktuellen öffentlichen Preise gefunden. Höchstens 3 Ruten; Maräne (Reinanke) vom 1. November bis 31. Jänner geschont. Fischarten Stand 2022, Ausgabestellen Stand 2026.",
+  "beschreibung": "Rund 347 ha großer, warmer Moorsee, beliebt für Karpfen, Hecht und Zander.",
+  "url": "https://www.lfvooe.at/reviere-und-gewaesser/revier_zeller-irr-see/zeller-irr-see/",
+  "quelle": "lfvooe.at",
+  "stand": "2022",
+  "beleg_ort": "LFV: „Zeller (Irr-)See“, Ausgabestelle in Zell am Moos"
+ },
+ {
+  "osm_id": "w3868954",
+  "name": "Klauser Stausee",
+  "bezirk": "Kirchdorf",
+  "status": "geprueft",
+  "fischarten": [
+   "aesche",
+   "bachforelle",
+   "bachsaibling",
+   "elritze",
+   "hecht",
+   "koppe",
+   "regenbogenforelle",
+   "seeforelle",
+   "seesaibling",
+   "flussbarsch",
+   "karpfen"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 51
+   },
+   {
+    "art": "Jugend-Tageskarte",
+    "euro": 29.4
+   }
+  ],
+  "kartenverkauf": "Turmöl-Tankstelle Klaus; Angelsport Paschinger und Die Schuppe (Wels); Fisherman’s Partner (Linz); CG Fishing (Pasching); Weitgasser (Leonding)",
+  "bewirtschafter": "Schaumburg-Lippische Forstverwaltung (Steyrling)",
+  "abschnitt": "",
+  "hinweis": "Saison 1. Mai bis 15. September.",
+  "beschreibung": "Rund 7 km langer Stausee der Steyr in den Voralpen mit guten Forellen- und Saiblingsbeständen.",
+  "url": "https://www.lfvooe.at/reviere-und-gewaesser/steyr-i/stausee-klaus/",
+  "quelle": "lfvooe.at",
+  "stand": "2026",
+  "beleg_ort": "LFV-Seite „Stausee Klaus“, Ausgabestelle in Klaus an der Pyhrnbahn"
+ },
+ {
+  "osm_id": "w10428300",
+  "name": "Offensee",
+  "bezirk": "Gmunden",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "flussbarsch",
+   "hecht",
+   "karpfen",
+   "schleie",
+   "seeforelle",
+   "seesaibling",
+   "elritze",
+   "rotauge"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte",
+    "euro": 1060
+   },
+   {
+    "art": "Jugend-Jahreskarte",
+    "euro": 360
+   }
+  ],
+  "kartenverkauf": "Fischereiverein Salzkammergut (VÖAFV)",
+  "bewirtschafter": "VÖAFV, betreuender Verein Salzkammergut",
+  "abschnitt": "",
+  "hinweis": "Keine Tageskarten, nur begrenzte Jahreskarten für Mitglieder. Saison 16. März bis 30. November, Nachtfischverbot. Seeforelle und Elritze ganzjährig geschont.",
+  "beschreibung": "Rund 57 ha großer Bergsee am Fuß des Toten Gebirges, bekannt für seinen Hechtbestand.",
+  "url": "https://www.fischundwasser.at/reviere/offensee/",
+  "quelle": "fischundwasser.at",
+  "stand": "2027",
+  "beleg_ort": "„15 km von Ebensee, am Fuße des Toten Gebirges, 57 ha“; passt zu Ebensee am Traunsee und 55,9 ha"
+ },
+ {
+  "osm_id": "w25444946",
+  "name": "Vorderer Langbathsee",
+  "bezirk": "Gmunden",
+  "status": "geprueft",
+  "fischarten": [
+   "aalrutte",
+   "bachforelle",
+   "hecht",
+   "regenbogenforelle",
+   "seeforelle",
+   "seesaibling",
+   "karpfen",
+   "elritze"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte Gäste",
+    "euro": 108
+   },
+   {
+    "art": "Tageskarte Mitglieder",
+    "euro": 84
+   },
+   {
+    "art": "3-Tageskarte Gäste",
+    "euro": 222
+   },
+   {
+    "art": "3-Tageskarte Mitglieder",
+    "euro": 180
+   },
+   {
+    "art": "Jahreskarte",
+    "euro": 836
+   },
+   {
+    "art": "Jugend-Jahreskarte",
+    "euro": 285
+   }
+  ],
+  "kartenverkauf": "Fischereiverein Salzkammergut (VÖAFV); Fish On Fischereifachhandel (Lambach)",
+  "bewirtschafter": "VÖAFV, betreuender Verein Salzkammergut",
+  "abschnitt": "",
+  "hinweis": "Tageskarten vom 16. April bis 30. November. Zum Revier gehört auch der Langbathbach bis zum Gasthof Zur Kreh; der Zufluss vom Hinteren See ist gesperrt.",
+  "beschreibung": "Klarer Bergsee am Höllengebirge, der auch vom Boot aus befischt werden kann.",
+  "url": "https://www.fischundwasser.at/reviere/vorderer-langbathsee/",
+  "quelle": "fischundwasser.at",
+  "stand": "2027",
+  "beleg_ort": "Verein: „ca. 8 km westlich von Ebensee am Traunsee“; passt zu Ebensee"
+ },
+ {
+  "osm_id": "r6319207",
+  "name": "Almsee",
+  "bezirk": "Gmunden",
+  "status": "geprueft",
+  "fischarten": [
+   "aesche",
+   "bachforelle",
+   "bachsaibling",
+   "regenbogenforelle",
+   "seesaibling"
+  ],
+  "preise": [],
+  "kartenverkauf": "Oö. Landesfischereiverein (Linz)",
+  "bewirtschafter": "Oö. Landesfischereiverein",
+  "abschnitt": "",
+  "hinweis": "Keine aktuellen öffentlichen Preise gefunden. Begrenzte Tageskarten, Bootsfahrt mit Guide, höchstens 4 Salmoniden.",
+  "beschreibung": "Rund 83 ha großer, kalter Bergsee am Fuß des Toten Gebirges, reiner Salmonidensee.",
+  "url": "https://www.lfvooe.at/reviere-und-gewaesser/alm/almsee/",
+  "quelle": "lfvooe.at",
+  "stand": "2021",
+  "beleg_ort": "LFV: Almsee am Fuß des Toten Gebirges, 83 ha; passt zu Grünau im Almtal"
+ },
+ {
+  "osm_id": "w102442540",
+  "name": "Vorderer Gosausee",
+  "bezirk": "Gmunden",
+  "status": "geprueft",
+  "fischarten": [
+   "seesaibling",
+   "seeforelle",
+   "flussbarsch",
+   "aalrutte"
+  ],
+  "preise": [],
+  "kartenverkauf": "Energie AG Oberösterreich Umwelt Service GmbH (Wels)",
+  "bewirtschafter": "Energie AG Oberösterreich",
+  "abschnitt": "",
+  "hinweis": "Keine Tageskarten, nur Jahreskarten; öffentlicher Preis nicht angegeben. Saison 1. Mai bis 15. September, höchstens 40 Fischtage.",
+  "beschreibung": "Bergsee mit Blick auf den Dachstein, bewirtschaftet auf Seesaibling und Seeforelle.",
+  "url": "https://www.lfvooe.at/reviere-und-gewaesser/oberes-salzkammergut/vorderer-gosausee/",
+  "quelle": "lfvooe.at",
+  "stand": "2025",
+  "beleg_ort": "LFV-Seite „Vorderer Gosausee“, Revier Oberes Salzkammergut; Name eindeutig"
+ },
+ {
+  "osm_id": "w3868875",
+  "name": "Schwarzensee",
+  "bezirk": "Gmunden",
+  "status": "geprueft",
+  "fischarten": [
+   "aalrutte",
+   "bachforelle",
+   "bachsaibling",
+   "hecht",
+   "regenbogenforelle",
+   "reinanke",
+   "seeforelle",
+   "seesaibling"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 25
+   },
+   {
+    "art": "3-Tageskarte",
+    "euro": 65
+   },
+   {
+    "art": "Jahreskarte",
+    "euro": 500
+   }
+  ],
+  "kartenverkauf": "Gasthof Zur Lore am See; Angelgeräte Sams (Bad Ischl); Angelsport Loidl (Ebensee); Höller (Gmunden); Struger (Bad Goisern); Weitgasser (Leonding)",
+  "bewirtschafter": "Energie AG Oberösterreich",
+  "abschnitt": "",
+  "hinweis": "Saison 1. April bis 31. Oktober.",
+  "beschreibung": "Rund 48 ha großer Waldsee zwischen Wolfgangsee und Attersee.",
+  "url": "https://www.lfvooe.at/reviere-und-gewaesser/oberes-salzkammergut/schwarzensee/",
+  "quelle": "lfvooe.at",
+  "stand": "2025",
+  "beleg_ort": "LFV: zwischen Wolfgangsee und Attersee, rund 48 ha; passt zu St. Wolfgang"
+ },
+ {
+  "osm_id": "r1274066",
+  "name": "Staubecken Gosauschmied",
+  "bezirk": "Gmunden",
+  "status": "geprueft",
+  "fischarten": [
+   "aesche",
+   "bachforelle",
+   "bachsaibling",
+   "regenbogenforelle",
+   "seesaibling"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 40
+   },
+   {
+    "art": "Jahreskarte",
+    "euro": 600
+   }
+  ],
+  "kartenverkauf": "Tourismusbüro Gosau; Angelgeräte Sams (Bad Ischl); Angelsport Loidl (Ebensee); Höller (Gmunden); Struger (Bad Goisern); Weitgasser (Leonding)",
+  "bewirtschafter": "Energie AG Oberösterreich",
+  "abschnitt": "",
+  "hinweis": "Lizenz gilt für Gosaubach samt den Stauseen Gosauschmied und Klaushof. Saison 1. Mai bis 15. September, 3 Salmoniden pro Tag.",
+  "beschreibung": "Kleiner Stausee am Gosaubach mit Forellen, Saiblingen und Äschen.",
+  "url": "https://www.lfvooe.at/reviere-und-gewaesser/oberes-salzkammergut/gosaubach-inkl-stauseen-gosauschmied-und-klaushof/",
+  "quelle": "lfvooe.at",
+  "stand": "2025",
+  "beleg_ort": "LFV nennt „Stausee Gosauschmied“ am Gosaubach, Verkauf in Gosau"
+ },
+ {
+  "osm_id": "w22772985",
+  "name": "Höllerersee",
+  "bezirk": "Braunau",
+  "status": "geprueft",
+  "fischarten": [
+   "aal",
+   "brachse",
+   "hecht",
+   "karpfen",
+   "reinanke",
+   "rotauge",
+   "schleie",
+   "wels",
+   "zander"
+  ],
+  "preise": [],
+  "kartenverkauf": "Gasthof Seestüberl (St. Pantaleon-Seeleiten); Angelgeräte Kinzl (Ach)",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Keine aktuellen öffentlichen Preise gefunden.",
+  "beschreibung": "Etwa 20 ha großer Moorsee im oberen Innviertel mit Karpfen, Wels und Zander.",
+  "url": "https://www.lfvooe.at/reviere-und-gewaesser/salzach/hoellerersee-2/",
+  "quelle": "lfvooe.at",
+  "stand": "2021",
+  "beleg_ort": "LFV: 20 ha in den Gemeinden St. Pantaleon und Haigermoos"
+ },
+ {
+  "osm_id": "w37117099",
+  "name": "Stausee Langhalsen",
+  "bezirk": "Rohrbach",
+  "status": "geprueft",
+  "fischarten": [
+   "aalrutte",
+   "aesche",
+   "bachforelle",
+   "bachsaibling",
+   "hecht",
+   "nase",
+   "regenbogenforelle",
+   "schleie",
+   "seesaibling",
+   "wels",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 25
+   },
+   {
+    "art": "Jahreskarte",
+    "euro": 240
+   }
+  ],
+  "kartenverkauf": "Gemeindeamt Neufelden; IQ-Tankstelle Jäger (Altenfelden); Shell Stiglechner (St. Martin); Plöckinger (Hartkirchen); Weitgasser (Leonding)",
+  "bewirtschafter": "Energie AG Oberösterreich",
+  "abschnitt": "",
+  "hinweis": "Jahreskarte nur direkt bei der Energie AG. Saison 1. April bis 30. November.",
+  "beschreibung": "Stausee der Großen Mühl im Tal unterhalb von Neufelden.",
+  "url": "https://www.lfvooe.at/reviere-und-gewaesser/rohrbach/stausee-neufelden/",
+  "quelle": "lfvooe.at",
+  "stand": "2025",
+  "beleg_ort": "LFV und Tourismusseite nennen den Stausee Neufelden bei Langhalsen; passt zu „Stausee Langhalsen“, Neufelden"
+ },
+ {
+  "osm_id": "w26693916",
+  "name": "Feldkirchner Badesee I",
+  "bezirk": "Urfahr-Umgebung",
+  "status": "geprueft",
+  "fischarten": [
+   "hecht",
+   "zander",
+   "wels",
+   "graskarpfen",
+   "karpfen",
+   "schleie"
+  ],
+  "preise": [],
+  "kartenverkauf": "Anglershop Aschach (Aschach an der Donau); Angelsport Plöckinger (Hartkirchen)",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Preis nur auf Anfrage. Fischarten aus den Fangbestimmungen, dort auch Forellen ohne genaue Art. 2 Ruten, nur bei Tageslicht; Spinnfischen vom 1. Jänner bis 30. Juni verboten; höchstens 2 Edelfische pro Tag. Bestimmungen gelten für die Badeseen I, II und V.",
+  "beschreibung": "Badesee I der Feldkirchner Seenplatte nahe der Donau, mit Karpfen, Hecht und Zander.",
+  "url": "https://www.oberoesterreich.at/oesterreich-poi/detail/430033053/fischen-in-der-gemeinde-feldkirchen-an-der-donau.html",
+  "quelle": "oberoesterreich.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Seite der Gemeinde Feldkirchen an der Donau nennt „Feldkirchner Badeseen I, II und V“"
+ },
+ {
+  "osm_id": "w26693915",
+  "name": "Feldkirchner Badesee II",
+  "bezirk": "Urfahr-Umgebung",
+  "status": "geprueft",
+  "fischarten": [
+   "hecht",
+   "zander",
+   "wels",
+   "graskarpfen",
+   "karpfen",
+   "schleie"
+  ],
+  "preise": [],
+  "kartenverkauf": "Anglershop Aschach (Aschach an der Donau); Angelsport Plöckinger (Hartkirchen)",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Preis nur auf Anfrage. Fischarten aus den Fangbestimmungen, dort auch Forellen ohne genaue Art. 2 Ruten, nur bei Tageslicht; Spinnfischen vom 1. Jänner bis 30. Juni verboten; höchstens 2 Edelfische pro Tag. Bestimmungen gelten für die Badeseen I, II und V.",
+  "beschreibung": "Badesee II der Feldkirchner Seenplatte nahe der Donau, mit Karpfen, Hecht und Zander.",
+  "url": "https://www.oberoesterreich.at/oesterreich-poi/detail/430033053/fischen-in-der-gemeinde-feldkirchen-an-der-donau.html",
+  "quelle": "oberoesterreich.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Seite der Gemeinde Feldkirchen an der Donau nennt „Feldkirchner Badeseen I, II und V“"
+ },
+ {
+  "osm_id": "r12363270",
+  "name": "Feldkirchner Badesee III",
+  "bezirk": "Urfahr-Umgebung",
+  "status": "geprueft",
+  "fischarten": [
+   "hecht",
+   "zander",
+   "karpfen",
+   "schleie"
+  ],
+  "preise": [],
+  "kartenverkauf": "Anglershop Aschach (Aschach an der Donau); Angelsport Plöckinger (Hartkirchen)",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Tages- und Jahreskarten, Preis nur auf Anfrage. Fischarten aus den Fangbestimmungen, dort auch Forellen ohne genaue Art. 2 Ruten; Raubfischangeln von Februar bis Mai verboten; nur vom Ufer; Biotopbereiche gesperrt.",
+  "beschreibung": "Badesee III (Wasserskilift) in Feldkirchen, fast ganzjährig befischbar, Nachtfischen außer im Mai erlaubt.",
+  "url": "https://www.oberoesterreich.at/oesterreich-poi/detail/430033053/fischen-in-der-gemeinde-feldkirchen-an-der-donau.html",
+  "quelle": "oberoesterreich.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Seite der Gemeinde Feldkirchen an der Donau nennt Badesee III (Wasserskilift)"
+ },
+ {
+  "osm_id": "w3870533",
+  "name": "Feldkirchner Badesee IV",
+  "bezirk": "Urfahr-Umgebung",
+  "status": "geprueft",
+  "fischarten": [
+   "hecht",
+   "zander",
+   "karpfen",
+   "schleie"
+  ],
+  "preise": [],
+  "kartenverkauf": "Anglershop Aschach (Aschach an der Donau); Angelsport Plöckinger (Hartkirchen)",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Tages- und Jahreskarten, Preis nur auf Anfrage. Fischarten aus den Fangbestimmungen, dort auch Forellen ohne genaue Art. 2 Ruten; Raubfischangeln von Februar bis Mai verboten; nur vom Ufer; Biotopbereiche gesperrt.",
+  "beschreibung": "Badesee IV (Surfsee) in Feldkirchen, fast ganzjährig befischbar, Nachtfischen außer im Mai erlaubt.",
+  "url": "https://www.oberoesterreich.at/oesterreich-poi/detail/430033053/fischen-in-der-gemeinde-feldkirchen-an-der-donau.html",
+  "quelle": "oberoesterreich.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Seite der Gemeinde Feldkirchen an der Donau nennt Badesee IV (Surfsee)"
+ },
+ {
+  "osm_id": "w38450762",
+  "name": "Gleinkersee",
+  "bezirk": "Kirchdorf",
+  "status": "geprueft",
+  "fischarten": [
+   "aitel",
+   "bachforelle",
+   "hecht",
+   "karpfen",
+   "regenbogenforelle",
+   "reinanke",
+   "rotauge",
+   "rotfeder",
+   "seesaibling",
+   "zander"
+  ],
+  "preise": [],
+  "kartenverkauf": "Gasthaus Seebauer am Gleinkersee",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Keine aktuellen öffentlichen Preise gefunden. Nur Fliegenfischen, höchstens 2 Lizenzen pro Tag, Saison 1. Juni bis 31. Dezember.",
+  "beschreibung": "Ruhiger Bergsee bei Windischgarsten, nur für Fliegenfischer.",
+  "url": "https://www.lfvooe.at/reviere-und-gewaesser/steyr-i/gleinkersee/",
+  "quelle": "lfvooe.at",
+  "stand": "2021",
+  "beleg_ort": "LFV: „Gleinkersee (Spital)“ bei Windischgarsten; passt zu Spital am Pyhrn"
+ },
+ {
+  "osm_id": "w260076993",
+  "name": "Holzöstersee",
+  "bezirk": "Braunau",
+  "status": "geprueft",
+  "fischarten": [
+   "aal",
+   "brachse",
+   "hecht",
+   "karpfen",
+   "rotauge",
+   "rotfeder",
+   "schleie",
+   "wels",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "24-Stunden-Karte",
+    "euro": 40
+   },
+   {
+    "art": "3-Tageskarte",
+    "euro": 70
+   },
+   {
+    "art": "Wochenkarte",
+    "euro": 90
+   },
+   {
+    "art": "2-Wochenkarte",
+    "euro": 140
+   },
+   {
+    "art": "Monatskarte",
+    "euro": 190
+   },
+   {
+    "art": "Jahreskarte",
+    "euro": 290
+   },
+   {
+    "art": "Jugend-Jahreskarte",
+    "euro": 150
+   }
+  ],
+  "kartenverkauf": "Gemeinde Franking; Angelsport Hauser (Braunau); Buffet im Strandbad Holzöster",
+  "bewirtschafter": "Gemeinde Franking (Ansprechstelle)",
+  "abschnitt": "",
+  "hinweis": "Preise 2027. Mehrtageskarten schließen das Nachtfischen ein. Fischarten laut Landesfischereiverband.",
+  "beschreibung": "Moorsee zwischen Schilf und Wald, ganzjährig befischbar und bekannt für Wels und Karpfen.",
+  "url": "https://www.oberoesterreich.at/oesterreich-poi/detail/202761/angeln-am-holzoestersee.html",
+  "quelle": "oberoesterreich.at",
+  "stand": "2027",
+  "beleg_ort": "Seite nennt Holzöstersee, Gemeinde Franking"
+ },
+ {
+  "osm_id": "w3870639",
+  "name": "Pleschinger See",
+  "bezirk": "Urfahr-Umgebung",
+  "status": "geprueft",
+  "fischarten": [
+   "aal",
+   "aitel",
+   "brachse",
+   "flussbarsch",
+   "hecht",
+   "karpfen",
+   "rotfeder",
+   "schleie",
+   "wels",
+   "zander"
+  ],
+  "preise": [],
+  "kartenverkauf": "Weitgasser (Leonding)",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Keine aktuellen öffentlichen Preise gefunden. Raubfisch erst ab 1. Juni.",
+  "beschreibung": "Stadtnaher Badesee am linken Donauufer mit gemischtem Weiß- und Raubfischbestand.",
+  "url": "https://www.lfvooe.at/reviere-und-gewaesser/donau-b-2/pleschinger-badesee/",
+  "quelle": "lfvooe.at",
+  "stand": "2021",
+  "beleg_ort": "LFV „Pleschinger Badesee“ (Donau B); Wikipedia: Plesching, Stadtgebiet Steyregg"
+ },
+ {
+  "osm_id": "w137884542",
+  "name": "Winterhafen",
+  "bezirk": "Linz",
+  "status": "geprueft",
+  "fischarten": [
+   "aal",
+   "aalrutte",
+   "barbe",
+   "brachse",
+   "flussbarsch",
+   "giebel",
+   "hecht",
+   "karpfen",
+   "nase",
+   "regenbogenforelle",
+   "reinanke",
+   "rotauge",
+   "rotfeder",
+   "schleie",
+   "wels",
+   "zander"
+  ],
+  "preise": [],
+  "kartenverkauf": "Weitgasser (Leonding); Oö. Landesfischereiverein (Linz)",
+  "bewirtschafter": "Oö. Landesfischereiverein",
+  "abschnitt": "Pleschingerrecht rechte Seite, Winterhafen",
+  "hinweis": "Keine aktuellen öffentlichen Preise gefunden. Nur vom Ufer; Spinnfischen vom 1. Februar bis 30. April verboten; Schiffswerft und ehemalige Zollfreizone sind ausgenommen.",
+  "beschreibung": "Teil des Donaureviers Pleschingerrecht, Winterhafen in Linz mit typischen Donaufischen.",
+  "url": "https://www.lfvooe.at/reviere-und-gewaesser/donau-b-2/donau-bei-linz-pleschingerrecht-rechte-seite-und-haefen-linz/",
+  "quelle": "lfvooe.at",
+  "stand": "2021",
+  "beleg_ort": "LFV: rechte Donauseite „einschließlich Winter-, Jacht- und Handelshafen“ in Linz"
+ },
+ {
+  "osm_id": "w127578954",
+  "name": "Handelshafen",
+  "bezirk": "Linz",
+  "status": "geprueft",
+  "fischarten": [
+   "aal",
+   "aalrutte",
+   "barbe",
+   "brachse",
+   "flussbarsch",
+   "giebel",
+   "hecht",
+   "karpfen",
+   "nase",
+   "regenbogenforelle",
+   "reinanke",
+   "rotauge",
+   "rotfeder",
+   "schleie",
+   "wels",
+   "zander"
+  ],
+  "preise": [],
+  "kartenverkauf": "Weitgasser (Leonding); Oö. Landesfischereiverein (Linz)",
+  "bewirtschafter": "Oö. Landesfischereiverein",
+  "abschnitt": "Pleschingerrecht rechte Seite, Handelshafen",
+  "hinweis": "Keine aktuellen öffentlichen Preise gefunden. Nur vom Ufer; Spinnfischen vom 1. Februar bis 30. April verboten; Schiffswerft und ehemalige Zollfreizone sind ausgenommen.",
+  "beschreibung": "Teil des Donaureviers Pleschingerrecht, Handelshafen in Linz mit typischen Donaufischen.",
+  "url": "https://www.lfvooe.at/reviere-und-gewaesser/donau-b-2/donau-bei-linz-pleschingerrecht-rechte-seite-und-haefen-linz/",
+  "quelle": "lfvooe.at",
+  "stand": "2021",
+  "beleg_ort": "LFV: rechte Donauseite „einschließlich Winter-, Jacht- und Handelshafen“ in Linz"
+ },
+ {
+  "osm_id": "w3870562",
+  "name": "Oedtersee",
+  "bezirk": "Linz-Land",
+  "status": "geprueft",
+  "fischarten": [
+   "bachsaibling",
+   "flussbarsch",
+   "hecht",
+   "karpfen",
+   "reinanke",
+   "rotauge",
+   "schleie",
+   "zander"
+  ],
+  "preise": [],
+  "kartenverkauf": "Fischereifachgeschäft Hoppstädter (Traun, Heinrich-Gruber-Straße 9)",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Keine aktuellen öffentlichen Preise gefunden. Tageskarte nur als Friedfischkarte von Juni bis September.",
+  "beschreibung": "Etwa 10 ha großer Badesee südwestlich von Traun.",
+  "url": "https://www.lfvooe.at/reviere-und-gewaesser/traun-linz/oedtsee-bei-traun/",
+  "quelle": "lfvooe.at",
+  "stand": "2023",
+  "beleg_ort": "LFV „Oedtsee bei Traun“, 10 ha südwestlich von Traun"
+ },
+ {
+  "osm_id": "r4633494",
+  "name": "Nussensee",
+  "bezirk": "Gmunden",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "hecht",
+   "karpfen",
+   "regenbogenforelle",
+   "reinanke",
+   "schleie",
+   "seesaibling"
+  ],
+  "preise": [],
+  "kartenverkauf": "Fischerclub Nussensee – Bad Ischl",
+  "bewirtschafter": "Fischerclub Nussensee – Bad Ischl",
+  "abschnitt": "",
+  "hinweis": "Keine aktuellen öffentlichen Preise gefunden. Achtung: Laut Wikipedia seit 26. Juli 2026 wegen Munitionsfunden behördlich gesperrt. Vor dem Besuch beim Club nachfragen.",
+  "beschreibung": "Kleiner Waldsee westlich von Bad Ischl mit Reinanke, Seesaibling und Hecht.",
+  "url": "https://www.lfvooe.at/reviere-und-gewaesser/oberes-salzkammergut/nussensee/",
+  "quelle": "lfvooe.at",
+  "stand": "2022",
+  "beleg_ort": "LFV „Nussensee“, Club in Bad Ischl"
+ },
+ {
+  "osm_id": "w39502077",
+  "name": "Rannastausee",
+  "bezirk": "Rohrbach",
+  "status": "geprueft",
+  "fischarten": [
+   "aitel",
+   "aesche",
+   "bachforelle",
+   "bachsaibling",
+   "barbe",
+   "brachse",
+   "flussbarsch",
+   "hasel",
+   "hecht",
+   "karausche",
+   "karpfen",
+   "laube",
+   "nase",
+   "rapfen",
+   "regenbogenforelle",
+   "reinanke",
+   "rotauge",
+   "rotfeder",
+   "russnase",
+   "schleie",
+   "wels",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 25
+   },
+   {
+    "art": "Jahreskarte",
+    "euro": 240
+   },
+   {
+    "art": "Jahreskarte mit Nachtfischen",
+    "euro": 270
+   }
+  ],
+  "kartenverkauf": "Gasthof Süss und Stögmüller (Oberkappel); Gasthäuser Wundsam und Weiß (Neustift); Gasthof Mayrhofer (Altenhof)",
+  "bewirtschafter": "Energie AG Oberösterreich",
+  "abschnitt": "",
+  "hinweis": "Saison 1. April bis 30. November.",
+  "beschreibung": "Schmaler Stausee im engen Rannatal mit außergewöhnlich vielen Fischarten.",
+  "url": "https://www.lfvooe.at/reviere-und-gewaesser/rohrbach/stausee-ranna/",
+  "quelle": "lfvooe.at",
+  "stand": "2025",
+  "beleg_ort": "LFV „Stausee Ranna“, Ausgabestellen in Neustift und Oberkappel"
+ },
+ {
+  "osm_id": "w28974759",
+  "name": "Urlsee",
+  "bezirk": "Rohrbach",
+  "status": "geprueft",
+  "fischarten": [
+   "aitel",
+   "graskarpfen",
+   "flussbarsch",
+   "hecht",
+   "karpfen",
+   "regenbogenforelle",
+   "rotauge",
+   "rotfeder",
+   "schleie",
+   "silberkarpfen",
+   "zander"
+  ],
+  "preise": [],
+  "kartenverkauf": "Trafik Ulrichsberg; Mühlfunviertel am Urlsee; Fischerhütte am See (Sonn- und Feiertag früh)",
+  "bewirtschafter": "Anglerzentrum Böhmerwald",
+  "abschnitt": "",
+  "hinweis": "Keine aktuellen öffentlichen Preise gefunden. Saison 1. April bis 31. Oktober, mit Tageskarte nur bei Tageslicht.",
+  "beschreibung": "Badesee am Fuß des Hochficht mit Karpfen und Zander.",
+  "url": "https://www.lfvooe.at/reviere-und-gewaesser/rohrbach/urlsee-bei-klaffer-am-hochficht/",
+  "quelle": "lfvooe.at",
+  "stand": "2024",
+  "beleg_ort": "LFV: „Urlsee bei Klaffer am Hochficht“"
+ },
+ {
+  "osm_id": "w177674936",
+  "name": "Eizendorfer See",
+  "bezirk": "Perg",
+  "status": "geprueft",
+  "fischarten": [
+   "hecht",
+   "karpfen",
+   "regenbogenforelle",
+   "rotauge",
+   "schleie",
+   "zander"
+  ],
+  "preise": [],
+  "kartenverkauf": "Lizenzausgabe privat in Saxen, Kontakt auf der LFV-Seite",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Keine aktuellen öffentlichen Preise gefunden. Höchstens 3 Fischtage pro Woche.",
+  "beschreibung": "Rund 5 ha großer Schotterteich zwischen Eizendorf und der Donau.",
+  "url": "https://www.lfvooe.at/reviere-und-gewaesser/donau-perg/schotterteich-eizendorf/",
+  "quelle": "lfvooe.at",
+  "stand": "2021",
+  "beleg_ort": "LFV „Schotterteich Eizendorf“, zwischen Eizendorf und Donau; passt zu Saxen"
+ },
+ {
+  "osm_id": "w29075126",
+  "name": "Badesee Waldhausen",
+  "bezirk": "Perg",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "regenbogenforelle",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 20
+   }
+  ],
+  "kartenverkauf": "Marktgemeindeamt Waldhausen; Gasthaus Reutner; Pizzeria L’intenditore am See",
+  "bewirtschafter": "Marktgemeinde Waldhausen (Ausgabestelle)",
+  "abschnitt": "",
+  "hinweis": "",
+  "beschreibung": "Badesee im Strudengau mit Forellen und Zandern.",
+  "url": "https://www.lfvooe.at/reviere-und-gewaesser/klam-dim-giessenbach/badesee-waldhausen/",
+  "quelle": "lfvooe.at",
+  "stand": "2025",
+  "beleg_ort": "LFV „Badesee Waldhausen“, Gemeindeamt Waldhausen"
+ },
+ {
+  "osm_id": "w28926698",
+  "name": "Aumayrteich",
+  "bezirk": "Wels",
+  "status": "geprueft",
+  "fischarten": [
+   "graskarpfen",
+   "flussbarsch",
+   "hecht",
+   "karpfen",
+   "regenbogenforelle",
+   "schleie",
+   "silberkarpfen",
+   "wels",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 35
+   }
+  ],
+  "kartenverkauf": "Anglerwelt Wels (Eferdinger Straße 8)",
+  "bewirtschafter": "ASKÖ Fischerklub Wikinger Stadt Traun",
+  "abschnitt": "",
+  "hinweis": "Mit der Tageskarte ist Raubfischangeln nicht erlaubt.",
+  "beschreibung": "Rund 3,5 ha großer Vereinsteich bei Marchtrenk mit vielen Karpfenarten.",
+  "url": "https://www.lfvooe.at/reviere-und-gewaesser/untere-traun-wels/aumayrteich-bei-marchtrenk/",
+  "quelle": "lfvooe.at",
+  "stand": "2025",
+  "beleg_ort": "LFV: „Aumayrteich bei Marchtrenk“"
+ },
+ {
+  "osm_id": "w32935512",
+  "name": "Colorado See",
+  "bezirk": "Braunau",
+  "status": "geprueft",
+  "fischarten": [
+   "hecht",
+   "regenbogenforelle",
+   "schleie",
+   "zander",
+   "karpfen"
+  ],
+  "preise": [],
+  "kartenverkauf": "Erwin's Metzgerei (Tarsdorf 126)",
+  "bewirtschafter": "Coloradosee Tarsdorf",
+  "abschnitt": "",
+  "hinweis": "Keine aktuellen öffentlichen Preise gefunden. 3 Forellen pro Tageskarte; Setzkescher und Karpfensack verboten; Reservierung empfohlen.",
+  "beschreibung": "Gepflegter Angelsee im Innviertel mit Forellen und großen Karpfen.",
+  "url": "https://www.lfvooe.at/reviere-und-gewaesser/salzach/coloradosee-tarsdorf/",
+  "quelle": "lfvooe.at",
+  "stand": "2022",
+  "beleg_ort": "LFV „Coloradosee Tarsdorf“, eigene Seite: Eckldorf 18, Tarsdorf"
+ },
+ {
+  "osm_id": "w38123375",
+  "name": "Schafferteich",
+  "bezirk": "Kirchdorf",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "hecht",
+   "schleie",
+   "brachse",
+   "graskarpfen",
+   "bachforelle",
+   "reinanke",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 40
+   }
+  ],
+  "kartenverkauf": "Gemeindeamt Vorderstoder; IQ Tankstelle (Hinterstoder)",
+  "bewirtschafter": "Fischerclub Hinterstoder",
+  "abschnitt": "",
+  "hinweis": "Saison 1. Juni bis 15. Oktober, 6 bis 21 Uhr, 2 Angeln. Online kostet die Tageskarte 45 €. Vom gebührenpflichtigen Parkplatz etwa 10 Minuten zu Fuß.",
+  "beschreibung": "Rund 4 ha großer Bergteich bei Vorderstoder mit gutem Karpfen- und Hechtbestand.",
+  "url": "https://www.oberoesterreich.at/oesterreich-poi/detail/430001679/angeln-im-schafferteich.html",
+  "quelle": "oberoesterreich.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Seite: Schafferteich in Vorderstoder, Zugang vom Ortsende Vorderstoder"
+ },
+ {
+  "osm_id": "w28974732",
+  "name": "Ziegelteich",
+  "bezirk": "Rohrbach",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "wels",
+   "brachse",
+   "hecht",
+   "schleie",
+   "regenbogenforelle",
+   "flussbarsch",
+   "rotfeder",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 23
+   },
+   {
+    "art": "Wochenkarte",
+    "euro": 70
+   },
+   {
+    "art": "Saisonkarte",
+    "euro": 230
+   },
+   {
+    "art": "Jugend-Tageskarte",
+    "euro": 17
+   },
+   {
+    "art": "Jugend-Wochenkarte",
+    "euro": 50
+   },
+   {
+    "art": "Jugend-Saisonkarte",
+    "euro": 170
+   }
+  ],
+  "kartenverkauf": "Forstamt und Pforte Stift Schlägl; Tourismusbüro Aigen-Schlägl",
+  "bewirtschafter": "Stift Schlägl",
+  "abschnitt": "",
+  "hinweis": "Saison 1. April bis 31. Oktober, 4 Fische pro Tag. Saisonkarten nur im Forstamt. Karpfen ab 65 cm, Störe und Amur ganzjährig geschont.",
+  "beschreibung": "Über 2 ha großer Teich aus dem 17. Jahrhundert, seit 2000 Angelteich.",
+  "url": "https://www.muehlviertel.at/oesterreich-poi/detail/430015884/angelfischerei-am-ziegelteich.html",
+  "quelle": "muehlviertel.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Seite: Ziegelteich, Schlägl 1, Aigen-Schlägl, gut 2 ha"
+ },
+ {
+  "osm_id": "w1046876466",
+  "name": "Rubner Teich",
+  "bezirk": "Freistadt",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "bachsaibling",
+   "karpfen",
+   "regenbogenforelle"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 25
+   }
+  ],
+  "kartenverkauf": "Marktgemeinde Liebenau; Moortreff am Teich; Moserwirt (Unterweißenbach); Ulli's Tankstelle",
+  "bewirtschafter": "Marktgemeinde Liebenau",
+  "abschnitt": "",
+  "hinweis": "Saison ab 1. Mai; Ende laut Fischereiverband 31. Oktober, laut Tourismusseite September. 5 Fische pro Tag.",
+  "beschreibung": "Moorteich neben dem Tanner Moor, rund 2 ha groß und bis 8 m tief.",
+  "url": "https://www.lfvooe.at/reviere-und-gewaesser/naarn-koenigswiesen/rubener-teich/",
+  "quelle": "lfvooe.at",
+  "stand": "2026",
+  "beleg_ort": "LFV und Tourismusseite: Rubener Teich, Geierschlag, Liebenau"
+ },
+ {
+  "osm_id": "w104022170",
+  "name": "Flanitzteich",
+  "bezirk": "Freistadt",
+  "status": "geprueft",
+  "fischarten": [
+   "hecht",
+   "karpfen",
+   "regenbogenforelle",
+   "wels",
+   "zander"
+  ],
+  "preise": [],
+  "kartenverkauf": "HIKI (Tragwein); Lagerhaus Kefermarkt",
+  "bewirtschafter": "Wentzel'sche Gutsverwaltung Weinberg",
+  "abschnitt": "",
+  "hinweis": "Keine aktuellen öffentlichen Preise gefunden. Saison 1. April bis 31. Oktober.",
+  "beschreibung": "Teich der Gutsverwaltung Weinberg bei Kefermarkt.",
+  "url": "https://www.lfvooe.at/reviere-und-gewaesser/freistadt/flanitzteich-wentzelsche-gutsverwaltung-weinberg/",
+  "quelle": "lfvooe.at",
+  "stand": "2021",
+  "beleg_ort": "LFV „Flanitzteich“ der Gutsverwaltung Weinberg, Verkauf in Kefermarkt"
+ },
+ {
+  "osm_id": "r13974299",
+  "name": "Märchenteich",
+  "bezirk": "Urfahr-Umgebung",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "zander"
+  ],
+  "preise": [],
+  "kartenverkauf": "Steinschildwirt",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Keine aktuellen öffentlichen Preise gefunden. Saison 1. Juni bis November.",
+  "beschreibung": "Ruhiger Teich im Mühlviertel mit Karpfen und Zander.",
+  "url": "https://www.lfvooe.at/reviere-und-gewaesser/freistadt/maerchenteich/",
+  "quelle": "lfvooe.at",
+  "stand": "2021",
+  "beleg_ort": "LFV „Märchenteich“ im Revier Freistadt; Name in der Kandidatenliste einmalig (Schenkenfelden)"
+ },
+ {
+  "osm_id": "w341842415",
+  "name": "Feistritzer Stausee",
+  "bezirk": "Freistadt",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "bachsaibling"
+  ],
+  "preise": [],
+  "kartenverkauf": "Gasthaus zur Haltestelle; HIKI (Tragwein); Lagerhaus Kefermarkt",
+  "bewirtschafter": "Wentzel'sche Gutsverwaltung Weinberg",
+  "abschnitt": "",
+  "hinweis": "Keine aktuellen öffentlichen Preise gefunden. Lizenz samt Feistritz-Abschnitt 4, Saison 1. April bis 15. September.",
+  "beschreibung": "Kleiner Stausee an der Feistritz bei Lasberg mit Bachforelle und Bachsaibling.",
+  "url": "https://www.lfvooe.at/reviere-und-gewaesser/freistadt/lasberger-stause-inklusive-feistritz-abschnitt-4-wentzelsche-gutsverwaltung-weinberg/",
+  "quelle": "lfvooe.at",
+  "stand": "2021",
+  "beleg_ort": "LFV: „Lasberger Stausee inkl. Feistritz“; passt zum Feistritzer Stausee in Lasberg"
+ },
+ {
+  "osm_id": "w24465394",
+  "name": "Stadtgutteich",
+  "bezirk": "Steyr",
+  "status": "geprueft",
+  "fischarten": [
+   "aal",
+   "brachse",
+   "hecht",
+   "karpfen",
+   "schleie",
+   "wels",
+   "zander"
+  ],
+  "preise": [],
+  "kartenverkauf": "ASV Steyr 1923",
+  "bewirtschafter": "ASV Steyr 1923",
+  "abschnitt": "",
+  "hinweis": "Keine aktuellen öffentlichen Preise gefunden. Höchstens 8 Fische pro Tag. Angabe gilt für die drei Stadtgutteiche.",
+  "beschreibung": "Einer der Stadtgutteiche am Stadtrand von Steyr Richtung Dietach.",
+  "url": "https://www.lfvooe.at/reviere-und-gewaesser/enns-steyr/stadtgutteiche/",
+  "quelle": "lfvooe.at",
+  "stand": "2018",
+  "beleg_ort": "LFV: Stadtgutteiche am Stadtrand von Steyr"
+ },
+ {
+  "osm_id": "w102419391",
+  "name": "Moserweiher",
+  "bezirk": "Braunau",
+  "status": "geprueft",
+  "fischarten": [
+   "regenbogenforelle",
+   "bachforelle",
+   "reinanke",
+   "karpfen",
+   "schleie",
+   "rotauge",
+   "rotfeder",
+   "aitel",
+   "flussbarsch",
+   "hecht",
+   "zander",
+   "aalrutte"
+  ],
+  "preise": [],
+  "kartenverkauf": "Fotostudio Fesl (Mattighofen); Fischerhütte am Baggersee",
+  "bewirtschafter": "SAC Schalchen",
+  "abschnitt": "",
+  "hinweis": "Öffentliche Preise veraltet; der Verein weist auf eine Preisanpassung ab 2024 hin. Karte gilt gemeinsam mit dem Kühbach.",
+  "beschreibung": "Vereinsweiher in Schalchen mit Forellen, Karpfen und Raubfischen.",
+  "url": "https://www.sac-schalchen.com/gew%C3%A4sser/moserweiher-und-k%C3%BChbach/",
+  "quelle": "sac-schalchen.com",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Vereinsseite SAC Schalchen: Moserweiher und Kühbach"
+ },
+ {
+  "osm_id": "w29602069",
+  "name": "Ascherweiher",
+  "bezirk": "Braunau",
+  "status": "geprueft",
+  "fischarten": [
+   "regenbogenforelle",
+   "bachforelle"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 25
+   },
+   {
+    "art": "Tageskarte Mitglieder",
+    "euro": 15
+   }
+  ],
+  "kartenverkauf": "Firma Hauser (Braunau, Salzburger Straße 5)",
+  "bewirtschafter": "SAC Mattig Braunau",
+  "abschnitt": "",
+  "hinweis": "Preise 2027. Saison 16. März bis 30. November. Vereinzelt auch Saiblinge.",
+  "beschreibung": "Forellenweiher in Ranshofen, betreut vom SAC Mattig.",
+  "url": "https://sac-mattig.at/gewaesser/ascherweiher/",
+  "quelle": "sac-mattig.at",
+  "stand": "2027",
+  "beleg_ort": "Vereinsseite: Ascherweiher in Ranshofen (Braunau)"
+ },
+ {
+  "osm_id": "r67371",
+  "name": "Traunsee",
+  "bezirk": "Gmunden",
+  "status": "offen",
+  "fischarten": [
+   "aal",
+   "aalrutte",
+   "aitel",
+   "bachforelle",
+   "bachsaibling",
+   "brachse",
+   "flussbarsch",
+   "hecht",
+   "karpfen",
+   "regenbogenforelle",
+   "reinanke",
+   "schleie",
+   "seeforelle"
+  ],
+  "preise": [],
+  "kartenverkauf": "Höller Jagd und Fischerei (Gmunden), nur Erlaubnisschein Orther Bucht",
+  "bewirtschafter": "Fischerverein Traunsee (Orther Bucht)",
+  "abschnitt": "",
+  "hinweis": "Laut Tourismusseite werden derzeit keine Lizenzen für den See ausgegeben (Seite ohne Datum). Für Kinder und Jugendliche bis 16 gibt es einen Erlaubnisschein für die Orther Bucht über Höller in Gmunden. Vereinsseite sperrt automatische Zugriffe (403).",
+  "beschreibung": "",
+  "url": "https://traunsee-almtal.salzkammergut.at/oesterreich-poi/detail/430001826/angeln-und-angellizenzen-traun-u-scherrerwasser-1-2.html",
+  "quelle": "traunsee-almtal.salzkammergut.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Traunsee, Gmunden"
+ },
+ {
+  "osm_id": "w3868928",
+  "name": "Hinterer Langbathsee",
+  "bezirk": "Gmunden",
+  "status": "offen",
+  "fischarten": [
+   "elritze",
+   "bachforelle",
+   "seesaibling",
+   "seeforelle"
+  ],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "VÖAFV, Fischereiverein Salzkammergut",
+  "abschnitt": "",
+  "hinweis": "Fischen nur zusammen mit der Miete der Fischerhütte (140 € pro Person und Nacht, mindestens 2 Personen und 2 Nächte), Saison 16. März bis 30. September. Vollständige Fischartenliste fehlt.",
+  "beschreibung": "",
+  "url": "https://www.fischereiverein-salzkammergut.at/lizenzen-und-preise/",
+  "quelle": "fischereiverein-salzkammergut.at",
+  "stand": "2026",
+  "beleg_ort": "Hinterer Langbathsee, Verein in Ebensee"
+ },
+ {
+  "osm_id": "r93857",
+  "name": "Enns",
+  "bezirk": "Linz-Land",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Der Abschnitt der Enns ist mehreren Losen (Thaling, Kronsdorf/Rubring) zugeteilt; unklar, welches Los die Fläche abdeckt.",
+  "beschreibung": "",
+  "url": "https://www.lfvooe.at/reviere-und-gewaesser/enns-steyr/",
+  "quelle": "lfvooe.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": ""
+ },
+ {
+  "osm_id": "r21262644",
+  "name": "Pramer Stausee",
+  "bezirk": "Ried",
+  "status": "offen",
+  "fischarten": [
+   "aalrutte",
+   "aitel",
+   "graskarpfen",
+   "bachforelle",
+   "brachse",
+   "flussbarsch",
+   "hecht",
+   "karpfen",
+   "regenbogenforelle",
+   "rotauge",
+   "schleie",
+   "wels",
+   "zander"
+  ],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "Fischerrunde Pramtal",
+  "abschnitt": "",
+  "hinweis": "LFV-Stausee Altmannsdorf (rund 6 ha, Fischerrunde Pramtal) passt nach Größe und Namen, die Gemeinde Taiskirchen wird aber nicht genannt. Tageskarten nur in Begleitung von Jahreskartenfischern.",
+  "beschreibung": "",
+  "url": "https://www.lfvooe.at/reviere-und-gewaesser/inn-pram-koesselbach/pram-bei-altmannsdorf/",
+  "quelle": "lfvooe.at",
+  "stand": "2021",
+  "beleg_ort": "Nur „Altmannsdorf“ an der Pram genannt"
+ },
+ {
+  "osm_id": "w8062105",
+  "name": "Elisabethsee",
+  "bezirk": "Kirchdorf",
+  "status": "offen",
+  "fischarten": [
+   "karpfen",
+   "hecht"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 35
+   }
+  ],
+  "kartenverkauf": "Camping Obermayr",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Tageskarte über Camping Obermayr, während der Badezeit eingeschränkt. Quelle nennt St. Pankraz (Kniewas), OSM ordnet den See Klaus zu; Forellen und Saiblinge ohne genaue Art.",
+  "beschreibung": "",
+  "url": "https://www.oberoesterreich.at/oesterreich-poi/detail/430001544/angeln-am-elisabethsee.html",
+  "quelle": "oberoesterreich.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Kniewas, St. Pankraz (Nachbargemeinde von Klaus)"
+ },
+ {
+  "osm_id": "w30359720",
+  "name": "Weihteich",
+  "bezirk": "Freistadt",
+  "status": "offen",
+  "fischarten": [
+   "karpfen",
+   "wels",
+   "zander"
+  ],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Lizenz nur telefonisch auf Anfrage, Bewirtschafter nicht genannt.",
+  "beschreibung": "",
+  "url": "https://www.lfvooe.at/reviere-und-gewaesser/freistadt/",
+  "quelle": "lfvooe.at",
+  "stand": "2021",
+  "beleg_ort": "Galgenau bei Freistadt"
+ },
+ {
+  "osm_id": "w28836417",
+  "name": "Unterer Rosenhofer Teich",
+  "bezirk": "Freistadt",
+  "status": "geprueft",
+  "fischarten": [
+   "flussbarsch",
+   "hecht",
+   "karpfen",
+   "regenbogenforelle",
+   "rotauge",
+   "rotfeder",
+   "schleie",
+   "wels",
+   "zander"
+  ],
+  "preise": [],
+  "kartenverkauf": "Weitgasser (Leonding); Fischereiverein Unteres Mühlviertel",
+  "bewirtschafter": "Fischereiverein Unteres Mühlviertel",
+  "abschnitt": "",
+  "hinweis": "Keine aktuellen öffentlichen Preise gefunden. Im April nur Karpfen, sonst Juni bis 31. Oktober. Zufahrt zu den Teichen verboten, Parkplatz am Imbiss Rosenhof.",
+  "beschreibung": "Mooriger ehemaliger Schwemmteich beim Schloss Rosenhof, auch als Badeteich genutzt.",
+  "url": "https://www.lfvooe.at/reviere-und-gewaesser/freistadt/kleiner-rosenhoferteich/",
+  "quelle": "lfvooe.at",
+  "stand": "2021",
+  "beleg_ort": "LFV: „Kleiner Rosenhofteich“ bei Sandl; laut Wikipedia ist der Untere der kleinere der beiden Teiche in Sandl"
+ },
+ {
+  "osm_id": "w341457046",
+  "name": "Riedersbacher Lacke",
+  "bezirk": "Braunau",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "Salzburger Sportfischerei-Verein",
+  "abschnitt": "",
+  "hinweis": "LFV-Revier Salzach nennt die Riedersbacher Lacken (Salzburger Sportfischerei-Verein) mit den Fischarten wie Salzach I; keine eigene Liste, Preise fehlen.",
+  "beschreibung": "",
+  "url": "https://www.lfvooe.at/reviere-und-gewaesser/salzach/",
+  "quelle": "lfvooe.at",
+  "stand": "2021",
+  "beleg_ort": "Riedersbach bei St. Pantaleon"
+ },
+ {
+  "osm_id": "w125002181",
+  "name": "Tankhafen",
+  "bezirk": "Linz",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Laut LFV gehören die „Donauhäfen“ zum Lustenauer Recht, der Tankhafen wird nicht namentlich genannt.",
+  "beschreibung": "",
+  "url": "https://www.lfvooe.at/reviere-und-gewaesser/donau-b-2/",
+  "quelle": "lfvooe.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": ""
+ },
+ {
+  "osm_id": "w127578948",
+  "name": "Hafenbecken 1",
+  "bezirk": "Linz",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Vermutlich Teil des Handelshafens Linz, in keiner Quelle einzeln genannt.",
+  "beschreibung": "",
+  "url": "https://www.lfvooe.at/reviere-und-gewaesser/donau-b-2/donau-bei-linz-pleschingerrecht-rechte-seite-und-haefen-linz/",
+  "quelle": "lfvooe.at",
+  "stand": "2021",
+  "beleg_ort": ""
+ },
+ {
+  "osm_id": "w127578949",
+  "name": "Hafenbecken 2",
+  "bezirk": "Linz",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Vermutlich Teil des Handelshafens Linz, in keiner Quelle einzeln genannt.",
+  "beschreibung": "",
+  "url": "https://www.lfvooe.at/reviere-und-gewaesser/donau-b-2/donau-bei-linz-pleschingerrecht-rechte-seite-und-haefen-linz/",
+  "quelle": "lfvooe.at",
+  "stand": "2021",
+  "beleg_ort": ""
+ },
+ {
+  "osm_id": "w127578950",
+  "name": "Hafenbecken 3",
+  "bezirk": "Linz",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Vermutlich Teil des Handelshafens Linz, in keiner Quelle einzeln genannt.",
+  "beschreibung": "",
+  "url": "https://www.lfvooe.at/reviere-und-gewaesser/donau-b-2/donau-bei-linz-pleschingerrecht-rechte-seite-und-haefen-linz/",
+  "quelle": "lfvooe.at",
+  "stand": "2021",
+  "beleg_ort": ""
+ },
+ {
+  "osm_id": "w3870621",
+  "name": "Salmsee",
+  "bezirk": "Urfahr-Umgebung",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "LFV nennt nur „Steyregger Teiche“ der Forstverwaltung Steyregg ohne einzelne Namen.",
+  "beschreibung": "",
+  "url": "https://www.lfvooe.at/reviere-und-gewaesser/donau-b-2/",
+  "quelle": "lfvooe.at",
+  "stand": "2021",
+  "beleg_ort": ""
+ },
+ {
+  "osm_id": "w83741138",
+  "name": "Badesee Steyregg",
+  "bezirk": "Urfahr-Umgebung",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "LFV nennt nur „Steyregger Teiche“ der Forstverwaltung Steyregg ohne einzelne Namen.",
+  "beschreibung": "",
+  "url": "https://www.lfvooe.at/reviere-und-gewaesser/donau-b-2/",
+  "quelle": "lfvooe.at",
+  "stand": "2021",
+  "beleg_ort": ""
+ },
+ {
+  "osm_id": "r1744898",
+  "name": "Brandstätter See",
+  "bezirk": "Eferding",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Unklar, ob dieser See zum LFV-Los „Donauarm Brandstätter Sporn“ gehört.",
+  "beschreibung": "",
+  "url": "https://www.lfvooe.at/reviere-und-gewaesser/",
+  "quelle": "lfvooe.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": ""
+ },
+ {
+  "osm_id": "w29145535",
+  "name": "Entenlacke",
+  "bezirk": "Perg",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Laut LFV nur 10 bis 20 cm tief, Angeln praktisch nicht möglich.",
+  "beschreibung": "",
+  "url": "https://www.lfvooe.at/reviere-und-gewaesser/",
+  "quelle": "lfvooe.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": ""
+ },
+ {
+  "osm_id": "w22795828",
+  "name": "Gemeindeteich",
+  "bezirk": "Freistadt",
+  "status": "offen",
+  "fischarten": [
+   "hecht",
+   "karpfen",
+   "zander"
+  ],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "Fischereiverein Hagenberg",
+  "abschnitt": "",
+  "hinweis": "LFV führt einen „Hagenbergerteich“ (Fischereiverein Hagenberg); Gleichsetzung mit dem Gemeindeteich nicht belegt.",
+  "beschreibung": "",
+  "url": "https://www.lfvooe.at/reviere-und-gewaesser/",
+  "quelle": "lfvooe.at",
+  "stand": "2026",
+  "beleg_ort": ""
+ },
+ {
+  "osm_id": "w27354405",
+  "name": "Baggersee",
+  "bezirk": "Braunau",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "ASV Innviertel hat einen See bei Amberg/Mining nur für Mitglieder; Größe passt nicht (6 statt 3,9 ha).",
+  "beschreibung": "",
+  "url": "https://www.lfvooe.at/reviere-und-gewaesser/",
+  "quelle": "lfvooe.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": ""
+ },
+ {
+  "osm_id": "w29194352",
+  "name": "Laudachsee",
+  "bezirk": "Gmunden",
+  "status": "offen",
+  "fischarten": [
+   "hecht"
+  ],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "LFV erwähnt nur Hechte, keine Lizenzstelle.",
+  "beschreibung": "",
+  "url": "https://www.lfvooe.at/reviere-und-gewaesser/",
+  "quelle": "lfvooe.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": ""
+ },
+ {
+  "osm_id": "w28510609",
+  "name": "Großer Schacherteich",
+  "bezirk": "Kirchdorf",
+  "status": "offen",
+  "fischarten": [
+   "karpfen"
+  ],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Schacherteiche: Stift Kremsmünster, Karpfenzucht des Oö. Landesfischereivereins; keine öffentliche Lizenz gefunden.",
+  "beschreibung": "",
+  "url": "https://de.wikipedia.org/wiki/Schacherteiche",
+  "quelle": "de.wikipedia.org",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": ""
+ },
+ {
+  "osm_id": "w36989976",
+  "name": "Mittlerer Schacherteich",
+  "bezirk": "Kirchdorf",
+  "status": "offen",
+  "fischarten": [
+   "karpfen"
+  ],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Schacherteiche: Stift Kremsmünster, Karpfenzucht des Oö. Landesfischereivereins; keine öffentliche Lizenz gefunden.",
+  "beschreibung": "",
+  "url": "https://de.wikipedia.org/wiki/Schacherteiche",
+  "quelle": "de.wikipedia.org",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": ""
+ },
+ {
+  "osm_id": "w36989979",
+  "name": "Vorderer Schacherteich",
+  "bezirk": "Kirchdorf",
+  "status": "offen",
+  "fischarten": [
+   "karpfen"
+  ],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Schacherteiche: Stift Kremsmünster, Karpfenzucht des Oö. Landesfischereivereins; keine öffentliche Lizenz gefunden.",
+  "beschreibung": "",
+  "url": "https://de.wikipedia.org/wiki/Schacherteiche",
+  "quelle": "de.wikipedia.org",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": ""
+ },
+ {
+  "osm_id": "w75394252",
+  "name": "Kleiner Schacherteich",
+  "bezirk": "Kirchdorf",
+  "status": "offen",
+  "fischarten": [
+   "karpfen"
+  ],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Schacherteiche: Stift Kremsmünster, Karpfenzucht des Oö. Landesfischereivereins; keine öffentliche Lizenz gefunden.",
+  "beschreibung": "",
+  "url": "https://de.wikipedia.org/wiki/Schacherteiche",
+  "quelle": "de.wikipedia.org",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": ""
+ },
+ {
+  "osm_id": "w176995811",
+  "name": "Altarm",
+  "bezirk": "Perg",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Keine frei lesbare Quelle zu Lizenz und Fischarten gefunden.",
+  "beschreibung": "",
+  "url": "https://www.lfvooe.at/reviere-und-gewaesser/",
+  "quelle": "lfvooe.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": ""
+ },
+ {
+  "osm_id": "w34229170",
+  "name": "Reichersberger Bucht",
+  "bezirk": "Ried",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Keine frei lesbare Quelle zu Lizenz und Fischarten gefunden.",
+  "beschreibung": "",
+  "url": "https://www.lfvooe.at/reviere-und-gewaesser/",
+  "quelle": "lfvooe.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": ""
+ },
+ {
+  "osm_id": "w3868941",
+  "name": "Hinterer Gosausee",
+  "bezirk": "Gmunden",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Keine frei lesbare Quelle zu Lizenz und Fischarten gefunden.",
+  "beschreibung": "",
+  "url": "https://www.lfvooe.at/reviere-und-gewaesser/",
+  "quelle": "lfvooe.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": ""
+ },
+ {
+  "osm_id": "w3870527",
+  "name": "Pichlinger See",
+  "bezirk": "Linz",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Keine frei lesbare Quelle zu Lizenz und Fischarten gefunden.",
+  "beschreibung": "",
+  "url": "https://www.lfvooe.at/reviere-und-gewaesser/",
+  "quelle": "lfvooe.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": ""
+ },
+ {
+  "osm_id": "r1687153",
+  "name": "Au-See",
+  "bezirk": "Perg",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Keine frei lesbare Quelle zu Lizenz und Fischarten gefunden.",
+  "beschreibung": "",
+  "url": "https://www.lfvooe.at/reviere-und-gewaesser/",
+  "quelle": "lfvooe.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": ""
+ },
+ {
+  "osm_id": "w24676070",
+  "name": "Ibmer See / Heratinger See",
+  "bezirk": "Braunau",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Keine frei lesbare Quelle zu Lizenz und Fischarten gefunden.",
+  "beschreibung": "",
+  "url": "https://www.lfvooe.at/reviere-und-gewaesser/",
+  "quelle": "lfvooe.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": ""
+ },
+ {
+  "osm_id": null,
+  "name": "Schlüßlberger Teiche",
+  "bezirk": "Grieskirchen",
+  "status": "offen",
+  "fischarten": [
+   "brachse",
+   "karpfen",
+   "rotauge",
+   "rotfeder",
+   "schleie",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte",
+    "euro": 270
+   },
+   {
+    "art": "Jugend-Jahreskarte",
+    "euro": 135
+   }
+  ],
+  "kartenverkauf": "",
+  "bewirtschafter": "VÖAFV, betreuender Verein Oberes Donautal",
+  "abschnitt": "",
+  "hinweis": "Lizenzdaten vollständig, aber ohne Koordinaten; OSM-Teich noch zuordnen (zwei Teiche an der B137).",
+  "beschreibung": "",
+  "url": "https://www.fischundwasser.at/reviere/schluesslberger-teiche/",
+  "quelle": "fischundwasser.at",
+  "stand": "2027",
+  "beleg_ort": "Schlüßlberg, an der B137"
+ },
+ {
+  "osm_id": null,
+  "name": "Schörgendorf-Teiche",
+  "bezirk": "Wels-Land",
+  "status": "offen",
+  "fischarten": [
+   "graskarpfen",
+   "hecht",
+   "karpfen",
+   "rotauge",
+   "rotfeder",
+   "schleie",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte",
+    "euro": 330
+   },
+   {
+    "art": "Jugend-Jahreskarte",
+    "euro": 165
+   }
+  ],
+  "kartenverkauf": "",
+  "bewirtschafter": "VÖAFV, betreuender Verein Volksgartenstraße",
+  "abschnitt": "",
+  "hinweis": "Lizenzdaten vollständig, aber ohne Koordinaten; OSM-Teich noch zuordnen. Nur Jahreskarten.",
+  "beschreibung": "",
+  "url": "https://www.fischundwasser.at/reviere/schoergendorf-teiche/",
+  "quelle": "fischundwasser.at",
+  "stand": "2027",
+  "beleg_ort": "rund 500 m südöstlich von Steinhaus an der Schörgendorfer Straße"
+ },
+ {
+  "osm_id": null,
+  "name": "Angelteiche Rupp/Hofmann",
+  "bezirk": "Vöcklabruck",
+  "status": "offen",
+  "fischarten": [
+   "karpfen",
+   "schleie",
+   "hecht",
+   "zander",
+   "wels"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 19
+   },
+   {
+    "art": "Tageskarte großer Teich",
+    "euro": 26
+   },
+   {
+    "art": "Kinder-Tageskarte",
+    "euro": 15
+   }
+  ],
+  "kartenverkauf": "Leitneralm, Ottokönigen 19",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Lizenzdaten vollständig, aber ohne Koordinaten; OSM-Teich noch zuordnen.",
+  "beschreibung": "",
+  "url": "https://www.oberoesterreich.at/oesterreich-poi/detail/430037752/angelteiche-rupp-hofmann.html",
+  "quelle": "oberoesterreich.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Ottokönigen 19, Frankenburg am Hausruck"
+ },
+ {
+  "osm_id": null,
+  "name": "Enknach-Teiche",
+  "bezirk": "Braunau",
+  "status": "offen",
+  "fischarten": [
+   "karpfen",
+   "brachse",
+   "rotauge",
+   "schleie",
+   "bachforelle",
+   "regenbogenforelle",
+   "hecht"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 28
+   },
+   {
+    "art": "Tageskarte Mitglieder",
+    "euro": 18
+   }
+  ],
+  "kartenverkauf": "",
+  "bewirtschafter": "SAC Mattig Braunau",
+  "abschnitt": "",
+  "hinweis": "Lizenzdaten vollständig, aber ohne Koordinaten.",
+  "beschreibung": "",
+  "url": "https://sac-mattig.at/karten/preise/",
+  "quelle": "sac-mattig.at",
+  "stand": "2027",
+  "beleg_ort": "Braunau-Osternberg"
+ },
+ {
+  "osm_id": null,
+  "name": "Moarteich Prambachkirchen",
+  "bezirk": "Eferding",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Auf Verbands- oder Vereinsseite vorhanden, nicht in der Kandidatenliste, keine Koordinaten.",
+  "beschreibung": "",
+  "url": "https://www.lfvooe.at/reviere-und-gewaesser/",
+  "quelle": "lfvooe.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": ""
+ },
+ {
+  "osm_id": null,
+  "name": "Angelteich St. Martin im Innkreis",
+  "bezirk": "Ried",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Auf Verbands- oder Vereinsseite vorhanden, nicht in der Kandidatenliste, keine Koordinaten.",
+  "beschreibung": "",
+  "url": "https://www.lfvooe.at/reviere-und-gewaesser/",
+  "quelle": "lfvooe.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": ""
+ },
+ {
+  "osm_id": null,
+  "name": "Neumarkter Teich",
+  "bezirk": "Grieskirchen",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Auf Verbands- oder Vereinsseite vorhanden, nicht in der Kandidatenliste, keine Koordinaten.",
+  "beschreibung": "",
+  "url": "https://www.lfvooe.at/reviere-und-gewaesser/",
+  "quelle": "lfvooe.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": ""
+ },
+ {
+  "osm_id": null,
+  "name": "Angelteich Rading (Eckerstorfer), Bad Leonfelden",
+  "bezirk": "Urfahr-Umgebung",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Auf Verbands- oder Vereinsseite vorhanden, nicht in der Kandidatenliste, keine Koordinaten.",
+  "beschreibung": "",
+  "url": "https://www.muehlviertel.at/aktivitaeten/fischen/oesterreich-poi/detail/430028004/fischzucht-angelteich-eckerstorfer.html",
+  "quelle": "muehlviertel.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": ""
+ },
+ {
+  "osm_id": null,
+  "name": "Schlossteich Reichenthal",
+  "bezirk": "Urfahr-Umgebung",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Auf Verbands- oder Vereinsseite vorhanden, nicht in der Kandidatenliste, keine Koordinaten.",
+  "beschreibung": "",
+  "url": "https://www.lfvooe.at/reviere-und-gewaesser/",
+  "quelle": "lfvooe.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": ""
+ },
+ {
+  "osm_id": null,
+  "name": "Baggersee Pfaffstätt",
+  "bezirk": "Braunau",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Auf Verbands- oder Vereinsseite vorhanden, nicht in der Kandidatenliste, keine Koordinaten.",
+  "beschreibung": "",
+  "url": "https://www.sac-schalchen.com/",
+  "quelle": "sac-schalchen.com",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": ""
+ }
+]

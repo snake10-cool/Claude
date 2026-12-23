@@ -1,0 +1,790 @@
+[
+ {
+  "osm_id": "r6533552",
+  "name": "Grundlsee",
+  "bezirk": "Liezen",
+  "status": "geprueft",
+  "fischarten": [
+   "hecht",
+   "seesaibling",
+   "seeforelle",
+   "aalrutte",
+   "flussbarsch",
+   "aitel"
+  ],
+  "preise": [
+   {
+    "art": "Günstigste Lizenz (ab)",
+    "euro": 10
+   }
+  ],
+  "kartenverkauf": "Online über den hejfish-Shop der Österreichischen Bundesforste (verlinkt auf bundesforste.at)",
+  "bewirtschafter": "Österreichische Bundesforste",
+  "abschnitt": "",
+  "hinweis": "Tages-, Mehrtages- und Jahreslizenzen; die Quelle nennt nur den Ab-Preis. Das Ostufer ist laut Wikipedia Laichschongebiet.",
+  "beschreibung": "Größter See der Steiermark am Fuß des Toten Gebirges. Geangelt wird mit Spinn- und Fliegenrute, vor allem auf Hecht, Barsch und Saibling.",
+  "url": "https://www.bundesforste.at/leistungen/fischerei/angebote.html",
+  "quelle": "bundesforste.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "bundesforste.at führt den Grundlsee unter Steiermark; laut de.wikipedia.org/wiki/Grundlsee_(See) liegt er ganz in der Gemeinde Grundlsee und gehört den Bundesforsten. Der Name ist eindeutig."
+ },
+ {
+  "osm_id": "r6533550",
+  "name": "Toplitzsee",
+  "bezirk": "Liezen",
+  "status": "geprueft",
+  "fischarten": [
+   "seesaibling",
+   "aitel",
+   "flussbarsch",
+   "hecht",
+   "seeforelle"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte (ab)",
+    "euro": 45
+   }
+  ],
+  "kartenverkauf": "Online über den hejfish-Shop der Österreichischen Bundesforste (verlinkt auf bundesforste.at)",
+  "bewirtschafter": "Österreichische Bundesforste",
+  "abschnitt": "",
+  "hinweis": "Laut Quelle nur Tageslizenzen.",
+  "beschreibung": "Abgelegener Bergsee hinter dem Grundlsee mit steilen Waldufern. Erlaubt sind Spinnangeln, Fliegenfischen und Naturköder.",
+  "url": "https://www.bundesforste.at/leistungen/fischerei/angebote.html",
+  "quelle": "bundesforste.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "bundesforste.at führt den Toplitzsee unter Steiermark; de.wikipedia.org/wiki/Toplitzsee nennt die Gemeinde Grundlsee und die Bundesforste als Eigentümer und Bewirtschafter."
+ },
+ {
+  "osm_id": "w10931005",
+  "name": "Hubertussee",
+  "bezirk": "Bruck-Mürzzuschlag",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "aesche",
+   "regenbogenforelle",
+   "aitel",
+   "hecht",
+   "seeforelle",
+   "seesaibling"
+  ],
+  "preise": [
+   {
+    "art": "Günstigste Lizenz (ab)",
+    "euro": 95
+   }
+  ],
+  "kartenverkauf": "Online über den hejfish-Shop der Österreichischen Bundesforste (verlinkt auf bundesforste.at)",
+  "bewirtschafter": "Österreichische Bundesforste (Forstbetrieb Steiermark)",
+  "abschnitt": "",
+  "hinweis": "Tages-, Jahres- und Sonderlizenzen; die Quelle nennt nur den Ab-Preis. Nur Fliegenfischen.",
+  "beschreibung": "Stiller Stausee im Tal der Walster bei Mariazell. Laut Bundesforste seit über 20 Jahren ohne Besatz und trotzdem mit gutem natürlichem Bestand.",
+  "url": "https://www.bundesforste.at/leistungen/fischerei/angebote.html",
+  "quelle": "bundesforste.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "bundesforste.at: Steiermark; die Angebotsseite „Teich in der Walster“ nennt den angrenzenden Hubertussee in der Walster (Forstbetrieb Steiermark). de.wikipedia.org/wiki/Walster: Stausee an der Weißen Walster im Halltal, Gemeinde Mariazell."
+ },
+ {
+  "osm_id": "w168727083",
+  "name": "Salza",
+  "bezirk": "Bruck-Mürzzuschlag",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "regenbogenforelle",
+   "aesche"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte Gschöder (Nichtmitglieder)",
+    "euro": 190
+   },
+   {
+    "art": "Tageskarte Gschöder (Mitglieder)",
+    "euro": 160
+   },
+   {
+    "art": "Jahreskarte Gschöder (nur Mitglieder)",
+    "euro": 2400
+   },
+   {
+    "art": "Oberlauf Halltal, günstigste Lizenz (ab)",
+    "euro": 85
+   },
+   {
+    "art": "Salzaklamm, günstigste Lizenz (ab)",
+    "euro": 120
+   }
+  ],
+  "kartenverkauf": "Gschöder: Sekretariat der Österreichischen Fischereigesellschaft (Kienmayergasse 9, 1140 Wien), nur mit Reservierung. Halltal und Salzaklamm: Online über den hejfish-Shop der Österreichischen Bundesforste (verlinkt auf bundesforste.at)",
+  "bewirtschafter": "Österreichische Fischereigesellschaft gegr. 1880 (Gschöder); Österreichische Bundesforste (Halltal, Salzaklamm)",
+  "abschnitt": "Revier Gschöder (9 km ab der Prescenyklause flussabwärts bis 200 m unter die Bärenbachbrücke), Oberlauf im Halltal und Salzaklamm",
+  "hinweis": "Nur Fliegenfischen. Steirische Fischerkarte oder Gastkarte nötig. Tageskarten Gschöder bis 30. September und nur in sehr kleiner Zahl.",
+  "beschreibung": "Berühmter Fliegenfischerfluss im Mariazellerland. Leitfisch ist die Äsche, dazu kommen Bach- und Regenbogenforellen.",
+  "url": "https://www.oefg1880.at/reviere/salmoniden-reviere/salza-gschoeder/",
+  "quelle": "oefg1880.at",
+  "stand": "2027 (ÖFG-Preisliste); Bundesforste-Preise abgerufen 12/2026",
+  "beleg_ort": "ÖFG: Revier ab Presceny Klause bis Bärenbach-Brücke; Wikipedia ordnet Prescenyklause und Gschöder der Gemeinde Mariazell zu. Bundesforste (https://www.bundesforste.at/leistungen/fischerei/angebote.html): Salza Oberlauf im Halltal und Salzaklamm, beide laut Wikipedia bei Mariazell."
+ },
+ {
+  "osm_id": "w41921222",
+  "name": "Mürz",
+  "bezirk": "Bruck-Mürzzuschlag",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "regenbogenforelle",
+   "aesche"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte St. Barbara u. Kindberg/Aumühl (Nichtmitglieder)",
+    "euro": 95
+   },
+   {
+    "art": "Tageskarte St. Barbara u. Kindberg/Aumühl (Mitglieder)",
+    "euro": 85
+   },
+   {
+    "art": "Jahreskarte Kindberg/Aumühl (nur Mitglieder)",
+    "euro": 490
+   },
+   {
+    "art": "Jahreskarte St. Barbara (nur Mitglieder)",
+    "euro": 825
+   },
+   {
+    "art": "Mürz-Frein, günstigste Lizenz (ab)",
+    "euro": 100
+   },
+   {
+    "art": "Mürz-Kapellen, günstigste Lizenz (ab)",
+    "euro": 170
+   }
+  ],
+  "kartenverkauf": "St. Barbara und Kindberg: Sekretariat der Österreichischen Fischereigesellschaft (Kienmayergasse 9, 1140 Wien) oder Klejch Fly Fishing & Outdoor, Thaliastraße 112, Wien. Frein und Kapellen: Online über den hejfish-Shop der Österreichischen Bundesforste (verlinkt auf bundesforste.at)",
+  "bewirtschafter": "Österreichische Fischereigesellschaft gegr. 1880 (St. Barbara, Kindberg-Aumühl); Österreichische Bundesforste (Frein, Kapellen)",
+  "abschnitt": "St. Barbara (4 km, oberhalb KW Mitterdorf bis Wartberg), Kindberg-Aumühl (2,3 km, KW unterhalb Kindberg bis Allerheiligen), Frein und Kapellen",
+  "hinweis": "Nur Fliegenfischen, in den ÖFG-Revieren ohne Widerhaken. Tageskarten St. Barbara und Kindberg 16. März bis 31. Dezember. Steirische Fischerkarte oder Gastkarte nötig.",
+  "beschreibung": "Voralpenfluss mit natürlichem Nachwuchs bei Bachforelle und Äsche. In den unteren Revieren stellen Bachforellen rund die Hälfte des Bestands.",
+  "url": "https://www.oefg1880.at/reviere/salmoniden-reviere/muerz-st-barbara/",
+  "quelle": "oefg1880.at",
+  "stand": "2027 (ÖFG-Preisliste); Bundesforste-Preise abgerufen 12/2026",
+  "beleg_ort": "ÖFG: Strecken bei Mitterdorf/Wartberg (Gemeinde St. Barbara im Mürztal) und Kindberg/Allerheiligen (https://www.oefg1880.at/reviere/salmoniden-reviere/muerz-kindberg-aumuehl/). Bundesforste (https://www.bundesforste.at/leistungen/fischerei/angebote.html): Mürz-Frein und Mürz-Kapellen; beide Orte gehören laut Wikipedia zu Neuberg an der Mürz."
+ },
+ {
+  "osm_id": "w34416178",
+  "name": "Lafnitz",
+  "bezirk": "Hartberg-Fürstenfeld",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "regenbogenforelle",
+   "aesche"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte (Nichtmitglieder)",
+    "euro": 50
+   },
+   {
+    "art": "Tageskarte (Mitglieder)",
+    "euro": 40
+   },
+   {
+    "art": "Jahreskarte (nur Mitglieder)",
+    "euro": 490
+   }
+  ],
+  "kartenverkauf": "Jausenstation Uhl, Koglerau 15, Rohrbach an der Lafnitz; Angelsport Ljubic, Herrgottwiesgasse 149, Graz; Klejch Fly Fishing & Outdoor, Wien; Sekretariat der Österreichischen Fischereigesellschaft (Kienmayergasse 9, 1140 Wien)",
+  "bewirtschafter": "Österreichische Fischereigesellschaft gegr. 1880",
+  "abschnitt": "Zwischen Mönichwald und Rohrbach an der Lafnitz",
+  "hinweis": "Tageskarten 16. März bis 31. Oktober. Fischerkarte oder Gastkarte des Bundeslandes nötig.",
+  "beschreibung": "10 bis 15 Meter breiter, durchgehend watbarer Fluss im Natura-2000-Gebiet. Es überwiegt die Bachforelle, Äschen sind selten.",
+  "url": "https://www.oefg1880.at/reviere/salmoniden-reviere/lafnitz/",
+  "quelle": "oefg1880.at",
+  "stand": "2027",
+  "beleg_ort": "Quelle nennt die Strecke Mönichwald bis Rohrbach a. d. Lafnitz; beide Orte liegen im Bezirk Hartberg-Fürstenfeld (Kandidatenliste: Waldbach-Mönichwald)."
+ },
+ {
+  "osm_id": "w27867599",
+  "name": "Mur",
+  "bezirk": "Murtal",
+  "status": "geprueft",
+  "fischarten": [
+   "aesche",
+   "regenbogenforelle",
+   "bachforelle",
+   "huchen"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte Großes Recht (nur Mitglieder)",
+    "euro": 1100
+   },
+   {
+    "art": "Jahreskarte Kleines Recht (nur Mitglieder)",
+    "euro": 780
+   }
+  ],
+  "kartenverkauf": "Sekretariat der Österreichischen Fischereigesellschaft (Kienmayergasse 9, 1140 Wien)",
+  "bewirtschafter": "Österreichische Fischereigesellschaft gegr. 1880",
+  "abschnitt": "Thalheim bis Knittelfeld (knapp 24 km)",
+  "hinweis": "Keine Tageskarten in der Preisliste 2027. Fliegen- oder Spinnrute, nur Kunstköder am Einzelhaken ohne Widerhaken. Steirische Fischerkarte oder Gastkarte nötig.",
+  "beschreibung": "Eines der letzten Huchenreviere mit natürlichem Bestand; häufigster Fisch ist die Äsche. Fließstrecken, Stau und Restwasser wechseln sich ab.",
+  "url": "https://www.oefg1880.at/reviere/salmoniden-reviere/mur/",
+  "quelle": "oefg1880.at",
+  "stand": "2027",
+  "beleg_ort": "Quelle: nördliche Steiermark, von Thalheim bis Knittelfeld; die Preisliste nennt das Revier „Mur-Judenburg“. Das ist der Bezirk Murtal."
+ },
+ {
+  "osm_id": "w159194803",
+  "name": "Mur",
+  "bezirk": "Murau",
+  "status": "geprueft",
+  "fischarten": [
+   "regenbogenforelle",
+   "aesche",
+   "huchen",
+   "bachforelle"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte Forellen/Äschen (Nichtmitglieder)",
+    "euro": 150
+   },
+   {
+    "art": "Tageskarte Forellen/Äschen (Mitglieder)",
+    "euro": 130
+   },
+   {
+    "art": "Tageskarte Huchen",
+    "euro": 260
+   },
+   {
+    "art": "2-Tageskarte Forellen/Äschen",
+    "euro": 200
+   },
+   {
+    "art": "2-Tageskarte Huchen",
+    "euro": 400
+   },
+   {
+    "art": "3-Tageskarte Huchen",
+    "euro": 520
+   },
+   {
+    "art": "Jahreskarte (nur Mitglieder)",
+    "euro": 1200
+   }
+  ],
+  "kartenverkauf": "Gasthof Leitner, Flößerstraße 13, Scheifling; Sekretariat der Österreichischen Fischereigesellschaft (Kienmayergasse 9, 1140 Wien); nur mit Vormerkung",
+  "bewirtschafter": "Österreichische Fischereigesellschaft gegr. 1880",
+  "abschnitt": "Revier Scheifling (ca. 4 km)",
+  "hinweis": "Nur Fliegenrute; die Bachforelle ist ganzjährig geschont. Forellenkarten 1. April bis 31. Oktober, Huchenkarten Jänner/Februar und 16. September bis 31. Dezember. Für einen entnommenen Huchen fallen 500 € Besatzbeitrag an. Steirische Fischerkarte oder Gastkarte nötig.",
+  "beschreibung": "Rund 50 Meter breite Mur mit großen Schotterbänken, nach der Schneeschmelze gut watbar. Im Herbst und Winter geht es mit dem Streamer auf Huchen.",
+  "url": "https://www.oefg1880.at/reviere/salmoniden-reviere/mur-scheifling/",
+  "quelle": "oefg1880.at",
+  "stand": "2027",
+  "beleg_ort": "Quelle nennt ausdrücklich den Bezirk Murau, Ortsteil Scheifling."
+ },
+ {
+  "osm_id": "w31410650",
+  "name": "Feistritz",
+  "bezirk": "Weiz",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "regenbogenforelle",
+   "aesche"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte (Nichtmitglieder)",
+    "euro": 140
+   },
+   {
+    "art": "Tageskarte (Mitglieder)",
+    "euro": 90
+   },
+   {
+    "art": "Jahreskarte (nur Mitglieder)",
+    "euro": 1130
+   }
+  ],
+  "kartenverkauf": "Gasthaus Thaller, Hauptplatz 10, Anger; Angelsport Ljubic, Herrgottwiesgasse 149, Graz; Klejch Fly Fishing & Outdoor, Wien; Sekretariat der Österreichischen Fischereigesellschaft (Kienmayergasse 9, 1140 Wien)",
+  "bewirtschafter": "Österreichische Fischereigesellschaft gegr. 1880",
+  "abschnitt": "Zwischen Birkfeld und Floing (ca. 18,5 km)",
+  "hinweis": "Fliegenrute. Tageskarten 16. März bis 31. Oktober. Steirische Fischerkarte oder Gastkarte nötig.",
+  "beschreibung": "Langes Fliegenrevier in der Oststeiermark, 10 bis 20 Meter breit, mit beiden Forellenarten und Äschen.",
+  "url": "https://www.oefg1880.at/reviere/salmoniden-reviere/feistritz/",
+  "quelle": "oefg1880.at",
+  "stand": "2027",
+  "beleg_ort": "Quelle: östliche Steiermark zwischen Birkfeld und Floing, in der Preisliste „Feistritz-Anger“. Alle drei Gemeinden liegen im Bezirk Weiz."
+ },
+ {
+  "osm_id": "w26553698",
+  "name": "Raab",
+  "bezirk": "Weiz",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "regenbogenforelle",
+   "barbe"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte (Nichtmitglieder)",
+    "euro": 50
+   },
+   {
+    "art": "Tageskarte (Mitglieder)",
+    "euro": 35
+   },
+   {
+    "art": "Jahreskarte (nur Mitglieder)",
+    "euro": 460
+   }
+  ],
+  "kartenverkauf": "Angelsport Ljubic, Herrgottwiesgasse 149, Graz; Sekretariat der Österreichischen Fischereigesellschaft (Kienmayergasse 9, 1140 Wien)",
+  "bewirtschafter": "Österreichische Fischereigesellschaft gegr. 1880",
+  "abschnitt": "Zwischen Mitterdorf an der Raab und St. Ruprecht (ca. 4 km)",
+  "hinweis": "Fliegenrute. Begrenzte Zahl an Tageskarten, 16. März bis 31. Dezember. Steirische Fischerkarte nötig.",
+  "beschreibung": "Kleiner Forellenfluss von 9 bis 12 Metern Breite. Mit der Nymphe beißen auch große Barben.",
+  "url": "https://www.oefg1880.at/reviere/salmoniden-reviere/raab-st-ruprecht/",
+  "quelle": "oefg1880.at",
+  "stand": "2027",
+  "beleg_ort": "Quelle: Raab zwischen Mitterdorf/Raab und St. Ruprecht; beide Gemeinden liegen im Bezirk Weiz."
+ },
+ {
+  "osm_id": "w30534273",
+  "name": "Donnersbach",
+  "bezirk": "Liezen",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "regenbogenforelle",
+   "aesche"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte (Nichtmitglieder)",
+    "euro": 50
+   },
+   {
+    "art": "Tageskarte (Mitglieder)",
+    "euro": 40
+   },
+   {
+    "art": "2-Tageskarte (Nichtmitglieder)",
+    "euro": 80
+   },
+   {
+    "art": "2-Tageskarte (Mitglieder)",
+    "euro": 70
+   },
+   {
+    "art": "Jahreskarte (nur Mitglieder)",
+    "euro": 560
+   }
+  ],
+  "kartenverkauf": "Gast- und Landwirtschaft Rüscher, Donnersbach 17; Bixnarei, Fronleichnamsweg 2/1, Liezen; Angelsport Ljubic, Herrgottwiesgasse 149, Graz; Klejch Fly Fishing & Outdoor, Wien; Sekretariat der Österreichischen Fischereigesellschaft (Kienmayergasse 9, 1140 Wien)",
+  "bewirtschafter": "Österreichische Fischereigesellschaft gegr. 1880",
+  "abschnitt": "Von der Einmündung des Litzelsbaches bis zum ehemaligen Falkenburger Wehr",
+  "hinweis": "Tageskarten 1. Mai bis 31. Oktober. Steirische Fischerkarte oder Gastkarte nötig.",
+  "beschreibung": "Wilder Bach mit Kaskaden und tiefen Kolken. Oben herrscht die Bachforelle, beim Ort die Regenbogenforelle, weiter unten kommt die Äsche dazu.",
+  "url": "https://www.oefg1880.at/reviere/salmoniden-reviere/donnersbach/",
+  "quelle": "oefg1880.at",
+  "stand": "2027",
+  "beleg_ort": "Quelle nennt die Ortschaft Donnersbach und das Falkenburger Wehr (Irdning); das ist die Gemeinde Irdning-Donnersbachtal im Bezirk Liezen."
+ },
+ {
+  "osm_id": "w35557829",
+  "name": "Ghartwaldsee",
+  "bezirk": "Hartberg-Fürstenfeld",
+  "status": "geprueft",
+  "fischarten": [
+   "flussbarsch",
+   "brachse",
+   "hecht",
+   "karpfen",
+   "laube",
+   "rotauge",
+   "wels",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte Erwachsene",
+    "euro": 450
+   },
+   {
+    "art": "Jahreskarte Jugendliche",
+    "euro": 190
+   }
+  ],
+  "kartenverkauf": "Verband der Österreichischen Arbeiter-Fischerei-Vereine (VÖAFV), Lenaugasse 14, 1080 Wien",
+  "bewirtschafter": "VÖAFV-Verein Ghartwaldsee",
+  "abschnitt": "",
+  "hinweis": "Die Quelle führt nur Jahreskarten. Im Nordwesten ist ein Schongebiet; Anfüttern ist verboten. Gültige Fischerkarte des Bundeslandes nötig.",
+  "beschreibung": "Gepflegter Baggersee an der Lafnitz mit Rundweg und Steg. Karpfen und Zander geben den Ton an.",
+  "url": "https://www.fischundwasser.at/reviere/ghartwaldsee/",
+  "quelle": "fischundwasser.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Quelle führt den See unter Steiermark, rund 2 km südwestlich von Markt Allhau; Anfahrt von Hartberg vor der Lafnitzbrücke rechts, nach ca. 1 km. Passt zum gleichnamigen Eintrag in St. Johann in der Haide."
+ },
+ {
+  "osm_id": "r18053627",
+  "name": "Harter Teich",
+  "bezirk": "Hartberg-Fürstenfeld",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "graskarpfen",
+   "hecht",
+   "wels",
+   "zander"
+  ],
+  "preise": [],
+  "kartenverkauf": "Direkt am Teich bei den Fischereibetreuern (Großhart, Gemeinde Hartl)",
+  "bewirtschafter": "Gemeinde Hartl (Eigentümerin; von der früheren Gemeinde Großhart gekauft)",
+  "abschnitt": "",
+  "hinweis": "Tageskarten vorhanden; keine öffentlichen Preise gefunden. Je Tageskarte darf ein Karpfen und ein Amur, Wels, Hecht oder Zander mitgenommen werden. Der Teich ist Naturschutzgebiet.",
+  "beschreibung": "Auch Großharter Naturteich genannt, schon im 17. Jahrhundert erwähnt. Bekannt für Karpfen und sehr große Welse.",
+  "url": "https://www.meinbezirk.at/hartberg-fuerstenfeld/c-lokales/anglerparadies-am-grossharter-naturteich_a7304871",
+  "quelle": "meinbezirk.at",
+  "stand": "2025",
+  "beleg_ort": "Artikel über die Gemeinde Hartl nennt „Harter Naturteich“ bzw. „Großharter Naturteich“ in Großhart; der OSM-Eintrag Harter Teich liegt in der Gemeinde Hartl."
+ },
+ {
+  "osm_id": "r20273416",
+  "name": "Altausseer See",
+  "bezirk": "Liezen",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Lizenzstelle und Fischarten auf erreichbaren Seiten nicht belegt; www.steiermark.com (gesperrt) hätte Karten und Preise 2026.",
+  "beschreibung": "",
+  "url": "",
+  "quelle": "",
+  "stand": "",
+  "beleg_ort": ""
+ },
+ {
+  "osm_id": "w33172941",
+  "name": "Enns",
+  "bezirk": "Liezen",
+  "status": "offen",
+  "fischarten": [
+   "bachforelle",
+   "regenbogenforelle",
+   "aesche",
+   "huchen",
+   "koppe",
+   "hecht",
+   "bachsaibling",
+   "aalrutte"
+  ],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "Stiftung Theresianische Akademie",
+  "abschnitt": "Röthelbrücke bis Strom-km 153,5",
+  "hinweis": "Keine Kartenstelle in der Quelle; auf der Seite des Fischereivereins Liezen prüfen (steiermark.com gesperrt).",
+  "beschreibung": "",
+  "url": "https://www.lfvooe.at/wp-content/uploads/Fischereireviere-Stiftung-Theresianische-Akademie.pdf",
+  "quelle": "lfvooe.at",
+  "stand": "2022",
+  "beleg_ort": "Zwischen Liezen und Admont, Röthelbrücke ca. 6 km abwärts bis Strom-km 153,5"
+ },
+ {
+  "osm_id": "w30534658",
+  "name": "Palten",
+  "bezirk": "Liezen",
+  "status": "offen",
+  "fischarten": [
+   "bachforelle",
+   "regenbogenforelle",
+   "aesche",
+   "koppe",
+   "bachsaibling",
+   "elritze",
+   "hecht",
+   "aalrutte",
+   "bachneunauge"
+  ],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "Stiftung Theresianische Akademie",
+  "abschnitt": "Strechenbach bis 1 km vor der Enns",
+  "hinweis": "Keine Kartenstelle in der Quelle; auf der Seite des Fischereivereins Liezen prüfen (steiermark.com gesperrt).",
+  "beschreibung": "",
+  "url": "https://www.lfvooe.at/wp-content/uploads/Fischereireviere-Stiftung-Theresianische-Akademie.pdf",
+  "quelle": "lfvooe.at",
+  "stand": "2022",
+  "beleg_ort": "Einmündung des Strechenbachs bis 1 km vor die Mündung in die Enns"
+ },
+ {
+  "osm_id": "w718428929",
+  "name": "Strechenbach",
+  "bezirk": "Liezen",
+  "status": "offen",
+  "fischarten": [
+   "bachforelle",
+   "regenbogenforelle",
+   "bachsaibling"
+  ],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "Stiftung Theresianische Akademie",
+  "abschnitt": "",
+  "hinweis": "Keine Kartenstelle in der Quelle; auf der Seite des Fischereivereins Liezen prüfen (steiermark.com gesperrt).",
+  "beschreibung": "",
+  "url": "https://www.lfvooe.at/wp-content/uploads/Fischereireviere-Stiftung-Theresianische-Akademie.pdf",
+  "quelle": "lfvooe.at",
+  "stand": "2022",
+  "beleg_ort": "Bei Rottenmann, Hochbrücke bis kurz vor der Mündung in die Palten"
+ },
+ {
+  "osm_id": null,
+  "name": "Gamperlacke",
+  "bezirk": "Liezen",
+  "status": "offen",
+  "fischarten": [
+   "zander",
+   "hecht",
+   "flussbarsch",
+   "graskarpfen",
+   "silberkarpfen",
+   "schleie",
+   "rotauge",
+   "rotfeder",
+   "karausche"
+  ],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "Stiftung Theresianische Akademie",
+  "abschnitt": "",
+  "hinweis": "Nicht in der Kandidatenliste, keine Koordinaten in der Quelle, keine Kartenstelle.",
+  "beschreibung": "",
+  "url": "https://www.lfvooe.at/wp-content/uploads/Fischereireviere-Stiftung-Theresianische-Akademie.pdf",
+  "quelle": "lfvooe.at",
+  "stand": "2022",
+  "beleg_ort": "Altarm der Enns zwischen Liezen und Selzthal"
+ },
+ {
+  "osm_id": null,
+  "name": "Dechlerlacke",
+  "bezirk": "Liezen",
+  "status": "offen",
+  "fischarten": [
+   "karpfen",
+   "schleie",
+   "hecht",
+   "zander",
+   "flussbarsch"
+  ],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "Stiftung Theresianische Akademie",
+  "abschnitt": "",
+  "hinweis": "Nicht in der Kandidatenliste, keine Koordinaten in der Quelle, keine Kartenstelle.",
+  "beschreibung": "",
+  "url": "https://www.lfvooe.at/wp-content/uploads/Fischereireviere-Stiftung-Theresianische-Akademie.pdf",
+  "quelle": "lfvooe.at",
+  "stand": "2022",
+  "beleg_ort": "Ehemaliger Schotterteich zwischen Selzthal und Liezen"
+ },
+ {
+  "osm_id": "w1304657149",
+  "name": "Mur",
+  "bezirk": "Leibnitz",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "Fischereiverein Leibnitz",
+  "abschnitt": "",
+  "hinweis": "Artenliste gilt für Sulm, Mur und Laßnitz gemeinsam, nicht für die Mur allein. Verkaufsstelle laut Artikel: Raiffeisenweg 13, Kaindorf/Sulm. Homepage www.fvl.at prüfen.",
+  "beschreibung": "",
+  "url": "https://www.meinbezirk.at/leibnitz/c-lokales/neuerungen-bei-der-angellizenz-ab-2022_a5002276",
+  "quelle": "meinbezirk.at",
+  "stand": "2021",
+  "beleg_ort": "Ab Kraftwerk Gralla flussabwärts, beide Ufer"
+ },
+ {
+  "osm_id": "w62371656",
+  "name": "Sulm",
+  "bezirk": "Leibnitz",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "Fischereiverein Leibnitz",
+  "abschnitt": "",
+  "hinweis": "Wie Mur/Leibnitz: Artenliste nicht je Fluss getrennt, Streckengrenzen fehlen.",
+  "beschreibung": "",
+  "url": "https://www.meinbezirk.at/leibnitz/c-lokales/neuerungen-bei-der-angellizenz-ab-2022_a5002276",
+  "quelle": "meinbezirk.at",
+  "stand": "2021",
+  "beleg_ort": ""
+ },
+ {
+  "osm_id": "w67887325",
+  "name": "Laßnitz",
+  "bezirk": "Leibnitz",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "Fischereiverein Leibnitz",
+  "abschnitt": "",
+  "hinweis": "Wie Mur/Leibnitz: Artenliste nicht je Fluss getrennt, Streckengrenzen fehlen.",
+  "beschreibung": "",
+  "url": "https://www.meinbezirk.at/leibnitz/c-lokales/neuerungen-bei-der-angellizenz-ab-2022_a5002276",
+  "quelle": "meinbezirk.at",
+  "stand": "2021",
+  "beleg_ort": ""
+ },
+ {
+  "osm_id": "w78757164",
+  "name": "Raab",
+  "bezirk": "Südoststeiermark",
+  "status": "offen",
+  "fischarten": [
+   "karpfen",
+   "hecht"
+  ],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "Fischereiverein Feldbach",
+  "abschnitt": "",
+  "hinweis": "Kartenstelle, Strecke und vollständige Arten fehlen; Vereinsseite www.fischereiverein-feldbach.at prüfen.",
+  "beschreibung": "",
+  "url": "https://www.meinbezirk.at/suedoststeiermark/c-freizeit/ein-verein-mit-wichtiger-funktion_a4736918",
+  "quelle": "meinbezirk.at",
+  "stand": "2021",
+  "beleg_ort": "Raab und Rückstaubecken bei Feldbach"
+ },
+ {
+  "osm_id": "w5217536",
+  "name": "Packer Stausee",
+  "bezirk": "Voitsberg",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Angeln laut Artikel möglich; Arten und Kartenstelle fehlen.",
+  "beschreibung": "",
+  "url": "https://www.meinbezirk.at/voitsberg/c-freizeit/pure-erholung-an-den-seen_a3480486",
+  "quelle": "meinbezirk.at",
+  "stand": "2019",
+  "beleg_ort": "Gemeinden Edelschrott und Hirschegg-Pack"
+ },
+ {
+  "osm_id": "w5217537",
+  "name": "Hirzmann Stausee",
+  "bezirk": "Voitsberg",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Fischerkarten laut Artikel von 2019 beim Buffet Seeblick; Fischarten fehlen.",
+  "beschreibung": "",
+  "url": "https://www.meinbezirk.at/voitsberg/c-freizeit/pure-erholung-an-den-seen_a3480486",
+  "quelle": "meinbezirk.at",
+  "stand": "2019",
+  "beleg_ort": "Edelschrott"
+ },
+ {
+  "osm_id": "r6235084",
+  "name": "Langmann Stausee",
+  "bezirk": "Voitsberg",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Beliebtes Angelgewässer; Arten und Kartenstelle fehlen.",
+  "beschreibung": "",
+  "url": "https://www.meinbezirk.at/voitsberg/c-freizeit/die-baeder-und-stauseen-der-lipizzanerheimat_a6133271",
+  "quelle": "meinbezirk.at",
+  "stand": "2023",
+  "beleg_ort": ""
+ },
+ {
+  "osm_id": "w30533133",
+  "name": "Gaishorner Badesee",
+  "bezirk": "Liezen",
+  "status": "offen",
+  "fischarten": [
+   "karpfen",
+   "schleie",
+   "flussbarsch",
+   "hecht"
+  ],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "Fischereigemeinschaft Gaishorn",
+  "abschnitt": "",
+  "hinweis": "Nur Bericht über ein Hegefischen 2017; Kartenstelle fehlt.",
+  "beschreibung": "",
+  "url": "https://www.meinbezirk.at/liezen/c-lokales/grosse-faenge-beim-24-stunden-hegefischen-am-gaishorner-see_a2229800",
+  "quelle": "meinbezirk.at",
+  "stand": "2017",
+  "beleg_ort": "Gaishorn am See"
+ },
+ {
+  "osm_id": "w85614755",
+  "name": "Trabocher See",
+  "bezirk": "Leoben",
+  "status": "offen",
+  "fischarten": [
+   "karpfen",
+   "zander",
+   "schleie",
+   "hecht"
+  ],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Kartenstelle nicht belegt.",
+  "beschreibung": "",
+  "url": "https://www.meinbezirk.at/leoben/c-leute/der-trabochersee-hat-viel-zu-bieten_a2790224",
+  "quelle": "meinbezirk.at",
+  "stand": "2018",
+  "beleg_ort": "Traboch"
+ },
+ {
+  "osm_id": "w26208499",
+  "name": "Saazer Teich",
+  "bezirk": "Südoststeiermark",
+  "status": "offen",
+  "fischarten": [
+   "karpfen",
+   "zander",
+   "hecht",
+   "schleie"
+  ],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "Betreiber der Saazer Teiche",
+  "abschnitt": "",
+  "hinweis": "Quelle von 2021: Tageskarten galten nur für den benachbarten Wiesenteich, am großen Teich nur Jahreskarten. Aktuellen Stand auf www.saazer-teiche.at prüfen.",
+  "beschreibung": "",
+  "url": "https://www.meinbezirk.at/suedoststeiermark/c-lokales/saazer-teiche-sind-das-anglerparadies_a4776038",
+  "quelle": "meinbezirk.at",
+  "stand": "2021",
+  "beleg_ort": "Saaz, Gemeinde Paldau"
+ }
+]
