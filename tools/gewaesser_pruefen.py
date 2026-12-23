@@ -142,7 +142,8 @@ def main():
             continue
         jahr = re.search(r'20\d\d', str(e['stand']))
         alt = (f'Angaben von {jahr[0]} – frag vor dem Fischen kurz nach.'
-               if jahr and int(jahr[0]) < 2025 else '')
+               if jahr and int(jahr[0]) < 2025
+               and 'älter' not in (e.get('hinweis') or '') else '')
         hinweis = ' '.join(t for t in (
             f"Gilt für: {e['abschnitt']}." if e.get('abschnitt') else '',
             e.get('hinweis') or '', alt) if t)

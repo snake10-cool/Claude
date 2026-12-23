@@ -2597,7 +2597,7 @@
   "osm_id": "w884020150",
   "name": "Hinterer Rettenbach",
   "bezirk": "Kirchdorf",
-  "status": "geprueft",
+  "status": "offen",
   "fischarten": [
    "aesche",
    "bachforelle",
@@ -2617,7 +2617,8 @@
   "url": "https://www.bundesforste.at/leistungen/fischerei/angebote.html",
   "quelle": "bundesforste.at",
   "stand": "abgerufen 12/2026",
-  "beleg_ort": "Quelle: Rettenbach bis zur Mündung in die Teichl; die Revierseite nennt den Hinteren Rettenbach als Teichl-Zufluss; Bundesforste-Karte: 47.7500, 14.2496 (an der Mündung in die Teichl)"
+  "beleg_ort": "Quelle: Rettenbach bis zur Mündung in die Teichl; die Revierseite nennt den Hinteren Rettenbach als Teichl-Zufluss; Bundesforste-Karte: 47.7500, 14.2496 (an der Mündung in die Teichl)",
+  "offen_weil": "Punkt der Bundesforste liegt 3,5 km neben der OSM-Linie"
  },
  {
   "osm_id": "w503234299",
