@@ -14,7 +14,6 @@
    "flussbarsch",
    "aitel",
    "brachse",
-   "aal",
    "russnase"
   ],
   "preise": [
@@ -25,25 +24,17 @@
    {
     "art": "Wochenkarte Westteil (Fürberg, inkl. Landesabgabe)",
     "euro": 155
-   },
-   {
-    "art": "Tageskarte Ostteil (zzgl. Landesabgabe)",
-    "euro": 35
-   },
-   {
-    "art": "Wochenkarte Ostteil (zzgl. Landesabgabe)",
-    "euro": 100
    }
   ],
-  "kartenverkauf": "Westteil: Gasthof & Hotel Fürberg, Fürbergstraße 30, St. Gilgen. Ostteil: Marktgemeinde St. Wolfgang, Angelgeschäft Ois für d’Fisch, Fischmeisterei Wolfgangsee, Tourismusbüro Strobl; online über hejfish",
+  "kartenverkauf": "Westteil: Gasthof & Hotel Fürberg, Fürbergstraße 30, St. Gilgen. Ostteil (Strobl bis Gamsjaga): Camping Appesbach, Camping Schönblick, Fischerei Höplinger (Markt 79, St. Wolfgang)",
   "bewirtschafter": "Je Teilgebiet verschieden; Westteil: Gasthof & Hotel Fürberg",
-  "abschnitt": "Westteil: Gasthaus Gamsjaga bis zum oberen Beginn der Falkensteinwand (St. Gilgen). Ostteil: Bereich Strobl/Gschwendt und St. Wolfgang",
-  "hinweis": "Der See hat mehrere Reviere, jede Karte gilt nur im eigenen Teil. Saison im Westteil 10. Mai bis 19. Oktober. Kinder zahlen dort 30 % weniger. Der Perlfisch ist geschützt.",
+  "abschnitt": "Westteil: Gasthaus Gamsjaga bis zum oberen Beginn der Falkensteinwand (St. Gilgen). Ostteil: Strobl über Ried/Zinkenbach bis Gamsjaga",
+  "hinweis": "Der See hat mehrere Reviere, jede Karte gilt nur im eigenen Teil. Saison im Westteil 10. Mai bis 19. Oktober. Kinder zahlen dort 30 % weniger. Für den Ostteil sind keine Preise belegt. Fischarten laut Quelle für den Westteil.",
   "beschreibung": "Großer Salzkammergutsee mit getrennten Fischereirevieren in St. Gilgen und Strobl. Gefangen werden unter anderem Seeforelle, Reinanke, Hecht und Zander.",
   "url": "https://wolfgangsee.salzkammergut.at/oesterreich-poi/detail/203079/fischen-westliches-teilgebiet-st-gilgen.html",
   "quelle": "wolfgangsee.salzkammergut.at",
   "stand": "abgerufen 12/2026",
-  "beleg_ort": "Seite nennt das Teilgebiet St. Gilgen, zweite Seite (…/detail/430003826/) den Ostteil Strobl/St. Wolfgang; passt zum Eintrag St. Gilgen"
+  "beleg_ort": "Seite nennt das Teilgebiet St. Gilgen; Fischarten zusätzlich laut fischen.fischereiverband.at/node/76, Ausgabestellen Ostteil laut node/77 und node/78; passt zum Eintrag St. Gilgen"
  },
  {
   "osm_id": "w3868878",
@@ -69,7 +60,7 @@
   "kartenverkauf": "Schlossfischerei (Hof bei Salzburg), Seehotel Schlick, Kaufhaus Huber, Tankstelle und Tourismusverband in Fuschl am See, Angelcenter Salzburg, Fisherman’s Partner Seekirchen; online über hejfish",
   "bewirtschafter": "Schloss Fuschl Fischerei GmbH, Hof bei Salzburg",
   "abschnitt": "Ganzer See",
-  "hinweis": "Keine öffentlichen Preise gefunden. Saison 1. April bis 30. November; pro Tag 7 Salmoniden, davon höchstens 3 Renken und 1 Seeforelle.",
+  "hinweis": "Keine aktuellen öffentlichen Preise gefunden (die Verbandsseite zeigt die Liste von 2023). Saison 1. April bis 30. November; pro Tag 7 Salmoniden, davon höchstens 3 Renken und 1 Seeforelle.",
   "beschreibung": "Klarer Voralpensee zwischen Fuschl und Hof, bewirtschaftet von der Schlossfischerei. Hauptfische sind Renke, Seesaibling, Seeforelle und Hecht.",
   "url": "https://www.salzkammergut.at/oesterreich-poi/detail/201742/fischen-am-fuschlsee.html",
   "quelle": "salzkammergut.at",
@@ -130,14 +121,13 @@
    "zander",
    "reinanke",
    "flussbarsch",
-   "karpfen",
-   "wels"
+   "karpfen"
   ],
   "preise": [],
   "kartenverkauf": "Stadtgemeinde Zell am See, Tages- und Wochenkarten samt Gastkarte online über hejfish",
   "bewirtschafter": "Stadtgemeinde Zell am See",
   "abschnitt": "Ganzer See",
-  "hinweis": "Keine öffentlichen Preise gefunden. Saison 1. April bis 30. November, täglich 4 bis 23 Uhr. Karpfen und Wels durch Fang- und Besatzmeldungen in Salzburgs Fischerei belegt.",
+  "hinweis": "Keine öffentlichen Preise gefunden. Saison 1. April bis 30. November, täglich 4 bis 23 Uhr. Reinanke, Karpfen und Barsch durch Berichte in Salzburgs Fischerei belegt.",
   "beschreibung": "Pinzgauer See vor der Stadt Zell am See, bekannt für Hecht, Zander und Renken.",
   "url": "https://www.zellamsee-kaprun.com/de/poi/fischen-am-zeller-see~1791",
   "quelle": "zellamsee-kaprun.com",
@@ -184,7 +174,7 @@
   "kartenverkauf": "Haus Beckenbauer, St. Martinerstraße 21, St. Michael im Lungau; Reviere IV bis VI auch online über hejfish",
   "bewirtschafter": "Salzburg AG",
   "abschnitt": "Reviere I bis VI: vom Blauen Dumpf über St. Michael und St. Margarethen murabwärts im Lungau",
-  "hinweis": "Reviere I bis III: 1. Juni bis 30. September, nur Fliege, alles zurücksetzen, nur für Übernachtungsgäste. Reviere IV bis VI: 15. April bis 31. Dezember, höchstens 3 Salmoniden. Äsche ganzjährig geschont. Höchstens 10 Karten pro Tag. Zusätzlich braucht man eine gültige Salzburger Fischerkarte; die Gastfischerkarte des Landesverbands kostet 10 € (1 Tag) bzw. 25 € (1 Woche).",
+  "hinweis": "Reviere I bis III: 1. Juni bis 30. September, nur Fliege, alles zurücksetzen; Revier I nur für Übernachtungsgäste. Reviere IV bis VI: 15. April bis 31. Dezember, höchstens 3 Salmoniden. Äsche ganzjährig geschont. Höchstens 10 Karten pro Tag. Zusätzlich braucht man eine gültige Salzburger Fischerkarte; die Gastfischerkarte des Landesverbands kostet 10 € (1 Tag) bzw. 25 € (1 Woche).",
   "beschreibung": "Alpenfluss mit mehreren Fliegenrevieren der Salzburg AG. Äschen und Forellen prägen den Bestand.",
   "url": "https://www.lungau.at/files/pdf/02_Sommer/Aktivit%C3%A4ten/SalzburgAG_Folder_Fischerei-1.pdf",
   "quelle": "lungau.at",
@@ -274,8 +264,7 @@
   "bezirk": "Zell am See",
   "status": "geprueft",
   "fischarten": [
-   "bachforelle",
-   "regenbogenforelle"
+   "bachforelle"
   ],
   "preise": [
    {
@@ -303,11 +292,11 @@
   "bewirtschafter": "AFV Fuscher Ache",
   "abschnitt": "Fuscher Ache in Fusch und Bruck samt Stausee Ferleiten",
   "hinweis": "Preise 2025. Tageskarten von 1. März bis Ende Oktober, Fliegenfischen, 3 Fische pro Tag. Zusätzlich braucht man eine gültige Salzburger Fischerkarte; die Gastfischerkarte des Landesverbands kostet 10 € (1 Tag) bzw. 25 € (1 Woche).",
-  "beschreibung": "Fliegenrevier zwischen Großglockner und Zeller See. Karten gibt es direkt bei den Gastgebern in Bruck und Fusch.",
+  "beschreibung": "Fliegenrevier auf Bachforellen zwischen Großglockner und Zeller See. Karten gibt es direkt bei den Gastgebern in Bruck und Fusch.",
   "url": "https://www.fischereiverband.at/public_html/SaFisch_1-2025/",
   "quelle": "fischereiverband.at",
   "stand": "2025",
-  "beleg_ort": "Salzburgs Fischerei 1/2025, S. 62: Bruck und Fusch, gleiche Gemeinden wie der Eintrag"
+  "beleg_ort": "Salzburgs Fischerei 1/2025, S. 62: Bruck und Fusch, gleiche Gemeinden wie der Eintrag; Bachforelle laut 2/2025, S. 53"
  },
  {
   "osm_id": "r12167018",
@@ -355,7 +344,7 @@
   "kartenverkauf": "Angelsport Putz (Hallein), Gasthof Seefeldmühle (Adnet 68), Angelshop Kuchl – Sport Wimmer; online über hejfish",
   "bewirtschafter": "Fischereiverein Hallein",
   "abschnitt": "Vom Deislwehr unter dem Ausgleichsbecken bis zur Mündung in die Salzach (Adnet, Oberalm, Hallein)",
-  "hinweis": "Preise 2025 vom Fischereiverein Hallein, 3 Fische pro Tag. Zwischen Deislwehr und Oberalmer Brücke nur Fliegenfischen. Ab 21 Grad Wassertemperatur ist das Fischen eingeschränkt.",
+  "hinweis": "Preise 2025 vom Fischereiverein Hallein, 3 Fische pro Tag. Zwischen Deislwehr und Oberalmer Brücke nur Fliegenfischen. Ab 21 Grad Wassertemperatur ist das Fischen gesperrt.",
   "beschreibung": "Der Halleiner Teil der Alm mit Fliegenstrecke, Hammerstau und Weißfischwasser weiter unten.",
   "url": "https://www.fischereiverband.at/public_html/SaFisch_3-2025/",
   "quelle": "fischereiverband.at",
@@ -374,7 +363,7 @@
   "kartenverkauf": "Rote Einwurfkästen für Tageskarten direkt am Wasser; Angelsport Putz (Hallein); Auskunft im Vereinsheim, Pingitzerkai 14, Hallein",
   "bewirtschafter": "Fischereiverein Hallein",
   "abschnitt": "Ausgleichsbecken/Almsee im Wiestal (Angelrevier AA)",
-  "hinweis": "Keine öffentlichen Preise gefunden. Außer Karpfen werden Forellen besetzt, die Quelle nennt die Art nicht. Langer Kescher empfohlen.",
+  "hinweis": "Keine öffentlichen Preise gefunden. Außer auf Karpfen wird auf Forellen gefischt, die Quelle nennt die Art nicht. Langer Kescher empfohlen.",
   "beschreibung": "Kleiner Stausee unterhalb des Wiestalstausees. Im Frühjahr wird auf Forellen gefischt, später lohnt der Ansitz auf Karpfen.",
   "url": "https://www.fischereiverband.at/public_html/SaFisch_3-2025/",
   "quelle": "fischereiverband.at",
@@ -399,7 +388,7 @@
     "euro": 30
    },
    {
-    "art": "Saisonkarte (2025)",
+    "art": "Saisonkarte nur Mitglieder (2026)",
     "euro": 350
    }
   ],
@@ -431,8 +420,8 @@
     "euro": 25
    },
    {
-    "art": "Saisonkarte (2025)",
-    "euro": 220
+    "art": "Saisonkarte nur Mitglieder (2026)",
+    "euro": 250
    }
   ],
   "kartenverkauf": "SSFV-Vereinsbüro, Huttich 58, Seekirchen; Angelcenter Salzburg, Fisherman’s Partner (Seekirchen), Angelsport Putz (Hallein), AP Tankstelle Anthering u. a.; online über hejfish",
@@ -471,12 +460,12 @@
   "kartenverkauf": "SSFV-Vereinsbüro, Huttich 58, Seekirchen; Angelcenter Salzburg, Fisherman’s Partner (Seekirchen), Angelsport Putz (Hallein), AP Tankstelle Anthering u. a.; online über hejfish",
   "bewirtschafter": "Salzburger Sportfischerei-Verein (SSFV) unterhalb der Staatsbrücke; oberhalb Fischerei-Verein Salzburg (VÖAFV)",
   "abschnitt": "SSFV: ab der Staatsbrücke flussabwärts; Fischerei-Verein Salzburg: Kraftwerk Urstein bis Staatsbrücke",
-  "hinweis": "Preise nur für das SSFV-Revier (rechtes Ufer ab Staatsbrücke flussabwärts, links bis Pioniersteg). Die Stadtstrecke ist auf zwei Vereine geteilt, jede Karte gilt nur im eigenen Revier. Verkaufsstellen gelten für den SSFV. Kein Fischen mit Widerhaken oder Mehrfachhaken im oberen Revier.",
+  "hinweis": "Preise nur für das SSFV-Revier (rechtes Ufer ab Staatsbrücke flussabwärts, links bis Pioniersteg). Die Stadtstrecke ist auf zwei Vereine geteilt, jede Karte gilt nur im eigenen Revier. Verkaufsstellen gelten für den SSFV.",
   "beschreibung": "Die Salzach mitten durch die Landeshauptstadt. Regenbogenforellen werden regelmäßig besetzt, für die Äsche läuft ein Schutzprojekt.",
   "url": "https://ssfv.at/gewaesser/salzach-salzburg",
   "quelle": "ssfv.at",
   "stand": "2026",
-  "beleg_ort": "Strecke Staatsbrücke Salzburg laut Salzburgs Fischerei 4/2023, S. 48; Büro und Besatz 4/2025, S. 41–45"
+  "beleg_ort": "Oberes Revier laut fischen.fischereiverband.at/node/42 (Urstein bis Staatsbrücke); SSFV-Grenzen laut Seite und Salzburgs Fischerei 4/2023, S. 48"
  },
  {
   "osm_id": "w168717888",
@@ -597,7 +586,6 @@
   "status": "geprueft",
   "fischarten": [
    "karpfen",
-   "sonnenbarsch",
    "schleie"
   ],
   "preise": [],
@@ -930,7 +918,7 @@
   "kartenverkauf": "Fischerhaus Liefering, Törringstraße 2, Salzburg",
   "bewirtschafter": "Peter-Pfenninger-Schenkung Liefering",
   "abschnitt": "Rechtes Ufer von der Staatsgrenze bis zur Mündung in die Salzach (11,8 km; untere 3,4 km ab Eisenbahnbrücke als eigene Strecke)",
-  "hinweis": "Lizenzen nur mit gültiger Jahresfischerkarte, limitiert; Jahreskarten nur auf Antrag und waren zuletzt ausverkauft. 2. Samstag im März bis 30. November. Jahreskartenpreis aus Salzburgs Fischerei 4/2026.",
+  "hinweis": "Lizenzen nur mit gültiger Jahresfischerkarte, limitiert; Jahreskarten nur auf Antrag und waren zuletzt ausverkauft. 2. Samstag im März bis 30. November. Jahreskartenpreis aus Salzburgs Fischerei 1/2025, S. 51; laut späteren Ausgaben bis 2027 unverändert.",
   "beschreibung": "Saalach an der Stadtgrenze Salzburgs mit Forellen, Äschen und Barben.",
   "url": "https://fischen.fischereiverband.at/node/34",
   "quelle": "fischen.fischereiverband.at",
@@ -1045,7 +1033,7 @@
   "kartenverkauf": "SSFV-Vereinsbüro, Huttich 58, Seekirchen; Angelcenter Salzburg, Fisherman’s Partner (Seekirchen), Angelsport Putz (Hallein), AP Tankstelle Anthering u. a.; online über hejfish",
   "bewirtschafter": "Salzburger Sportfischerei-Verein (SSFV)",
   "abschnitt": "Brücke Dax-Lueg-Straße bis Mündung in die Salzach",
-  "hinweis": "Keine Tageskarten: nur mit der 14-Gewässer-Karte des SSFV, deren Preis nicht gelesen wurde. 1. März bis 30. September, 2 Fische pro Tag.",
+  "hinweis": "Keine Tageskarten: nur mit der 14-Gewässer-Karte des SSFV, die nur SSFV-Mitglieder bekommen (620 € im Jahr 2026). 1. März bis 30. September, 2 Fische pro Tag.",
   "beschreibung": "Kleiner naturnaher Bach mit Bachforellen, Äschen und Nasen.",
   "url": "https://ssfv.at/gewaesser/alterbach",
   "quelle": "ssfv.at",
@@ -1066,7 +1054,7 @@
   "kartenverkauf": "SSFV-Vereinsbüro, Huttich 58, Seekirchen; Angelcenter Salzburg, Fisherman’s Partner (Seekirchen), Angelsport Putz (Hallein), AP Tankstelle Anthering u. a.; online über hejfish",
   "bewirtschafter": "Salzburger Sportfischerei-Verein (SSFV)",
   "abschnitt": "Seitenbachweg bis Mündung in den Alterbach",
-  "hinweis": "Keine Tageskarten: nur mit der 14-Gewässer-Karte des SSFV, deren Preis nicht gelesen wurde. 1. März bis 30. September. Äsche und Nase ganzjährig geschont.",
+  "hinweis": "Keine Tageskarten: nur mit der 14-Gewässer-Karte des SSFV, die nur SSFV-Mitglieder bekommen (620 € im Jahr 2026). 1. März bis 30. September. Äsche und Nase ganzjährig geschont.",
   "beschreibung": "Kurzer, strukturreicher Bach, der in den Alterbach mündet.",
   "url": "https://ssfv.at/gewaesser/soellheimerbach",
   "quelle": "ssfv.at",
@@ -1089,7 +1077,7 @@
   "kartenverkauf": "SSFV-Vereinsbüro, Huttich 58, Seekirchen; Angelcenter Salzburg, Fisherman’s Partner (Seekirchen), Angelsport Putz (Hallein), AP Tankstelle Anthering u. a.; online über hejfish",
   "bewirtschafter": "Salzburger Sportfischerei-Verein (SSFV)",
   "abschnitt": "Wehr 50 m unterhalb der L205 bis Mündung in die Moosach",
-  "hinweis": "Keine Tageskarten: nur mit der 14-Gewässer-Karte des SSFV, deren Preis nicht gelesen wurde. Ganzjährig, 5 Fische pro Tag.",
+  "hinweis": "Keine Tageskarten: nur mit der 14-Gewässer-Karte des SSFV, die nur SSFV-Mitglieder bekommen (620 € im Jahr 2026). Ganzjährig, 5 Fische pro Tag.",
   "beschreibung": "Zurückgezogener, dicht bewachsener Bach mit Gleitstrecken und unterspülten Ufern.",
   "url": "https://ssfv.at/gewaesser/pladenbach",
   "quelle": "ssfv.at",
@@ -1338,7 +1326,7 @@
   "kartenverkauf": "SSFV-Vereinsbüro, Huttich 58, Seekirchen; Angelcenter Salzburg, Fisherman’s Partner (Seekirchen), Angelsport Putz (Hallein), AP Tankstelle Anthering u. a.; online über hejfish",
   "bewirtschafter": "Salzburger Sportfischerei-Verein (SSFV)",
   "abschnitt": "Grenzstein XX bei Weitwörth-Acharting bis Mündung in die Salzach",
-  "hinweis": "Keine Tageskarten: nur mit der 14-Gewässer-Karte des SSFV, deren Preis nicht gelesen wurde. Ganzjährig, 5 Fische pro Tag.",
+  "hinweis": "Keine Tageskarten: nur mit der 14-Gewässer-Karte des SSFV, die nur SSFV-Mitglieder bekommen (620 € im Jahr 2026). Ganzjährig, 5 Fische pro Tag.",
   "beschreibung": "Flacher Aubach in den Salzachauen bei Anthering und Nußdorf.",
   "url": "https://ssfv.at/gewaesser/reitbach",
   "quelle": "ssfv.at",
