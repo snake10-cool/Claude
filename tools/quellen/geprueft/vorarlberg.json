@@ -295,7 +295,7 @@
   "kartenverkauf": "",
   "bewirtschafter": "",
   "abschnitt": "",
-  "hinweis": "Zweite Runde: nur als Angelgewässer belegt; Fischarten, Kartenverkauf und Preise fehlen. alleangeln.de (Nutzerangaben) nennt Regenbogenforelle, Bachforelle, See- und Bachsaibling; nicht gewertet.",
+  "hinweis": "Zweite Runde: nur als Angelgewässer belegt; Fischarten, Kartenverkauf und Preise fehlen. alleangeln.de (Nutzerangaben) nennt Regenbogenforelle, Bachforelle, See- und Bachsaibling; nicht gewertet. Die freigegebene Seite www.illwerke.at leitet auf eine gesperrte Domain (www.illwerkevkw.at) weiter.",
   "beschreibung": "",
   "url": "https://de.wikipedia.org/wiki/L%C3%BCnersee",
   "quelle": "de.wikipedia.org",
@@ -312,7 +312,7 @@
   "kartenverkauf": "Lizenz laut Wikipedia an den Mautstellen (Silvretta-Hochalpenstraße)",
   "bewirtschafter": "",
   "abschnitt": "",
-  "hinweis": "Zweite Runde: Angeln mit Lizenz belegt, aber keine Fischarten und keine Preise auf einer gelesenen Seite.",
+  "hinweis": "Zweite Runde: Angeln mit Lizenz belegt, aber keine Fischarten und keine Preise auf einer gelesenen Seite. www.illwerke.at und www.paznaun-ischgl.com leiten auf gesperrte Domains weiter (www.illwerkevkw.at, www.ischgl.com).",
   "beschreibung": "",
   "url": "https://de.wikipedia.org/wiki/Silvretta-Stausee",
   "quelle": "de.wikipedia.org",
@@ -329,7 +329,7 @@
   "kartenverkauf": "",
   "bewirtschafter": "",
   "abschnitt": "",
-  "hinweis": "Zweite Runde: Wikipedia-Artikel ohne Angaben zur Fischerei; andere Quellen nicht erreichbar.",
+  "hinweis": "Zweite Runde: Wikipedia-Artikel ohne Angaben zur Fischerei; andere Quellen nicht erreichbar. www.illwerke.at und www.paznaun-ischgl.com leiten auf gesperrte Domains weiter (www.illwerkevkw.at, www.ischgl.com).",
   "beschreibung": "",
   "url": "",
   "quelle": "",
@@ -346,7 +346,7 @@
   "kartenverkauf": "",
   "bewirtschafter": "",
   "abschnitt": "",
-  "hinweis": "Quellseiten in dieser Sitzung nicht erreichbar (Netzfreigabe); nur Suchtreffer, nicht gewertet.",
+  "hinweis": "Quellseiten in dieser Sitzung nicht erreichbar (Netzfreigabe); nur Suchtreffer, nicht gewertet. www.illwerke.at leitet auf eine gesperrte Domain (www.illwerkevkw.at) weiter.",
   "beschreibung": "",
   "url": "",
   "quelle": "",
@@ -357,35 +357,56 @@
   "osm_id": "r14391451",
   "name": "Spullersee",
   "bezirk": "Bludenz",
-  "status": "offen",
-  "fischarten": [],
-  "preise": [],
-  "kartenverkauf": "",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "seeforelle",
+   "regenbogenforelle",
+   "seesaibling",
+   "bachsaibling"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 41
+   }
+  ],
+  "kartenverkauf": "Lech Zürs Tourismus, Dorf 164, 6764 Lech am Arlberg; Tageskarten laut Seite auch über Hejfish",
   "bewirtschafter": "",
   "abschnitt": "",
-  "hinweis": "Zweite Runde: Wikipedia nennt Angeln und Forellen (ohne Art). Kartenverkauf und Preise nicht belegt. alleangeln.de (Nutzerangaben) nennt Regenbogenforelle, Bachsaibling, Seeforelle, Seesaibling; nicht gewertet.",
-  "beschreibung": "",
-  "url": "https://de.wikipedia.org/wiki/Spullersee",
-  "quelle": "de.wikipedia.org",
+  "hinweis": "Keine Fischerprüfung nötig. Im gesamten Gebiet ohne Widerhaken; die Bestimmungen nennen nur Fliegenrute mit künstlicher Fliege, höchstens 3 Fische pro Tag.",
+  "beschreibung": "Bergsee auf rund 1.810 m mit Forellen und Saiblingen. Tageskarten gibt es bei Lech Zürs Tourismus.",
+  "url": "https://www.lechzuers.com/de/sommer/aktivitaeten/fischen",
+  "quelle": "lechzuers.com",
   "stand": "abgerufen 12/2026",
-  "beleg_ort": "Wikipedia: bei Wald am Arlberg, Gemeinde Dalaas"
+  "beleg_ort": "Lech Zürs Tourismus: Spullersee bei Lech am Arlberg, 1.810 m"
  },
  {
   "osm_id": "r6503406",
   "name": "Formarinsee",
   "bezirk": "Bludenz",
-  "status": "offen",
-  "fischarten": [],
-  "preise": [],
-  "kartenverkauf": "",
-  "bewirtschafter": "",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "regenbogenforelle",
+   "seesaibling",
+   "bachsaibling"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 40
+   }
+  ],
+  "kartenverkauf": "Lech Zürs Tourismus, Dorf 164, 6764 Lech am Arlberg; Tageskarten laut Seite auch über Hejfish",
+  "bewirtschafter": "Fischereiverein Klostertal",
   "abschnitt": "",
-  "hinweis": "Zweite Runde: nur alleangeln.de (Nutzerangaben, Dalaas: Regenbogenforelle, Bachforelle, Seesaibling; nicht gewertet) lesbar; Kartenverkauf und Preise nicht belegt.",
-  "beschreibung": "",
-  "url": "",
-  "quelle": "",
-  "stand": "",
-  "beleg_ort": ""
+  "hinweis": "Keine Fischerprüfung nötig. Im gesamten Gebiet ohne Widerhaken; die Bestimmungen nennen nur Fliegenrute mit künstlicher Fliege, höchstens 3 Fische pro Tag.",
+  "beschreibung": "Hochgebirgssee bei der Roten Wand mit Forellen und Saiblingen.",
+  "url": "https://www.lechzuers.com/de/sommer/aktivitaeten/fischen",
+  "quelle": "lechzuers.com",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Lech Zürs Tourismus: Formarinsee im Lechquellengebirge; https://www.lechzuers.com/de/sommer/formarinsee nennt Gemeindegebiet Dalaas, 1.793 m"
  },
  {
   "osm_id": "w37053849",
@@ -420,5 +441,59 @@
   "quelle": "",
   "stand": "",
   "beleg_ort": ""
+ },
+ {
+  "osm_id": "w55251921",
+  "name": "Zürser See",
+  "bezirk": "Bludenz",
+  "status": "geprueft",
+  "fischarten": [
+   "seesaibling",
+   "seeforelle"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 40
+   }
+  ],
+  "kartenverkauf": "Lech Zürs Tourismus, Dorf 164, 6764 Lech am Arlberg; Tageskarten laut Seite auch über Hejfish",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Keine Fischerprüfung nötig. Im gesamten Gebiet ohne Widerhaken; die Bestimmungen nennen nur Fliegenrute mit künstlicher Fliege, höchstens 3 Fische pro Tag. Der Schwimmsteg ist Wanderern vorbehalten.",
+  "beschreibung": "Hoch gelegener Bergsee oberhalb von Zürs mit Seesaiblingen und Seeforellen.",
+  "url": "https://www.lechzuers.com/de/sommer/aktivitaeten/fischen",
+  "quelle": "lechzuers.com",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Lech Zürs Tourismus: Zürsersee auf 2.160 m, am Grünen Ring bei Lech Zürs"
+ },
+ {
+  "osm_id": "w84073394",
+  "name": "Lech",
+  "bezirk": "Bludenz",
+  "status": "geprueft",
+  "fischarten": [
+   "regenbogenforelle",
+   "bachforelle"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte mit Lech Card",
+    "euro": 51
+   },
+   {
+    "art": "Tageskarte ohne Lech Card",
+    "euro": 58
+   }
+  ],
+  "kartenverkauf": "Lech Zürs Tourismus, Dorf 164, 6764 Lech am Arlberg; Tageskarten laut Seite auch über Hejfish",
+  "bewirtschafter": "",
+  "abschnitt": "Lech im Gebiet Lech Zürs, 17 km befischbar (nur gekennzeichnete Revierabschnitte)",
+  "hinweis": "Keine Fischerprüfung nötig. Im gesamten Gebiet ohne Widerhaken; die Bestimmungen nennen nur Fliegenrute mit künstlicher Fliege, höchstens 3 Fische pro Tag. Schonmaß Bach- und Regenbogenforelle 33 cm (Reviere 1, 2, 3, 5) bzw. 40 cm (Revier 4).",
+  "beschreibung": "Hochgebirgsstrecke des Lech rund um Lech am Arlberg, ein Revier für Fliegenfischer.",
+  "url": "https://www.lechzuers.com/de/sommer/aktivitaeten/fischen",
+  "quelle": "lechzuers.com",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Lech Zürs Tourismus: Lechbach bei Lech am Arlberg, 17 km befischbar"
  }
 ]

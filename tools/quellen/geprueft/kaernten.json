@@ -615,13 +615,16 @@
    "hecht",
    "wels",
    "guester",
-   "karpfen"
+   "karpfen",
+   "schleie",
+   "brachse",
+   "rotfeder"
   ],
   "preise": [],
   "kartenverkauf": "",
   "bewirtschafter": "",
   "abschnitt": "",
-  "hinweis": "Fischen mit Lizenz ist laut Wikipedia erlaubt, Kartenstelle und Preise fehlen.",
+  "hinweis": "Fischen mit Lizenz ist laut Wikipedia erlaubt, Kartenstelle und Preise fehlen. Weitere Arten laut Kurztext auf meinbezirk.at/tag/turnersee (ohne Datum).",
   "beschreibung": "",
   "url": "https://de.wikipedia.org/wiki/Turnersee",
   "quelle": "de.wikipedia.org",
@@ -846,16 +849,53 @@
   "status": "geprueft",
   "fischarten": [
    "reinanke",
-   "hecht"
+   "hecht",
+   "zander",
+   "wels",
+   "flussbarsch",
+   "karpfen",
+   "rotauge",
+   "rotfeder",
+   "aitel",
+   "seelaube"
   ],
-  "preise": [],
-  "kartenverkauf": "Pizzeria Moro in Velden (nur für das Revier Westbucht)",
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 30
+   },
+   {
+    "art": "3-Tageskarte",
+    "euro": 60
+   },
+   {
+    "art": "Wochenkarte",
+    "euro": 80
+   },
+   {
+    "art": "2-Wochenkarte",
+    "euro": 120
+   },
+   {
+    "art": "3-Wochenkarte",
+    "euro": 150
+   },
+   {
+    "art": "4-Wochenkarte",
+    "euro": 190
+   },
+   {
+    "art": "Jahreskarte",
+    "euro": 280
+   }
+  ],
+  "kartenverkauf": "Pizzeria bzw. Café Moro, Am Corso, Velden am Wörthersee (nur für das Revier Westbucht)",
   "bewirtschafter": "Fischereirevier Moro (Wörthersee Westbucht)",
   "abschnitt": "Nur Westbucht bei Velden (Revier Moro, ca. 2,7 km²)",
-  "hinweis": "Der See ist in Reviere geteilt; diese Angaben gelten nur für das Revier Westbucht, die Tages- und Wochenkarten ebenfalls. Für dieses Revier wurden keine öffentlichen Preise gefunden. Genannt sind nur die Hauptfischarten.",
+  "hinweis": "Der See ist in Reviere geteilt; Karten und Preise gelten nur für das Revier Westbucht. Preise laut moro.at (Seite ohne Datum). Reinanke und Hecht nennt das Revier als Hauptfische, weitere Arten laut dem dort verlinkten Bericht aus FISCH & FANG 4/2018. In diesem Revier sind laut Bericht Echolot und Schleppen mit E-Motor verboten (Stand 2018).",
   "beschreibung": "Größter See Kärntens, in mehrere Fischereireviere geteilt. Das Revier in der Westbucht nennt Reinanke und Hecht als Hauptfische.",
-  "url": "https://www.woerthersee.com/dc-neu/detail/POI/cafe-bar-moro-fischereilizenzausgabe-3",
-  "quelle": "woerthersee.com",
+  "url": "https://www.moro.at/fischen-am-woerthersee-fischereikarten-kaufen/",
+  "quelle": "moro.at",
   "stand": "abgerufen 12/2026",
   "beleg_ort": "Velden am Wörthersee, Westbucht"
  },
@@ -1000,16 +1040,39 @@
   "name": "Ossiacher See",
   "bezirk": "Feldkirchen",
   "status": "offen",
-  "fischarten": [],
+  "fischarten": [
+   "reinanke",
+   "seeforelle",
+   "regenbogenforelle",
+   "hecht",
+   "wels",
+   "aalrutte",
+   "aal",
+   "aitel",
+   "brachse",
+   "guester",
+   "karausche",
+   "karpfen",
+   "laube",
+   "rotauge",
+   "rotfeder",
+   "schleie",
+   "russnase",
+   "flussbarsch",
+   "zander",
+   "sonnenbarsch",
+   "barbe"
+  ],
   "preise": [],
   "kartenverkauf": "Tourist Information Sattendorf (Revier Marktgemeinde Treffen); Seehaus des Fischereivereins Äsche (Ossiach); Fischertreff Falle Villach",
   "bewirtschafter": "Marktgemeinde Treffen; Villacher Fischereiverein Äsche",
   "abschnitt": "",
-  "hinweis": "Fischarten und Preise auf visitvillach.at nicht angegeben.",
+  "hinweis": "Fischarten laut de.wikipedia.org (Artikel Ossiacher See), Kartenstellen laut visitvillach.at. Die Preise stehen vermutlich auf aesche.at, diese Seite konnte noch nicht gelesen werden.",
   "beschreibung": "",
   "url": "https://www.visitvillach.at/de/sattendorf/info/fischerkarten-ausgabestelle-sattendorf.html",
   "quelle": "visitvillach.at",
   "stand": "abgerufen 12/2026",
-  "beleg_ort": "Sattendorf und Ossiach am Ossiacher See"
+  "beleg_ort": "Sattendorf und Ossiach am Ossiacher See",
+  "offen_weil": "Preise noch nicht gelesen"
  }
 ]

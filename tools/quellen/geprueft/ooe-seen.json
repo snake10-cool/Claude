@@ -21,18 +21,69 @@
    "perlfisch",
    "seelaube",
    "hasel",
-   "russnase"
+   "russnase",
+   "karpfen",
+   "aalrutte"
   ],
-  "preise": [],
-  "kartenverkauf": "Turmöl Seestüberl (Nußdorf am Attersee); Charly's Angelbedarf (Vöcklamarkt)",
+  "preise": [
+   {
+    "art": "Tageskarte Gäste",
+    "euro": 67
+   },
+   {
+    "art": "Tageskarte Mitglieder",
+    "euro": 58
+   },
+   {
+    "art": "Wochenkarte Gäste",
+    "euro": 166
+   },
+   {
+    "art": "Wochenkarte Mitglieder",
+    "euro": 144
+   },
+   {
+    "art": "Jahreskarte Ufer Gäste",
+    "euro": 315
+   },
+   {
+    "art": "Jahreskarte Ufer Mitglieder",
+    "euro": 274
+   },
+   {
+    "art": "Jahreskarte Boot Gäste",
+    "euro": 448
+   },
+   {
+    "art": "Jahreskarte Boot Mitglieder",
+    "euro": 390
+   },
+   {
+    "art": "Jugend-Tageskarte Gäste",
+    "euro": 17
+   },
+   {
+    "art": "Jugend-Tageskarte Mitglieder",
+    "euro": 15
+   },
+   {
+    "art": "Jugend-Wochenkarte Gäste",
+    "euro": 40
+   },
+   {
+    "art": "Jugend-Wochenkarte Mitglieder",
+    "euro": 35
+   }
+  ],
+  "kartenverkauf": "Seestüberl bei Turmöl (Nußdorf am Attersee, Dorfstraße 16); SAB (Vöcklabruck, Gmundner Straße 75); Charly's Angelbedarf (Vöcklamarkt); Höller Jagd und Fischerei (Gmunden); Hotel Weinberg (Regau); Gasthof Waldesruh (Steyrermühl)",
   "bewirtschafter": "Fischereirevier Attersee",
   "abschnitt": "",
-  "hinweis": "Keine öffentlichen Preise auf den gelesenen Seiten. Lizenz nur mit OÖ Jahresfischerkarte; die Gastfischerkarte gilt am Attersee nicht. Saison laut Tourismusseite meist 1. April bis 20. November.",
+  "hinweis": "Preise 2027 laut SAB; „Mitglieder“ sind SAB-Mitglieder. Die Revierseite zeigt noch die Preise 2026. Verkauf für 2027 ab 2. Jänner. Lizenz mit amtlicher Fischerlegitimation und OÖ Jahresfischerkarte. Saison 1. April bis 20. November, nachts nur vom Ufer.",
   "beschreibung": "Größter ganz in Österreich gelegener See mit Schwerpunkt auf Reinanke, Hecht und Seeforelle.",
-  "url": "https://attersee-attergau.salzkammergut.at/erleben/sport-und-gesundheit/wassersport/fischen/artikel/detail/2867/fischen-am-attersee.html",
-  "quelle": "attersee-attergau.salzkammergut.at",
-  "stand": "abgerufen 12/2026",
-  "beleg_ort": "Attersee, Ausgabestelle in Nußdorf am Attersee; Fischarten laut Schwesterseite „Fischarten im Attersee“, Reinanke laut Bundesforste-Teilbericht „Attersee“ (bundesforste.at, Daten 2009)"
+  "url": "https://sab.at/sab-lizenzpreise/",
+  "quelle": "sab.at",
+  "stand": "2027",
+  "beleg_ort": "Attersee mit Ausgabestelle in Nußdorf am Attersee (fischereirevier-attersee.at, dort auch die Fischarten); Preise auf sab.at unter „Attersee 2027“"
  },
  {
   "osm_id": "w3868930",
@@ -169,35 +220,64 @@
    "reinanke",
    "schleie",
    "wels",
-   "zander"
+   "zander",
+   "seeforelle"
   ],
   "preise": [
    {
-    "art": "Tageskarte",
-    "euro": 104
+    "art": "Tageskarte Gäste",
+    "euro": 108
    },
    {
-    "art": "Wochenkarte",
-    "euro": 233
+    "art": "Tageskarte Mitglieder",
+    "euro": 61
    },
    {
-    "art": "Jugend-Tageskarte",
+    "art": "Wochenkarte Gäste",
+    "euro": 231
+   },
+   {
+    "art": "Wochenkarte Mitglieder",
+    "euro": 168
+   },
+   {
+    "art": "Jahreskarte Ufer Mitglieder",
+    "euro": 250
+   },
+   {
+    "art": "Jahreskarte Boot Mitglieder",
+    "euro": 485
+   },
+   {
+    "art": "Jahreskarte Boot mit E-Motor Mitglieder",
+    "euro": 564
+   },
+   {
+    "art": "Jugend-Tageskarte Gäste",
     "euro": 21
    },
    {
-    "art": "Jugend-Wochenkarte",
+    "art": "Jugend-Tageskarte Mitglieder",
+    "euro": 16
+   },
+   {
+    "art": "Jugend-Wochenkarte Gäste",
     "euro": 58
+   },
+   {
+    "art": "Jugend-Wochenkarte Mitglieder",
+    "euro": 42
    }
   ],
-  "kartenverkauf": "Trafik (Zell am Moos); Campingplatz Maier (Zell am Moos); SAB (Vöcklabruck, Gmundner Straße 75)",
-  "bewirtschafter": "Fischereirevier Zeller-(Irr-)See",
+  "kartenverkauf": "Trafik (Zell am Moos); Campingplatz Maier (Zell am Moos); SAB (Vöcklabruck, Gmundner Straße 75); Charly's Angelbedarf (Vöcklamarkt); Höller Jagd und Fischerei (Gmunden); Hotel Weinberg (Regau); Gasthof Waldesruh (Steyrermühl)",
+  "bewirtschafter": "Sportanglerbund Vöcklabruck (Hauptbewirtschafter im Konsortium Zeller Irrsee)",
   "abschnitt": "",
-  "hinweis": "Preise für Nichtmitglieder laut Tourismusseite ohne Jahresangabe, Änderungen vorbehalten. Achtung: Die LFV-Seite (Stand 2022) nennt nur 25 € pro Tag und 70 € pro Woche; Preis vor dem Kauf bei der Ausgabestelle bestätigen. Höchstens 3 Ruten; Maräne (Reinanke) vom 1. November bis 31. Jänner geschont. Fischarten laut LFV (Stand 2022).",
+  "hinweis": "Preise 2027 laut SAB; „Mitglieder“ sind SAB-Mitglieder, Jahreskarten gibt es nur für sie. Verkauf für 2027 ab 2. Jänner. OÖ Jahresfischerkarte nötig. Höchstens 3 Ruten; Maräne vom 1. November bis 31. Jänner geschont. Ältere, abweichende Preisangaben auf anderen Seiten sind überholt.",
   "beschreibung": "Rund 350 ha großer Voralpensee unter Naturschutz mit Karpfen, Hecht, Zander und Reinanke.",
-  "url": "https://mondsee.salzkammergut.at/erleben/sommer/fischen/artikel/detail/8944/linzenzausgabestelle-fischen-irrsee-salzkammergut.html",
-  "quelle": "mondsee.salzkammergut.at",
-  "stand": "abgerufen 12/2026",
-  "beleg_ort": "Irrsee, Ausgabestellen in Zell am Moos; SAB als Kontakt laut Seite „Fischen am Irrsee“ (salzkammergut.at)"
+  "url": "https://sab.at/sab-lizenzpreise/",
+  "quelle": "sab.at",
+  "stand": "2027",
+  "beleg_ort": "sab.at „Zeller od. Irrsee“, Ausgabestellen in Zell am Moos und am Irrsee; passt zu Zell am Moos"
  },
  {
   "osm_id": "w3868954",
@@ -2113,18 +2193,48 @@
   "osm_id": "w329270874",
   "name": "Baggersee",
   "bezirk": "Vöcklabruck",
-  "status": "offen",
-  "fischarten": [],
-  "preise": [],
-  "kartenverkauf": "",
-  "bewirtschafter": "Fischerverein Traunsee",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "schleie",
+   "hecht",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 41
+   },
+   {
+    "art": "Jahreskarte",
+    "euro": 357
+   },
+   {
+    "art": "Jugend-Tageskarte",
+    "euro": 7
+   },
+   {
+    "art": "Jugend-Jahreskarte",
+    "euro": 117
+   },
+   {
+    "art": "Studenten-Tageskarte",
+    "euro": 11
+   },
+   {
+    "art": "Studenten-Jahreskarte",
+    "euro": 121
+   }
+  ],
+  "kartenverkauf": "SAB (Vöcklabruck, Gmundner Straße 75); Charly's Angelbedarf (Vöcklamarkt); Höller Jagd und Fischerei (Gmunden); Hotel Weinberg (Regau); Gasthof Waldesruh (Steyrermühl)",
+  "bewirtschafter": "Sportanglerbund Vöcklabruck",
   "abschnitt": "",
-  "hinweis": "Tourismusseite nennt „Baggersee Regau“ mit Tageslizenz (ganzjährig), aber keine Fischarten; Preis undatiert und offenbar alt.",
-  "beschreibung": "",
-  "url": "https://traunsee-almtal.salzkammergut.at/oesterreich-poi/detail/430001826/angeln-und-angellizenzen-traun-u-scherrerwasser-1-2.html",
-  "quelle": "traunsee-almtal.salzkammergut.at",
-  "stand": "abgerufen 12/2026",
-  "beleg_ort": "Regau"
+  "hinweis": "Nur für Mitglieder des SAB. Preise 2027. Keine neuen Tageskarten vom 1. Juli bis 31. August; mit Tageskarte nur vom Ufer. Höchstens 2 Ruten, Anfüttern verboten.",
+  "beschreibung": "Knapp 5 ha großer, stellenweise über 10 m tiefer Grundwassersee am Rand von Regau.",
+  "url": "https://sab.at/baggersee-regau/",
+  "quelle": "sab.at",
+  "stand": "2027",
+  "beleg_ort": "SAB „Baggersee Regau“, etwa 48.000 m² am Rande von Regau; passt zu Regau (5,2 ha); Preise unter sab.at/sab-lizenzpreise/"
  },
  {
   "osm_id": "w262851475",

@@ -75,16 +75,29 @@
    "regenbogenforelle",
    "aesche"
   ],
-  "preise": [],
-  "kartenverkauf": "Angelshop Kuchl (Sport Wimmer); online über hejfish",
+  "preise": [
+   {
+    "art": "Tageskarte Golling–Kuchl, Mai bis September",
+    "euro": 32
+   },
+   {
+    "art": "Tageskarte Golling–Kuchl, Oktober und November",
+    "euro": 30
+   },
+   {
+    "art": "Tageskarte Fischereiverein Hallein (ab Kuchl, gilt auch für die Alm ohne Fliegenrevier)",
+    "euro": 40
+   }
+  ],
+  "kartenverkauf": "Golling–Kuchl: Angelshop Kuchl, Markt 60; Verein Hallein: BW Putz, Hallfahrtufer 17, Hallein oder Gasthof Seefeldmühle, Adnet 68; online über hejfish",
   "bewirtschafter": "Privatgewässer (Golling–Kuchl); ab Brücke Kuchl flussab Fischereiverein Hallein",
-  "abschnitt": "Golling bis Kuchl (4 km)",
-  "hinweis": "Keine Preise auf der Seite. Begrenzte Kartenausgabe. Oktober und November nur Fliege. Die Fischarten gelten für die Strecke Golling–Kuchl; das Vereinsrevier ab Kuchl (node/43) nennt keine Arten.",
+  "abschnitt": "Golling bis Kuchl (4 km) und Vereinsstrecke Hallein, Puch, Kuchl, Bad Vigaun",
+  "hinweis": "Zwei getrennte Reviere mit eigenen Karten. Golling–Kuchl: Oktober und November nur Fliege. Vereinsstrecke: 1. März bis 31. Dezember, 3 Fische pro Tag. Auch Saiblinge werden besetzt. Die Äsche ist für Golling–Kuchl genannt. Dazu kommt die Gastfischerkarte des Landes (10 € je Tag), wenn keine Jahresfischerkarte vorhanden ist.",
   "beschreibung": "Schnell fließende Äschenstrecke der Salzach zwischen Golling und Kuchl.",
-  "url": "https://fischen.fischereiverband.at/node/157",
-  "quelle": "fischen.fischereiverband.at",
-  "stand": "abgerufen 12/2026",
-  "beleg_ort": "Seite „Salzach Golling – Kuchl“, Bezirk Tennengau"
+  "url": "https://www.tennengau.com/wp-content/uploads/2026/04/0214-Petri-Heil-2026.pdf",
+  "quelle": "tennengau.com",
+  "stand": "2026",
+  "beleg_ort": "Broschüre Petri Heil 2026: Salzach Golling–Kuchl sowie Salzach unter Hallein, Puch, Kuchl, Bad Vigaun"
  },
  {
   "osm_id": "w60821284",
@@ -299,7 +312,7 @@
   "kartenverkauf": "",
   "bewirtschafter": "",
   "abschnitt": "",
-  "hinweis": "Keine aktuelle Quelle mit Fischarten und Lizenzstelle gelesen. Laut Salzburgs Fischerei 1/2025 wurde das Fischereirecht in Abtenau und Annaberg ab 2025 neu verpachtet; der Pächter ist nicht genannt. Die Tennengau-Broschüre „Petri Heil“ lag auf gesperrten Seiten.",
+  "hinweis": "Keine aktuelle Quelle mit Fischarten und Lizenzstelle gelesen. Laut Salzburgs Fischerei 1/2025 wurde das Fischereirecht in Abtenau und Annaberg ab 2025 neu verpachtet; der Pächter ist nicht genannt. Die Tennengau-Broschüre „Petri Heil“ lag auf gesperrten Seiten. Auch die Broschüre Petri Heil 2026 (tennengau.com) zeigt die Lammer nur auf der Karte, ohne Revier, Fischarten oder Kartenverkauf.",
   "beschreibung": "",
   "url": "https://www.fischereiverband.at/public_html/SaFisch_1-2025/",
   "quelle": "fischereiverband.at",
@@ -399,5 +412,174 @@
   "quelle": "zillertalarena.com",
   "stand": "2026",
   "beleg_ort": "Preisliste des Hotels Bräurup Mittersill"
+ },
+ {
+  "osm_id": "w132382092",
+  "name": "Torrenerache",
+  "bezirk": "Hallein",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "regenbogenforelle",
+   "aesche",
+   "bachsaibling"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 75
+   }
+  ],
+  "kartenverkauf": "Tourismusverband Golling (06244 4356) oder direkt beim privaten Bewirtschafter",
+  "bewirtschafter": "Privat bewirtschaftet",
+  "abschnitt": "ca. 8 km",
+  "hinweis": "Nur eine Fliegenrute (Trockenfliege, Nymphe, Streamer bis 5 cm), 3 Fische pro Tag, Äsche geschont. 1. November bis 15. März Watverbot. Dazu kommt die Gastfischerkarte des Landes (10 € je Tag), wenn keine Jahresfischerkarte vorhanden ist.",
+  "beschreibung": "Gebirgsbach bei Golling, der als reines Fliegenwasser befischt wird.",
+  "url": "https://www.tennengau.com/wp-content/uploads/2026/04/0214-Petri-Heil-2026.pdf",
+  "quelle": "tennengau.com",
+  "stand": "2026",
+  "beleg_ort": "Broschüre Petri Heil 2026 (Gästeservice Tennengau): Torrener Ache unter Golling"
+ },
+ {
+  "osm_id": "w92543195",
+  "name": "Oberer Bluntausee",
+  "bezirk": "Hallein",
+  "status": "geprueft",
+  "fischarten": [
+   "regenbogenforelle",
+   "seeforelle",
+   "bachforelle"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 35
+   }
+  ],
+  "kartenverkauf": "Angelshop Kuchl, Markt 60; BW Putz, Hallfahrtufer 17, Hallein; Gasthof Werfenerhof, Markt 2, Werfen",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Saison 9. Februar bis 31. Oktober, 4 Edelfische, eine Rute mit Schonhaken. Auch Saiblinge werden besetzt (Art nicht genannt). Dazu kommt die Gastfischerkarte des Landes (10 € je Tag), wenn keine Jahresfischerkarte vorhanden ist.",
+  "beschreibung": "Kleines Forellengewässer im Bluntautal bei Golling.",
+  "url": "https://www.tennengau.com/wp-content/uploads/2026/04/0214-Petri-Heil-2026.pdf",
+  "quelle": "tennengau.com",
+  "stand": "2026",
+  "beleg_ort": "Broschüre Petri Heil 2026 (Gästeservice Tennengau): Oberer Bluntausee unter Golling"
+ },
+ {
+  "osm_id": "w52038919",
+  "name": "Bürgerausee",
+  "bezirk": "Hallein",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "hecht",
+   "schleie",
+   "wels",
+   "graskarpfen",
+   "silberkarpfen"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte Gäste",
+    "euro": 35
+   },
+   {
+    "art": "Tageskarte Mitglieder",
+    "euro": 30
+   }
+  ],
+  "kartenverkauf": "Angelshop Kuchl, Markt 60; BW Putz, Hallfahrtufer 17, Hallein; online über hejfish",
+  "bewirtschafter": "Fischereiverein Kuchl",
+  "abschnitt": "",
+  "hinweis": "Von 1. Juni bis 31. August nur 6–9 und 19–22 Uhr (Badebetrieb). 4 Fische pro Tag, höchstens 2 Karpfen. Auch Salmoniden werden besetzt. Dazu kommt die Gastfischerkarte des Landes (10 € je Tag), wenn keine Jahresfischerkarte vorhanden ist.",
+  "beschreibung": "Badesee in Kuchl, der vom örtlichen Fischereiverein mit Karpfen, Hechten und Welsen besetzt wird.",
+  "url": "https://www.tennengau.com/wp-content/uploads/2026/04/0214-Petri-Heil-2026.pdf",
+  "quelle": "tennengau.com",
+  "stand": "2026",
+  "beleg_ort": "Broschüre Petri Heil 2026 (Gästeservice Tennengau): Bürgerausee unter Kuchl"
+ },
+ {
+  "osm_id": "w5109435",
+  "name": "Almbach",
+  "bezirk": "Hallein",
+  "status": "geprueft",
+  "fischarten": [
+   "regenbogenforelle",
+   "bachforelle",
+   "karpfen",
+   "aesche",
+   "hecht",
+   "aitel"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte Angelrevier (gilt auch für die Salzach)",
+    "euro": 40
+   },
+   {
+    "art": "Tageskarte Fliegenrevier (gilt auch für die Salzach)",
+    "euro": 70
+   }
+  ],
+  "kartenverkauf": "BW Putz, Hallfahrtufer 17, Hallein; Gasthof Seefeldmühle, Adnet 68; online über hejfish",
+  "bewirtschafter": "Fischereiverein Hallein",
+  "abschnitt": "Alm in Adnet, Oberalm und Hallein",
+  "hinweis": "Saison 1. März bis 31. Dezember, 3 Fische pro Tag. Zwei Fliegenreviere und ein Angelrevier. Auch Saiblinge werden besetzt. Äsche, Hecht und Aitel laut Salzburgs Fischerei 2025. Dazu kommt die Gastfischerkarte des Landes (10 € je Tag), wenn keine Jahresfischerkarte vorhanden ist.",
+  "beschreibung": "Der Halleiner Teil der Alm mit Fliegenstrecken und einem Angelrevier.",
+  "url": "https://www.tennengau.com/wp-content/uploads/2026/04/0214-Petri-Heil-2026.pdf",
+  "quelle": "tennengau.com",
+  "stand": "2026",
+  "beleg_ort": "Broschüre Petri Heil 2026 (Gästeservice Tennengau): Almfluss unter Adnet, Oberalm, Hallein; Fischarten zusätzlich laut fischereiverband.at (SaFisch 3-2025)"
+ },
+ {
+  "osm_id": "r12167018",
+  "name": "Wiestalstausee",
+  "bezirk": "Hallein",
+  "status": "geprueft",
+  "fischarten": [
+   "regenbogenforelle",
+   "bachforelle",
+   "seeforelle",
+   "karpfen",
+   "hecht",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte Gäste",
+    "euro": 36
+   },
+   {
+    "art": "Tageskarte Mitglieder",
+    "euro": 27
+   }
+  ],
+  "kartenverkauf": "Angelshop Kuchl, Markt 60; online über hejfish",
+  "bewirtschafter": "",
+  "abschnitt": "Von der langen Brücke bis zur Staumauer",
+  "hinweis": "Saison 1. März bis 30. September, 6–21 Uhr, 4 Edelfische pro Tag. Zander und Äsche geschont; Zander nur mit Jahreskarte, Hecht auch mit Tageskarte. Saiblinge werden ohne genaue Art genannt. Dazu kommt die Gastfischerkarte des Landes (10 € je Tag), wenn keine Jahresfischerkarte vorhanden ist.",
+  "beschreibung": "Rund 100 Hektar großer Stausee mit Forellen, Saiblingen, Hechten und Zandern.",
+  "url": "https://www.tennengau.com/wp-content/uploads/2026/04/0214-Petri-Heil-2026.pdf",
+  "quelle": "tennengau.com",
+  "stand": "2026",
+  "beleg_ort": "Broschüre Petri Heil 2026 (Gästeservice Tennengau): Wiestal Stausee unter Hallein, Oberalm, Puch, Adnet"
+ },
+ {
+  "osm_id": "w30506123",
+  "name": "Taugl",
+  "bezirk": "Hallein",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Die Broschüre Petri Heil 2026 zeigt die Taugl nur auf der Übersichtskarte, ohne Revier, Fischarten oder Kartenverkauf.",
+  "beschreibung": "",
+  "url": "https://www.tennengau.com/wp-content/uploads/2026/04/0214-Petri-Heil-2026.pdf",
+  "quelle": "tennengau.com",
+  "stand": "2026",
+  "beleg_ort": "Broschüre Petri Heil 2026 (Gästeservice Tennengau): Nur Kartenbeschriftung bei St. Koloman"
  }
 ]

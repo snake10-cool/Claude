@@ -18,5 +18,141 @@
   "quelle": "steiermark.com",
   "stand": "abgerufen 12/2026",
   "beleg_ort": "steiermark.com ordnet das Angebot der Gemeinde Wies zu (Bezirk Deutschlandsberg)."
+ },
+ {
+  "osm_id": "w1304657149",
+  "name": "Mur",
+  "bezirk": "Leibnitz",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "zander",
+   "aalrutte",
+   "hecht",
+   "huchen",
+   "regenbogenforelle",
+   "bachforelle"
+  ],
+  "preise": [
+   {
+    "art": "3-Tageslizenz Mur, 2 Ruten",
+    "euro": 50
+   },
+   {
+    "art": "Wochenlizenz Mur, 2 Ruten",
+    "euro": 70
+   },
+   {
+    "art": "Monatslizenz Mur, 2 Ruten",
+    "euro": 100
+   },
+   {
+    "art": "Jahreslizenz Mur, 2 Ruten",
+    "euro": 240
+   }
+  ],
+  "kartenverkauf": "Onlineshop auf fvl.at (3-Tages-, Wochen-, Monatslizenzen); Verkaufsstellen u. a. Fishingprofi und FVL Verkaufsstelle in Leibnitz, Boilie & More in Wildon. Jahreslizenzen nicht online.",
+  "bewirtschafter": "Fischereiverein Leibnitz",
+  "abschnitt": "Ab Kraftwerk Gralla flussabwärts: rechtes Ufer bis zur Staatsgrenze in Spielfeld, linkes Ufer bis ca. 200 m oberhalb der Murfähre bei Weitersfeld",
+  "hinweis": "Nachtfischen nur mit Nachtlizenz. Dazu BH-Fischergastkarte 5 €. Ab 2027 zusätzlich Jahreslizenz Mur-Kombi inklusive Teil der Sulm III. Fischarten laut Besatzmeldungen des Vereins (2023–2026); Preise: fvl.at/shop/preise/, Strecken: Fischereiordnung 2026.",
+  "beschreibung": "Mur unterhalb des Kraftwerks Gralla, befischt vom Fischereiverein Leibnitz, samt einigen Lahnen und Nebenbächen.",
+  "url": "https://fvl.at/aktivitaet/fischbesatz/",
+  "quelle": "fvl.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Gewässerkarte und Fischereiordnung des FV Leibnitz nennen Gralla, Gabersdorf, Straß und Ehrenhausen (Bezirk Leibnitz)."
+ },
+ {
+  "osm_id": "w62371656",
+  "name": "Sulm",
+  "bezirk": "Leibnitz",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "zander",
+   "hecht",
+   "aalrutte",
+   "huchen",
+   "regenbogenforelle",
+   "bachforelle",
+   "rotauge",
+   "rotfeder"
+  ],
+  "preise": [
+   {
+    "art": "3-Tageslizenz Generallizenz (alle FVL-Gewässer), 2 Ruten",
+    "euro": 95
+   },
+   {
+    "art": "Wochenlizenz Generallizenz, 2 Ruten",
+    "euro": 140
+   },
+   {
+    "art": "Monatslizenz Generallizenz, 2 Ruten",
+    "euro": 200
+   },
+   {
+    "art": "Jahreslizenz Generallizenz, 2 Ruten",
+    "euro": 420
+   },
+   {
+    "art": "Jahreslizenz Sulm III und Laßnitz, 2 Ruten",
+    "euro": 330
+   }
+  ],
+  "kartenverkauf": "Onlineshop auf fvl.at (3-Tages-, Wochen-, Monatslizenzen); Verkaufsstellen u. a. Fishingprofi und FVL Verkaufsstelle in Leibnitz, Boilie & More in Wildon. Jahreslizenzen nicht online.",
+  "bewirtschafter": "Fischereiverein Leibnitz",
+  "abschnitt": "Sulm I: Wippelsachbrücke bei Fresing bis Straßenbrücke beim Sulmsee; Sulm III: Leibnitzer Stadtbrücke bis Sulmkraftwerk",
+  "hinweis": "Sulm I ist im Wesentlichen Kunstfliegenstrecke mit eigenen Ausnahmen; Huchen dort nicht entnehmen. Aalrutte und Hecht vor allem für Sulm III bzw. die Sulm allgemein gemeldet. Dazu BH-Fischergastkarte 5 €. Fischarten laut Besatzmeldungen des Vereins (2023–2026); Preise: fvl.at/shop/preise/, Strecken: Fischereiordnung 2026.",
+  "beschreibung": "Zwei Vereinsstrecken an der Sulm rund um Heimschuh und Leibnitz.",
+  "url": "https://fvl.at/aktivitaet/fischbesatz/",
+  "quelle": "fvl.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Fischereiordnung des FV Leibnitz nennt Fresing, Heimschuh, Sulmsee und Leibnitzer Stadtbrücke (Bezirk Leibnitz)."
+ },
+ {
+  "osm_id": "w67887325",
+  "name": "Laßnitz",
+  "bezirk": "Leibnitz",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "zander",
+   "hecht",
+   "regenbogenforelle",
+   "bachforelle",
+   "rotauge",
+   "rotfeder"
+  ],
+  "preise": [
+   {
+    "art": "3-Tageslizenz Generallizenz (alle FVL-Gewässer), 2 Ruten",
+    "euro": 95
+   },
+   {
+    "art": "Wochenlizenz Generallizenz, 2 Ruten",
+    "euro": 140
+   },
+   {
+    "art": "Monatslizenz Generallizenz, 2 Ruten",
+    "euro": 200
+   },
+   {
+    "art": "Jahreslizenz Generallizenz, 2 Ruten",
+    "euro": 420
+   },
+   {
+    "art": "Jahreslizenz Sulm III und Laßnitz, 2 Ruten",
+    "euro": 330
+   }
+  ],
+  "kartenverkauf": "Onlineshop auf fvl.at (3-Tages-, Wochen-, Monatslizenzen); Verkaufsstellen u. a. Fishingprofi und FVL Verkaufsstelle in Leibnitz, Boilie & More in Wildon. Jahreslizenzen nicht online.",
+  "bewirtschafter": "Fischereiverein Leibnitz",
+  "abschnitt": "Von der Eisernen Pforte (Gemeindegrenze Tillmitsch/Lang) bis zur Radwegbrücke in Kaindorf",
+  "hinweis": "Nachtfischen nur mit Nachtlizenz. Dazu BH-Fischergastkarte 5 €. Fischarten laut Besatzmeldungen des Vereins (2023–2026); Preise: fvl.at/shop/preise/, Strecken: Fischereiordnung 2026.",
+  "beschreibung": "Unterlauf der Laßnitz bei Tillmitsch und Kaindorf, samt Altwässern, als Vereinswasser.",
+  "url": "https://fvl.at/aktivitaet/fischbesatz/",
+  "quelle": "fvl.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Fischereiordnung des FV Leibnitz nennt Tillmitsch, Lang und Kaindorf (Bezirk Leibnitz)."
  }
 ]

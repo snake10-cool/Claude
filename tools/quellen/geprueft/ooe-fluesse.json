@@ -1857,18 +1857,28 @@
   "osm_id": "w28621548",
   "name": "Mühlheimer Ache",
   "bezirk": "Braunau",
-  "status": "offen",
-  "fischarten": [],
-  "preise": [],
-  "kartenverkauf": "",
-  "bewirtschafter": "",
-  "abschnitt": "",
-  "hinweis": "Laut Tourismusseite gibt es Fliegenfischen an der Mühlheimer Ache in Altheim (Kontakt Stadtamt Altheim). Fischarten und Preise für diese Strecke nennt sie nicht; die dort verlinkte Hotelseite war nicht abrufbar.",
-  "beschreibung": "",
-  "url": "https://www.oberoesterreich.at/oesterreich-poi/detail/171296/fliegenfischen-muehlheimer-ache.html",
-  "quelle": "oberoesterreich.at",
-  "stand": "",
-  "beleg_ort": "Quelle nennt Altheim"
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "regenbogenforelle",
+   "aesche",
+   "barbe"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 85
+   }
+  ],
+  "kartenverkauf": "Hotel Zillners Einkehr, Stadtplatz 13, Altheim (Buchungsanfrage)",
+  "bewirtschafter": "Privates Fischwasser (Angebot über Hotel Zillners Einkehr)",
+  "abschnitt": "Zwei Strecken der Mühlheimer Ache bei Altheim (genaue Grenzen nicht angegeben)",
+  "hinweis": "Nur Fliegenfischen mit Trockenfliege oder Nymphe; Widerhaken, Streamer, Wurmfliegen sowie Czech/French Nymphing sind verboten. Saison Anfang April bis Ende November. Die Hotelseite nennt den Preis ohne Datum; Verfügbarkeit beim Hotel erfragen.",
+  "beschreibung": "Flacher, klarer und gut bewatbarer Fluss bei Altheim, geeignet für die Sichtfischerei mit der Fliege auf Forellen, Äschen und Barben.",
+  "url": "https://www.zillners-einkehr.at/muehlheimer-ache/",
+  "quelle": "zillners-einkehr.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Hotelseite in Altheim (Bezirk Braunau) beschreibt die Strecken der Mühlheimer Ache nur wenige Schritte vom Haus"
  },
  {
   "osm_id": "w251621848",

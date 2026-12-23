@@ -185,5 +185,127 @@
   "stand": "2024",
   "beleg_ort": "Gurk bei Brückl",
   "offen_weil": "Kein Bewirtschafter, keine Fischarten, kein Kartenverkauf belegt"
+ },
+ {
+  "osm_id": "w29960039",
+  "name": "Gail",
+  "bezirk": "Hermagor",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "regenbogenforelle",
+   "aesche",
+   "bachsaibling",
+   "seesaibling",
+   "seeforelle"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte (Fliegenfischen, ohne Entnahme)",
+    "euro": 12.5
+   }
+  ],
+  "kartenverkauf": "Tourismusinformation Kötschach-Mauthen, Kötschach 390, 9640 Kötschach-Mauthen",
+  "bewirtschafter": "Marktgemeinde Kötschach-Mauthen (Gemeindefischwasser)",
+  "abschnitt": "Gail beidufrig ab dem Grenzpunkt rund 230 m östlich der Entlastungsstation der Transalpinen Ölleitung flussabwärts bis zur Hängebrücke St. Daniel – Weidenburg",
+  "hinweis": "Nur Kunstfliege (Nymphe) ohne Widerhaken, derzeit keine Fischentnahme. Höchstens 3 Tageskarten pro Tag, Voranmeldung empfohlen; Ausgabe 16.04. bis 31.10. Ohne Kärntner Fischerkarte zusätzlich Gastkarte des Landes (10 Euro, 1 Woche). Die Karte gilt auch für Mahlbach und Müllnerbach, nicht für die übrige Gail.",
+  "beschreibung": "Fliegenfischerstrecke der Gemeinde an der Gail im oberen Gailtal.",
+  "url": "https://www.koemau.com/de/Summer-World/Outdoor-Specials/Naturerlebnis/Fischen",
+  "quelle": "koemau.com",
+  "stand": "2026",
+  "beleg_ort": "Fischwasser der Marktgemeinde Kötschach-Mauthen, Bezirk Hermagor"
+ },
+ {
+  "osm_id": "w127599584",
+  "name": "Glan",
+  "bezirk": "Klagenfurt am Wörthersee",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Tageskarte Glan",
+    "euro": 10
+   },
+   {
+    "art": "Saisonbeitrag",
+    "euro": 230
+   },
+   {
+    "art": "Ersteinstieg",
+    "euro": 50
+   }
+  ],
+  "kartenverkauf": "Tageskarten ab 1.5.: Kärntner Jagdstuben (Bahnhofstraße 26, Klagenfurt), OMV-Tankstelle (Keutschacher Straße 135, Viktring), Fischertreff Falle (Völkermarkter Straße 144, Klagenfurt)",
+  "bewirtschafter": "Sportgemeinschaft Magistrat, Sektion Fischen (Klagenfurt)",
+  "abschnitt": "Glan von der Pischeldorfer Straße bis zum Glanspitz (Gurnitz)",
+  "hinweis": "Angaben für die Saison 2026. Eine gültige Jahresfischerkarte des Landes Kärnten ist für die Vereinskarte Voraussetzung; neue Gastfischer bekommen 2026 keine Jahreskarte. Die Quelle nennt keine Fischarten.",
+  "beschreibung": "",
+  "url": "https://sgfischerei-klagenfurt.at/",
+  "quelle": "sgfischerei-klagenfurt.at",
+  "stand": "2026",
+  "beleg_ort": "Glan ab Pischeldorfer Straße in Klagenfurt",
+  "offen_weil": "Keine Fischarten belegt"
+ },
+ {
+  "osm_id": "w225100745",
+  "name": "Glan",
+  "bezirk": "Klagenfurt-Land",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Tageskarte Glan",
+    "euro": 10
+   },
+   {
+    "art": "Saisonbeitrag",
+    "euro": 230
+   },
+   {
+    "art": "Ersteinstieg",
+    "euro": 50
+   }
+  ],
+  "kartenverkauf": "Tageskarten ab 1.5.: Kärntner Jagdstuben (Bahnhofstraße 26, Klagenfurt), OMV-Tankstelle (Keutschacher Straße 135, Viktring), Fischertreff Falle (Völkermarkter Straße 144, Klagenfurt)",
+  "bewirtschafter": "Sportgemeinschaft Magistrat, Sektion Fischen (Klagenfurt)",
+  "abschnitt": "Nur das untere Ende der Strecke Pischeldorfer Straße bis Glanspitz (Gurnitz, Gemeinde Ebenthal)",
+  "hinweis": "Angaben für die Saison 2026. Eine gültige Jahresfischerkarte des Landes Kärnten ist für die Vereinskarte Voraussetzung; neue Gastfischer bekommen 2026 keine Jahreskarte. Die Quelle nennt keine Fischarten.",
+  "beschreibung": "",
+  "url": "https://sgfischerei-klagenfurt.at/",
+  "quelle": "sgfischerei-klagenfurt.at",
+  "stand": "2026",
+  "beleg_ort": "Gurnitz liegt in Ebenthal in Kärnten",
+  "offen_weil": "Keine Fischarten belegt"
+ },
+ {
+  "osm_id": "w22815843",
+  "name": "Glanfurt",
+  "bezirk": "Klagenfurt am Wörthersee",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 20
+   },
+   {
+    "art": "Saisonbeitrag",
+    "euro": 230
+   },
+   {
+    "art": "Ersteinstieg",
+    "euro": 50
+   }
+  ],
+  "kartenverkauf": "Tageskarten ab 1.5.: Kärntner Jagdstuben (Bahnhofstraße 26, Klagenfurt), OMV-Tankstelle (Keutschacher Straße 135, Viktring), Fischertreff Falle (Völkermarkter Straße 144, Klagenfurt)",
+  "bewirtschafter": "Sportgemeinschaft Magistrat, Sektion Fischen (Klagenfurt)",
+  "abschnitt": "Sattnitz (Glanfurt) von der Rosentaler Straße bis zur Streichwehr Lampl",
+  "hinweis": "Angaben für die Saison 2026. Eine gültige Jahresfischerkarte des Landes Kärnten ist für die Vereinskarte Voraussetzung; neue Gastfischer bekommen 2026 keine Jahreskarte. Die Quelle nennt keine Fischarten.",
+  "beschreibung": "",
+  "url": "https://sgfischerei-klagenfurt.at/",
+  "quelle": "sgfischerei-klagenfurt.at",
+  "stand": "2026",
+  "beleg_ort": "Sattnitz (Glanfurt) ab Rosentaler Straße in Klagenfurt",
+  "offen_weil": "Keine Fischarten belegt"
  }
 ]
