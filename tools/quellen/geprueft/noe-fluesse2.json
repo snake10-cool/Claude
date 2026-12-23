@@ -42,40 +42,18 @@
   "osm_id": "w26927481",
   "name": "Schwechater Werksbach",
   "bezirk": "Bruck an der Leitha",
-  "status": "geprueft",
-  "fischarten": [
-   "aalrutte",
-   "aitel",
-   "bachforelle",
-   "barbe",
-   "flussbarsch",
-   "brachse",
-   "hecht",
-   "karpfen",
-   "laube",
-   "nase",
-   "regenbogenforelle",
-   "rotauge",
-   "rapfen",
-   "schleie",
-   "wels",
-   "zander"
-  ],
-  "preise": [
-   {
-    "art": "Jahreskarte",
-    "euro": 231
-   }
-  ],
-  "kartenverkauf": "VÖAFV, Lenaugasse 14, 1080 Wien",
-  "bewirtschafter": "Verband Österreichischer Arbeiter-Fischerei-Vereine (VÖAFV)",
-  "abschnitt": "Revier Schwechatbach: ab der Kanzelmühle in Lanzendorf flussabwärts bis zur Donau, samt Werkskanälen, Zurinnen und Altarmen",
-  "hinweis": "Die Quelle zählt alle Werkskanäle im Revierbereich mit, nennt diesen Werksbach aber nicht namentlich.",
-  "beschreibung": "Werksbach im Bereich des VÖAFV-Reviers an der unteren Schwechat.",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "VÖAFV-Revier Schwechatbach (ab Kanzelmühle Lanzendorf) zählt Werkskanäle nur pauschal mit; der Schwechater Werksbach wird nicht namentlich genannt, Fischarten für ihn sind nicht belegt.",
+  "beschreibung": "",
   "url": "https://www.fischundwasser.at/reviere/schwechatbach/",
   "quelle": "fischundwasser.at, noe-lfv.at",
   "stand": "abgerufen 12/2026",
-  "beleg_ort": "Quelle nennt Lanzendorf und Schwechat (Bezirk Bruck an der Leitha)"
+  "beleg_ort": ""
  },
  {
   "osm_id": "w469076951",
@@ -100,7 +78,7 @@
   "osm_id": "w50464206",
   "name": "Kamp",
   "bezirk": "Zwettl",
-  "status": "geprueft",
+  "status": "offen",
   "fischarten": [
    "bachforelle",
    "hecht",
@@ -127,7 +105,7 @@
   "kartenverkauf": "Verkaufsstellen rund um den Stausee, u. a. beim Bootsverleih in Krumau am Kamp",
   "bewirtschafter": "Österreichische Fischereigesellschaft gegr. 1880 (ÖFG)",
   "abschnitt": "Revier Stausee Thurnberg: vom E-Werk oberhalb von Krumau bis zur Einmündung des Töbernitzbachs in Wegscheid",
-  "hinweis": "Preise laut ÖFG-Preisliste 2027. Die Quelle nennt Maränen (hier als Reinanke geführt) und Weißfische ohne Artangabe. Bezirkszugehörigkeit des Abschnitts bitte per Geometrie prüfen: Krumau liegt im Bezirk Krems.",
+  "hinweis": "Revierdaten und Preise (ÖFG-Liste 2027) sind belegt, die Zuordnung zu diesem Eintrag aber nicht: Das Revier endet an der Mündung des Töbernitzbachs in Wegscheid (Gemeinde Pölla, Bezirk Zwettl); der OSM-Weg w50464206 beginnt laut Nominatim rund 1 km flussabwärts von Wegscheid. Lage der Bachmündung nicht ermittelt.",
   "beschreibung": "Fjordartiges Revier mit Stausee und Fließstrecken; im Fluss vor allem Bachforellen, im See starke Hechte.",
   "url": "https://www.oefg1880.at/reviere/raub-und-friedfischreviere/stausee-thurnberg/",
   "quelle": "oefg1880.at (Revierseite, Preisliste 2027)",
@@ -162,7 +140,7 @@
   "url": "https://www.oefg1880.at/reviere/salmoniden-reviere/unrecht-traisen/",
   "quelle": "oefg1880.at (Revierseite, Preisliste 2027, Fischereiordnung 2027)",
   "stand": "abgerufen 12/2026",
-  "beleg_ort": "Quelle und Revierkarte nennen St. Aegyd am Neuwalde und Hohenberg; beide stehen beim OSM-Eintrag"
+  "beleg_ort": "Quelle, Fischereiordnung und Revierkarte nennen St. Aegyd am Neuwalde und Hohenberg; der OSM-Eintrag liegt in St. Aegyd am Neuwalde"
  },
  {
   "osm_id": "w30534611",
