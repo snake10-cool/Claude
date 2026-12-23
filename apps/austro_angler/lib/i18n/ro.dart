@@ -2300,4 +2300,12 @@ const roTexte = <String, String>{
   'Kalte Tage, ruhige Gewässer – jeder Fang zählt mehr.': 'Zile reci, ape liniștite – fiecare captură contează mai mult.',
   '🎁 Gewinne': '🎁 Premii',
   '📜 Teilnahme': '📜 Participare',
+  'Filter': 'Filtru',
+  'Nur geprüfte': 'Doar verificate',
+  'Lizenz, Fische und genaue Lage sind geprüft.': 'Permisul, peștii și locația exactă sunt verificate.',
+  'Nur meine Gewässer': 'Doar apele mele',
+  'Nur mit Tageskarten-Preis': 'Doar cu preț pentru permis zilnic',
+  'Tageskarte höchstens': 'Permis zilnic cel mult',
+  'Egal': 'Indiferent',
+  'Anzeigen': 'Afișează',
 };

@@ -2308,4 +2308,12 @@ const csTexte = <String, String>{
   'Kalte Tage, ruhige Gewässer – jeder Fang zählt mehr.': 'Chladné dny, klidné vody – každý úlovek má větší hodnotu.',
   '🎁 Gewinne': '🎁 Výhry',
   '📜 Teilnahme': '📜 Účast',
+  'Filter': 'Filtr',
+  'Nur geprüfte': 'Jen ověřené',
+  'Lizenz, Fische und genaue Lage sind geprüft.': 'Povolenka, ryby a přesná poloha jsou ověřené.',
+  'Nur meine Gewässer': 'Jen moje vody',
+  'Nur mit Tageskarten-Preis': 'Jen s cenou denní povolenky',
+  'Tageskarte höchstens': 'Denní povolenka nejvýše',
+  'Egal': 'Libovolně',
+  'Anzeigen': 'Zobrazit',
 };

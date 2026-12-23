@@ -2293,4 +2293,12 @@ const svTexte = <String, String>{
   'Kalte Tage, ruhige Gewässer – jeder Fang zählt mehr.': 'Kalla dagar, stilla vatten – varje fångst räknas mer.',
   '🎁 Gewinne': '🎁 Priser',
   '📜 Teilnahme': '📜 Deltagande',
+  'Filter': 'Filter',
+  'Nur geprüfte': 'Endast kontrollerade',
+  'Lizenz, Fische und genaue Lage sind geprüft.': 'Fiskekort, fiskar och exakt läge är kontrollerade.',
+  'Nur meine Gewässer': 'Endast mina vatten',
+  'Nur mit Tageskarten-Preis': 'Endast med pris på dagkort',
+  'Tageskarte höchstens': 'Dagkort högst',
+  'Egal': 'Spelar ingen roll',
+  'Anzeigen': 'Visa',
 };

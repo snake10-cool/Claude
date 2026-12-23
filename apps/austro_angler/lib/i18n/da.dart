@@ -2279,4 +2279,12 @@ const daTexte = <String, String>{
   'Kalte Tage, ruhige Gewässer – jeder Fang zählt mehr.': 'Kolde dage, stille vand – hver fangst tæller mere.',
   '🎁 Gewinne': '🎁 Præmier',
   '📜 Teilnahme': '📜 Deltagelse',
+  'Filter': 'Filter',
+  'Nur geprüfte': 'Kun kontrollerede',
+  'Lizenz, Fische und genaue Lage sind geprüft.': 'Fiskekort, fisk og præcis placering er kontrolleret.',
+  'Nur meine Gewässer': 'Kun mine vande',
+  'Nur mit Tageskarten-Preis': 'Kun med pris på dagkort',
+  'Tageskarte höchstens': 'Dagkort højst',
+  'Egal': 'Ligegyldigt',
+  'Anzeigen': 'Vis',
 };

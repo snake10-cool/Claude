@@ -2313,4 +2313,12 @@ const frTexte = <String, String>{
   'Kalte Tage, ruhige Gewässer – jeder Fang zählt mehr.': 'Jours froids, eaux calmes – chaque prise compte davantage.',
   '🎁 Gewinne': '🎁 Prix',
   '📜 Teilnahme': '📜 Participation',
+  'Filter': 'Filtre',
+  'Nur geprüfte': 'Vérifiés uniquement',
+  'Lizenz, Fische und genaue Lage sind geprüft.': 'La licence, les poissons et l’emplacement exact sont vérifiés.',
+  'Nur meine Gewässer': 'Mes eaux uniquement',
+  'Nur mit Tageskarten-Preis': 'Uniquement avec prix de la carte journalière',
+  'Tageskarte höchstens': 'Carte journalière au maximum',
+  'Egal': 'Peu importe',
+  'Anzeigen': 'Afficher',
 };

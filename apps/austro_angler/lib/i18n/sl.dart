@@ -2310,4 +2310,12 @@ const slTexte = <String, String>{
   'Kalte Tage, ruhige Gewässer – jeder Fang zählt mehr.': 'Hladni dnevi, mirne vode – vsak ulov šteje več.',
   '🎁 Gewinne': '🎁 Nagrade',
   '📜 Teilnahme': '📜 Sodelovanje',
+  'Filter': 'Filter',
+  'Nur geprüfte': 'Samo preverjene',
+  'Lizenz, Fische und genaue Lage sind geprüft.': 'Dovolilnica, ribe in točna lega so preverjeni.',
+  'Nur meine Gewässer': 'Samo moje vode',
+  'Nur mit Tageskarten-Preis': 'Samo s ceno dnevne karte',
+  'Tageskarte höchstens': 'Dnevna karta največ',
+  'Egal': 'Vseeno',
+  'Anzeigen': 'Prikaži',
 };

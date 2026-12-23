@@ -2309,4 +2309,12 @@ const huTexte = <String, String>{
   'Kalte Tage, ruhige Gewässer – jeder Fang zählt mehr.': 'Hideg napok, csendes vizek – minden fogás többet ér.',
   '🎁 Gewinne': '🎁 Nyeremények',
   '📜 Teilnahme': '📜 Részvétel',
+  'Filter': 'Szűrő',
+  'Nur geprüfte': 'Csak ellenőrzöttek',
+  'Lizenz, Fische und genaue Lage sind geprüft.': 'Az engedély, a halak és a pontos hely ellenőrzött.',
+  'Nur meine Gewässer': 'Csak az én vizeim',
+  'Nur mit Tageskarten-Preis': 'Csak napijegy-árral',
+  'Tageskarte höchstens': 'Napijegy legfeljebb',
+  'Egal': 'Mindegy',
+  'Anzeigen': 'Mutatás',
 };

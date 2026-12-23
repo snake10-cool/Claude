@@ -2328,4 +2328,12 @@ const ukTexte = <String, String>{
   'Kalte Tage, ruhige Gewässer – jeder Fang zählt mehr.': 'Холодні дні, тихі води – кожен улов цінніший.',
   '🎁 Gewinne': '🎁 Призи',
   '📜 Teilnahme': '📜 Участь',
+  'Filter': 'Фільтр',
+  'Nur geprüfte': 'Лише перевірені',
+  'Lizenz, Fische und genaue Lage sind geprüft.': 'Ліцензію, рибу й точне місце перевірено.',
+  'Nur meine Gewässer': 'Лише мої водойми',
+  'Nur mit Tageskarten-Preis': 'Лише з ціною денної картки',
+  'Tageskarte höchstens': 'Денна картка щонайбільше',
+  'Egal': 'Байдуже',
+  'Anzeigen': 'Показати',
 };

@@ -2311,4 +2311,12 @@ const plTexte = <String, String>{
   'Kalte Tage, ruhige Gewässer – jeder Fang zählt mehr.': 'Zimne dni, spokojne wody – każdy połów liczy się bardziej.',
   '🎁 Gewinne': '🎁 Nagrody',
   '📜 Teilnahme': '📜 Udział',
+  'Filter': 'Filtr',
+  'Nur geprüfte': 'Tylko sprawdzone',
+  'Lizenz, Fische und genaue Lage sind geprüft.': 'Licencja, ryby i dokładne położenie są sprawdzone.',
+  'Nur meine Gewässer': 'Tylko moje wody',
+  'Nur mit Tageskarten-Preis': 'Tylko z ceną karty dziennej',
+  'Tageskarte höchstens': 'Karta dzienna najwyżej',
+  'Egal': 'Obojętnie',
+  'Anzeigen': 'Pokaż',
 };

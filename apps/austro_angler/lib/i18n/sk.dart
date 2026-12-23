@@ -2310,4 +2310,12 @@ const skTexte = <String, String>{
   'Kalte Tage, ruhige Gewässer – jeder Fang zählt mehr.': 'Chladné dni, pokojné vody – každý úlovok má väčšiu hodnotu.',
   '🎁 Gewinne': '🎁 Výhry',
   '📜 Teilnahme': '📜 Účasť',
+  'Filter': 'Filter',
+  'Nur geprüfte': 'Len overené',
+  'Lizenz, Fische und genaue Lage sind geprüft.': 'Povolenie, ryby a presná poloha sú overené.',
+  'Nur meine Gewässer': 'Len moje vody',
+  'Nur mit Tageskarten-Preis': 'Len s cenou denného povolenia',
+  'Tageskarte höchstens': 'Denné povolenie najviac',
+  'Egal': 'Je to jedno',
+  'Anzeigen': 'Zobraziť',
 };

@@ -2328,4 +2328,12 @@ const bgTexte = <String, String>{
   'Kalte Tage, ruhige Gewässer – jeder Fang zählt mehr.': 'Студени дни, тихи води – всеки улов се брои повече.',
   '🎁 Gewinne': '🎁 Награди',
   '📜 Teilnahme': '📜 Участие',
+  'Filter': 'Филтър',
+  'Nur geprüfte': 'Само проверени',
+  'Lizenz, Fische und genaue Lage sind geprüft.': 'Лицензът, рибите и точното място са проверени.',
+  'Nur meine Gewässer': 'Само моите води',
+  'Nur mit Tageskarten-Preis': 'Само с цена на дневна карта',
+  'Tageskarte höchstens': 'Дневна карта най-много',
+  'Egal': 'Без значение',
+  'Anzeigen': 'Покажи',
 };

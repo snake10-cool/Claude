@@ -2307,4 +2307,12 @@ const hrTexte = <String, String>{
   'Kalte Tage, ruhige Gewässer – jeder Fang zählt mehr.': 'Hladni dani, mirne vode – svaki ulov vrijedi više.',
   '🎁 Gewinne': '🎁 Nagrade',
   '📜 Teilnahme': '📜 Sudjelovanje',
+  'Filter': 'Filtar',
+  'Nur geprüfte': 'Samo provjerene',
+  'Lizenz, Fische und genaue Lage sind geprüft.': 'Dozvola, ribe i točan položaj su provjereni.',
+  'Nur meine Gewässer': 'Samo moje vode',
+  'Nur mit Tageskarten-Preis': 'Samo s cijenom dnevne karte',
+  'Tageskarte höchstens': 'Dnevna karta najviše',
+  'Egal': 'Svejedno',
+  'Anzeigen': 'Prikaži',
 };

@@ -2307,4 +2307,12 @@ const trTexte = <String, String>{
   'Kalte Tage, ruhige Gewässer – jeder Fang zählt mehr.': 'Soğuk günler, sakin sular – her av daha değerli.',
   '🎁 Gewinne': '🎁 Ödüller',
   '📜 Teilnahme': '📜 Katılım',
+  'Filter': 'Filtre',
+  'Nur geprüfte': 'Yalnızca doğrulanmış',
+  'Lizenz, Fische und genaue Lage sind geprüft.': 'İzin, balıklar ve tam konum doğrulandı.',
+  'Nur meine Gewässer': 'Yalnızca benim sularım',
+  'Nur mit Tageskarten-Preis': 'Yalnızca günlük kart fiyatı olanlar',
+  'Tageskarte höchstens': 'Günlük kart en fazla',
+  'Egal': 'Fark etmez',
+  'Anzeigen': 'Göster',
 };

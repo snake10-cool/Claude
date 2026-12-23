@@ -2286,4 +2286,12 @@ const en = <String, String>{
   'Austro AI (Admin)': 'Austro AI (Admin)',
   'Fragen zu allen Daten – nur lesen': 'Questions about all data – read only',
   'Austro AI kennt hier alle Daten der App: Konten, öffentliche und private Fänge, Meldungen, Wünsche, Premium und Sperren. Sie kann nur lesen, nichts ändern.': 'Here Austro AI knows all app data: accounts, public and private catches, reports, wishes, premium and bans. It can only read, not change anything.',
+  'Filter': 'Filter',
+  'Nur geprüfte': 'Verified only',
+  'Lizenz, Fische und genaue Lage sind geprüft.': 'Licence, fish and exact location are verified.',
+  'Nur meine Gewässer': 'My waters only',
+  'Nur mit Tageskarten-Preis': 'Only with day ticket price',
+  'Tageskarte höchstens': 'Day ticket at most',
+  'Egal': 'Any',
+  'Anzeigen': 'Show',
 };

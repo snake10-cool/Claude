@@ -2280,4 +2280,12 @@ const nlTexte = <String, String>{
   'Kalte Tage, ruhige Gewässer – jeder Fang zählt mehr.': 'Koude dagen, rustig water – elke vangst telt zwaarder.',
   '🎁 Gewinne': '🎁 Prijzen',
   '📜 Teilnahme': '📜 Meedoen',
+  'Filter': 'Filter',
+  'Nur geprüfte': 'Alleen gecontroleerde',
+  'Lizenz, Fische und genaue Lage sind geprüft.': 'Vergunning, vissen en exacte locatie zijn gecontroleerd.',
+  'Nur meine Gewässer': 'Alleen mijn wateren',
+  'Nur mit Tageskarten-Preis': 'Alleen met prijs voor dagkaart',
+  'Tageskarte höchstens': 'Dagkaart maximaal',
+  'Egal': 'Maakt niet uit',
+  'Anzeigen': 'Tonen',
 };
