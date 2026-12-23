@@ -9,6 +9,7 @@ import '../data/bekannte_fische.dart';
 import '../data/gewaesser.dart';
 import '../models/bundesland.dart';
 import '../models/gewaesser.dart';
+import 'gewaesser_korrektur.dart';
 
 /// Alle Gewässer Österreichs: die geprüften aus `gewaesser.dart` plus alle
 /// benannten Gewässer aus OpenStreetMap (assets/daten/gewaesser_at.json.gz,
@@ -43,23 +44,36 @@ class AlleGewaesser extends ChangeNotifier {
 
   Future<void>? _laden;
 
-  /// Korrekturen aus der Ferne (Lage, Hinweis) je Gewässer-ID.
-  Map<String, ({LatLng? position, String? hinweis})> _korrekturen = const {};
+  /// Änderungen aus der Ferne je Gewässer-ID bzw. `ID|Bezirk`.
+  Map<String, GewaesserKorrektur> _korrekturen = const {};
 
-  void korrekturenSetzen(
-      Map<String, ({LatLng? position, String? hinweis})> k) {
+  /// Liste ohne Änderungen, damit Gelöschtes wieder verschwindet.
+  List<Gewaesser>? _basis;
+
+  void korrekturenSetzen(Map<String, GewaesserKorrektur> k) {
+    if (k.isEmpty && _korrekturen.isEmpty) return;
     _korrekturen = k;
-    if (k.isEmpty) return;
     _korrekturenAnwenden();
     notifyListeners();
   }
 
   void _korrekturenAnwenden() {
-    if (_korrekturen.isEmpty) return;
+    final basis = _basis ??= liste;
     liste = [
-      for (final g in liste)
-        if (_korrekturen[g.id] case final k?)
-          g.mitKorrektur(position: k.position, hinweis: k.hinweis)
+      for (final g in basis)
+        if (_korrekturen['${g.id}|${g.bezirk}'] ?? _korrekturen[g.id]
+            case final k?)
+          g.mitKorrektur(
+            position: k.position,
+            hinweis: k.hinweis,
+            text: k.text,
+            fische: k.fische,
+            preise: k.preise,
+            kauf: k.kauf,
+            url: k.url,
+            stand: k.stand,
+            gruen: k.gruen,
+          )
         else
           g,
     ];
@@ -95,6 +109,7 @@ class AlleGewaesser extends ChangeNotifier {
         _nachName[g.anzeigeName.toLowerCase()] = g;
       }
     }
+    _basis = null;
     _korrekturenAnwenden();
     geladen = true;
     notifyListeners();

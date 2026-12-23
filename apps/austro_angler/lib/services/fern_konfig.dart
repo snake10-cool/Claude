@@ -2,7 +2,6 @@ import 'dart:async';
 
 import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:flutter/foundation.dart';
-import 'package:latlong2/latlong.dart';
 
 import '../data/faq.dart';
 import '../data/fragen.dart';
@@ -11,6 +10,8 @@ import '../data/texte.dart';
 import '../models/bundesland.dart';
 import '../models/fisch.dart';
 import 'alle_gewaesser.dart';
+import 'gewaesser_korrektur.dart';
+export 'gewaesser_korrektur.dart';
 import 'saison_events.dart';
 
 /// Funktionen, die erst eingeschaltet werden müssen (Standard: aus) –
@@ -113,8 +114,8 @@ const fernFunktionVersion = <String, String>{
   'monatsgewinne': '1.1',
   'urlaub': '1.1',
   'cm_tab': '1.1',
-  'premium': '1.1',
-  'premium_abzeichen': '1.1',
+  'premium': '1.0',
+  'premium_abzeichen': '1.0',
   'saison_events': '1.1',
   'zielfisch': '1.2',
   'karriere': '1.2',
@@ -181,7 +182,6 @@ int versionVergleich(String a, String b) {
 }
 
 typedef FernBanner = ({String id, String text, bool warnung});
-typedef GewaesserKorrektur = ({LatLng? position, String? hinweis});
 
 /// FAQ-Eintrag aus der Ferne. [ersetzt] = Frage eines eingebauten Eintrags,
 /// der ersetzt (oder mit [aus] ausgeblendet) wird; sonst kommt er dazu.
@@ -201,7 +201,9 @@ typedef FernFrage = ({Frage? frage, String? ersetzt, bool aus});
 /// ```
 /// { aus: ['darf_ich'],
 ///   banner: {id: '2026-10-14', text: 'Wetter gestört', art: 'warnung'},
-///   gewaesser: {'inn-braunau': {lat: 48.26, lon: 13.04, hinweis: '…'}},
+///   gewaesser: {'inn-braunau': {lat: 48.26, lon: 13.04, hinweis: '…',
+///       text: '…', fische: ['hecht'], preise: {'Tageskarte': 20},
+///       kauf: '…', url: '…', stand: '2027', gruen: true}},
 ///   schonzeiten: {'hecht': {'Oberösterreich': {von: '1.2.', bis: '31.3.',
 ///                                              mass: 50, ganzjaehrig: false}}},
 ///   texte: {'premium.hinweis': '…'},
@@ -318,14 +320,8 @@ class FernDaten {
       for (final e in g.entries) {
         final v = e.value;
         if (e.key is! String || v is! Map) continue;
-        final lat = v['lat'], lon = v['lon'];
-        final pos = lat is num && lon is num && lat.abs() <= 90 && lon.abs() <= 180
-            ? LatLng(lat.toDouble(), lon.toDouble())
-            : null;
-        final hinweis = v['hinweis'] is String ? v['hinweis'] as String : null;
-        if (pos != null || hinweis != null) {
-          gewaesser[e.key as String] = (position: pos, hinweis: hinweis);
-        }
+        final k = GewaesserKorrektur.aus(v);
+        if (k != null) gewaesser[e.key as String] = k;
       }
     }
 

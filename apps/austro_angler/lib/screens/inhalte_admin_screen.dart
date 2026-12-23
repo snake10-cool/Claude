@@ -8,6 +8,8 @@ import '../data/texte.dart';
 import '../models/fisch.dart';
 import '../services/fern_konfig.dart';
 import 'saison_events_screen.dart';
+import '../models/gewaesser.dart';
+import '../services/alle_gewaesser.dart';
 import 'widgets.dart';
 import '../i18n/sprache.dart';
 
@@ -34,6 +36,8 @@ class InhalteAdminScreen extends StatelessWidget {
                 'Ist ein Eintrag ungültig, nimmt die App den eingebauten Text.',
                 icon: Icons.bolt,
               ),
+              _Kachel('🌊', 'Gewässer', '${d.gewaesser.length} geändert',
+                  () => oeffnen(const _GewaesserSeite())),
               _Kachel('📝', 'Bildschirmtexte',
                   '${d.texte.length} von ${fernTexteStandard.length} geändert',
                   () => oeffnen(const _TexteSeite())),
@@ -701,4 +705,170 @@ class _QuizSeite extends StatelessWidget {
       ),
     );
   }
+}
+
+// ── Gewässer ──
+
+class _GewaesserSeite extends StatefulWidget {
+  const _GewaesserSeite();
+
+  @override
+  State<_GewaesserSeite> createState() => _GewaesserSeiteState();
+}
+
+class _GewaesserSeiteState extends State<_GewaesserSeite> {
+  String _suche = '';
+
+  @override
+  void initState() {
+    super.initState();
+    alleGewaesser.laden();
+  }
+
+  static String _schluessel(Gewaesser g) =>
+      g.ausOsm ? '${g.id}|${g.bezirk}' : g.id;
+
+  static String _lage(Gewaesser g) =>
+      '${g.position.latitude}, ${g.position.longitude}';
+
+  static String _preise(Gewaesser g) =>
+      [for (final p in g.preise) '${p.art}: ${p.euro}'].join('\n');
+
+  /// „Tageskarte: 15“ je Zeile; `null` = eine Zeile ist unlesbar.
+  static Map<String, num>? _preiseLesen(String text) {
+    final m = <String, num>{};
+    for (final z in text.split('\n')) {
+      if (z.trim().isEmpty) continue;
+      final i = z.lastIndexOf(':');
+      final euro = i < 1
+          ? null
+          : num.tryParse(z.substring(i + 1).trim().replaceAll(',', '.'));
+      if (euro == null) return null;
+      m[z.substring(0, i).trim()] = euro;
+    }
+    return m;
+  }
+
+  static List<double>? _lageLesen(String text) {
+    final t = text.split(',').map((e) => double.tryParse(e.trim())).toList();
+    if (t.length != 2 || t[0] == null || t[1] == null) return null;
+    return t[0]!.abs() <= 90 && t[1]!.abs() <= 180 ? [t[0]!, t[1]!] : null;
+  }
+
+  Future<void> _bearbeiten(Gewaesser g) async {
+    final key = _schluessel(g);
+    final alt = [
+      _lage(g),
+      g.geprueft ? 'ja' : 'nein',
+      g.fischarten.join(', '),
+      _preise(g),
+      g.kartenverkauf,
+      g.lizenzUrl ?? '',
+      g.stand,
+      g.beschreibung,
+      g.hinweis ?? '',
+    ];
+    final r = await _formular(
+      context,
+      titel: g.anzeigeName,
+      hinweis: 'Nur geänderte Felder werden gespeichert. '
+          'Fische als Kürzel mit Komma (z. B. hecht, zander).',
+      felder: [
+        (label: 'Lage (Breite, Länge)', text: alt[0], zeilen: 1),
+        (label: 'Grünes Häkchen (ja/nein)', text: alt[1], zeilen: 1),
+        (label: 'Fischarten', text: alt[2], zeilen: 3),
+        (label: 'Preise („Tageskarte: 15“ je Zeile)', text: alt[3], zeilen: 4),
+        (label: 'Kartenverkauf', text: alt[4], zeilen: 3),
+        (label: 'Website', text: alt[5], zeilen: 1),
+        (label: 'Stand (Jahr)', text: alt[6], zeilen: 1),
+        (label: 'Beschreibung', text: alt[7], zeilen: 4),
+        (label: 'Hinweis', text: alt[8], zeilen: 3),
+      ],
+      aktionen: {
+        if (fernKonfig.daten.gewaesser.containsKey(key)) _Aktion.zuruecksetzen,
+      },
+      pruefen: (w) {
+        if (_lageLesen(w[0]) == null) return 'Lage so: 48.26, 13.04';
+        if (w[1] != 'ja' && w[1] != 'nein') return 'Häkchen: ja oder nein';
+        if (_preiseLesen(w[3]) == null) return 'Preise so: Tageskarte: 15';
+        final falsch = w[2]
+            .split(',')
+            .map((e) => e.trim())
+            .where((e) => e.isNotEmpty && fischById(e) == null);
+        return falsch.isEmpty ? null : 'Unbekannt: ${falsch.join(', ')}';
+      },
+    );
+    if (r == null || !mounted) return;
+    Map<String, dynamic>? neu;
+    if (r.aktion == _Aktion.speichern) {
+      final w = r.werte;
+      // Schon Geändertes behalten, nur neu Geändertes überschreiben.
+      final bisher = (fernKonfig.daten.roh['gewaesser'] as Map?)?[key];
+      neu = {if (bisher is Map) ...bisher.cast<String, dynamic>()};
+      if (w[0] != alt[0]) {
+        final l = _lageLesen(w[0])!;
+        neu['lat'] = l[0];
+        neu['lon'] = l[1];
+      }
+      if (w[1] != alt[1]) neu['gruen'] = w[1] == 'ja';
+      if (w[2] != alt[2]) {
+        neu['fische'] = [
+          for (final e in w[2].split(','))
+            if (e.trim().isNotEmpty) e.trim(),
+        ];
+      }
+      if (w[3] != alt[3]) neu['preise'] = _preiseLesen(w[3]);
+      const namen = ['kauf', 'url', 'stand', 'text', 'hinweis'];
+      for (var i = 0; i < namen.length; i++) {
+        if (w[i + 4] != alt[i + 4]) neu[namen[i]] = w[i + 4];
+      }
+      if (neu.isEmpty) return;
+    }
+    await _speichern(context,
+        () => fernKonfig.eintragSetzen('gewaesser', key, neu), 'Gespeichert');
+  }
+
+  @override
+  Widget build(BuildContext context) => Scaffold(
+        appBar: AppBar(title: const Text('Gewässer')),
+        body: ListenableBuilder(
+          listenable: Listenable.merge([fernKonfig, alleGewaesser]),
+          builder: (context, _) {
+            final geaendert = fernKonfig.daten.gewaesser;
+            final liste = alleGewaesser.liste
+                .where((g) => _suche.isEmpty
+                    ? geaendert.containsKey(_schluessel(g))
+                    : g.anzeigeName.toLowerCase().contains(_suche))
+                .take(60)
+                .toList();
+            return ListView(
+              padding: const EdgeInsets.all(12),
+              children: [
+                TextField(
+                  decoration: const InputDecoration(
+                    labelText: 'Gewässer suchen',
+                    prefixIcon: Icon(Icons.search),
+                  ),
+                  onChanged: (v) =>
+                      setState(() => _suche = v.trim().toLowerCase()),
+                ),
+                for (final g in liste)
+                  Card(
+                    child: ListTile(
+                      title: Text(g.anzeigeName),
+                      subtitle: Text([
+                        if (g.bezirk.isNotEmpty) g.bezirk,
+                        if (g.geprueft) '✅',
+                      ].join(' · ')),
+                      trailing: geaendert.containsKey(_schluessel(g))
+                          ? const Icon(Icons.edit_note)
+                          : null,
+                      onTap: () => _bearbeiten(g),
+                    ),
+                  ),
+              ],
+            );
+          },
+        ),
+      );
 }

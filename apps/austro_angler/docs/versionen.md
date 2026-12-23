@@ -8,15 +8,17 @@ Veröffentlichung“ in der Play Console am geplanten Tag. Jede Funktion und
 wichtige Knöpfe haben einen eigenen Schalter (Admin-Panel → Funktionen und
 Versionen), der die Version überstimmt.
 
+Updates kommen immer am **1. eines Monats** (ab 1.1).
+
 | Version | Name | geplant |
 |---|---|---|
 | 1.0 | – | sobald der geschlossene Test durch ist |
-| 1.1 | Gewinner-Update | 19.1.2027 |
-| 1.2 | Grenzenlos | 19.2.2027 |
-| 1.3 | Datei-Update | 19.3.2027 |
-| 1.4 | Petri-Update | 19.4.2027 |
-| 1.5 | Gemeinschafts-Update | 19.5.2027 |
-| 1.6 | Nachwuchs-Update | 19.6.2027 |
+| 1.1 | Gewinner-Update | 1.2.2027 |
+| 1.2 | Grenzenlos | 1.3.2027 |
+| 1.3 | Datei-Update | 1.4.2027 |
+| 1.4 | Petri-Update | 1.5.2027 |
+| 1.5 | Gemeinschafts-Update | 1.6.2027 |
+| 1.6 | Nachwuchs-Update | 1.7.2027 |
 
 Der Name steht auf der „Was ist neu?“-Seite und im Play-Store-Text.
 
@@ -27,15 +29,14 @@ Fern-Steuerung, Design Hell/Dunkel, Mehrsprachig (14 Sprachen, alle
 Inhaltstexte), Inhalte-Editor, Rangliste nach Punkten, Seltenheit pro
 Gewässer, automatische Fang-Prüfung, Flagge pro Fang, Admin: Premium
 verschenken, Fangverbot-Alarm, Köder-Tipp des Tages, Marmorierte Forelle,
-Grenzgewässer-Hinweis, Rampenlicht im Feed, Konten verwalten, Fixes.
+Grenzgewässer-Hinweis, Rampenlicht im Feed, Konten verwalten, Premium-Abo, öffentliches Premium-Abzeichen ⭐, Fixes.
 
-**1.1 Gewinner-Update** Premium-Abo (ab hier), Darf-ich-Check, Favoriten,
+**1.1 Gewinner-Update** Darf-ich-Check, Favoriten,
 Heute-Startseite, Monatsgewinne komplett (Thema/Stufe, Sponsorpreise,
 Konfetti, Gewinner-E-Mail, Teilnahmebedingungen; keine Sachpreise),
 Urlaubsmodus, cm-Tab pro Art, Profilrahmen/Titel/goldenes Symbol für die
 Top 10, Saison-Events mit Abzeichen, Bild Marmorierte
-Forelle, öffentliches Premium-Abzeichen ⭐ (Profil, Feed, Rangliste,
-Kommentare).
+Forelle.
 
 **1.2 Grenzenlos** Bayern (Regeln, Gewässer, Prüfungsfragen), Südtirol und
 Trentino (Regeln, Gewässer), Lizenz-Infos pro Land, Land automatisch +

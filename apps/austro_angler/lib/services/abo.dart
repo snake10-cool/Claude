@@ -5,9 +5,9 @@ import 'dart:async';
 import 'package:flutter/foundation.dart';
 import 'package:in_app_purchase/in_app_purchase.dart';
 
-/// Bis zum Play-Store-Start sind alle ⭐-Funktionen für alle frei.
-/// Zum Start auf `true` setzen – dann braucht man Premium (Abo oder Gewinn).
-const premiumPflicht = false;
+/// Ab Version 1.0 braucht man für ⭐-Funktionen Premium (Abo oder Gewinn).
+/// `false` würde alles für alle frei machen.
+const premiumPflicht = true;
 
 /// Produkt-IDs, wie sie in der Play Console angelegt werden müssen.
 const aboMonat = 'premium_monat';

@@ -86,9 +86,13 @@ class _HeuteScreenState extends State<HeuteScreen> {
       ),
       body: ListenableBuilder(
         listenable: alleGewaesser,
-        builder: (context, _) => ListView(
+        // Keine ListView: deren weggescrollte Karten laden sonst neu und
+        // ändern dabei die Höhe, so dass das Scrollen nie zu Ende geht.
+        builder: (context, _) => SingleChildScrollView(
           padding: const EdgeInsets.all(12),
-          children: [
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
             Row(
               children: [
                 Expanded(
@@ -134,7 +138,8 @@ class _HeuteScreenState extends State<HeuteScreen> {
               )
             else
               challenges(speicher.faenge),
-          ],
+            ],
+          ),
         ),
       ),
     );

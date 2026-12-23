@@ -114,27 +114,38 @@ class Gewaesser {
       (z >= 10 ? z.toStringAsFixed(0) : z.toStringAsFixed(1))
           .replaceAll('.', ',');
 
-  /// Kopie mit korrigierter Lage oder Hinweis (Fern-Konfig).
-  Gewaesser mitKorrektur({LatLng? position, String? hinweis}) => Gewaesser(
+  /// Kopie mit Änderungen aus der Ferne; `null` = Feld bleibt.
+  Gewaesser mitKorrektur({
+    LatLng? position,
+    String? hinweis,
+    String? text,
+    List<String>? fische,
+    List<Preis>? preise,
+    String? kauf,
+    String? url,
+    String? stand,
+    bool? gruen,
+  }) =>
+      Gewaesser(
         id: id,
         name: name,
         typ: typ,
         land: land,
         ort: ort,
         position: position ?? this.position,
-        beschreibung: beschreibung,
-        fischarten: fischarten,
-        preise: preise,
-        kartenverkauf: kartenverkauf,
+        beschreibung: text ?? beschreibung,
+        fischarten: fische ?? fischarten,
+        preise: preise ?? this.preise,
+        kartenverkauf: kauf ?? kartenverkauf,
         quelle: quelle,
-        stand: stand,
+        stand: stand ?? this.stand,
         hinweis: hinweis ?? this.hinweis,
-        lizenzUrl: lizenzUrl,
+        lizenzUrl: url ?? lizenzUrl,
         bezirk: bezirk,
         gemeinden: gemeinden,
         groesse: groesse,
         ausOsm: ausOsm,
-        geprueft: geprueft,
+        geprueft: gruen ?? geprueft,
         fischQuelle: fischQuelle,
       );
 
