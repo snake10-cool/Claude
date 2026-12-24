@@ -41,7 +41,7 @@
   "osm_id": "w3870694",
   "name": "Kaiserwasser",
   "bezirk": "Wien",
-  "status": "geprueft",
+  "status": "offen",
   "fischarten": [
    "flussbarsch",
    "hecht",
@@ -60,13 +60,14 @@
   "url": "https://www.oefg1880.at/fileadmin/user_upload/pdf/Fischereiordnung_aktuelle_Auflage.pdf",
   "quelle": "oefg1880.at",
   "stand": "abgerufen 12/2026",
-  "beleg_ort": "Fischereiordnung, Abschnitt Alte Donau Wien: Kaiserwasser namentlich genannt, zählt bei Gerät und Fischentnahme mit der Alten Donau als zusammenhängende Strecke"
+  "beleg_ort": "Fischereiordnung, Abschnitt Alte Donau Wien: Kaiserwasser namentlich genannt, zählt bei Gerät und Fischentnahme mit der Alten Donau als zusammenhängende Strecke",
+  "offen_weil": "Arten nur aus gemeinsamen Entnahmeregeln"
  },
  {
   "osm_id": "w3870688",
   "name": "Schießstattlacke",
   "bezirk": "Wien",
-  "status": "geprueft",
+  "status": "offen",
   "fischarten": [
    "flussbarsch",
    "hecht",
@@ -85,7 +86,98 @@
   "url": "https://www.oefg1880.at/fileadmin/user_upload/pdf/Fischereiordnung_aktuelle_Auflage.pdf",
   "quelle": "oefg1880.at",
   "stand": "abgerufen 12/2026",
-  "beleg_ort": "Fischereiordnung, Abschnitt Alte Donau Wien: Schießstattlacke namentlich genannt, zählt bei Gerät und Fischentnahme mit der Alten Donau als zusammenhängende Strecke"
+  "beleg_ort": "Fischereiordnung, Abschnitt Alte Donau Wien: Schießstattlacke namentlich genannt, zählt bei Gerät und Fischentnahme mit der Alten Donau als zusammenhängende Strecke",
+  "offen_weil": "Arten nur aus gemeinsamen Entnahmeregeln"
+ },
+ {
+  "osm_id": "w30143735",
+  "name": "Leithakanal",
+  "bezirk": "Neusiedl am See",
+  "status": "geprueft",
+  "fischarten": [
+   "aalrutte",
+   "aitel",
+   "bachforelle",
+   "barbe",
+   "flussbarsch",
+   "brachse",
+   "hecht",
+   "karpfen",
+   "laube",
+   "nase",
+   "regenbogenforelle",
+   "rotauge",
+   "rapfen",
+   "schleie",
+   "wels",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte Leitha I Erwachsene",
+    "euro": 265
+   },
+   {
+    "art": "Jahreskarte Leitha I Jugendliche",
+    "euro": 132
+   }
+  ],
+  "kartenverkauf": "VÖAFV, Verbandssekretariat Wien, Lenaugasse 14, 1080 Wien",
+  "bewirtschafter": "VÖAFV (betreuender Verein Leitha 7)",
+  "abschnitt": "Leitha I, Leithakanal bei Bruck",
+  "hinweis": "Arten laut Revierseite für das gesamte Leitha-Revier. Von der Gemeindegrenze Wilfleinsdorf/Bruck bis zur Tompamühle nur linksufrig. Vor Ort die Reviertafeln beachten.",
+  "beschreibung": "Kanalarm der Leitha bei Bruck, Teil des Reviers Leitha I.",
+  "url": "https://www.fischundwasser.at/reviere/leitha-i-und-ii/",
+  "quelle": "fischundwasser.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Revierseite Leitha AI/7: Leithakanal (Alte Leitha) zwischen der Gemeindegrenze Wilfleinsdorf/Bruck und dem E-Werk Bruck"
+ },
+ {
+  "osm_id": "w835819844",
+  "name": "Donau",
+  "bezirk": "Urfahr-Umgebung",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "hecht",
+   "zander",
+   "huchen",
+   "bachforelle",
+   "regenbogenforelle",
+   "bachsaibling",
+   "aesche",
+   "brachse",
+   "schleie",
+   "barbe",
+   "rapfen"
+  ],
+  "preise": [
+   {
+    "art": "10-Tage-Lizenz",
+    "euro": 90
+   },
+   {
+    "art": "20-Tage-Lizenz",
+    "euro": 135
+   },
+   {
+    "art": "60-Tage-Lizenz",
+    "euro": 270
+   },
+   {
+    "art": "Raubfischlizenz (Zusatz)",
+    "euro": 110
+   }
+  ],
+  "kartenverkauf": "OÖ. Landes-Fischereiverein, Mozartstraße 50, 4020 Linz (auch online)",
+  "bewirtschafter": "OÖ. Landes-Fischereiverein",
+  "abschnitt": "Ottensheim II, linkes Ufer Rodlmündung bis Dürnberg",
+  "hinweis": "Bestand laut Verein „alle Donaufische“; die Arten stammen aus den Entnahme- und Mindestmaßregeln dieses Reviers. Raubfischangeln 1.2. bis 31.5. verboten.",
+  "beschreibung": "Donaustrecke bei Ottensheim mit Altarm, rund 2 km.",
+  "url": "https://www.landesfischereiverein.at/gewasser/donau/donau-ottensheim-ii/",
+  "quelle": "landesfischereiverein.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Revier Donau Ottensheim II: linkes Ufer von der Rodlmündung bis zur Bahnhaltestelle Dürnberg samt Altarm"
  },
  {
   "osm_id": "w159153360",
@@ -147,46 +239,39 @@
   "beleg_ort": "Streckenplan von Intersport Pirchner (https://www.rauris-auszeit.at/images/downloads/fischen_streckenplan_2020.pdf) zeigt die Strecken A bis D im Hüttwinkltal in Rauris; Verkauf laut https://rauriserache.at/ nur bei Intersport Pirchner"
  },
  {
-  "osm_id": "w30143735",
-  "name": "Leithakanal",
-  "bezirk": "Neusiedl am See",
+  "osm_id": "w246273940",
+  "name": "Etrachbach",
+  "bezirk": "Murau",
   "status": "geprueft",
   "fischarten": [
-   "aalrutte",
-   "aitel",
    "bachforelle",
-   "barbe",
-   "flussbarsch",
-   "brachse",
-   "hecht",
-   "karpfen",
-   "laube",
-   "nase",
    "regenbogenforelle",
-   "rotauge",
-   "rapfen",
-   "schleie",
-   "wels",
-   "zander"
+   "seesaibling",
+   "bachsaibling",
+   "koppe"
   ],
   "preise": [
    {
-    "art": "Jahreskarte Leitha I Erwachsene",
-    "euro": 265
+    "art": "Tageskarte Hausgäste",
+    "euro": 20
    },
    {
-    "art": "Jahreskarte Leitha I Jugendliche",
-    "euro": 132
+    "art": "Tageskarte Besucher",
+    "euro": 30
+   },
+   {
+    "art": "Wochenkarte Hausgäste",
+    "euro": 100
    }
   ],
-  "kartenverkauf": "VÖAFV, Verbandssekretariat Wien, Lenaugasse 14, 1080 Wien",
-  "bewirtschafter": "VÖAFV (betreuender Verein Leitha 7)",
-  "abschnitt": "Leitha I, Leithakanal bei Bruck",
-  "hinweis": "Arten laut Revierseite für das gesamte Leitha-Revier. Von der Gemeindegrenze Wilfleinsdorf/Bruck bis zur Tompamühle nur linksufrig. Vor Ort die Reviertafeln beachten.",
-  "beschreibung": "Kanalarm der Leitha bei Bruck, Teil des Reviers Leitha I.",
-  "url": "https://www.fischundwasser.at/reviere/leitha-i-und-ii/",
-  "quelle": "fischundwasser.at",
+  "kartenverkauf": "Landhaus Etrachsee, Krakauebene 18, 8854 Krakau, Tel. +43 3535 8377",
+  "bewirtschafter": "Landhaus Etrachsee",
+  "abschnitt": "Seeauslauf abwärts ca. 4 km",
+  "hinweis": "Befischbar vom Seeauslauf rund 4 km bergab und am linken Arm rund 2 km bergauf. Nur Fliege mit Schonhaken, keine Entnahme. Artenangabe für das gemeinsame Fischwasser.",
+  "beschreibung": "Bergbach im Krakautal, gehört zum Fischwasser des Etrachsees.",
+  "url": "https://etrachsee.at/aktivitaeten",
+  "quelle": "etrachsee.at",
   "stand": "abgerufen 12/2026",
-  "beleg_ort": "Revierseite Leitha AI/7: Leithakanal (Alte Leitha) zwischen der Gemeindegrenze Wilfleinsdorf/Bruck und dem E-Werk Bruck"
+  "beleg_ort": "etrachsee.at und steiermark.com-Folder (https://www.steiermark.com/download/asset?id=2900860): Etrachsee und Etrachbach in Krakau (Murau)"
  }
 ]

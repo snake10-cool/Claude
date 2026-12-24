@@ -1,0 +1,253 @@
+[
+ {
+  "osm_id": "w30242908",
+  "name": "Meng",
+  "bezirk": "Bludenz",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 40
+   }
+  ],
+  "kartenverkauf": "OMV Tankstelle, Bundesstraße 77, Nenzing; Alpengasthof Gamperdona, Nenzinger Himmel",
+  "bewirtschafter": "Fischereiverein Nenzing",
+  "abschnitt": "Gamperdonatal",
+  "hinweis": "Saison 2026: 1.6. bis 30.9. Keine Fischerprüfung nötig, ab 14 Jahren. Nur ein Haken ohne Widerhaken, höchstens 4 Fische.",
+  "beschreibung": "Naturbelassener Bergbach im Gamperdonatal mit wild reproduzierenden Bachforellen, vor allem für die Fliegenfischerei.",
+  "url": "https://www.fischereiverein-nenzing.at/mengbach; https://www.fischereiverein-nenzing.at/tageskarten",
+  "quelle": "fischereiverein-nenzing.at",
+  "stand": "2026",
+  "beleg_ort": "Verein nennt den Mengbach im Gamperdonatal, Nenzinger Himmel, 6710 Nenzing."
+ },
+ {
+  "osm_id": "r1576093",
+  "name": "Galinasee",
+  "bezirk": "Bludenz",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "regenbogenforelle",
+   "seesaibling",
+   "schleie",
+   "karpfen",
+   "zander",
+   "flussbarsch"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 25
+   }
+  ],
+  "kartenverkauf": "Bäckerei Hosp und OMV Tankstelle in Nenzing; Angelfachmarkt Feldkirch in Rankweil; PROFISCH Angelsport in Mäder",
+  "bewirtschafter": "Fischereiverein Nenzing",
+  "abschnitt": "",
+  "hinweis": "Saison 2026: 2.3. bis 13.9. Amtlich anerkannte Fischerprüfung nötig. Höchstens 4 Fische am Tag, davon je nur 1 Karpfen und 1 Zander.",
+  "beschreibung": "Hauptgewässer des Fischereivereins Nenzing, ein Bergsee mit Salmoniden, Karpfen und Zander.",
+  "url": "https://www.fischereiverein-nenzing.at/galinasee; https://www.fischereiverein-nenzing.at/tageskarten",
+  "quelle": "fischereiverein-nenzing.at",
+  "stand": "2026",
+  "beleg_ort": "Verein: Galinasee, Galinaveg, 6710 Nenzing."
+ },
+ {
+  "osm_id": "w6060122",
+  "name": "Nachbauersee",
+  "bezirk": "Bludenz",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "schleie",
+   "brachse",
+   "hecht",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 30
+   }
+  ],
+  "kartenverkauf": "Keckeis Jagd & Fischerei (Bludenz); Konditorei Hosp (Nenzing, Frastanz); Angelfachmarkt (Feldkirch); PROFISCH Angelsport (Mäder)",
+  "bewirtschafter": "Fischereiverein Blumenegg-Thüringen",
+  "abschnitt": "Revier 95, Nachbauersee West",
+  "hinweis": "Begrenzte Zahl an Tageskarten ab 1.4.2027, nur mit Lichtbildausweis. Daneben Forellen und Saiblinge ohne genaue Art. Zander laut Fangstatistik des Vereins.",
+  "beschreibung": "Renaturierte ehemalige Kiesgrube in Beschling am Walgauradweg.",
+  "url": "https://fischereiverein-blumenegg.at/revier/karten/; https://fischereiverein-blumenegg.at/fangstatistik/; https://fischereiverein-blumenegg.at/revier/",
+  "quelle": "fischereiverein-blumenegg.at",
+  "stand": "2027",
+  "beleg_ort": "Verein: Nachbauersee West in Nenzing (Beschling), Revier 95."
+ },
+ {
+  "osm_id": "w373927870",
+  "name": "Ill",
+  "bezirk": "Bludenz",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "seeforelle",
+   "regenbogenforelle",
+   "aesche",
+   "koppe"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 30
+   }
+  ],
+  "kartenverkauf": "Keckeis Jagd und Fischerei, Werdenbergerstraße 2, Bludenz",
+  "bewirtschafter": "Fischereiverein Bludenz",
+  "abschnitt": "Einmündung der Alfenz bis Einmündung der Meng in Nenzing (13 km)",
+  "hinweis": "Tageskarte nur mit Angelfischerprüfung. Gilt nur für die Strecke des FV Bludenz; die Montafoner Ill hat einen anderen Verein. Preis von einer undatierten Seite.",
+  "beschreibung": "Die Ill zwischen Bludenz und Nenzing, größtes Gewässer des Fischereivereins Bludenz.",
+  "url": "https://www.fv-bludenz.at/gewaesser/ill/; https://www.fv-bludenz.at/fischerkarten/",
+  "quelle": "fv-bludenz.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Verein beschreibt das Revier von der Alfenzmündung bis zur Mengmündung in Nenzing (Bezirk Bludenz)."
+ },
+ {
+  "osm_id": "w133190036",
+  "name": "Marulbach",
+  "bezirk": "Bludenz",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 33
+   }
+  ],
+  "kartenverkauf": "Tourismusbüro Raggal; Walserklause Marul",
+  "bewirtschafter": "Fischereiverein Raggal-Marulbach",
+  "abschnitt": "Lutzspeicher Raggal bis zur Schlucht bei der unteren Novabrücke",
+  "hinweis": "Saison 1.6. bis 30.9., höchstens 6 Bachforellen je Tageskarte.",
+  "beschreibung": "Gebirgsbach im Marultal bei Raggal im Großen Walsertal.",
+  "url": "https://www.raggal.at/Fischereiverein_Raggal_Marulbach",
+  "quelle": "raggal.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Gemeinde Raggal nennt den Marulbach vom Lutzspeicher Raggal bis Gebiet Hof."
+ },
+ {
+  "osm_id": "r1698305",
+  "name": "Badesee (Baggersee)",
+  "bezirk": "Landeck",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte See, Externe",
+    "euro": 40
+   }
+  ],
+  "kartenverkauf": "Online-Reservierung beim Fischerclub Ried",
+  "bewirtschafter": "Fischerclub Ried im Oberinntal",
+  "abschnitt": "",
+  "hinweis": "Fischen nur außerhalb der Badezeiten; Karpfen müssen zurückgesetzt werden. Laut Quelle auch Forellen und Saiblinge ohne genaue Art.",
+  "beschreibung": "Kleiner Badesee von etwa 1 ha in Ried im Oberinntal.",
+  "url": "https://www.aktiv-camping.at/de/sport/fischen.html; https://fischerclub-ried.com/kartenreservierung-innrevier-6004/; https://www.tiroler-oberland.com/en/Your-Tyrolean-Oberland/A-Z-Tyrolean-Oberland/Fishing-bathing-lake-Ried_i-4769",
+  "quelle": "aktiv-camping.at; fischerclub-ried.com",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Rieder Badesee, Ried im Oberinntal."
+ },
+ {
+  "osm_id": "w134784263",
+  "name": "Schnadiger Weiher",
+  "bezirk": "Landeck",
+  "status": "geprueft",
+  "fischarten": [
+   "regenbogenforelle"
+  ],
+  "preise": [],
+  "kartenverkauf": "Fischerkarte bei der Ausgabestelle in Kaunerberg (Kontakt auf der Seite des Tourismusverbands Tiroler Oberland)",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Keine öffentlichen Preise gefunden. Ausgabestelle ist kein Geschäft; vorher nachfragen.",
+  "beschreibung": "Kleiner künstlicher Weiher im Wald beim Weiler Schnadigen in Kaunerberg.",
+  "url": "https://www.aktiv-camping.at/de/sport/fischen.html; https://www.tiroler-oberland.com/en/Your-Tyrolean-Oberland/Sights/Schnadiger-Weiher-Lake_i-2912",
+  "quelle": "aktiv-camping.at; tiroler-oberland.com",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Schnadiger Weiher in Kaunerberg bei Kauns."
+ },
+ {
+  "osm_id": "w29782914",
+  "name": "Arsangsbach, Piengbach",
+  "bezirk": "Landeck",
+  "status": "geprueft",
+  "fischarten": [
+   "regenbogenforelle",
+   "bachsaibling"
+  ],
+  "preise": [],
+  "kartenverkauf": "Hotel Post oder Haus Arina, Nauders",
+  "bewirtschafter": "",
+  "abschnitt": "Piengbach im Fischgebiet Stillebach",
+  "hinweis": "Keine öffentlichen Preise gefunden.",
+  "beschreibung": "Seitenbach im Piengtal, der von den Goldseen kommt und zum Fischgebiet Stillebach gehört.",
+  "url": "https://nauders.com/en/Your-Nauders/In%20Autumn/Fischen-im-Stillebach_i-3127",
+  "quelle": "nauders.com",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Stillebach-Fischgebiet mit Piengbach vom Goldsee durch das Piengtal, Nauders."
+ },
+ {
+  "osm_id": "w195947767",
+  "name": "Kalserbach",
+  "bezirk": "Lienz",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "bachsaibling",
+   "regenbogenforelle"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 45
+   },
+   {
+    "art": "3-Tageskarte",
+    "euro": 114
+   },
+   {
+    "art": "5-Tageskarte",
+    "euro": 185
+   }
+  ],
+  "kartenverkauf": "Wanderhotel Taurerwirt, Burg 12, Kals am Großglockner",
+  "bewirtschafter": "Wanderhotel Taurerwirt und Mitpächter",
+  "abschnitt": "Hausstrecke Dorferbach/Kalserbach",
+  "hinweis": "Nur Fliege ohne Widerhaken, Catch & Release, Voranmeldung am Vortag; dazu Tiroler Gastfischerkarte (25 Euro).",
+  "beschreibung": "Gebirgsbach in Kals, Teil der 15 km langen Hausstrecke des Taurerwirts.",
+  "url": "https://www.taurerwirt.at/erlebnis/fliegenfischen.html",
+  "quelle": "taurerwirt.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Kalserbach in Kals am Großglockner zwischen 1300 und 1900 m."
+ },
+ {
+  "osm_id": "w128493919",
+  "name": "Bieltalbach, Trisanna",
+  "bezirk": "Landeck",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "bachsaibling"
+  ],
+  "preise": [],
+  "kartenverkauf": "Hotel Sabine, Galtür (Bachkarte auf Anfrage)",
+  "bewirtschafter": "",
+  "abschnitt": "Trisanna-Oberlauf in Galtür",
+  "hinweis": "Saison Anfang Juni bis Mitte Oktober, höchstens 4 Fische, ohne Widerhaken; in der Trisanna nur Fliege. Preis nur auf Anfrage.",
+  "beschreibung": "Oberlauf der Trisanna in Galtür.",
+  "url": "https://www.paznaun-ischgl.com/de/fischen-und-angeln-im-paznaun_activity_100178233",
+  "quelle": "paznaun-ischgl.com",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Tourismusverband: Trisanna entspringt in Galtür; Bachkarte für Trisanna ab Valzur und alle Bäche."
+ }
+]

@@ -274,26 +274,13 @@
    "karpfen",
    "zander"
   ],
-  "preise": [
-   {
-    "art": "Tageskarte",
-    "euro": 30
-   },
-   {
-    "art": "Tag/Nacht-Karte",
-    "euro": 50
-   },
-   {
-    "art": "Jahreskarte",
-    "euro": 330
-   }
-  ],
-  "kartenverkauf": "Ausschließlich online über Hejfish",
+  "preise": [],
+  "kartenverkauf": "",
   "bewirtschafter": "Fischereiverein Hagenberg",
   "abschnitt": "",
   "hinweis": "Angeln ganzjährig unter Beachtung der Schonzeiten. Zuordnung: Die Gemeinde nennt ihn Fischteich bzw. Hagenberger Teich (dort 1,2 ha).",
   "beschreibung": "Angelteich der Marktgemeinde Hagenberg im Mühlkreis.",
-  "url": "https://hagenberg.at/leben-in-hagenberg/orte-des-alltags/sport-und-freizeit/fischteich-hagenberg",
+  "url": "https://www.lfvooe.at/reviere-und-gewaesser/freistadt/hagenbergerteich/",
   "quelle": "hagenberg.at, lfvooe.at",
   "stand": "abgerufen 12/2026",
   "beleg_ort": "Gemeinde Hagenberg im Mühlkreis: Hagenberger Teich; LFV: Hagenbergerteich, Fischereiverein Hagenberg"
