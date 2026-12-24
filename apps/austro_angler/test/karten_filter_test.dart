@@ -71,9 +71,12 @@ void main() {
     for (final id in daten.keys) {
       final g = liste[id];
       if (g == null) continue; // durch handgepflegten Eintrag ersetzt
-      expect(g.geprueft, isTrue, reason: '$id');
-      expect(g.fischarten, isNotEmpty, reason: '$id');
+      // Teil-Infos (`gruen: false`) dürfen nie ein Häkchen bekommen.
+      final gruen = (daten[id] as Map)['gruen'] != false;
+      expect(g.geprueft, gruen, reason: '$id');
       expect(ids, containsAll(g.fischarten), reason: '$id');
+      if (!gruen) continue;
+      expect(g.fischarten, isNotEmpty, reason: '$id');
       expect(g.kartenverkauf, isNotEmpty, reason: '$id');
     }
     expect(alleGewaesser.liste.where((g) => g.geprueft).length,

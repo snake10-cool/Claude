@@ -1,0 +1,211 @@
+[
+ {
+  "osm_id": "w27446051",
+  "name": "Ossiacher See",
+  "bezirk": "Feldkirchen",
+  "status": "geprueft",
+  "fischarten": [
+   "reinanke",
+   "hecht",
+   "zander",
+   "wels",
+   "flussbarsch",
+   "karpfen",
+   "seeforelle",
+   "regenbogenforelle",
+   "aalrutte",
+   "aal",
+   "aitel",
+   "brachse",
+   "guester",
+   "karausche",
+   "laube",
+   "rotauge",
+   "rotfeder",
+   "schleie"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 28
+   },
+   {
+    "art": "Wochenkarte",
+    "euro": 125
+   },
+   {
+    "art": "14-Tage-Karte",
+    "euro": 150
+   },
+   {
+    "art": "21-Tage-Karte",
+    "euro": 200
+   },
+   {
+    "art": "Jahreskarte",
+    "euro": 250
+   },
+   {
+    "art": "Fischerboot Tag",
+    "euro": 15
+   }
+  ],
+  "kartenverkauf": "Vereinsbüro Äsche (Reitschulgasse 7, Villach); Vereinshaus Rappitsch, Ossiach; Falle Fischertreff Villach und Klagenfurt; Angelsport Freithofer, Feldkirchen; Gasthof Messner, Landskron",
+  "bewirtschafter": "Villacher Fischereiverein Äsche",
+  "abschnitt": "Nur bestimmte, mit Grenztafeln markierte Uferparzellen des Vereins",
+  "hinweis": "Die Vereinskarte gilt nicht für den ganzen See, Grenzen genau beachten. Zusätzlich Landesabgabe (8 Euro pro Woche). Jahreskarte nur mit Kärntner Jahresfischerkarte. Daneben gibt es andere Reviere, z. B. der Marktgemeinde Treffen (Ausgabe Tourist-Info Sattendorf). Karpfenfischen vom Ufer beim Vereinshaus nicht möglich.",
+  "beschreibung": "Großer Badesee bei Villach und Feldkirchen mit Raubfisch- und Renkenfischerei.",
+  "url": "https://aesche.at/wp/wissenswertes/",
+  "quelle": "aesche.at",
+  "stand": "2026",
+  "beleg_ort": "aesche.at nennt Parzellen am Ossiacher See und das Vereinshaus Rappitsch/Ossiach; Hauptfische laut aesche.at/wp/seehaus-rappitsch/, Karpfen laut Fangfotos, vollständige Artenliste laut de.wikipedia.org/wiki/Ossiacher_See"
+ },
+ {
+  "osm_id": "w27711727",
+  "name": "Vassacher See",
+  "bezirk": "Villach",
+  "status": "geprueft",
+  "fischarten": [
+   "hecht",
+   "wels",
+   "flussbarsch"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 28
+   },
+   {
+    "art": "Wochenkarte",
+    "euro": 130
+   },
+   {
+    "art": "Jahreskarte",
+    "euro": 270
+   }
+  ],
+  "kartenverkauf": "Vereinsbüro Äsche (Reitschulgasse 7, Villach); Falle Fischertreff Villach; Camping Seehof, Treffnerstraße 100, Villach",
+  "bewirtschafter": "Villacher Fischereiverein Äsche",
+  "abschnitt": "",
+  "hinweis": "Preise gelten laut Verein gemeinsam für St. Leonharder und Vassacher See. Zusätzlich Landesabgabe (8 Euro pro Woche). Artenliste nur aus Fangmeldungen 2023/2024, vermutlich unvollständig.",
+  "beschreibung": "Vereinsgewässer im Stadtgebiet von Villach, bekannt für große Hechte und Welse.",
+  "url": "https://aesche.at/wp/wissenswertes/",
+  "quelle": "aesche.at",
+  "stand": "2026",
+  "beleg_ort": "aesche.at führt den Vassacher See als Gewässer im Stadtgebiet Villach; Arten laut aesche.at/wp/kapitale-faenge-2023/ und -2024/"
+ },
+ {
+  "osm_id": "r373291",
+  "name": "Faaker See",
+  "bezirk": "Villach-Land",
+  "status": "geprueft",
+  "fischarten": [
+   "reinanke",
+   "karpfen",
+   "hecht",
+   "wels",
+   "zander",
+   "seeforelle",
+   "seesaibling"
+  ],
+  "preise": [],
+  "kartenverkauf": "Tourismusinformation Faak am See bzw. Drobollach; Campingwelt und Fischertreff Falle, Villach-Maria Gail",
+  "bewirtschafter": "Laut Bericht von 2021 u. a. Fischerverein Forelle",
+  "abschnitt": "",
+  "hinweis": "Auf den gelesenen Seiten keine Preise. Kartenstellen nennt die Tourismusregion allgemein für die Angelreviere inkl. Faaker See; vorher nachfragen. Laut Bericht 2021 wird vom eigenen Boot aus gefischt (keine öffentlichen Uferzugänge).",
+  "beschreibung": "Badesee südöstlich von Villach, Hauptfisch ist die Reinanke.",
+  "url": "https://www.visitvillach.at/de/naturerlebnis-angeln.html",
+  "quelle": "visitvillach.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "visitvillach.at nennt den Faaker See als Angelrevier der Region Villach; Arten laut de.wikipedia.org/wiki/Faaker_See und meinbezirk.at (Bericht April 2021, Seeforelle, Saibling)"
+ },
+ {
+  "osm_id": "w127599584",
+  "name": "Glan",
+  "bezirk": "Klagenfurt am Wörthersee",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "barbe",
+   "aesche"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte Glan",
+    "euro": 10
+   },
+   {
+    "art": "Saisonbeitrag",
+    "euro": 230
+   },
+   {
+    "art": "Ersteinstieg",
+    "euro": 50
+   }
+  ],
+  "kartenverkauf": "Tageskarten ab 1.5.: Kärntner Jagdstuben (Bahnhofstraße 26, Klagenfurt), OMV-Tankstelle (Keutschacher Straße 135, Viktring), Fischertreff Falle (Völkermarkter Straße 144, Klagenfurt)",
+  "bewirtschafter": "Sportgemeinschaft Magistrat Klagenfurt, Sektion Fischen",
+  "abschnitt": "Pischeldorfer Straße bis Glanspitz (Gurnitz)",
+  "hinweis": "Saison 2026. Kärntner Jahresfischerkarte für die Vereinskarte nötig; neue Gastfischer bekommen 2026 keine Jahreskarte. Artenliste unvollständig (laut Wasserverband Glan bis zu 20 Arten).",
+  "beschreibung": "Flussstrecke der Glan bei Klagenfurt mit Tageskarten.",
+  "url": "https://sgfischerei-klagenfurt.at/",
+  "quelle": "sgfischerei-klagenfurt.at",
+  "stand": "2026",
+  "beleg_ort": "Verein nennt die Strecke Pischeldorfer Straße bis Glanspitz (Gurnitz); Arten laut meinbezirk.at/klagenfurt/c-lokales/algenplage-sorgt-fuer-viel-unmut_a8636445 (Mai 2026, Glan in Klagenfurt)"
+ },
+ {
+  "osm_id": "w225100745",
+  "name": "Glan",
+  "bezirk": "Klagenfurt-Land",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "barbe",
+   "aesche"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte Glan",
+    "euro": 10
+   },
+   {
+    "art": "Saisonbeitrag",
+    "euro": 230
+   },
+   {
+    "art": "Ersteinstieg",
+    "euro": 50
+   }
+  ],
+  "kartenverkauf": "Tageskarten ab 1.5.: Kärntner Jagdstuben (Bahnhofstraße 26, Klagenfurt), OMV-Tankstelle (Keutschacher Straße 135, Viktring), Fischertreff Falle (Völkermarkter Straße 144, Klagenfurt)",
+  "bewirtschafter": "Sportgemeinschaft Magistrat Klagenfurt, Sektion Fischen",
+  "abschnitt": "Pischeldorfer Straße (Klagenfurt) bis Glanspitz (Gurnitz, Gemeinde Ebenthal)",
+  "hinweis": "Saison 2026. Kärntner Jahresfischerkarte für die Vereinskarte nötig; neue Gastfischer bekommen 2026 keine Jahreskarte. Artenliste unvollständig (laut Wasserverband Glan bis zu 20 Arten).",
+  "beschreibung": "Flussstrecke der Glan bei Klagenfurt mit Tageskarten.",
+  "url": "https://sgfischerei-klagenfurt.at/",
+  "quelle": "sgfischerei-klagenfurt.at",
+  "stand": "2026",
+  "beleg_ort": "Verein nennt die Strecke Pischeldorfer Straße bis Glanspitz (Gurnitz); Arten laut meinbezirk.at/klagenfurt/c-lokales/algenplage-sorgt-fuer-viel-unmut_a8636445 (Mai 2026, Glan in Klagenfurt)"
+ },
+ {
+  "osm_id": "r2896390",
+  "name": "Völkermarkter Stausee",
+  "bezirk": "Völkermarkt",
+  "status": "geprueft",
+  "fischarten": [
+   "zander",
+   "karpfen",
+   "regenbogenforelle"
+  ],
+  "preise": [],
+  "kartenverkauf": "Rechtes (südliches) Ufer: Miki's Angelshop, Völkermarkt; linkes (nördliches) Ufer: Kommunalgesellschaft Völkermarkt GmbH",
+  "bewirtschafter": "Mehrere Fischereiberechtigte, u. a. Stadtgemeinde Völkermarkt",
+  "abschnitt": "Je nach Ufer und Revier eigene Karten",
+  "hinweis": "Der Drau-Stausee ist in mehrere Reviere geteilt, Grenzen beim Verkäufer erfragen. Auf den gelesenen Seiten keine Preise. Besatzberichte von etwa 2018/2019, Artenliste unvollständig.",
+  "beschreibung": "Großer Drau-Stausee bei Völkermarkt, bekannt für Zander- und Karpfenbesatz.",
+  "url": "https://kanzian.at/Info_Service/Informationen/Fischen_am_Klopeiner_See",
+  "quelle": "kanzian.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Gemeindeseite St. Kanzian nennt Kartenstellen für die Drau bei Völkermarkt; Arten laut meinbezirk.at (6.500 Zander, Karpfenbesatz, Forellen im Revier Stadtgemeinde Völkermarkt)"
+ }
+]
