@@ -1,0 +1,636 @@
+[
+ {
+  "osm_id": "w32015117",
+  "name": "Unterer Bockhartsee",
+  "bezirk": "St. Johann im Pongau",
+  "status": "geprueft",
+  "fischarten": [
+   "regenbogenforelle",
+   "bachforelle",
+   "seeforelle",
+   "bachsaibling",
+   "seesaibling"
+  ],
+  "preise": [],
+  "kartenverkauf": "Nur über den Fischerverein Gastein: Tageskarten nur für Vereinsmitglieder, Gäste nur über ein Mitglied mit Jahreskarte",
+  "bewirtschafter": "Fischerverein Gastein, Bad Hofgastein",
+  "abschnitt": "",
+  "hinweis": "Keine öffentlichen Preise. Gäste müssen von einem Jahreskarteninhaber begleitet werden. Keine Fischerei vom 31. Oktober bis 1. Mai.",
+  "beschreibung": "Hochgebirgsspeicher in Sportgastein mit mehreren Forellen- und Saiblingsarten.",
+  "url": "https://www.fischerverein-gastein.at/unterer-bockhartsee.html",
+  "quelle": "fischerverein-gastein.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Vereinsseite: Speichersee in Sportgastein, Gemeindegebiet Bad Gastein, ca. 1850 m."
+ },
+ {
+  "osm_id": "w32015120",
+  "name": "Oberer Bockhartsee",
+  "bezirk": "St. Johann im Pongau",
+  "status": "geprueft",
+  "fischarten": [
+   "bachsaibling"
+  ],
+  "preise": [],
+  "kartenverkauf": "Keine Tageskarten: nur Jahreskarten für Mitglieder des Fischervereins Gastein",
+  "bewirtschafter": "Fischerverein Gastein, Bad Hofgastein",
+  "abschnitt": "",
+  "hinweis": "Keine Gastkarten und keine öffentlichen Preise. Befischbar nur etwa Juni bis September.",
+  "beschreibung": "Kleiner Bergsee mit Bachsaiblingen über Sportgastein.",
+  "url": "https://www.fischerverein-gastein.at/oberer-bockhartsee.html",
+  "quelle": "fischerverein-gastein.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Vereinsseite: ca. 2070 m am Rand des Nationalparks Hohe Tauern, an der Grenze zum Raurisertal; vom Verein zusammen mit dem Unteren Bockhartsee gepachtet."
+ },
+ {
+  "osm_id": null,
+  "name": "Gasteiner Badesee",
+  "bezirk": "St. Johann im Pongau",
+  "status": "offen",
+  "fischarten": [
+   "regenbogenforelle",
+   "karpfen",
+   "schleie",
+   "zander",
+   "rotfeder",
+   "rotauge"
+  ],
+  "preise": [],
+  "kartenverkauf": "Nur über den Fischerverein Gastein (Mitglieder; Gäste in Begleitung eines Jahreskarteninhabers)",
+  "bewirtschafter": "Fischerverein Gastein, Bad Hofgastein",
+  "abschnitt": "",
+  "hinweis": "Alles belegt, aber kein Eintrag in der Kandidatenliste und keine Koordinaten.",
+  "beschreibung": "Künstlicher Badesee mit Karpfen, Zandern, Schleien und Forellen.",
+  "url": "https://www.fischerverein-gastein.at/gasteiner-badesee.html",
+  "quelle": "fischerverein-gastein.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Verein: Gasteiner Badesee zwischen Bad Gastein und Bad Hofgastein, ca. 2,3 ha."
+ },
+ {
+  "osm_id": "w10193634",
+  "name": "Autobahnsee Viehhausen",
+  "bezirk": "Salzburg-Umgebung",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "zander",
+   "hecht",
+   "schleie",
+   "graskarpfen",
+   "wels",
+   "brachse",
+   "aal"
+  ],
+  "preise": [
+   {
+    "art": "Tageslizenz",
+    "euro": 33
+   },
+   {
+    "art": "Jahreslizenz inkl. Nachtfischen",
+    "euro": 320
+   },
+   {
+    "art": "Jugend-Jahreslizenz",
+    "euro": 130
+   }
+  ],
+  "kartenverkauf": "BW-Putz (Hallein), Fisherman`s Partner (Seekirchen), Nordfishing77 und Angelcentrum Salzburg (Stadt Salzburg), Hotel Königsgut (Wals)",
+  "bewirtschafter": "HSV Wals, Sektion Sportfischen",
+  "abschnitt": "",
+  "hinweis": "Preise laut Vereinsseite https://www.hsvfischen.at/fischereilizenzen/fischerkarten-2/. 2026 laut Verbandszeitung sehr niedriger Wasserstand (früherer Eintrag), vor dem Besuch nachfragen.",
+  "beschreibung": "Vom Grundwasser gespeister Moorsee mit rund 7 ha.",
+  "url": "https://www.hsvfischen.at/gewaesser/autobahnsee/",
+  "quelle": "hsvfischen.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Vereinsseite: Autobahnsee Gois/Viehhausen (Gemeinde Wals-Siezenheim)."
+ },
+ {
+  "osm_id": "w26950867",
+  "name": "Bürmooser See",
+  "bezirk": "Salzburg-Umgebung",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "hecht",
+   "zander",
+   "schleie",
+   "rotfeder",
+   "graskarpfen",
+   "brachse",
+   "flussbarsch"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte Mitglieder",
+    "euro": 10
+   },
+   {
+    "art": "Tageskarte Nichtmitglieder mit Wohnsitz Bürmoos (mit Jahresfischerkarte)",
+    "euro": 20
+   },
+   {
+    "art": "Jahreskarte Mitglieder",
+    "euro": 95
+   },
+   {
+    "art": "Halbjahreskarte Mitglieder",
+    "euro": 75
+   }
+  ],
+  "kartenverkauf": "Fischerverein Bürmoos; Tageskarten für Nichtmitglieder nur an Personen mit Hauptwohnsitz in Bürmoos (1. Mai bis 30. September)",
+  "bewirtschafter": "Fischerverein Bürmoos",
+  "abschnitt": "",
+  "hinweis": "Für Auswärtige ohne Mitgliedschaft keine Karte. Forellen werden beim Tagesausfang genannt, ohne Art. Preise: https://www.fischerverein-buermoos.at/angellizenzen/",
+  "beschreibung": "Vereinssee in Bürmoos mit Karpfen, Raubfischen und Friedfischen.",
+  "url": "https://www.fischerverein-buermoos.at/bestimmungen/",
+  "quelle": "fischerverein-buermoos.at",
+  "stand": "2026",
+  "beleg_ort": "Vereinsbestimmungen für den Bürmooser See."
+ },
+ {
+  "osm_id": "w159073370",
+  "name": "Großarler Ache",
+  "bezirk": "St. Johann im Pongau",
+  "status": "offen",
+  "fischarten": [
+   "bachforelle",
+   "aesche",
+   "bachsaibling",
+   "seesaibling",
+   "seeforelle"
+  ],
+  "preise": [],
+  "kartenverkauf": "Vermutlich Tourismusverband Großarltal (für die Strecken A/B nennt die Seite keine Verkaufsstelle ausdrücklich); Lizenz nur mit Gästekarte des Großarltals",
+  "bewirtschafter": "",
+  "abschnitt": "Bereich A und B (Großarl bis Talschluss)",
+  "hinweis": "Fliege mit Schonhaken, alles zurücksetzen, 1. Mai bis 30. September. Preise für A/B nicht angegeben. Nur Verkaufsstelle und Bewirtschafter fehlen. Seesaibling, Seeforelle nur im Bereich B (inkl. Ötzlsee).",
+  "beschreibung": "Fliegenwasser der Großarler Ache bis zum Talschluss.",
+  "url": "https://www.grossarltal.info/de/sommer/sport-freizeit/fischen-und-angeln.html",
+  "quelle": "grossarltal.info",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "TVB Großarltal: Bereich A Großarl bis Hüttschlag (ca. 8 km), Bereich B Hüttschlag bis Talschluss (ca. 17 km) samt Ötzlsee."
+ },
+ {
+  "osm_id": "w53805139",
+  "name": "Großarler Ache",
+  "bezirk": "St. Johann im Pongau",
+  "status": "offen",
+  "fischarten": [
+   "bachforelle",
+   "regenbogenforelle"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte (zzgl. 10 € Landesabgabe)",
+    "euro": 28
+   }
+  ],
+  "kartenverkauf": "Tourismusverband Großarltal",
+  "bewirtschafter": "Energie AG (Fischwasser laut Tourismusverband)",
+  "abschnitt": "Aubrücke bis Salzachmündung",
+  "hinweis": "Aktuelle Seite nennt nur „3 Salmoniden“, keine Arten; die Fischarten stammen aus einem alten Infoblatt (ca. 2005, https://www.hotel-sonnblick.at/media/sommersport_im_salzburgerland.pdf). 1. April bis 30. September, 1 Rute mit Schonhaken.",
+  "beschreibung": "Großarler Ache im Unterlauf samt Liechtensteinklamm.",
+  "url": "https://www.grossarltal.info/de/sommer/sport-freizeit/fischen-und-angeln.html",
+  "quelle": "grossarltal.info",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "TVB Großarltal: Energie-AG-Wasser von der Aubrücke bis zur Salzachmündung bei St. Johann."
+ },
+ {
+  "osm_id": "w122960572",
+  "name": "Großarer Ache",
+  "bezirk": "St. Johann im Pongau",
+  "status": "offen",
+  "fischarten": [
+   "bachforelle",
+   "regenbogenforelle"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte (zzgl. 10 € Landesabgabe)",
+    "euro": 28
+   }
+  ],
+  "kartenverkauf": "Tourismusverband Großarltal",
+  "bewirtschafter": "Energie AG (Fischwasser laut Tourismusverband)",
+  "abschnitt": "Aubrücke bis Salzachmündung",
+  "hinweis": "Aktuelle Seite nennt nur „3 Salmoniden“, keine Arten; die Fischarten stammen aus einem alten Infoblatt (ca. 2005, https://www.hotel-sonnblick.at/media/sommersport_im_salzburgerland.pdf). 1. April bis 30. September, 1 Rute mit Schonhaken.",
+  "beschreibung": "Großarler Ache im Unterlauf samt Liechtensteinklamm.",
+  "url": "https://www.grossarltal.info/de/sommer/sport-freizeit/fischen-und-angeln.html",
+  "quelle": "grossarltal.info",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "TVB Großarltal: Energie-AG-Wasser von der Aubrücke bis zur Salzachmündung bei St. Johann."
+ },
+ {
+  "osm_id": "w126213385",
+  "name": "Hüttwinklache",
+  "bezirk": "Zell am See",
+  "status": "offen",
+  "fischarten": [
+   "bachforelle",
+   "regenbogenforelle"
+  ],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Rund 45 km Fischwassernetz, auch Saiblinge ohne Artangabe. Verkaufsstelle, Bewirtschafter und Preise fehlen.",
+  "beschreibung": "Gebirgswasser im Raurisertal.",
+  "url": "https://www.nationalpark.at/en/holiday/summer/sport-action/fishing",
+  "quelle": "nationalpark.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Nationalpark Hohe Tauern: Rauriser, Hüttwinkl- und Seidlwinklache samt Zubringern im Raurisertal."
+ },
+ {
+  "osm_id": "w27633623",
+  "name": "Seidlwinklache",
+  "bezirk": "Zell am See",
+  "status": "offen",
+  "fischarten": [
+   "bachforelle",
+   "regenbogenforelle"
+  ],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Rund 45 km Fischwassernetz, auch Saiblinge ohne Artangabe. Verkaufsstelle, Bewirtschafter und Preise fehlen.",
+  "beschreibung": "Gebirgswasser im Raurisertal.",
+  "url": "https://www.nationalpark.at/en/holiday/summer/sport-action/fishing",
+  "quelle": "nationalpark.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Nationalpark Hohe Tauern: Rauriser, Hüttwinkl- und Seidlwinklache samt Zubringern im Raurisertal."
+ },
+ {
+  "osm_id": "w27633626",
+  "name": "Rauriser Ache",
+  "bezirk": "Zell am See",
+  "status": "offen",
+  "fischarten": [
+   "bachforelle",
+   "regenbogenforelle"
+  ],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Rund 45 km Fischwassernetz, auch Saiblinge ohne Artangabe. Verkaufsstelle, Bewirtschafter und Preise fehlen.",
+  "beschreibung": "Gebirgswasser im Raurisertal.",
+  "url": "https://www.nationalpark.at/en/holiday/summer/sport-action/fishing",
+  "quelle": "nationalpark.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Nationalpark Hohe Tauern: Rauriser, Hüttwinkl- und Seidlwinklache samt Zubringern im Raurisertal."
+ },
+ {
+  "osm_id": "w65648303",
+  "name": "Rauriser Ache",
+  "bezirk": "Zell am See",
+  "status": "offen",
+  "fischarten": [
+   "bachforelle",
+   "regenbogenforelle"
+  ],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Rund 45 km Fischwassernetz, auch Saiblinge ohne Artangabe. Verkaufsstelle, Bewirtschafter und Preise fehlen.",
+  "beschreibung": "Gebirgswasser im Raurisertal.",
+  "url": "https://www.nationalpark.at/en/holiday/summer/sport-action/fishing",
+  "quelle": "nationalpark.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Nationalpark Hohe Tauern: Rauriser, Hüttwinkl- und Seidlwinklache samt Zubringern im Raurisertal."
+ },
+ {
+  "osm_id": "w3868902",
+  "name": "Tappenkarsee",
+  "bezirk": "St. Johann im Pongau",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "Gasthof Jägersee, Kleinarl (Tageskarten)",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Saiblinge nur ohne Artangabe belegt (altes Infoblatt https://www.hotel-sonnblick.at/media/sommersport_im_salzburgerland.pdf). Kein aktueller Preis gelesen.",
+  "beschreibung": "Großer Gebirgssee im Talschluss von Kleinarl.",
+  "url": "https://www.wagrain-kleinarl.at/de/infrastruktur/kleinarl-angeln-tappenkarsee.html",
+  "quelle": "wagrain-kleinarl.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Tourismusverband Wagrain-Kleinarl: Angeln am Tappenkarsee."
+ },
+ {
+  "osm_id": "w25941335",
+  "name": "Jägersee",
+  "bezirk": "St. Johann im Pongau",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "Privater Jagd- und Fischereibetrieb am See",
+  "abschnitt": "",
+  "hinweis": "Forellen und Saiblinge ohne Artangabe; keine Verkaufsstelle belegt.",
+  "beschreibung": "Aufgestauter See mit Forellen und Saiblingen.",
+  "url": "https://www.meinbezirk.at/pongau/c-lokales/der-jaegersee-ein-wahrzeichen-kleinarls_a1696542",
+  "quelle": "meinbezirk.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "meinbezirk: Jägersee im Talschluss von Kleinarl, 1099 m."
+ },
+ {
+  "osm_id": "w253451420",
+  "name": "Wagrainer Ache",
+  "bezirk": "St. Johann im Pongau",
+  "status": "offen",
+  "fischarten": [
+   "bachforelle",
+   "aesche"
+  ],
+  "preise": [],
+  "kartenverkauf": "Wagrain-Kleinarl Tourismus (Tageskarten)",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Aktuelle Seite nennt Forellen und Saiblinge ohne Art; Bachforelle und Äsche aus altem Infoblatt (ca. 2005, hotel-sonnblick.at). Kein aktueller Preis gelesen.",
+  "beschreibung": "Gebirgsbach durch Wagrain mit Forellen und Saiblingen.",
+  "url": "https://www.wagrain-kleinarl.at/en/infrastructure/wagrain-fishing-wagrainer-ache.html",
+  "quelle": "wagrain-kleinarl.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Tourismusverband: Wagrainer Ache in Wagrain."
+ },
+ {
+  "osm_id": "w298099909",
+  "name": "Kleinarler Ache",
+  "bezirk": "St. Johann im Pongau",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "Rezeption Club Robinson Amadé, Kleinarl",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Veraltete Quelle (Angaben ca. 2005): Verkaufsstelle und Regeln vor Ort prüfen; alte Preise weggelassen. ",
+  "beschreibung": "Bach im Kleinarltal.",
+  "url": "https://www.hotel-sonnblick.at/media/sommersport_im_salzburgerland.pdf",
+  "quelle": "hotel-sonnblick.at (Infoblatt SalzburgerLand)",
+  "stand": "ca. 2005",
+  "beleg_ort": "Infoblatt, Abschnitt Kleinarl: Kleinarler Ache."
+ },
+ {
+  "osm_id": "w130804327",
+  "name": "Urslau",
+  "bezirk": "Zell am See",
+  "status": "offen",
+  "fischarten": [
+   "bachforelle",
+   "regenbogenforelle"
+  ],
+  "preise": [],
+  "kartenverkauf": "Damals Tourismusverband Maria Alm",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Veraltete Quelle (Angaben ca. 2005): Verkaufsstelle und Regeln vor Ort prüfen; alte Preise weggelassen. ",
+  "beschreibung": "Gebirgsbach von Maria Alm nach Saalfelden.",
+  "url": "https://www.hotel-sonnblick.at/media/sommersport_im_salzburgerland.pdf",
+  "quelle": "hotel-sonnblick.at (Infoblatt SalzburgerLand)",
+  "stand": "ca. 2005",
+  "beleg_ort": "Infoblatt, Abschnitt Maria Alm: Urslau und Jetzbach."
+ },
+ {
+  "osm_id": "w375931737",
+  "name": "Urslau Ache",
+  "bezirk": "Zell am See",
+  "status": "offen",
+  "fischarten": [
+   "bachforelle",
+   "regenbogenforelle"
+  ],
+  "preise": [],
+  "kartenverkauf": "Damals Tourismusverband Maria Alm",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Veraltete Quelle (Angaben ca. 2005): Verkaufsstelle und Regeln vor Ort prüfen; alte Preise weggelassen. ",
+  "beschreibung": "Gebirgsbach von Maria Alm nach Saalfelden.",
+  "url": "https://www.hotel-sonnblick.at/media/sommersport_im_salzburgerland.pdf",
+  "quelle": "hotel-sonnblick.at (Infoblatt SalzburgerLand)",
+  "stand": "ca. 2005",
+  "beleg_ort": "Infoblatt, Abschnitt Maria Alm: Urslau und Jetzbach."
+ },
+ {
+  "osm_id": "w26300995",
+  "name": "Mandlingbach",
+  "bezirk": "St. Johann im Pongau",
+  "status": "offen",
+  "fischarten": [
+   "bachforelle",
+   "regenbogenforelle"
+  ],
+  "preise": [],
+  "kartenverkauf": "Damals Hotel Hubertus, Filzmoos",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Veraltete Quelle (Angaben ca. 2005): Verkaufsstelle und Regeln vor Ort prüfen; alte Preise weggelassen. Nur Fliege, Catch and Release; auch Saiblinge ohne Artangabe. Welcher Mandlingbach gemeint ist, ist offen.",
+  "beschreibung": "Fliegenwasser bei Filzmoos.",
+  "url": "https://www.hotel-sonnblick.at/media/sommersport_im_salzburgerland.pdf",
+  "quelle": "hotel-sonnblick.at (Infoblatt SalzburgerLand)",
+  "stand": "ca. 2005",
+  "beleg_ort": "Infoblatt, Abschnitt Filzmoos: Fritzbach und Mandlingbäche."
+ },
+ {
+  "osm_id": "w131966987",
+  "name": "Warme Mandling",
+  "bezirk": "St. Johann im Pongau",
+  "status": "offen",
+  "fischarten": [
+   "bachforelle",
+   "regenbogenforelle"
+  ],
+  "preise": [],
+  "kartenverkauf": "Damals Hotel Hubertus, Filzmoos",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Veraltete Quelle (Angaben ca. 2005): Verkaufsstelle und Regeln vor Ort prüfen; alte Preise weggelassen. Nur Fliege, Catch and Release; auch Saiblinge ohne Artangabe. Welcher Mandlingbach gemeint ist, ist offen.",
+  "beschreibung": "Fliegenwasser bei Filzmoos.",
+  "url": "https://www.hotel-sonnblick.at/media/sommersport_im_salzburgerland.pdf",
+  "quelle": "hotel-sonnblick.at (Infoblatt SalzburgerLand)",
+  "stand": "ca. 2005",
+  "beleg_ort": "Infoblatt, Abschnitt Filzmoos: Fritzbach und Mandlingbäche."
+ },
+ {
+  "osm_id": "w30533832",
+  "name": "Kalte Mandling",
+  "bezirk": "St. Johann im Pongau",
+  "status": "offen",
+  "fischarten": [
+   "bachforelle",
+   "regenbogenforelle"
+  ],
+  "preise": [],
+  "kartenverkauf": "Damals Hotel Hubertus, Filzmoos",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Veraltete Quelle (Angaben ca. 2005): Verkaufsstelle und Regeln vor Ort prüfen; alte Preise weggelassen. Nur Fliege, Catch and Release; auch Saiblinge ohne Artangabe. Welcher Mandlingbach gemeint ist, ist offen.",
+  "beschreibung": "Fliegenwasser bei Filzmoos.",
+  "url": "https://www.hotel-sonnblick.at/media/sommersport_im_salzburgerland.pdf",
+  "quelle": "hotel-sonnblick.at (Infoblatt SalzburgerLand)",
+  "stand": "ca. 2005",
+  "beleg_ort": "Infoblatt, Abschnitt Filzmoos: Fritzbach und Mandlingbäche."
+ },
+ {
+  "osm_id": "w141510606",
+  "name": "Forstaubach",
+  "bezirk": "St. Johann im Pongau",
+  "status": "offen",
+  "fischarten": [
+   "bachforelle",
+   "regenbogenforelle"
+  ],
+  "preise": [],
+  "kartenverkauf": "Damals Hotel Markterwirt, Altenmarkt",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Veraltete Quelle (Angaben ca. 2005): Verkaufsstelle und Regeln vor Ort prüfen; alte Preise weggelassen. Auch Saiblinge ohne Artangabe.",
+  "beschreibung": "Forellenbach im Forstautal.",
+  "url": "https://www.hotel-sonnblick.at/media/sommersport_im_salzburgerland.pdf",
+  "quelle": "hotel-sonnblick.at (Infoblatt SalzburgerLand)",
+  "stand": "ca. 2005",
+  "beleg_ort": "Infoblatt, Abschnitt Altenmarkt-Zauchensee: Forstaubach."
+ },
+ {
+  "osm_id": "w61704547",
+  "name": "Nördliche Taurach",
+  "bezirk": "St. Johann im Pongau",
+  "status": "offen",
+  "fischarten": [
+   "bachforelle",
+   "regenbogenforelle"
+  ],
+  "preise": [],
+  "kartenverkauf": "Damals Gasthof Post, Untertauern",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Veraltete Quelle (Angaben ca. 2005): Verkaufsstelle und Regeln vor Ort prüfen; alte Preise weggelassen. Auch Saiblinge ohne Artangabe.",
+  "beschreibung": "Gebirgsfluss von Untertauern nach Radstadt.",
+  "url": "https://www.hotel-sonnblick.at/media/sommersport_im_salzburgerland.pdf",
+  "quelle": "hotel-sonnblick.at (Infoblatt SalzburgerLand)",
+  "stand": "ca. 2005",
+  "beleg_ort": "Infoblatt, Abschnitt Untertauern: Taurach."
+ },
+ {
+  "osm_id": "w80878938",
+  "name": "Seewaldsee",
+  "bezirk": "Hallein",
+  "status": "offen",
+  "fischarten": [
+   "hecht",
+   "rotauge",
+   "schleie",
+   "karpfen"
+  ],
+  "preise": [],
+  "kartenverkauf": "Damals Sport Wallmann, Kuchl",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Veraltete Quelle (Angaben ca. 2005): Verkaufsstelle und Regeln vor Ort prüfen; alte Preise weggelassen. ",
+  "beschreibung": "Bergsee bei St. Koloman.",
+  "url": "https://www.hotel-sonnblick.at/media/sommersport_im_salzburgerland.pdf",
+  "quelle": "hotel-sonnblick.at (Infoblatt SalzburgerLand)",
+  "stand": "ca. 2005",
+  "beleg_ort": "Infoblatt, Abschnitt St. Koloman: Seewaldsee."
+ },
+ {
+  "osm_id": "w42320711",
+  "name": "Ausee",
+  "bezirk": "Salzburg-Umgebung",
+  "status": "offen",
+  "fischarten": [
+   "karpfen",
+   "hecht",
+   "schleie",
+   "flussbarsch",
+   "zander"
+  ],
+  "preise": [],
+  "kartenverkauf": "Damals private Verkaufsstelle vor Ort",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Veraltete Quelle (Angaben ca. 2005): Verkaufsstelle und Regeln vor Ort prüfen; alte Preise weggelassen. Auch Forellen ohne Artangabe. Die Gemeindeseite zu den Gewässern war nicht erreichbar.",
+  "beschreibung": "Angelgewässer in Weitwörth bei Nußdorf.",
+  "url": "https://www.hotel-sonnblick.at/media/sommersport_im_salzburgerland.pdf",
+  "quelle": "hotel-sonnblick.at (Infoblatt SalzburgerLand)",
+  "stand": "ca. 2005",
+  "beleg_ort": "Infoblatt, Abschnitt Nußdorf: Angelteich Ausee und Pabingersee in Weitwörth."
+ },
+ {
+  "osm_id": "w42359870",
+  "name": "Angelteich Pabingersee",
+  "bezirk": "Salzburg-Umgebung",
+  "status": "offen",
+  "fischarten": [
+   "karpfen",
+   "hecht",
+   "schleie",
+   "flussbarsch",
+   "zander"
+  ],
+  "preise": [],
+  "kartenverkauf": "Damals private Verkaufsstelle vor Ort",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Veraltete Quelle (Angaben ca. 2005): Verkaufsstelle und Regeln vor Ort prüfen; alte Preise weggelassen. Auch Forellen ohne Artangabe. Die Gemeindeseite zu den Gewässern war nicht erreichbar.",
+  "beschreibung": "Angelgewässer in Weitwörth bei Nußdorf.",
+  "url": "https://www.hotel-sonnblick.at/media/sommersport_im_salzburgerland.pdf",
+  "quelle": "hotel-sonnblick.at (Infoblatt SalzburgerLand)",
+  "stand": "ca. 2005",
+  "beleg_ort": "Infoblatt, Abschnitt Nußdorf: Angelteich Ausee und Pabingersee in Weitwörth."
+ },
+ {
+  "osm_id": "w119877485",
+  "name": "Ragginger See",
+  "bezirk": "Salzburg-Umgebung",
+  "status": "offen",
+  "fischarten": [
+   "karpfen",
+   "schleie"
+  ],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "Private Fischereiberechtigung",
+  "abschnitt": "",
+  "hinweis": "Fischteich; keine Angelkarten belegt. Quelle ist ein Beitrag über Teichmuscheln.",
+  "beschreibung": "Künstlich angelegter Fischteich nördlich der Stadt Salzburg.",
+  "url": "https://www.fischereiverband.at/public_html/SaFisch_1-2026/",
+  "quelle": "Salzburgs Fischerei 1/2026",
+  "stand": "2026",
+  "beleg_ort": "Verbandszeitung: Ragginger See, Gemeinde Elixhausen."
+ },
+ {
+  "osm_id": "w24811854",
+  "name": "Gerlos",
+  "bezirk": "Zell am See",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Keine Fischarten und keine eindeutige Verkaufsstelle für diesen Bach.",
+  "beschreibung": "Kleiner Gebirgsbach oberhalb des Speichers Durlaßboden.",
+  "url": "https://www.zillertalarena.com/en/zell/the-village/infrastructure/details/infrastructure/fishing-krimml-hochkrimml/",
+  "quelle": "zillertalarena.com",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Seite Fischen in Krimml-Hochkrimml: „Wild Gerlos“, kleiner flacher Gebirgsbach mit Gumpen."
+ },
+ {
+  "osm_id": "w105785377",
+  "name": "Oberer Landawirsee",
+  "bezirk": "Tamsweg",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "Gasthof Lacknerhof, Göriach",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Veraltet (ca. 2005): Saiblinge ohne Artangabe, Grundangel. lungau.at nennt weiterhin den Lacknerhof (früherer Eintrag).",
+  "beschreibung": "Bergsee hinten im Göriachtal.",
+  "url": "https://www.hotel-sonnblick.at/media/sommersport_im_salzburgerland.pdf",
+  "quelle": "hotel-sonnblick.at (Infoblatt SalzburgerLand)",
+  "stand": "ca. 2005",
+  "beleg_ort": "Infoblatt, Abschnitt Göriach: „Landwiersee“ (Oberer oder Unterer nicht angegeben)."
+ }
+]

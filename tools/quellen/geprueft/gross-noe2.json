@@ -1,0 +1,712 @@
+[
+ {
+  "osm_id": "w790690243",
+  "name": "Halbach",
+  "bezirk": "Lilienfeld",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "regenbogenforelle",
+   "aesche",
+   "koppe"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte (Nichtmitglieder)",
+    "euro": 200
+   },
+   {
+    "art": "Tageskarte (Mitglieder)",
+    "euro": 150
+   },
+   {
+    "art": "Jahreslizenz B I/9+10",
+    "euro": 620
+   },
+   {
+    "art": "Jahreslizenz B I/11",
+    "euro": 840
+   }
+  ],
+  "kartenverkauf": "Tageskarten exklusiv im Sportfischerzentrum Hobl-Groissmaier, Hauptstraße 27, 3171 Kleinzell (laut Verein Geschäftsschließung mit Abverkauf angekündigt, vorher anfragen); Jahreslizenzen über den SPOFI.",
+  "bewirtschafter": "SPOFI – Sportfischerverein für Wien und Niederösterreich",
+  "abschnitt": "B I/9 und B I/10: Schwarzenbachmündung bis Wehr unterhalb des Salzerbachs (ca. 14 km); B I/11: weiter bis zum Gölsenbach (8,4 km)",
+  "hinweis": "Nur Fliegenfischen. Äsche ganzjährig geschont. Koppe laut Revierbeschreibung vorkommend.",
+  "beschreibung": "Forellenbach im Bezirk Lilienfeld, in drei Fliegenfischer-Reviere geteilt.",
+  "url": "https://www.spofi.at/halbach-b-i10.html",
+  "quelle": "spofi.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Kleinzell / Halbach (Lilienfeld)"
+ },
+ {
+  "osm_id": "w168733461",
+  "name": "Ötscherbach",
+  "bezirk": "Lilienfeld",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "regenbogenforelle",
+   "bachsaibling"
+  ],
+  "preise": [
+   {
+    "art": "Wochenlizenz",
+    "euro": 150
+   },
+   {
+    "art": "Jahreslizenz",
+    "euro": 450
+   }
+  ],
+  "kartenverkauf": "SPOFI; Wochenlizenz auch ohne Mitgliedschaft.",
+  "bewirtschafter": "SPOFI – Sportfischerverein für Wien und Niederösterreich",
+  "abschnitt": "Ursprung bis Mündung in die Erlauf samt Seitenbächen (Revier Erlauf A I/7b)",
+  "hinweis": "Nur Fliegenfischen, 16.3.–31.12. Quelle nennt \"Saiblinge\" ohne Art (hier als Bachsaibling geführt); Regenbogenforelle nur vereinzelt.",
+  "beschreibung": "Kleiner Gebirgsbach im Ötschergebiet, Zubringer der Erlauf.",
+  "url": "https://www.spofi.at/erlauf-a-i7b-oetscherbach.html",
+  "quelle": "spofi.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Mitterbach / Ötscherbach"
+ },
+ {
+  "osm_id": "w70214152",
+  "name": "Fischa",
+  "bezirk": "Wiener Neustadt",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "regenbogenforelle",
+   "bachsaibling",
+   "aesche"
+  ],
+  "preise": [
+   {
+    "art": "Jahreslizenz",
+    "euro": 495
+   }
+  ],
+  "kartenverkauf": "Über den SPOFI (Jahreslizenz nur für Vereinsmitglieder); NÖ Fischerdokument nötig.",
+  "bewirtschafter": "SPOFI – Sportfischerverein für Wien und Niederösterreich",
+  "abschnitt": "Gemeindegrenze Untereggendorf–Ebenfurth bis Landegger Wasserwerk samt Kanälen (5,5 km, Revier B I/3)",
+  "hinweis": "Quelle nennt \"Saiblinge\" ohne Art. Keine Tageskarte genannt.",
+  "beschreibung": "Grundwassergespeistes Salmonidenrevier bei Ebenfurth.",
+  "url": "https://www.spofi.at/fischafluss-ebenfurth-b-i3.html",
+  "quelle": "spofi.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Ebenfurth"
+ },
+ {
+  "osm_id": "w30515377",
+  "name": "Warme Fischa",
+  "bezirk": "Baden",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "regenbogenforelle",
+   "aesche",
+   "huchen",
+   "aitel",
+   "barbe",
+   "nase"
+  ],
+  "preise": [
+   {
+    "art": "Jahreslizenz",
+    "euro": 350
+   }
+  ],
+  "kartenverkauf": "Über den SPOFI (Jahreslizenz nur für Vereinsmitglieder); NÖ Fischerdokument nötig.",
+  "bewirtschafter": "SPOFI – Sportfischerverein für Wien und Niederösterreich",
+  "abschnitt": "Revier Leitha A I/3 samt Werkskanal (Warme Fischa / Pottendorfer Werkskanal) vom Landegger Wasserwerk bis zur Leitha",
+  "hinweis": "Im Kanal Saison 16.3.–31.12., nur Kunstköder mit Einzelhaken. Nase geschont.",
+  "beschreibung": "Werkskanal bei Pottendorf, mit der Leitha in einem Revier.",
+  "url": "https://www.spofi.at/leitha-a-i3.html",
+  "quelle": "spofi.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Pottendorf / Landegg"
+ },
+ {
+  "osm_id": "w232581635",
+  "name": "Schwechater Werksbach",
+  "bezirk": "Mödling",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "schleie",
+   "hecht",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Jahreslizenz",
+    "euro": 300
+   }
+  ],
+  "kartenverkauf": "Über den SPOFI (Jahreslizenz nur für Vereinsmitglieder); NÖ Fischerdokument nötig. Für 2027 nur Voranmeldung.",
+  "bewirtschafter": "SPOFI – Sportfischerverein für Wien und Niederösterreich",
+  "abschnitt": "Fließgewässer im Gemeindegebiet Achau (Revier ST I/1)",
+  "hinweis": "Gehört laut Verein zu \"allen Fließgewässern im Gemeindegebiet Achau\" (ca. 18 km); das einzelne Gewässer ist nicht namentlich genannt. Zander nur vereinzelt. Keine Tageskarte genannt. Außerdem genannt: Forellen und Weißfische (ohne Art).",
+  "beschreibung": "Fließgewässer-Revier rund um Achau.",
+  "url": "https://www.spofi.at/schwechat-triesting-achau-st-i1.html",
+  "quelle": "spofi.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Achau"
+ },
+ {
+  "osm_id": "w426199111",
+  "name": "Schwechat-Werksbach",
+  "bezirk": "Mödling",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "schleie",
+   "hecht",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Jahreslizenz",
+    "euro": 300
+   }
+  ],
+  "kartenverkauf": "Über den SPOFI (Jahreslizenz nur für Vereinsmitglieder); NÖ Fischerdokument nötig. Für 2027 nur Voranmeldung.",
+  "bewirtschafter": "SPOFI – Sportfischerverein für Wien und Niederösterreich",
+  "abschnitt": "Fließgewässer im Gemeindegebiet Achau (Revier ST I/1)",
+  "hinweis": "Gehört laut Verein zu \"allen Fließgewässern im Gemeindegebiet Achau\" (ca. 18 km); das einzelne Gewässer ist nicht namentlich genannt. Zander nur vereinzelt. Keine Tageskarte genannt. Außerdem genannt: Forellen und Weißfische (ohne Art).",
+  "beschreibung": "Fließgewässer-Revier rund um Achau.",
+  "url": "https://www.spofi.at/schwechat-triesting-achau-st-i1.html",
+  "quelle": "spofi.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Achau"
+ },
+ {
+  "osm_id": "w25494149",
+  "name": "Mödlingbach",
+  "bezirk": "Mödling",
+  "status": "offen",
+  "fischarten": [
+   "karpfen",
+   "schleie",
+   "hecht",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Jahreslizenz",
+    "euro": 300
+   }
+  ],
+  "kartenverkauf": "Über den SPOFI (Jahreslizenz nur für Vereinsmitglieder); NÖ Fischerdokument nötig. Für 2027 nur Voranmeldung.",
+  "bewirtschafter": "SPOFI – Sportfischerverein für Wien und Niederösterreich",
+  "abschnitt": "Fließgewässer im Gemeindegebiet Achau (Revier ST I/1)",
+  "hinweis": "Gehört laut Verein zu \"allen Fließgewässern im Gemeindegebiet Achau\" (ca. 18 km); das einzelne Gewässer ist nicht namentlich genannt. Zander nur vereinzelt. Keine Tageskarte genannt. Der OSM-Punkt des Mödlingbachs liegt weit westlich von Achau. Zusätzlich führt der Sportfischereiverein Baden ein Revier Mödlingbach I/1 (5,2 km, nur Mitglieder, keine Tageskarten; 60 % Bachforelle, 25 % Regenbogenforelle; sportfischereiverein-baden.com/elementor-497/), ohne Ortsangabe. Außerdem genannt: Forellen und Weißfische (ohne Art).",
+  "beschreibung": "Fließgewässer-Revier rund um Achau.",
+  "url": "https://www.spofi.at/schwechat-triesting-achau-st-i1.html",
+  "quelle": "spofi.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Achau"
+ },
+ {
+  "osm_id": "w682098752",
+  "name": "Piesting Werkskanal",
+  "bezirk": "Wiener Neustadt",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "regenbogenforelle",
+   "aitel",
+   "aesche"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte (Mitglieder)",
+    "euro": 60
+   },
+   {
+    "art": "Tageskarte (Nichtmitglieder)",
+    "euro": 70
+   },
+   {
+    "art": "Jahreskarte",
+    "euro": 460
+   }
+  ],
+  "kartenverkauf": "ÖFG (Tageskartenausgabestellen auf der Revierseite).",
+  "bewirtschafter": "Österreichische Fischereigesellschaft gegr. 1880, Kienmayergasse 9, 1140 Wien",
+  "abschnitt": "Piesting-Felixdorf samt Überlaufgräben und Werkskanälen (Hochquellenleitung bis Brücke Wr. Neustädter Kanal)",
+  "hinweis": "Äsche nur vereinzelt. Preise laut ÖFG-Preisliste 2026 (Mitglieder/Nichtmitglieder); Tageskarten 1.5.–15.9., amtliche NÖ Fischer- oder Gastkarte nötig. Reviergrenzen laut ÖFG-Folder Fliegenfischen 2024.",
+  "beschreibung": "Teil des Salmonidenreviers Piesting-Felixdorf.",
+  "url": "https://www.oefg1880.at/reviere/salmoniden-reviere/piesting-felixdorf/",
+  "quelle": "oefg1880.at",
+  "stand": "2026",
+  "beleg_ort": "Felixdorf / Matzendorf-Hölles"
+ },
+ {
+  "osm_id": "w49711784",
+  "name": "Piesting (Hochwassergraben)",
+  "bezirk": "Wiener Neustadt",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "regenbogenforelle",
+   "aitel",
+   "aesche"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte (Mitglieder)",
+    "euro": 60
+   },
+   {
+    "art": "Tageskarte (Nichtmitglieder)",
+    "euro": 70
+   },
+   {
+    "art": "Jahreskarte",
+    "euro": 460
+   }
+  ],
+  "kartenverkauf": "ÖFG (Tageskartenausgabestellen auf der Revierseite).",
+  "bewirtschafter": "Österreichische Fischereigesellschaft gegr. 1880, Kienmayergasse 9, 1140 Wien",
+  "abschnitt": "Hochwassergraben von der Querung der Hochquellenwasserleitung bis zur Mündung in die Piesting (Revier Piesting-Felixdorf)",
+  "hinweis": "Äsche nur vereinzelt. Preise laut ÖFG-Preisliste 2026 (Mitglieder/Nichtmitglieder); Tageskarten 1.5.–15.9., amtliche NÖ Fischer- oder Gastkarte nötig. Reviergrenzen laut ÖFG-Folder Fliegenfischen 2024.",
+  "beschreibung": "Teil des Salmonidenreviers Piesting-Felixdorf.",
+  "url": "https://www.oefg1880.at/reviere/salmoniden-reviere/piesting-felixdorf/",
+  "quelle": "oefg1880.at",
+  "stand": "2026",
+  "beleg_ort": "Felixdorf / Matzendorf-Hölles"
+ },
+ {
+  "osm_id": "w357939660",
+  "name": "Traisen",
+  "bezirk": "Lilienfeld",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte (Mitglieder)",
+    "euro": 90
+   },
+   {
+    "art": "Tageskarte (Nichtmitglieder)",
+    "euro": 100
+   },
+   {
+    "art": "Jahreskarte",
+    "euro": 900
+   }
+  ],
+  "kartenverkauf": "ÖFG (Tageskartenausgabestellen auf der Revierseite).",
+  "bewirtschafter": "Österreichische Fischereigesellschaft gegr. 1880, Kienmayergasse 9, 1140 Wien",
+  "abschnitt": "Unrecht-Traisen B I/1, B I/2: Brücke beim Gasthof Pirkfellner in St. Aegyd bis Galgenmauer (Furthof) in Hohenberg samt Werkskanälen",
+  "hinweis": "Gilt nur für diesen Abschnitt; Nebenbäche sind Schongebiet. Weiter flussab gelten andere Reviere. Preise laut ÖFG-Preisliste 2026 (Mitglieder/Nichtmitglieder); Tageskarten 1.5.–15.9., amtliche NÖ Fischer- oder Gastkarte nötig. Reviergrenzen laut ÖFG-Folder Fliegenfischen 2024.",
+  "beschreibung": "Rund 12 km langer Forellenbach (Unrecht-Traisen) zwischen St. Aegyd und Hohenberg.",
+  "url": "https://www.oefg1880.at/reviere/salmoniden-reviere/unrecht-traisen/",
+  "quelle": "oefg1880.at",
+  "stand": "2026",
+  "beleg_ort": "St. Aegyd am Neuwalde – Hohenberg"
+ },
+ {
+  "osm_id": "w123228982",
+  "name": "Warme Fischa",
+  "bezirk": "Wiener Neustadt (Stadt)",
+  "status": "offen",
+  "fischarten": [
+   "bachforelle",
+   "regenbogenforelle",
+   "aesche"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte (Mitglieder)",
+    "euro": 75
+   },
+   {
+    "art": "Tageskarte (Nichtmitglieder)",
+    "euro": 100
+   },
+   {
+    "art": "Jahreskarte",
+    "euro": 720
+   }
+  ],
+  "kartenverkauf": "ÖFG",
+  "bewirtschafter": "Österreichische Fischereigesellschaft gegr. 1880, Kienmayergasse 9, 1140 Wien",
+  "abschnitt": "Warme Fischa B I/2: Lichtenwörther Maschinenfabrik bis Gemeindegrenze Ebenfurth samt Werkskanal und Nebengerinnen",
+  "hinweis": "Unklar, ob dieser OSM-Abschnitt in Wiener Neustadt innerhalb der Reviergrenzen liegt. Preise laut ÖFG-Preisliste 2026 (Mitglieder/Nichtmitglieder); Tageskarten 1.5.–15.9., amtliche NÖ Fischer- oder Gastkarte nötig. Reviergrenzen laut ÖFG-Folder Fliegenfischen 2024.",
+  "beschreibung": "Nährstoffreicher Grundwasserfluss mit Forellen und Äschen.",
+  "url": "https://www.oefg1880.at/reviere/salmoniden-reviere/warme-fischa/",
+  "quelle": "oefg1880.at",
+  "stand": "2026",
+  "beleg_ort": "Lichtenwörth – Ebenfurth"
+ },
+ {
+  "osm_id": "w1524613403",
+  "name": "Piesting-Werkskanal",
+  "bezirk": "Baden",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "unklar",
+  "abschnitt": "",
+  "hinweis": "ÖFG-Revier Tattendorf II endet an der Gemeindegrenze Ebreichsdorf; das Revier Schranawand nennt nur die Piesting, nicht den Werkskanal.",
+  "beschreibung": "",
+  "url": "https://www.oefg1880.at/fileadmin/user_upload/pdf/FLIEGENFISCHEN_folder_2024_WEB.pdf",
+  "quelle": "oefg1880.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Ebreichsdorf"
+ },
+ {
+  "osm_id": "r10673987",
+  "name": "Stadtsee Allentsteig",
+  "bezirk": "Zwettl",
+  "status": "geprueft",
+  "fischarten": [
+   "aal",
+   "bachforelle",
+   "graskarpfen",
+   "hecht",
+   "karpfen",
+   "regenbogenforelle",
+   "rotauge",
+   "rotfeder",
+   "schleie",
+   "wels",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Große Saisonkarte",
+    "euro": 480
+   },
+   {
+    "art": "Kleine Saisonkarte",
+    "euro": 330
+   },
+   {
+    "art": "Saisonkarte ermäßigt",
+    "euro": 180
+   },
+   {
+    "art": "Saisonkarte Kinder",
+    "euro": 60
+   },
+   {
+    "art": "Wochenendkarte",
+    "euro": 70
+   },
+   {
+    "art": "Tageskarte Gast (eingeschränkt)",
+    "euro": 27
+   },
+   {
+    "art": "Tageskarte Kinder",
+    "euro": 15
+   },
+   {
+    "art": "Nachtkarte",
+    "euro": 30
+   }
+  ],
+  "kartenverkauf": "Karten am See beim Fischereiaufseher.",
+  "bewirtschafter": "Stadtgemeinde Allentsteig",
+  "abschnitt": "",
+  "hinweis": "Gäste-Tageskarte nur mit Nächtigung in der ASTEG-Region oder auf Einladung eines Saisonkarteninhabers. Preise aus dem Preis-PDF 2026 der Gemeinde; Fischartenliste von angel-urlaub.at/angeln/stadtsee-allentsteig/ (Stand 06/2024).",
+  "beschreibung": "Gemeindegewässer mitten in Allentsteig mit Karpfen und Raubfischen.",
+  "url": "https://www.allentsteig.gv.at/Fischen_am_Stadtsee_11",
+  "quelle": "allentsteig.gv.at",
+  "stand": "2026",
+  "beleg_ort": "Allentsteig"
+ },
+ {
+  "osm_id": "w985858676",
+  "name": "Laabenbach",
+  "bezirk": "St. Pölten",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "koppe",
+   "aitel",
+   "barbe",
+   "nase",
+   "hecht",
+   "flussbarsch",
+   "regenbogenforelle",
+   "schneider"
+  ],
+  "preise": [
+   {
+    "art": "Jahreslizenz 2026",
+    "euro": 600
+   },
+   {
+    "art": "Jahreslizenz Jugend bis 16",
+    "euro": 300
+   }
+  ],
+  "kartenverkauf": "Lizenzen über das Revier (grossetulln.at, Seite Lizenzen).",
+  "bewirtschafter": "Fischereirevier Große Tulln I/1",
+  "abschnitt": "Laabenbach (Oberlauf der Großen Tulln) ab Glashütte bei Laaben; Revier bis Plankenberg (25 km)",
+  "hinweis": "Oben reines Salmonidenwasser (Koppe, Bachforelle); Hecht, Barsch, Barbe, Nase vor allem im untersten Abschnitt. Bachforelle 2026 ganzjährig geschont. Saison 16.3.–30.11. Tageslizenzen erhältlich, Preis nur mit Stand 2020 angegeben (nicht übernommen). Zubringer sind Schongebiet.",
+  "beschreibung": "Wienerwaldbach, der ab Neulengbach Große Tulln heißt.",
+  "url": "https://grossetulln.at/",
+  "quelle": "grossetulln.at",
+  "stand": "2026",
+  "beleg_ort": "Laaben / Altlengbach"
+ },
+ {
+  "osm_id": "w435777140",
+  "name": "Ois",
+  "bezirk": "Scheibbs",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "regenbogenforelle",
+   "aesche",
+   "koppe",
+   "aitel",
+   "bachsaibling",
+   "elritze"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte (Mitglieder)",
+    "euro": 85
+   },
+   {
+    "art": "Tageskarte (Nichtmitglieder)",
+    "euro": 100
+   },
+   {
+    "art": "Jahreslizenz",
+    "euro": 700
+   }
+  ],
+  "kartenverkauf": "Die Bewirtschafter e.V., Pfaffendorf 37, 4632 Pichl bei Wels; Tageskarten laut Preisseite nur an Vereinsmitglieder.",
+  "bewirtschafter": "Die Bewirtschafter e.V.",
+  "abschnitt": "Revier Ois-Hinterleiten B1/12a: Marksteinbachmündung bis Bodingbachmündung in Lunz am See (4,2 km)",
+  "hinweis": "Nur Fliegenfischen, limitierte Karten. Preise von en.diebewirtschafter.at/lizenzen; angel-urlaub.at nennt abweichend 90/110/750 (Stand 2024). Gilt nur für diesen Revierabschnitt.",
+  "beschreibung": "Klarer Kalkalpenfluss, Oberlauf der Ybbs bei Lunz.",
+  "url": "https://en.diebewirtschafter.at/ois",
+  "quelle": "en.diebewirtschafter.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Lunz am See"
+ },
+ {
+  "osm_id": "w94990528",
+  "name": "Schwechater Werksbach (Nebengew.2)",
+  "bezirk": "Bruck an der Leitha",
+  "status": "geprueft",
+  "fischarten": [
+   "aalrutte",
+   "aitel",
+   "bachforelle",
+   "barbe",
+   "flussbarsch",
+   "brachse",
+   "hecht",
+   "karpfen",
+   "laube",
+   "nase",
+   "regenbogenforelle",
+   "rotauge",
+   "rapfen",
+   "schleie",
+   "wels",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte Erwachsene",
+    "euro": 231
+   },
+   {
+    "art": "Jahreskarte Jugendliche",
+    "euro": 115
+   }
+  ],
+  "kartenverkauf": "Über den VÖAFV bzw. den betreuenden Verein; limitierte Lizenzen.",
+  "bewirtschafter": "VÖAFV (Verein Schwechat, Mannswörth)",
+  "abschnitt": "Revier Schwechatbach: Kanzelmühle Lanzendorf bis Donau samt Werkskanälen",
+  "hinweis": "Revier schließt laut Beschreibung alle Werkskanäle im Abschnitt ein; dieser Werksbach ist nicht einzeln genannt.",
+  "beschreibung": "Werksbach im Schwechat-Revier.",
+  "url": "https://www.fischundwasser.at/reviere/schwechatbach/",
+  "quelle": "fischundwasser.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Schwechat / Mannswörth"
+ },
+ {
+  "osm_id": "w12164120",
+  "name": "Großer Gemeindesee",
+  "bezirk": "Mödling",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "Vermutlich Gemeinde bzw. Sportfischereiverein Münchendorf (nicht belegt)",
+  "abschnitt": "",
+  "hinweis": "Gemeindeseite nennt nur den Seenamen; im Vereinsverzeichnis steht der Sportfischereiverein Münchendorf, Trumauerstraße 30, 2482 Münchendorf. Fischarten und Karten nicht belegt.",
+  "beschreibung": "",
+  "url": "https://www.muenchendorf.gv.at/Unsere_Gemeinde/Gemeindeseen",
+  "quelle": "muenchendorf.gv.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Münchendorf"
+ },
+ {
+  "osm_id": "w12164186",
+  "name": "Kienersee I",
+  "bezirk": "Bruck an der Leitha",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "Wassergenossenschaft Kienersee 1, Sektion Fischen",
+  "abschnitt": "",
+  "hinweis": "Fischen nur mit Lizenz der Sektion Fischen; keine Fischarten oder Preise genannt.",
+  "beschreibung": "",
+  "url": "https://kienerseen.at/?view=article&id=1&catid=2",
+  "quelle": "kienerseen.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Kienersee, Himberg"
+ },
+ {
+  "osm_id": "w25588095",
+  "name": "Aubad Hohenau",
+  "bezirk": "Gänserndorf",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "Interessengemeinschaft in Hohenau",
+  "abschnitt": "",
+  "hinweis": "Nur Mitglieder mit Hauptwohnsitz in Hohenau, keine Gästekarten. Seite ist als nicht mehr aktuell markiert.",
+  "beschreibung": "",
+  "url": "https://www.hohenau.at/Angeln_im_Au-Bad_wieder_gestattet",
+  "quelle": "hohenau.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Hohenau an der March"
+ },
+ {
+  "osm_id": "w15017691",
+  "name": "Teich 2",
+  "bezirk": "Baden",
+  "status": "offen",
+  "fischarten": [
+   "aal",
+   "graskarpfen",
+   "flussbarsch",
+   "hecht",
+   "karpfen",
+   "rotauge",
+   "rotfeder",
+   "schleie",
+   "wels",
+   "zander"
+  ],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "VÖAFV",
+  "abschnitt": "",
+  "hinweis": "Revier Oeynhausener Teiche (zwischen A2 und B17, Abfahrt Autobahnast Baden). Zuordnung zum OSM-Objekt \"Teich 2\" nicht bestätigt; Fischarten gelten für das Revier.",
+  "beschreibung": "",
+  "url": "https://www.fischundwasser.at/reviere/oeynhausener-teiche/",
+  "quelle": "fischundwasser.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Oeynhausen / Traiskirchen"
+ },
+ {
+  "osm_id": "w9557557",
+  "name": "Großer Viehofner See",
+  "bezirk": "St. Pölten (Stadt)",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "unklar",
+  "abschnitt": "",
+  "hinweis": "Seenordnung der Stadt nimmt die Fischerei von Beschränkungen aus und erwähnt Fischereiaufsicht und Fischerboote; Lizenzstelle, Fischarten und Preise nicht genannt.",
+  "beschreibung": "",
+  "url": "https://www.st-poelten.at/images/Verordnungen/VO_Seenordnung.pdf",
+  "quelle": "st-poelten.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "St. Pölten"
+ },
+ {
+  "osm_id": "w9555979",
+  "name": "Kleiner Viehofner See",
+  "bezirk": "St. Pölten (Stadt)",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "unklar",
+  "abschnitt": "",
+  "hinweis": "Seenordnung der Stadt nimmt die Fischerei von Beschränkungen aus und erwähnt Fischereiaufsicht und Fischerboote; Lizenzstelle, Fischarten und Preise nicht genannt.",
+  "beschreibung": "",
+  "url": "https://www.st-poelten.at/images/Verordnungen/VO_Seenordnung.pdf",
+  "quelle": "st-poelten.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "St. Pölten"
+ },
+ {
+  "osm_id": "w29306682",
+  "name": "Ratzersdorfer See",
+  "bezirk": "St. Pölten (Stadt)",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "unklar",
+  "abschnitt": "",
+  "hinweis": "Seenordnung der Stadt nimmt die Fischerei von Beschränkungen aus und erwähnt Fischereiaufsicht und Fischerboote; Lizenzstelle, Fischarten und Preise nicht genannt.",
+  "beschreibung": "",
+  "url": "https://www.st-poelten.at/images/Verordnungen/VO_Seenordnung.pdf",
+  "quelle": "st-poelten.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "St. Pölten"
+ },
+ {
+  "osm_id": "w110419663",
+  "name": "Kleine Tulln",
+  "bezirk": "Tulln",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "Tullner Fischereikonsortium (laut Fischereiordnung 2021)",
+  "abschnitt": "Kleine Tulln II/1: Langenlebarner Straße in Tulln bis Südende Kogl",
+  "hinweis": "Lizenz laut SPOFI ab 2025 nicht mehr angeboten; aktuelle Kartenstelle unbekannt.",
+  "beschreibung": "",
+  "url": "https://www.spofi.at/donau-I-1-kleine-tulln-II-1.html",
+  "quelle": "spofi.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Tulln"
+ },
+ {
+  "osm_id": "w62183832",
+  "name": "Mährische Thaya",
+  "bezirk": "Waidhofen an der Thaya",
+  "status": "offen",
+  "fischarten": [
+   "hecht",
+   "karpfen",
+   "zander",
+   "barbe",
+   "schleie",
+   "wels"
+  ],
+  "preise": [],
+  "kartenverkauf": "Stadtgemeinde Raabs, Hauptstraße 25, 3820 Raabs, oder JUFA Hotel Waldviertel, Raabs",
+  "bewirtschafter": "Mehrere Reviere in Raabs (I/23, I/23A, I/24)",
+  "abschnitt": "I/23A Holzermühle: Schulakmühle (Weikertschlag) bis Ottergraben bei Raabs (ca. 6 km); I/24: Schulakmühle bis Staatsgrenze",
+  "hinweis": "Folder Stand 01/2023, Preise daher nicht übernommen. Welches Revier für den OSM-Abschnitt gilt, ist offen. Laut fischenimwaldviertel.at teils keine Tageskarten mehr.",
+  "beschreibung": "Thayaarm nördlich von Raabs, in mehrere Reviere geteilt.",
+  "url": "https://waldviertelurlaub.com/wp-content/uploads/2023/01/Folder-Fischen-in-und-um-Raabs-1.pdf",
+  "quelle": "waldviertelurlaub.com",
+  "stand": "2023",
+  "beleg_ort": "Raabs an der Thaya"
+ }
+]

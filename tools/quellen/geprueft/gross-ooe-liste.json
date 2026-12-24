@@ -1,0 +1,1869 @@
+[
+ {
+  "osm_id": "w30434178",
+  "name": "Aschach",
+  "bezirk": "Eferding",
+  "status": "geprueft",
+  "fischarten": [
+   "aal",
+   "aalrutte",
+   "barbe",
+   "brachse",
+   "flussbarsch",
+   "giebel",
+   "hecht",
+   "karpfen",
+   "nase",
+   "regenbogenforelle",
+   "reinanke",
+   "rotauge",
+   "rotfeder",
+   "schleie",
+   "wels",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Wochenkarte Fischerinnung Eferding",
+    "euro": 40
+   },
+   {
+    "art": "Jahreskarte Fischerinnung Eferding",
+    "euro": 100
+   },
+   {
+    "art": "Jahreskarte alle Innungsgewässer",
+    "euro": 220
+   }
+  ],
+  "kartenverkauf": "Outdoor & Survival Shop (Eferding), Gasthof Dieplinger (Brandstatt/Pupping), Anglershop Aschach, Angelsport Plöckinger und Eigner Service (Hartkirchen), Weitgasser (Leonding), Anglerwelt (Wels)",
+  "bewirtschafter": "Fischerinnung Eferding",
+  "abschnitt": "Aschachdurchstich bis ca. 900 m unterhalb der Langenhaufenbrücke (ca. 6 km)",
+  "hinweis": "Der Verband führt für alle Gewässer der Fischerinnung dieselbe Artenliste (Seite von 2022). Preise laut Gewässerliste 2026 von Weitgasser, Stand 01/2026 (https://www.weitgasser.at/_files/ugd/430e03_d0408c6843d74e879e0aec95badaa339.pdf).",
+  "beschreibung": "Unterlauf der Aschach samt Umleitungsgerinne in den Donauauen. Nachtfischen ist außer im April und Mai erlaubt.",
+  "url": "https://www.lfvooe.at/reviere-und-gewaesser/donau-a/aschach-samt-umleitungsgerinne/",
+  "quelle": "lfvooe.at",
+  "stand": "2026",
+  "beleg_ort": "Quelle: Revier Donau A im Eferdinger Becken, Fischerinnung Eferding; laut Revierseite teilt sich die Aschach bei Pupping (Bezirk Eferding)"
+ },
+ {
+  "osm_id": "w165818666",
+  "name": "Innbach",
+  "bezirk": "Eferding",
+  "status": "geprueft",
+  "fischarten": [
+   "aal",
+   "aalrutte",
+   "barbe",
+   "brachse",
+   "flussbarsch",
+   "giebel",
+   "hecht",
+   "karpfen",
+   "nase",
+   "regenbogenforelle",
+   "reinanke",
+   "rotauge",
+   "rotfeder",
+   "schleie",
+   "wels",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Wochenkarte Fischerinnung Eferding",
+    "euro": 40
+   },
+   {
+    "art": "Jahreskarte Fischerinnung Eferding",
+    "euro": 100
+   },
+   {
+    "art": "Jahreskarte alle Innungsgewässer",
+    "euro": 220
+   }
+  ],
+  "kartenverkauf": "Outdoor & Survival Shop (Eferding), Gasthof Dieplinger (Brandstatt/Pupping), Anglershop Aschach, Angelsport Plöckinger und Eigner Service (Hartkirchen), Weitgasser (Leonding), Anglerwelt (Wels)",
+  "bewirtschafter": "Fischerinnung Eferding",
+  "abschnitt": "Taubenbrunnerbrücke flussabwärts bis zum Fischerhaus in Neudeck (ca. 4,1 km)",
+  "hinweis": "Der Verband führt für alle Gewässer der Fischerinnung dieselbe Artenliste (Seite von 2022). Eigene Strecke Innbach Hörstorf des OÖ Landesfischereivereins mit eigener Karte (https://www.landesfischereiverein.at/gewasser/innbach-horstorf/). Preise laut Gewässerliste 2026 von Weitgasser, Stand 01/2026 (https://www.weitgasser.at/_files/ugd/430e03_d0408c6843d74e879e0aec95badaa339.pdf).",
+  "beschreibung": "Ruhiger Unterlauf des Innbachs im Eferdinger Becken. Zwei Ruten und Nachtfischen sind erlaubt, außer nachts im April und Mai.",
+  "url": "https://www.lfvooe.at/reviere-und-gewaesser/donau-a/innbach-bei-taubenbrunn-2/",
+  "quelle": "lfvooe.at",
+  "stand": "2026",
+  "beleg_ort": "Quelle: Revier Donau A im Eferdinger Becken, Fischerinnung Eferding, Taubenbrunn–Neudeck; Verkaufsstellen in Eferding und Pupping"
+ },
+ {
+  "osm_id": "w70561689",
+  "name": "Donau",
+  "bezirk": "Eferding",
+  "status": "geprueft",
+  "fischarten": [
+   "aal",
+   "aalrutte",
+   "aitel",
+   "barbe",
+   "brachse",
+   "flussbarsch",
+   "giebel",
+   "hecht",
+   "karpfen",
+   "nase",
+   "nerfling",
+   "rapfen",
+   "rotauge",
+   "rotfeder",
+   "schleie",
+   "wels",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 20
+   },
+   {
+    "art": "Wochenkarte",
+    "euro": 40
+   },
+   {
+    "art": "Monatskarte",
+    "euro": 50
+   },
+   {
+    "art": "Jahreskarte",
+    "euro": 130
+   },
+   {
+    "art": "Innung unterhalb Aschach: Tageskarte Donau + Sporn",
+    "euro": 15
+   },
+   {
+    "art": "Innung unterhalb Aschach: Wochenkarte Donau",
+    "euro": 40
+   },
+   {
+    "art": "Innung unterhalb Aschach: Jahreskarte Donau",
+    "euro": 100
+   },
+   {
+    "art": "Innung: Jahreskarte Brandstattsporn",
+    "euro": 80
+   },
+   {
+    "art": "Innung: Jahreskarte alle Gewässer",
+    "euro": 220
+   }
+  ],
+  "kartenverkauf": "Umliegende Gasthäuser und Fischereifachgeschäfte; Weitgasser Jagen & Fischen (Leonding)",
+  "bewirtschafter": "nicht genannt (Fischereirevier Donau-Rohrbach)",
+  "abschnitt": "Stauraum oberhalb des Kraftwerks Aschach (Strom-km 2163 aufwärts)",
+  "hinweis": "Im engeren Kraftwerksbereich ist das Fischen verboten. Die Preise ohne Zusatz gelten oberhalb des Kraftwerks Aschach, die Innungskarten darunter (km 2157,4 bis 2153, rechtes Ufer bei Brandstatt/Pupping). Preise laut Gewässerliste 2026 von Weitgasser, Stand 01/2026 (https://www.weitgasser.at/_files/ugd/430e03_d0408c6843d74e879e0aec95badaa339.pdf).",
+  "beschreibung": "Oberes Donautal mit tiefem Stauraum und vielen Fischarten. Eine Lizenz gilt von Engelhartszell bis zum Kraftwerk Aschach.",
+  "url": "https://www.lfvooe.at/reviere-und-gewaesser/donau-rohrbach/obere-donau/",
+  "quelle": "lfvooe.at",
+  "stand": "2026",
+  "beleg_ort": "Quelle nennt das Kraftwerk Aschach (km 2163) als untere Grenze; passt zu Aschach an der Donau und Haibach im Bezirk Eferding"
+ },
+ {
+  "osm_id": "w58642941",
+  "name": "Donau",
+  "bezirk": "Linz",
+  "status": "geprueft",
+  "fischarten": [
+   "aal",
+   "aalrutte",
+   "barbe",
+   "brachse",
+   "flussbarsch",
+   "giebel",
+   "hecht",
+   "karpfen",
+   "nase",
+   "regenbogenforelle",
+   "reinanke",
+   "rotauge",
+   "rotfeder",
+   "schleie",
+   "wels",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte Pleschinger Recht rechts inkl. Häfen",
+    "euro": 225
+   },
+   {
+    "art": "Jahreskarte Pleschinger Recht links inkl. Begleitgerinne (Spinn/Fliege)",
+    "euro": 175
+   },
+   {
+    "art": "Jahreskarte Panglmayr-Recht (linkes Ufer)",
+    "euro": 100
+   },
+   {
+    "art": "Jahreskarte Steyregger-Recht (linkes Ufer)",
+    "euro": 130
+   },
+   {
+    "art": "Jahreskarte Zizlauer Recht II",
+    "euro": 120
+   },
+   {
+    "art": "Jahreskarte Donau Stadtwasser",
+    "euro": 230
+   },
+   {
+    "art": "Donau Stadtwasser 10 Tage",
+    "euro": 60
+   },
+   {
+    "art": "Donau Stadtwasser 20 Tage",
+    "euro": 100
+   },
+   {
+    "art": "Donau Stadtwasser 60 Tage",
+    "euro": 170
+   }
+  ],
+  "kartenverkauf": "Weitgasser (Leonding), Vereinsabend des OÖ Landesfischereivereins im Gasthof Lindbauer (Linz)",
+  "bewirtschafter": "OÖ Landesfischereiverein (Ausgabestelle)",
+  "abschnitt": "Rechtes Ufer ab 100 m unterhalb des Brucknerhauses bis 100 m nach dem Jachthafen, samt Winter-, Jacht- und Handelshafen",
+  "hinweis": "Jedes Linzer Donaurecht hat eine eigene Karte, der Kartenname steht beim Preis. Fischarten laut Verbandsseiten der Pleschinger, Panglmayr-, Steyregger und Zizlauer Rechte (2021 bis 2026, gleiche Liste); für das Stadtwasser nennt die Quelle nur „alle Donaufische“ (https://www.landesfischereiverein.at/gewasser/donau/donau-stadtwasser/). Steyregger Recht reicht Richtung Steyregg. Preise laut Gewässerliste 2026 von Weitgasser, Stand 01/2026 (https://www.weitgasser.at/_files/ugd/430e03_d0408c6843d74e879e0aec95badaa339.pdf).",
+  "beschreibung": "Stadtstrecke mit Hafenbecken. Erlaubt ist nur das Angeln vom Ufer, Spinnfischen ist von Februar bis April gesperrt.",
+  "url": "https://www.lfvooe.at/reviere-und-gewaesser/donau-b-2/donau-bei-linz-pleschingerrecht-rechte-seite-und-haefen-linz/",
+  "quelle": "lfvooe.at",
+  "stand": "2026",
+  "beleg_ort": "Quelle nennt Linz, Brucknerhaus und die Linzer Häfen"
+ },
+ {
+  "osm_id": "w137884542",
+  "name": "Winterhafen",
+  "bezirk": "Linz",
+  "status": "geprueft",
+  "fischarten": [
+   "aal",
+   "aalrutte",
+   "barbe",
+   "brachse",
+   "flussbarsch",
+   "giebel",
+   "hecht",
+   "karpfen",
+   "nase",
+   "regenbogenforelle",
+   "reinanke",
+   "rotauge",
+   "rotfeder",
+   "schleie",
+   "wels",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte Pleschinger Recht rechts inkl. Häfen",
+    "euro": 225
+   }
+  ],
+  "kartenverkauf": "Weitgasser (Leonding); Oö. Landesfischereiverein (Linz)",
+  "bewirtschafter": "Oö. Landesfischereiverein",
+  "abschnitt": "Pleschingerrecht rechte Seite, Winterhafen",
+  "hinweis": "Nur vom Ufer; Spinnfischen vom 1. Februar bis 30. April verboten; Schiffswerft und ehemalige Zollfreizone sind ausgenommen. Preise laut Gewässerliste 2026 von Weitgasser, Stand 01/2026 (https://www.weitgasser.at/_files/ugd/430e03_d0408c6843d74e879e0aec95badaa339.pdf).",
+  "beschreibung": "Teil des Donaureviers Pleschingerrecht, Winterhafen in Linz mit typischen Donaufischen.",
+  "url": "https://www.lfvooe.at/reviere-und-gewaesser/donau-b-2/donau-bei-linz-pleschingerrecht-rechte-seite-und-haefen-linz/",
+  "quelle": "lfvooe.at",
+  "stand": "2026",
+  "beleg_ort": "LFV: rechte Donauseite „einschließlich Winter-, Jacht- und Handelshafen“ in Linz"
+ },
+ {
+  "osm_id": "w127578954",
+  "name": "Handelshafen",
+  "bezirk": "Linz",
+  "status": "geprueft",
+  "fischarten": [
+   "aal",
+   "aalrutte",
+   "barbe",
+   "brachse",
+   "flussbarsch",
+   "giebel",
+   "hecht",
+   "karpfen",
+   "nase",
+   "regenbogenforelle",
+   "reinanke",
+   "rotauge",
+   "rotfeder",
+   "schleie",
+   "wels",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte Pleschinger Recht rechts inkl. Häfen",
+    "euro": 225
+   }
+  ],
+  "kartenverkauf": "Weitgasser (Leonding); Oö. Landesfischereiverein (Linz)",
+  "bewirtschafter": "Oö. Landesfischereiverein",
+  "abschnitt": "Pleschingerrecht rechte Seite, Handelshafen",
+  "hinweis": "Nur vom Ufer; Spinnfischen vom 1. Februar bis 30. April verboten; Schiffswerft und ehemalige Zollfreizone sind ausgenommen. Preise laut Gewässerliste 2026 von Weitgasser, Stand 01/2026 (https://www.weitgasser.at/_files/ugd/430e03_d0408c6843d74e879e0aec95badaa339.pdf).",
+  "beschreibung": "Teil des Donaureviers Pleschingerrecht, Handelshafen in Linz mit typischen Donaufischen.",
+  "url": "https://www.lfvooe.at/reviere-und-gewaesser/donau-b-2/donau-bei-linz-pleschingerrecht-rechte-seite-und-haefen-linz/",
+  "quelle": "lfvooe.at",
+  "stand": "2026",
+  "beleg_ort": "LFV: rechte Donauseite „einschließlich Winter-, Jacht- und Handelshafen“ in Linz"
+ },
+ {
+  "osm_id": "w3870639",
+  "name": "Pleschinger See",
+  "bezirk": "Urfahr-Umgebung",
+  "status": "geprueft",
+  "fischarten": [
+   "aal",
+   "aitel",
+   "brachse",
+   "flussbarsch",
+   "hecht",
+   "karpfen",
+   "rotfeder",
+   "schleie",
+   "wels",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte Erwachsene",
+    "euro": 195
+   },
+   {
+    "art": "Jahreskarte Jugend",
+    "euro": 100
+   }
+  ],
+  "kartenverkauf": "Weitgasser (Leonding)",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Raubfisch erst ab 1. Juni. Fischarten laut Verbandsseite (2021). Preise laut Gewässerliste 2026 von Weitgasser, Stand 01/2026 (https://www.weitgasser.at/_files/ugd/430e03_d0408c6843d74e879e0aec95badaa339.pdf).",
+  "beschreibung": "Stadtnaher Badesee am linken Donauufer mit gemischtem Weiß- und Raubfischbestand.",
+  "url": "https://www.lfvooe.at/reviere-und-gewaesser/donau-b-2/pleschinger-badesee/",
+  "quelle": "lfvooe.at",
+  "stand": "2026",
+  "beleg_ort": "LFV „Pleschinger Badesee“ (Donau B); Wikipedia: Plesching, Stadtgebiet Steyregg"
+ },
+ {
+  "osm_id": "w28836417",
+  "name": "Unterer Rosenhofer Teich",
+  "bezirk": "Freistadt",
+  "status": "geprueft",
+  "fischarten": [
+   "flussbarsch",
+   "hecht",
+   "karpfen",
+   "regenbogenforelle",
+   "rotauge",
+   "rotfeder",
+   "schleie",
+   "wels",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte Mitglieder",
+    "euro": 20
+   },
+   {
+    "art": "Tageskarte Gäste",
+    "euro": 25
+   }
+  ],
+  "kartenverkauf": "Weitgasser (Leonding); Fischereiverein Unteres Mühlviertel",
+  "bewirtschafter": "Fischereiverein Unteres Mühlviertel",
+  "abschnitt": "",
+  "hinweis": "Im April nur Karpfen, sonst Juni bis 31. Oktober. Die Liste nennt den „Rosenhof-Teich (Sandl)“. Preise laut Gewässerliste 2026 von Weitgasser, Stand 01/2026 (https://www.weitgasser.at/_files/ugd/430e03_d0408c6843d74e879e0aec95badaa339.pdf).",
+  "beschreibung": "Ehemaliger Schwemmteich beim Schloss Rosenhof, auch als Badeteich genutzt.",
+  "url": "https://www.lfvooe.at/reviere-und-gewaesser/freistadt/kleiner-rosenhoferteich/",
+  "quelle": "lfvooe.at",
+  "stand": "2026",
+  "beleg_ort": "LFV: „Kleiner Rosenhofteich“ bei Sandl; laut Wikipedia ist der Untere der kleinere der beiden Teiche in Sandl"
+ },
+ {
+  "osm_id": "w26693916",
+  "name": "Feldkirchner Badesee I",
+  "bezirk": "Urfahr-Umgebung",
+  "status": "geprueft",
+  "fischarten": [
+   "hecht",
+   "zander",
+   "wels",
+   "graskarpfen",
+   "karpfen",
+   "schleie"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 25
+   }
+  ],
+  "kartenverkauf": "Anglershop Aschach (Aschach an der Donau); Angelsport Plöckinger (Hartkirchen); Weitgasser Jagen & Fischen (Leonding)",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Fischarten aus den Fangbestimmungen, dort auch Forellen ohne genaue Art. 2 Ruten, nur bei Tageslicht; Spinnfischen vom 1. Jänner bis 30. Juni verboten; höchstens 2 Edelfische pro Tag. Bestimmungen gelten für die Badeseen I, II und V. Preise laut Gewässerliste 2026 von Weitgasser, Stand 01/2026 (https://www.weitgasser.at/_files/ugd/430e03_d0408c6843d74e879e0aec95badaa339.pdf).",
+  "beschreibung": "Badesee I der Feldkirchner Seenplatte nahe der Donau, mit Karpfen, Hecht und Zander.",
+  "url": "https://www.oberoesterreich.at/oesterreich-poi/detail/430033053/fischen-in-der-gemeinde-feldkirchen-an-der-donau.html",
+  "quelle": "oberoesterreich.at",
+  "stand": "2026",
+  "beleg_ort": "Seite der Gemeinde Feldkirchen an der Donau nennt „Feldkirchner Badeseen I, II und V“"
+ },
+ {
+  "osm_id": "w26693915",
+  "name": "Feldkirchner Badesee II",
+  "bezirk": "Urfahr-Umgebung",
+  "status": "geprueft",
+  "fischarten": [
+   "hecht",
+   "zander",
+   "wels",
+   "graskarpfen",
+   "karpfen",
+   "schleie"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 25
+   }
+  ],
+  "kartenverkauf": "Anglershop Aschach (Aschach an der Donau); Angelsport Plöckinger (Hartkirchen); Weitgasser Jagen & Fischen (Leonding)",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Fischarten aus den Fangbestimmungen, dort auch Forellen ohne genaue Art. 2 Ruten, nur bei Tageslicht; Spinnfischen vom 1. Jänner bis 30. Juni verboten; höchstens 2 Edelfische pro Tag. Bestimmungen gelten für die Badeseen I, II und V. Preise laut Gewässerliste 2026 von Weitgasser, Stand 01/2026 (https://www.weitgasser.at/_files/ugd/430e03_d0408c6843d74e879e0aec95badaa339.pdf).",
+  "beschreibung": "Badesee II der Feldkirchner Seenplatte nahe der Donau, mit Karpfen, Hecht und Zander.",
+  "url": "https://www.oberoesterreich.at/oesterreich-poi/detail/430033053/fischen-in-der-gemeinde-feldkirchen-an-der-donau.html",
+  "quelle": "oberoesterreich.at",
+  "stand": "2026",
+  "beleg_ort": "Seite der Gemeinde Feldkirchen an der Donau nennt „Feldkirchner Badeseen I, II und V“"
+ },
+ {
+  "osm_id": "r12363270",
+  "name": "Feldkirchner Badesee III",
+  "bezirk": "Urfahr-Umgebung",
+  "status": "geprueft",
+  "fischarten": [
+   "hecht",
+   "zander",
+   "karpfen",
+   "schleie"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 25
+   },
+   {
+    "art": "Jahreskarte",
+    "euro": 175
+   },
+   {
+    "art": "Kombi-Jahreskarte See 3 und 4",
+    "euro": 320
+   }
+  ],
+  "kartenverkauf": "Anglershop Aschach (Aschach an der Donau); Angelsport Plöckinger (Hartkirchen); Weitgasser Jagen & Fischen (Leonding)",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Fischarten aus den Fangbestimmungen, dort auch Forellen ohne genaue Art. 2 Ruten; Spinnfischen und Köderfische von Februar bis Mai verboten; nur vom Ufer; Biotopbereiche gesperrt. Preise laut Gewässerliste 2026 von Weitgasser, Stand 01/2026 (https://www.weitgasser.at/_files/ugd/430e03_d0408c6843d74e879e0aec95badaa339.pdf).",
+  "beschreibung": "Badesee III (Wasserskilift) in Feldkirchen, fast ganzjährig befischbar, Nachtfischen außer im Mai erlaubt.",
+  "url": "https://www.oberoesterreich.at/oesterreich-poi/detail/430033053/fischen-in-der-gemeinde-feldkirchen-an-der-donau.html",
+  "quelle": "oberoesterreich.at",
+  "stand": "2026",
+  "beleg_ort": "Seite der Gemeinde Feldkirchen an der Donau nennt Badesee III (Wasserskilift)"
+ },
+ {
+  "osm_id": "w3870533",
+  "name": "Feldkirchner Badesee IV",
+  "bezirk": "Urfahr-Umgebung",
+  "status": "geprueft",
+  "fischarten": [
+   "hecht",
+   "zander",
+   "karpfen",
+   "schleie"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 25
+   },
+   {
+    "art": "Jahreskarte",
+    "euro": 260
+   },
+   {
+    "art": "Kombi-Jahreskarte See 3 und 4",
+    "euro": 320
+   }
+  ],
+  "kartenverkauf": "Anglershop Aschach (Aschach an der Donau); Angelsport Plöckinger (Hartkirchen); Weitgasser Jagen & Fischen (Leonding)",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Fischarten aus den Fangbestimmungen, dort auch Forellen ohne genaue Art. 2 Ruten; Spinnfischen und Köderfische von Februar bis Mai verboten; nur vom Ufer; Biotopbereiche gesperrt. Preise laut Gewässerliste 2026 von Weitgasser, Stand 01/2026 (https://www.weitgasser.at/_files/ugd/430e03_d0408c6843d74e879e0aec95badaa339.pdf).",
+  "beschreibung": "Badesee IV (Surfsee) in Feldkirchen, fast ganzjährig befischbar, Nachtfischen außer im Mai erlaubt.",
+  "url": "https://www.oberoesterreich.at/oesterreich-poi/detail/430033053/fischen-in-der-gemeinde-feldkirchen-an-der-donau.html",
+  "quelle": "oberoesterreich.at",
+  "stand": "2026",
+  "beleg_ort": "Seite der Gemeinde Feldkirchen an der Donau nennt Badesee IV (Surfsee)"
+ },
+ {
+  "osm_id": "w51834644",
+  "name": "Enns",
+  "bezirk": "Steyr-Land",
+  "status": "geprueft",
+  "fischarten": [
+   "aesche",
+   "bachforelle",
+   "bachsaibling",
+   "hecht",
+   "huchen",
+   "karpfen",
+   "nase",
+   "regenbogenforelle",
+   "seeforelle"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 40
+   },
+   {
+    "art": "Tageskarte Jugend",
+    "euro": 25
+   },
+   {
+    "art": "Wochenkarte",
+    "euro": 160
+   },
+   {
+    "art": "Wochenkarte Jugend",
+    "euro": 100
+   },
+   {
+    "art": "Jahreskarte",
+    "euro": 490
+   },
+   {
+    "art": "Jahreskarte Jugend",
+    "euro": 220
+   }
+  ],
+  "kartenverkauf": "Tankstelle Reisinger (Großraming), Gasthaus Aglas (Reichraming), Jagd und Fischerei Pichler (Weyer), Exmanco (Steyr), Weitgasser (Leonding)",
+  "bewirtschafter": "ennsfischen.at (Bewirtschafter der Stauseestrecke laut Verbandsseite)",
+  "abschnitt": "Kraftwerk Losenstein bis Kraftwerk Weyer (ca. 21,8 km)",
+  "hinweis": "Saison Mai bis Oktober. Die Liste nennt Stausee Großraming/Losenstein samt Rückstau Aschatal, Rodelsbach und Stiedelsbach. Flussabwärts eigene Strecken der Bundesforste und des ASV Steyr. Preise laut Gewässerliste 2026 von Weitgasser, Stand 01/2026 (https://www.weitgasser.at/_files/ugd/430e03_d0408c6843d74e879e0aec95badaa339.pdf).",
+  "beschreibung": "Lange Stauseestrecke der Enns im Ennstal. Gefischt wird von Mai bis Ende Oktober; auf Huchen nur mit eigener Lizenz im Winter.",
+  "url": "https://www.lfvooe.at/reviere-und-gewaesser/enns-steyr/ennsstausee-bei-grossraming/",
+  "quelle": "lfvooe.at",
+  "stand": "2026",
+  "beleg_ort": "Quelle nennt Großraming, Kraftwerke Losenstein und Weyer; passt zu Großraming, Losenstein und Weyer im Bezirk Steyr-Land"
+ },
+ {
+  "osm_id": "w57785245",
+  "name": "Steyr",
+  "bezirk": "Kirchdorf",
+  "status": "geprueft",
+  "fischarten": [
+   "aesche",
+   "bachforelle",
+   "bachsaibling",
+   "regenbogenforelle"
+  ],
+  "preise": [
+   {
+    "art": "Karte Revier III (laut Liste Fliegenstrecke „Steyr bei Molln“)",
+    "euro": 120
+   }
+  ],
+  "kartenverkauf": "Weitgasser und Fisherman´s Partner (Linz), Jagd & Fischerei Höller (Gmunden), Ausgabestelle in Molln; Voranmeldung nötig",
+  "bewirtschafter": "nicht ausdrücklich genannt (Jahreskarten nur über die Energie AG)",
+  "abschnitt": "Kraftwerk Agonitz bis zur Mündung des Rinnerbergerbachs (ca. 5 km)",
+  "hinweis": "Voranmeldung nötig. Die Liste führt die 120 Euro in der Tagesspalte der Fliegenstrecken. Bei Grünburg gibt es ein eigenes Revier. Preise laut Gewässerliste 2026 von Weitgasser, Stand 01/2026 (https://www.weitgasser.at/_files/ugd/430e03_d0408c6843d74e879e0aec95badaa339.pdf).",
+  "beschreibung": "Schluchtstrecke im Konglomeratgestein mit tiefen Kolken, reines Fliegenwasser. Äschen sind ganzjährig geschont.",
+  "url": "https://www.lfvooe.at/reviere-und-gewaesser/steyr-ii/steyr-bei-molln/",
+  "quelle": "lfvooe.at",
+  "stand": "2026",
+  "beleg_ort": "Quelle: „Steyr (bei Molln)“, Kraftwerk Agonitz; Molln liegt im Bezirk Kirchdorf"
+ },
+ {
+  "osm_id": "w257603567",
+  "name": "Enns",
+  "bezirk": "Linz-Land",
+  "status": "geprueft",
+  "fischarten": [
+   "aal",
+   "aalrutte",
+   "aesche",
+   "bachforelle",
+   "hecht",
+   "huchen",
+   "karpfen",
+   "regenbogenforelle"
+  ],
+  "preise": [
+   {
+    "art": "30-Tage-Karte Enns unterhalb Hilfswehr (andere Strecke, bei Enns)",
+    "euro": 190
+   }
+  ],
+  "kartenverkauf": "Wertgarner 1820 (Enns); Weitgasser Jagen & Fischen (Leonding)",
+  "bewirtschafter": "Fischereiverein Enns",
+  "abschnitt": "Hörwertnerwasser bei Kronstorf, Fluss-km 12,375 bis 11,675",
+  "hinweis": "Fischarten gelten für das Hörwertnerwasser (2021). Die Preisangabe gehört zur Strecke unterhalb des Hilfswehrs bis Enns-km 1,846 (Forellen- und Karpfenartige, Hechte, Barsche; https://www.landesfischereiverein.at/gewasser/enns/3789-2/). Vom rechten Ufer aus braucht man die niederösterreichische Fischerkarte. Preise laut Gewässerliste 2026 von Weitgasser, Stand 01/2026 (https://www.weitgasser.at/_files/ugd/430e03_d0408c6843d74e879e0aec95badaa339.pdf).",
+  "beschreibung": "Kurze Ennsstrecke mit Ausständen und Nebenarm im Bereich Kronstorf und Rubring.",
+  "url": "https://www.lfvooe.at/reviere-und-gewaesser/enns-linz/ennsfluss-bei-kronstorf-hoerwertnerwasser/",
+  "quelle": "lfvooe.at",
+  "stand": "2026",
+  "beleg_ort": "Quelle: „Kronstorf, Bezirk Linz-Land“"
+ },
+ {
+  "osm_id": "w291715897",
+  "name": "Große Mühl",
+  "bezirk": "Rohrbach",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "regenbogenforelle",
+   "aesche",
+   "aitel",
+   "bachsaibling"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte Fliegenstrecke",
+    "euro": 49
+   },
+   {
+    "art": "2-Tageskarte Fliegenstrecke",
+    "euro": 87
+   },
+   {
+    "art": "Wochenkarte Fliegenstrecke",
+    "euro": 190
+   },
+   {
+    "art": "Tageskarte Allgemeine Strecke",
+    "euro": 36
+   },
+   {
+    "art": "Tageskarte Jugend Allgemeine Strecke",
+    "euro": 18
+   },
+   {
+    "art": "Wochenkarte Allgemeine Strecke",
+    "euro": 118
+   },
+   {
+    "art": "Tageskarte Große Mühl ca. 8 km (Abschnitt 1–6)",
+    "euro": 25
+   },
+   {
+    "art": "Jahreskarte Untermühl (Abschnitt 1–6)",
+    "euro": 40
+   }
+  ],
+  "kartenverkauf": "Informationsbüro Aigen-Schlägl (Lizenzen der Böhmerwald-Strecken); Weitgasser Jagen & Fischen (Leonding)",
+  "bewirtschafter": "nicht genannt (Lizenzausgabe: Erlebnisregion Böhmerwald)",
+  "abschnitt": "Allgemeine Strecke: Schlägler Wehr bis Brücke in den Bruckhäuseln (2,6 km); Fliegenstrecke: von dort bis zur Stangler Brücke bei Ulrichsberg (4,5 km)",
+  "hinweis": "Auf der Fliegenstrecke sind Bachforelle und Äsche geschont, auf der allgemeinen Strecke die Äsche. Die Preise der Böhmerwald-Strecken stehen ohne Datum auf der Tourismusseite. Die Preise der allgemeinen Strecke stehen auf der eigenen Seite dazu (oberoesterreich.at, POI 430002048). Der Stausee Neufelden ist ein eigenes Gewässer mit eigener Karte. Weitere eigene Strecken: Hotel Bärnsteinhof (Aigen-Schlägl), Klaffer am Hochficht und Untermühl. Die Karten Neufelden/Untermühl betreffen eigene Abschnitte (https://www.lfvooe.at/reviere-und-gewaesser/rohrbach/grosse-muehl-bei-neufelden-fliessgewaesser/). Preise laut Gewässerliste 2026 von Weitgasser, Stand 01/2026 (https://www.weitgasser.at/_files/ugd/430e03_d0408c6843d74e879e0aec95badaa339.pdf).",
+  "beschreibung": "Klarer Mühlviertler Forellenfluss, 10 bis 25 m breit und großteils von beiden Ufern befischbar. Offen ab 1. Mai, auf der Fliegenstrecke bis 30. September, auf der allgemeinen bis 15. September.",
+  "url": "https://www.oberoesterreich.at/oesterreich-poi/detail/430002047/fliegenstrecke-in-der-grossen-muehl.html",
+  "quelle": "oberoesterreich.at",
+  "stand": "2026",
+  "beleg_ort": "Quelle nennt Aigen-Schlägl, Bruckhäuseln und Ulrichsberg, alle im Bezirk Rohrbach"
+ },
+ {
+  "osm_id": "w26523652",
+  "name": "Krems",
+  "bezirk": "Linz-Land",
+  "status": "geprueft",
+  "fischarten": [
+   "aitel",
+   "bachforelle",
+   "barbe",
+   "karpfen",
+   "nase",
+   "regenbogenforelle",
+   "rotauge"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte ASKÖ Wikinger Allgemeinstrecke",
+    "euro": 18
+   },
+   {
+    "art": "Jahreskarte ASKÖ Wikinger Allgemeinstrecke",
+    "euro": 140
+   },
+   {
+    "art": "Jahreskarte ASKÖ Wikinger Kombi Allgemein + Fliege",
+    "euro": 215
+   },
+   {
+    "art": "Tageskarte ASKÖ Wikinger Fliegenstrecke",
+    "euro": 25
+   },
+   {
+    "art": "Jahreskarte ASKÖ Wikinger Fliegenstrecke",
+    "euro": 140
+   },
+   {
+    "art": "Tageskarte Ansfelden (Wimmer)",
+    "euro": 22
+   },
+   {
+    "art": "Jahreskarte Ansfelden (Wimmer)",
+    "euro": 110
+   },
+   {
+    "art": "Tageskarte Kombi Wimmer-Baumgartner",
+    "euro": 18
+   },
+   {
+    "art": "Jahreskarte Kombi Wimmer-Baumgartner",
+    "euro": 120
+   },
+   {
+    "art": "Tageskarte Restwasser Freindorf",
+    "euro": 16
+   },
+   {
+    "art": "Jahreskarte Restwasser Freindorf",
+    "euro": 75
+   },
+   {
+    "art": "Tageskarte Restwasser Audorf",
+    "euro": 12
+   },
+   {
+    "art": "Jahreskarte Restwasser Audorf",
+    "euro": 60
+   },
+   {
+    "art": "Kombi-Tageskarte Krems-Mühlbach",
+    "euro": 20
+   },
+   {
+    "art": "Kombi-Jahreskarte Krems-Mühlbach",
+    "euro": 135
+   }
+  ],
+  "kartenverkauf": "Weitgasser (Leonding), Waffen- und Fischereigeschäft Hoppstädter (Traun), Anglerwelt (Wels)",
+  "bewirtschafter": "nicht namentlich genannt (Vereinsstammtisch Gasthaus Petermandl, Traun)",
+  "abschnitt": "Alte-Haid-Brücke flussabwärts bis ca. 100 m nach der Plonerbrücke (Ansfelden)",
+  "hinweis": "Mehrere Reviere mit eigener Karte, der Name steht beim Preis. Fischarten laut Verbandsseite zum ASKÖ-Abschnitt Ansfelden (2021). Die Preise der Fliegenstrecke stehen in der Liste unter „Fliegenstrecken 2024“. Preise laut Gewässerliste 2026 von Weitgasser, Stand 01/2026 (https://www.weitgasser.at/_files/ugd/430e03_d0408c6843d74e879e0aec95badaa339.pdf).",
+  "beschreibung": "Die Strecke ist in einen Fliegen- und einen allgemeinen Teil geteilt, beide mit eigener Karte. Gefischt wird von April bis November.",
+  "url": "https://www.lfvooe.at/reviere-und-gewaesser/traun-linz/krems-bei-ansfelden/",
+  "quelle": "lfvooe.at",
+  "stand": "2026",
+  "beleg_ort": "Quelle: „Krems bei Ansfelden“, Haid; Ansfelden liegt im Bezirk Linz-Land"
+ },
+ {
+  "osm_id": "w542728758",
+  "name": "Traun",
+  "bezirk": "Linz",
+  "status": "geprueft",
+  "fischarten": [
+   "aesche",
+   "aitel",
+   "bachforelle",
+   "barbe",
+   "hecht",
+   "karpfen",
+   "nase",
+   "regenbogenforelle",
+   "seeforelle",
+   "wels",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte Stammwasser ohne Fliegenstrecke",
+    "euro": 410
+   },
+   {
+    "art": "Jahreskarte Stammwasser mit 8 Tagen Fliegenstrecke",
+    "euro": 525
+   },
+   {
+    "art": "Jugend-Jahreskarte Stammwasser ohne Fliegenstrecke",
+    "euro": 190
+   },
+   {
+    "art": "Jahreskarte Fliegenstrecke Traun",
+    "euro": 540
+   },
+   {
+    "art": "Schnupper-Tageskarte Fliegenstrecke Traun",
+    "euro": 70
+   },
+   {
+    "art": "Jahreskarte Traun ab Eisenbahnbrücke (Kleinmünchen), Tag & Nacht",
+    "euro": 250
+   },
+   {
+    "art": "Kombi-Jahreskarte Traun + Weikerlsee, Tag & Nacht",
+    "euro": 330
+   },
+   {
+    "art": "Kombi-Jahreskarte Traun + Weikerlsee Jugend, Tag",
+    "euro": 80
+   }
+  ],
+  "kartenverkauf": "StroblWasser, Linz-Ebelsberg (Kartenversand bzw. Reservierung laut stroblwasser.at); Weitgasser Jagen & Fischen (Leonding)",
+  "bewirtschafter": "Fischrecht „Strobl-Wasser“ (StroblWasser, Linz-Ebelsberg)",
+  "abschnitt": "Fliegenstrecke: ca. 200 m oberhalb der Kremsmündung bis Ebelsberger Straßenbrücke (ca. 1 km); Stammwasser: Ebelsberger Brücke bis neue Eisenbahnbrücke (ca. 1,2 km)",
+  "hinweis": "Jahreskarten Stand 2026, Tageskarte Stand 2025. Die Tageskarte gilt nur für die Fliegenstrecke, ohne Fischentnahme und auf Anfrage. Broschüre (2016) und Verbandsseite (2021) geben die Fliegenstrecke noch mit 2,8 km ab der Autobahnbrücke an; hier gilt die aktuelle Seite des Bewirtschafters. Zusätzlich hat der OÖ Landesfischereiverein den Rückstaubereich unterhalb der Kleinmünchner Eisenbahnbrücke, dort auch Zander und Wels (https://www.landesfischereiverein.at/gewasser/traun/traun-bei-ebelsberg/). Preise laut Gewässerliste 2026 von Weitgasser, Stand 01/2026 (https://www.weitgasser.at/_files/ugd/430e03_d0408c6843d74e879e0aec95badaa339.pdf).",
+  "beschreibung": "Unterlauf der Traun bei Ebelsberg mit Forellen, Äschen, Barben und Hechten. Oberhalb der Ebelsberger Brücke liegt eine reine Fliegenstrecke.",
+  "url": "https://www.stroblwasser.at/3683_Fischereilizenzen_",
+  "quelle": "stroblwasser.at",
+  "stand": "2026",
+  "beleg_ort": "Quelle: Traun im Linzer Stadtgebiet, Ebelsberger Brücke (Seiten „Traun“ und „Stammwasser“); Sitz in Linz-Ebelsberg"
+ },
+ {
+  "osm_id": "w32807183",
+  "name": "Krems",
+  "bezirk": "Kirchdorf",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "regenbogenforelle",
+   "aesche",
+   "bachsaibling"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte Fliegenstrecke Wartberg",
+    "euro": 37
+   },
+   {
+    "art": "Tageskarte Fliegenstrecke Diepersdorf",
+    "euro": 41
+   },
+   {
+    "art": "Tageskarte Fliegenstrecke Kremsmünster",
+    "euro": 41
+   }
+  ],
+  "kartenverkauf": "Weitgasser Jagen & Fischen (Leonding)",
+  "bewirtschafter": "Oö. Landesfischereiverein",
+  "abschnitt": "Wartberg bis Diepersdorf bis Holzbrücke beim Anwesen Aumayr unterhalb Kremsmünster",
+  "hinweis": "Außerdem Karpfenartige. Preise laut Gewässerliste 2026 von Weitgasser, Stand 01/2026 (https://www.weitgasser.at/_files/ugd/430e03_d0408c6843d74e879e0aec95badaa339.pdf). Weitere Reviere: https://www.landesfischereiverein.at/gewasser/krems/krems-dipersdorfkrift/ und https://www.landesfischereiverein.at/gewasser/krems/krems-kremsmuenster/.",
+  "beschreibung": "Fliegenstrecken an der Krems zwischen Wartberg und Kremsmünster mit Forellen, Äschen und Bachsaiblingen.",
+  "url": "https://www.landesfischereiverein.at/gewasser/krems/krems-bei-wartberg/",
+  "quelle": "landesfischereiverein.at",
+  "stand": "2026",
+  "beleg_ort": "Reviere Wartberg, Diepersdorf und Kremsmünster an der Krems; Bezirk Kirchdorf."
+ },
+ {
+  "osm_id": "w1299254627",
+  "name": "Mitterwasser",
+  "bezirk": "Linz-Land",
+  "status": "geprueft",
+  "fischarten": [
+   "flussbarsch",
+   "hecht",
+   "huchen",
+   "reinanke",
+   "wolgazander",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte Donau Abwinden/Mitterwasser",
+    "euro": 27
+   },
+   {
+    "art": "Jahreskarte",
+    "euro": 150
+   },
+   {
+    "art": "Jahreskarte Jugend",
+    "euro": 80
+   }
+  ],
+  "kartenverkauf": "Weitgasser Jagen & Fischen (Leonding)",
+  "bewirtschafter": "",
+  "abschnitt": "Mitterwasser in Asten bis zur Gemeindegrenze Enns (Abwindner Recht)",
+  "hinweis": "Nur vom Ufer. Preise laut Gewässerliste 2026 von Weitgasser, Stand 01/2026 (https://www.weitgasser.at/_files/ugd/430e03_d0408c6843d74e879e0aec95badaa339.pdf).",
+  "beschreibung": "Seitenarm der Donau bei Asten, der zum Abwindner Fischereirecht gehört.",
+  "url": "https://www.lfvooe.at/reviere-und-gewaesser/donau-c/abwindner-fischereirecht/",
+  "quelle": "lfvooe.at",
+  "stand": "2026",
+  "beleg_ort": "Verband: Abwindner Recht umfasst das Mitterwasser von der Gemeindegrenze Linz/Asten bis Asten/Enns."
+ },
+ {
+  "osm_id": "w27144506",
+  "name": "Kristeinbach",
+  "bezirk": "Linz-Land",
+  "status": "geprueft",
+  "fischarten": [
+   "regenbogenforelle",
+   "bachforelle"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte (20 Tage) Kristeinerbach bei Asten",
+    "euro": 110
+   }
+  ],
+  "kartenverkauf": "Weitgasser Jagen & Fischen (Leonding)",
+  "bewirtschafter": "Oö. Landesfischereiverein",
+  "abschnitt": "Schleuse der Eckmayrmühle bis Kristeinerwehr, ca. 1,5 km",
+  "hinweis": "Außerdem Weißfische. Saison April bis Oktober. Preise laut Gewässerliste 2026 von Weitgasser, Stand 01/2026 (https://www.weitgasser.at/_files/ugd/430e03_d0408c6843d74e879e0aec95badaa339.pdf).",
+  "beschreibung": "Kurzer Bach bei Asten mit Forellen und Weißfischen.",
+  "url": "https://www.landesfischereiverein.at/gewasser/kristeinerbach/",
+  "quelle": "landesfischereiverein.at",
+  "stand": "2026",
+  "beleg_ort": "LFV-Verein: „Kristeinerbach“, Niederungsbach bei Asten, ca. 1.500 m."
+ },
+ {
+  "osm_id": "w145943138",
+  "name": "Naarn",
+  "bezirk": "Freistadt",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "regenbogenforelle",
+   "aesche",
+   "bachsaibling"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte Gast (nur mit Mitglied)",
+    "euro": 40
+   },
+   {
+    "art": "Jahreskarte Große Naarn",
+    "euro": 460
+   }
+  ],
+  "kartenverkauf": "Weitgasser Jagen & Fischen (Leonding); ASKÖ Naarn-Donau Angelsportverein",
+  "bewirtschafter": "ASKÖ Naarn-Donau Angelsportverein",
+  "abschnitt": "Große Naarn: nahe Pierbach bis ca. 1 km unterhalb Raabmühle",
+  "hinweis": "Nur Spinn- und Fliegenfischen. Die Quelle nennt „Saibling“ ohne genaue Art. Preise 2027 (https://naarn-donau.at/wp-content/uploads/2026/11/Lizenzpreise-2027.pdf). Die Gewässerliste 2026 nennt ebenfalls 40 und 460 Euro.",
+  "beschreibung": "Vereinsstrecke an der Naarn bei Pierbach für Spinn- und Fliegenfischer.",
+  "url": "https://naarn-donau.at/wp-content/uploads/2026/11/Lizenzbuch-2027-original.pdf",
+  "quelle": "naarn-donau.at",
+  "stand": "2027",
+  "beleg_ort": "Lizenzbuch: „Große Naarn“ von nahe Pierbach bis ca. 1 km unterhalb der Raabmühle."
+ },
+ {
+  "osm_id": "r13974299",
+  "name": "Märchenteich",
+  "bezirk": "Urfahr-Umgebung",
+  "status": "offen",
+  "fischarten": [
+   "karpfen",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Karte Jugend (Zeitraum in der Liste nicht klar)",
+    "euro": 20
+   },
+   {
+    "art": "Karte Erwachsene (Zeitraum in der Liste nicht klar)",
+    "euro": 31
+   }
+  ],
+  "kartenverkauf": "Steinschildwirt; Weitgasser Jagen & Fischen (Leonding)",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Lage nur über den Namen zugeordnet; Art der Karte unklar. Preise laut Gewässerliste 2026 von Weitgasser, Stand 01/2026 (https://www.weitgasser.at/_files/ugd/430e03_d0408c6843d74e879e0aec95badaa339.pdf).",
+  "beschreibung": "",
+  "url": "https://www.lfvooe.at/reviere-und-gewaesser/freistadt/maerchenteich/",
+  "quelle": "lfvooe.at",
+  "stand": "2026",
+  "beleg_ort": "LFV: Angelteich bei Schenkenfelden."
+ },
+ {
+  "osm_id": "w26523652",
+  "name": "Krems",
+  "bezirk": "Linz",
+  "status": "offen",
+  "fischarten": [
+   "aitel",
+   "aesche",
+   "bachforelle",
+   "nase",
+   "regenbogenforelle"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte Fischdorferrecht Ebelsberg",
+    "euro": 28
+   },
+   {
+    "art": "Jahreskarte Fischdorferrecht Ebelsberg",
+    "euro": 145
+   }
+  ],
+  "kartenverkauf": "Weitgasser Jagen & Fischen (Leonding)",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Offen: Strecke des Fischdorferrechts nicht beschrieben; Fischarten stammen von der Fliegenstrecke im Unterlauf.",
+  "beschreibung": "",
+  "url": "https://www.weitgasser.at/_files/ugd/430e03_d0408c6843d74e879e0aec95badaa339.pdf",
+  "quelle": "weitgasser.at",
+  "stand": "2026",
+  "beleg_ort": "Liste: „Krems Ebelsberg Fischdorferrecht“."
+ },
+ {
+  "osm_id": "w135700883",
+  "name": "Kleinmünchner Kanal (Jaukerbach)",
+  "bezirk": "Linz",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Tageskarte Jaukerbach Fischdorferrecht",
+    "euro": 20
+   },
+   {
+    "art": "Jahreskarte Jaukerbach Fischdorferrecht",
+    "euro": 120
+   }
+  ],
+  "kartenverkauf": "Weitgasser Jagen & Fischen (Leonding)",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Fischarten fehlen.",
+  "beschreibung": "",
+  "url": "https://www.weitgasser.at/_files/ugd/430e03_d0408c6843d74e879e0aec95badaa339.pdf",
+  "quelle": "weitgasser.at",
+  "stand": "2026",
+  "beleg_ort": "Liste: „Jaukerbach Fischdorferrecht“."
+ },
+ {
+  "osm_id": "w29427848",
+  "name": "Welser Mühlbach",
+  "bezirk": "Wels",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Tageskarte Mühlbach Wels A",
+    "euro": 39
+   },
+   {
+    "art": "Jahreskarte Mühlbach Wels A",
+    "euro": 198
+   }
+  ],
+  "kartenverkauf": "Weitgasser Jagen & Fischen (Leonding)",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Fischarten und Lage von „Wels A“ nicht belegt.",
+  "beschreibung": "",
+  "url": "https://www.weitgasser.at/_files/ugd/430e03_d0408c6843d74e879e0aec95badaa339.pdf",
+  "quelle": "weitgasser.at",
+  "stand": "2026",
+  "beleg_ort": "Liste: „Mühlbach Wels A“."
+ },
+ {
+  "osm_id": "w835819844",
+  "name": "Donau",
+  "bezirk": "Urfahr-Umgebung",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Donau Ottensheim II Altarm 10 Tage",
+    "euro": 90
+   },
+   {
+    "art": "Ottensheim II 20 Tage",
+    "euro": 135
+   },
+   {
+    "art": "Ottensheim II 60 Tage",
+    "euro": 270
+   },
+   {
+    "art": "Ottensheim II inkl. Spinnfischen 20 Tage",
+    "euro": 245
+   },
+   {
+    "art": "Ottensheim II inkl. Spinnfischen 60 Tage",
+    "euro": 380
+   },
+   {
+    "art": "Donau Landshaag Tageskarte",
+    "euro": 12
+   },
+   {
+    "art": "Landshaag Wochenkarte",
+    "euro": 20
+   },
+   {
+    "art": "Landshaag Jahreskarte",
+    "euro": 60
+   },
+   {
+    "art": "Weideter-Recht Jahreskarte",
+    "euro": 25
+   },
+   {
+    "art": "Wilhering und Weideterrecht 100 Tage",
+    "euro": 90
+   },
+   {
+    "art": "Ledebur Donau nord Jahreskarte",
+    "euro": 100
+   },
+   {
+    "art": "Ledebur Donau nord + Altarm (Regattastrecke) Jahreskarte",
+    "euro": 240
+   }
+  ],
+  "kartenverkauf": "Weitgasser Jagen & Fischen (Leonding)",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Quellen nennen als Fische nur „alle Donaufische“, deshalb keine Arten. Ottensheim II: Rodlmündung bis Dürnberg samt Altarm. Preise laut Gewässerliste 2026 von Weitgasser, Stand 01/2026 (https://www.weitgasser.at/_files/ugd/430e03_d0408c6843d74e879e0aec95badaa339.pdf). Lage: https://www.landesfischereiverein.at/gewasser/donau/donau-aschach-landshaag-pesenbach-vorfluter/.",
+  "beschreibung": "",
+  "url": "https://www.landesfischereiverein.at/gewasser/donau/donau-ottensheim-ii/",
+  "quelle": "landesfischereiverein.at",
+  "stand": "2026",
+  "beleg_ort": "OÖ Landesfischereiverein: linkes Ufer Rodlmündung bis Bahnhaltestelle Dürnberg."
+ },
+ {
+  "osm_id": "w70559860",
+  "name": "Donau",
+  "bezirk": "Linz-Land",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Wilhering und Weideterrecht 100 Tage",
+    "euro": 90
+   },
+   {
+    "art": "Ledebur Donau süd – Innbach – Aschach Jahreskarte",
+    "euro": 280
+   }
+  ],
+  "kartenverkauf": "Weitgasser Jagen & Fischen (Leonding)",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Arten nur als „alle Donaufische“; Grenzen der Ledebur-Strecke nicht belegt. Preise laut Gewässerliste 2026 von Weitgasser, Stand 01/2026 (https://www.weitgasser.at/_files/ugd/430e03_d0408c6843d74e879e0aec95badaa339.pdf).",
+  "beschreibung": "",
+  "url": "https://www.landesfischereiverein.at/gewasser/donau/donau-stauraum-wilhering/",
+  "quelle": "landesfischereiverein.at",
+  "stand": "2026",
+  "beleg_ort": "Stauraum Wilhering, rechtes Ufer."
+ },
+ {
+  "osm_id": "w61015328",
+  "name": "Traun",
+  "bezirk": "Linz-Land",
+  "status": "offen",
+  "fischarten": [
+   "karpfen",
+   "zander",
+   "hecht"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte Traun Königwasser",
+    "euro": 150
+   }
+  ],
+  "kartenverkauf": "Weitgasser Jagen & Fischen (Leonding)",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Offen: Dass „Königwasser“ der Liste die Strecke „Traun, Fa. König“ (bei der Umfahrungsstraße Traun) im Vereinsbuch ist, ist nur eine Namensvermutung. Preis: https://www.weitgasser.at/_files/ugd/430e03_d0408c6843d74e879e0aec95badaa339.pdf",
+  "beschreibung": "",
+  "url": "https://naarn-donau.at/wp-content/uploads/2026/11/Lizenzbuch-2027-original.pdf",
+  "quelle": "naarn-donau.at",
+  "stand": "2026",
+  "beleg_ort": "Lizenzbuch: Traun 520 m oberhalb der Umfahrungsbrücke Traun bis 200 m unterhalb der Straßenbrücke."
+ },
+ {
+  "osm_id": null,
+  "name": "Alkovener See 2, 3, 4",
+  "bezirk": "Eferding",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Tageskarte ohne Entnahme (See 2, 3, 4)",
+    "euro": 20
+   },
+   {
+    "art": "Tageskarte mit Entnahme (See 2, 3)",
+    "euro": 30
+   }
+  ],
+  "kartenverkauf": "Weitgasser Jagen & Fischen (Leonding)",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Kein Kartendaten-Eintrag, keine Fischarten gefunden.",
+  "beschreibung": "",
+  "url": "https://www.weitgasser.at/_files/ugd/430e03_d0408c6843d74e879e0aec95badaa339.pdf",
+  "quelle": "weitgasser.at",
+  "stand": "2026",
+  "beleg_ort": "Gewässerliste 2026: „Alkovener See 2, 3, 4“."
+ },
+ {
+  "osm_id": null,
+  "name": "Neumarkter Teich",
+  "bezirk": "Freistadt",
+  "status": "offen",
+  "fischarten": [
+   "karpfen",
+   "regenbogenforelle",
+   "reinanke",
+   "schleie",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte Mitglieder",
+    "euro": 20
+   },
+   {
+    "art": "Tageskarte Gäste",
+    "euro": 25
+   }
+  ],
+  "kartenverkauf": "Weitgasser Jagen & Fischen (Leonding)",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Kein Eintrag in der Kandidatenliste.",
+  "beschreibung": "",
+  "url": "https://www.lfvooe.at/reviere-und-gewaesser/freistadt/neumarkter-teich/",
+  "quelle": "lfvooe.at",
+  "stand": "2026",
+  "beleg_ort": "Angelteich in Neumarkt im Mühlkreis."
+ },
+ {
+  "osm_id": null,
+  "name": "Mühlviertler-Teich",
+  "bezirk": "",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Tageskarte Mitglieder",
+    "euro": 20
+   },
+   {
+    "art": "Tageskarte Gäste",
+    "euro": 25
+   }
+  ],
+  "kartenverkauf": "Weitgasser Jagen & Fischen (Leonding)",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Welcher Teich gemeint ist, ist unklar.",
+  "beschreibung": "",
+  "url": "https://www.weitgasser.at/_files/ugd/430e03_d0408c6843d74e879e0aec95badaa339.pdf",
+  "quelle": "weitgasser.at",
+  "stand": "2026",
+  "beleg_ort": "Gewässerliste 2026: „Mühlviertler-Teich“."
+ },
+ {
+  "osm_id": null,
+  "name": "Teichanlage St. Agatha (ASKÖ Naarn-Donau)",
+  "bezirk": "",
+  "status": "offen",
+  "fischarten": [
+   "karpfen",
+   "graskarpfen",
+   "schleie",
+   "hecht",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte 2027",
+    "euro": 390
+   },
+   {
+    "art": "Jahreskarte Jugend 2027",
+    "euro": 190
+   },
+   {
+    "art": "Tageskarte Gast (nur mit Mitglied)",
+    "euro": 40
+   }
+  ],
+  "kartenverkauf": "Weitgasser Jagen & Fischen (Leonding)",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Lage nicht belegt. Liste 2026 nennt 300 bzw. 30 Euro.",
+  "beschreibung": "",
+  "url": "https://naarn-donau.at/wp-content/uploads/2026/11/Lizenzbuch-2027-original.pdf",
+  "quelle": "naarn-donau.at",
+  "stand": "2026",
+  "beleg_ort": "Gewässerliste 2026: „Teichanlage St. Agatha (ASKÖ Naarn-Donau)“."
+ },
+ {
+  "osm_id": null,
+  "name": "Starzerteich (ASKÖ Naarn-Donau)",
+  "bezirk": "Perg",
+  "status": "offen",
+  "fischarten": [
+   "karpfen",
+   "graskarpfen",
+   "schleie"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte 2027",
+    "euro": 390
+   },
+   {
+    "art": "Tageskarte",
+    "euro": 35
+   }
+  ],
+  "kartenverkauf": "Weitgasser Jagen & Fischen (Leonding)",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Lage nicht belegt.",
+  "beschreibung": "",
+  "url": "https://naarn-donau.at/wp-content/uploads/2026/11/Lizenzbuch-2027-original.pdf",
+  "quelle": "naarn-donau.at",
+  "stand": "2026",
+  "beleg_ort": "Gewässerliste 2026: „Starzerteich (ASKÖ Naarn-Donau)“."
+ },
+ {
+  "osm_id": null,
+  "name": "Dornach Badeteich (ASKÖ Naarn-Donau)",
+  "bezirk": "Perg",
+  "status": "offen",
+  "fischarten": [
+   "karpfen",
+   "graskarpfen",
+   "schleie"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte Steinbruch Dornach",
+    "euro": 35
+   }
+  ],
+  "kartenverkauf": "Weitgasser Jagen & Fischen (Leonding)",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Lage nicht belegt; Liste 2026: Kombilizenz Dornach–Starzerteich Tag 30, Jugend 105, Erwachsene 230.",
+  "beschreibung": "",
+  "url": "https://naarn-donau.at/wp-content/uploads/2026/11/Lizenzbuch-2027-original.pdf",
+  "quelle": "naarn-donau.at",
+  "stand": "2026",
+  "beleg_ort": "Gewässerliste 2026: „Dornach Badeteich (ASKÖ Naarn-Donau)“."
+ },
+ {
+  "osm_id": null,
+  "name": "Donau Revier Donau A",
+  "bezirk": "Eferding",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "10 Tage",
+    "euro": 100
+   },
+   {
+    "art": "20 Tage",
+    "euro": 175
+   },
+   {
+    "art": "60 Tage",
+    "euro": 300
+   }
+  ],
+  "kartenverkauf": "Weitgasser Jagen & Fischen (Leonding)",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Strecke laut https://www.landesfischereiverein.at/gewasser/donau/donau-a/ (unterhalb Wilhering Richtung Linz); ob die Kartenpreise genau dazu gehören, ist nicht bestätigt.",
+  "beschreibung": "",
+  "url": "https://www.weitgasser.at/_files/ugd/430e03_d0408c6843d74e879e0aec95badaa339.pdf",
+  "quelle": "weitgasser.at",
+  "stand": "2026",
+  "beleg_ort": "Gewässerliste 2026: „Donau Revier Donau A“."
+ },
+ {
+  "osm_id": null,
+  "name": "Donau Langenstein",
+  "bezirk": "Perg",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 27
+   },
+   {
+    "art": "Jahreskarte",
+    "euro": 170
+   },
+   {
+    "art": "Jahreskarte Jugend",
+    "euro": 100
+   }
+  ],
+  "kartenverkauf": "Weitgasser Jagen & Fischen (Leonding)",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "StromKm 2118,76 bis 2113,8 (https://www.landesfischereiverein.at/gewasser/donau/donau-langensteinerrecht/), nur „alle Donaufische“. Kein passender Donau-Eintrag zugeordnet.",
+  "beschreibung": "",
+  "url": "https://www.weitgasser.at/_files/ugd/430e03_d0408c6843d74e879e0aec95badaa339.pdf",
+  "quelle": "weitgasser.at",
+  "stand": "2026",
+  "beleg_ort": "Gewässerliste 2026: „Donau Langenstein“."
+ },
+ {
+  "osm_id": null,
+  "name": "Donau Au – Aist",
+  "bezirk": "Perg",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 20
+   },
+   {
+    "art": "Jahreskarte",
+    "euro": 110
+   },
+   {
+    "art": "Jahreskarte Jugend",
+    "euro": 55
+   }
+  ],
+  "kartenverkauf": "Weitgasser Jagen & Fischen (Leonding)",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Schon als w543863426 erfasst (gleiche Preise).",
+  "beschreibung": "",
+  "url": "https://www.weitgasser.at/_files/ugd/430e03_d0408c6843d74e879e0aec95badaa339.pdf",
+  "quelle": "weitgasser.at",
+  "stand": "2026",
+  "beleg_ort": "Gewässerliste 2026: „Donau Au – Aist“."
+ },
+ {
+  "osm_id": null,
+  "name": "Donau Wiesingerwasser (AV Mauthausen)",
+  "bezirk": "Perg",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Tageskarte linkes Ufer",
+    "euro": 18
+   },
+   {
+    "art": "Jahreskarte linkes Ufer",
+    "euro": 130
+   },
+   {
+    "art": "Jahreskarte linkes Ufer Jugend",
+    "euro": 90
+   },
+   {
+    "art": "Jahreskarte beide Ufer",
+    "euro": 250
+   },
+   {
+    "art": "Jahreskarte beide Ufer Jugend",
+    "euro": 125
+   }
+  ],
+  "kartenverkauf": "Weitgasser Jagen & Fischen (Leonding)",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Strecke und Arten nicht gefunden.",
+  "beschreibung": "",
+  "url": "https://www.weitgasser.at/_files/ugd/430e03_d0408c6843d74e879e0aec95badaa339.pdf",
+  "quelle": "weitgasser.at",
+  "stand": "2026",
+  "beleg_ort": "Gewässerliste 2026: „Donau Wiesingerwasser (AV Mauthausen)“."
+ },
+ {
+  "osm_id": null,
+  "name": "Donau Wiesingerwasser (FV Enns)",
+  "bezirk": "",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 25
+   },
+   {
+    "art": "Jahreskarte inkl. 15 Euro Pfand",
+    "euro": 195
+   }
+  ],
+  "kartenverkauf": "Weitgasser Jagen & Fischen (Leonding)",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Strecke und Arten nicht gefunden.",
+  "beschreibung": "",
+  "url": "https://www.weitgasser.at/_files/ugd/430e03_d0408c6843d74e879e0aec95badaa339.pdf",
+  "quelle": "weitgasser.at",
+  "stand": "2026",
+  "beleg_ort": "Gewässerliste 2026: „Donau Wiesingerwasser (FV Enns)“."
+ },
+ {
+  "osm_id": null,
+  "name": "Traun Tümpel Loiblkopf und Ersatzkanal",
+  "bezirk": "",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 22
+   },
+   {
+    "art": "Jahreskarte",
+    "euro": 85
+   }
+  ],
+  "kartenverkauf": "Weitgasser Jagen & Fischen (Leonding)",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Lage und Fischarten nicht belegt.",
+  "beschreibung": "",
+  "url": "https://www.weitgasser.at/_files/ugd/430e03_d0408c6843d74e879e0aec95badaa339.pdf",
+  "quelle": "weitgasser.at",
+  "stand": "2026",
+  "beleg_ort": "Gewässerliste 2026: „Traun Tümpel Loiblkopf und Ersatzkanal“."
+ },
+ {
+  "osm_id": null,
+  "name": "Traun Dionysen und Mühlbach",
+  "bezirk": "",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 10
+   },
+   {
+    "art": "Jahreskarte",
+    "euro": 80
+   }
+  ],
+  "kartenverkauf": "Weitgasser Jagen & Fischen (Leonding)",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Lage und Fischarten nicht belegt.",
+  "beschreibung": "",
+  "url": "https://www.weitgasser.at/_files/ugd/430e03_d0408c6843d74e879e0aec95badaa339.pdf",
+  "quelle": "weitgasser.at",
+  "stand": "2026",
+  "beleg_ort": "Gewässerliste 2026: „Traun Dionysen und Mühlbach“."
+ },
+ {
+  "osm_id": null,
+  "name": "Traun Ecklbauerwasser",
+  "bezirk": "",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 10
+   },
+   {
+    "art": "Jahreskarte",
+    "euro": 80
+   }
+  ],
+  "kartenverkauf": "Weitgasser Jagen & Fischen (Leonding)",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Lage und Fischarten nicht belegt.",
+  "beschreibung": "",
+  "url": "https://www.weitgasser.at/_files/ugd/430e03_d0408c6843d74e879e0aec95badaa339.pdf",
+  "quelle": "weitgasser.at",
+  "stand": "2026",
+  "beleg_ort": "Gewässerliste 2026: „Traun Ecklbauerwasser“."
+ },
+ {
+  "osm_id": null,
+  "name": "Traun Öhndorf",
+  "bezirk": "",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 10
+   },
+   {
+    "art": "Jahreskarte",
+    "euro": 80
+   }
+  ],
+  "kartenverkauf": "Weitgasser Jagen & Fischen (Leonding)",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Lage und Fischarten nicht belegt.",
+  "beschreibung": "",
+  "url": "https://www.weitgasser.at/_files/ugd/430e03_d0408c6843d74e879e0aec95badaa339.pdf",
+  "quelle": "weitgasser.at",
+  "stand": "2026",
+  "beleg_ort": "Gewässerliste 2026: „Traun Öhndorf“."
+ },
+ {
+  "osm_id": null,
+  "name": "Traun Freindorf / Koppelrecht",
+  "bezirk": "",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Jahreskarte",
+    "euro": 160
+   }
+  ],
+  "kartenverkauf": "Weitgasser Jagen & Fischen (Leonding)",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Lage und Fischarten nicht belegt.",
+  "beschreibung": "",
+  "url": "https://www.weitgasser.at/_files/ugd/430e03_d0408c6843d74e879e0aec95badaa339.pdf",
+  "quelle": "weitgasser.at",
+  "stand": "2026",
+  "beleg_ort": "Gewässerliste 2026: „Traun Freindorf / Koppelrecht“."
+ },
+ {
+  "osm_id": null,
+  "name": "Traun Gabler-Band (Wimmer-Baumgartner)",
+  "bezirk": "",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 18
+   },
+   {
+    "art": "Jahreskarte",
+    "euro": 105
+   }
+  ],
+  "kartenverkauf": "Weitgasser Jagen & Fischen (Leonding)",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Lage und Fischarten nicht belegt.",
+  "beschreibung": "",
+  "url": "https://www.weitgasser.at/_files/ugd/430e03_d0408c6843d74e879e0aec95badaa339.pdf",
+  "quelle": "weitgasser.at",
+  "stand": "2026",
+  "beleg_ort": "Gewässerliste 2026: „Traun Gabler-Band (Wimmer-Baumgartner)“."
+ },
+ {
+  "osm_id": null,
+  "name": "Traun rechtes Ufer (Wimmer-Baumgartner)",
+  "bezirk": "",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 14
+   },
+   {
+    "art": "Jahreskarte",
+    "euro": 60
+   }
+  ],
+  "kartenverkauf": "Weitgasser Jagen & Fischen (Leonding)",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Lage und Fischarten nicht belegt.",
+  "beschreibung": "",
+  "url": "https://www.weitgasser.at/_files/ugd/430e03_d0408c6843d74e879e0aec95badaa339.pdf",
+  "quelle": "weitgasser.at",
+  "stand": "2026",
+  "beleg_ort": "Gewässerliste 2026: „Traun rechtes Ufer (Wimmer-Baumgartner)“."
+ },
+ {
+  "osm_id": null,
+  "name": "Traun 21 A",
+  "bezirk": "",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Jahreskarte",
+    "euro": 80
+   }
+  ],
+  "kartenverkauf": "Weitgasser Jagen & Fischen (Leonding)",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Lage und Fischarten nicht belegt.",
+  "beschreibung": "",
+  "url": "https://www.weitgasser.at/_files/ugd/430e03_d0408c6843d74e879e0aec95badaa339.pdf",
+  "quelle": "weitgasser.at",
+  "stand": "2026",
+  "beleg_ort": "Gewässerliste 2026: „Traun 21 A“."
+ },
+ {
+  "osm_id": null,
+  "name": "Traun Linz Süd (Fliege)",
+  "bezirk": "",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 65
+   },
+   {
+    "art": "Jahreskarte",
+    "euro": 390
+   }
+  ],
+  "kartenverkauf": "Weitgasser Jagen & Fischen (Leonding)",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Lage und Fischarten nicht belegt.",
+  "beschreibung": "",
+  "url": "https://www.weitgasser.at/_files/ugd/430e03_d0408c6843d74e879e0aec95badaa339.pdf",
+  "quelle": "weitgasser.at",
+  "stand": "2026",
+  "beleg_ort": "Gewässerliste 2026: „Traun Linz Süd (Fliege)“."
+ },
+ {
+  "osm_id": null,
+  "name": "Traun Fließgewässer (Fischerbund Ansfelden)",
+  "bezirk": "",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Kombi-Jahreskarte",
+    "euro": 130
+   }
+  ],
+  "kartenverkauf": "Weitgasser Jagen & Fischen (Leonding)",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Lage und Fischarten nicht belegt.",
+  "beschreibung": "",
+  "url": "https://www.weitgasser.at/_files/ugd/430e03_d0408c6843d74e879e0aec95badaa339.pdf",
+  "quelle": "weitgasser.at",
+  "stand": "2026",
+  "beleg_ort": "Gewässerliste 2026: „Traun Fließgewässer (Fischerbund Ansfelden)“."
+ },
+ {
+  "osm_id": null,
+  "name": "Mühlbach / Freindorf (Loipl)",
+  "bezirk": "",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 14
+   },
+   {
+    "art": "Jahreskarte",
+    "euro": 70
+   }
+  ],
+  "kartenverkauf": "Weitgasser Jagen & Fischen (Leonding)",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Lage und Fischarten nicht belegt.",
+  "beschreibung": "",
+  "url": "https://www.weitgasser.at/_files/ugd/430e03_d0408c6843d74e879e0aec95badaa339.pdf",
+  "quelle": "weitgasser.at",
+  "stand": "2026",
+  "beleg_ort": "Gewässerliste 2026: „Mühlbach / Freindorf (Loipl)“."
+ },
+ {
+  "osm_id": null,
+  "name": "Mühlbach / Audorf (Wimmer-Baumgartner)",
+  "bezirk": "",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 14
+   },
+   {
+    "art": "Jahreskarte",
+    "euro": 70
+   }
+  ],
+  "kartenverkauf": "Weitgasser Jagen & Fischen (Leonding)",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Lage und Fischarten nicht belegt.",
+  "beschreibung": "",
+  "url": "https://www.weitgasser.at/_files/ugd/430e03_d0408c6843d74e879e0aec95badaa339.pdf",
+  "quelle": "weitgasser.at",
+  "stand": "2026",
+  "beleg_ort": "Gewässerliste 2026: „Mühlbach / Audorf (Wimmer-Baumgartner)“."
+ },
+ {
+  "osm_id": null,
+  "name": "Weidingerbach",
+  "bezirk": "",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 24
+   },
+   {
+    "art": "Jahreskarte",
+    "euro": 110
+   }
+  ],
+  "kartenverkauf": "Weitgasser Jagen & Fischen (Leonding)",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Lage und Fischarten nicht belegt.",
+  "beschreibung": "",
+  "url": "https://www.weitgasser.at/_files/ugd/430e03_d0408c6843d74e879e0aec95badaa339.pdf",
+  "quelle": "weitgasser.at",
+  "stand": "2026",
+  "beleg_ort": "Gewässerliste 2026: „Weidingerbach“."
+ },
+ {
+  "osm_id": null,
+  "name": "Palten Strecke A",
+  "bezirk": "",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Karte Fliegenstrecke",
+    "euro": 45
+   }
+  ],
+  "kartenverkauf": "Weitgasser Jagen & Fischen (Leonding)",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Liegt nicht in Oberösterreich (Steiermark); Zeitraum der Karte unklar.",
+  "beschreibung": "",
+  "url": "https://www.weitgasser.at/_files/ugd/430e03_d0408c6843d74e879e0aec95badaa339.pdf",
+  "quelle": "weitgasser.at",
+  "stand": "2026",
+  "beleg_ort": "Gewässerliste 2026: „Palten Strecke A“."
+ }
+]

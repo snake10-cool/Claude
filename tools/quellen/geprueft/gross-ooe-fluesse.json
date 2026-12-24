@@ -42,7 +42,7 @@
   "preise": [],
   "kartenverkauf": "StroblWasser, Marktmühlgasse 30, 4030 Linz (auf Anfrage)",
   "bewirtschafter": "StroblWasser (Linz)",
-  "abschnitt": "Laudach I: Bäckermühlbrücke in Kirchham bis Vorchdorf; Laudach II: ab Vorchdorf",
+  "abschnitt": "Laudach II: ab Vorchdorf abwärts",
   "hinweis": "Keine aktuellen öffentlichen Preise gefunden. Nur Fliegenfischen mit Haken ohne Widerhaken, Saison 1. April bis 30. November. Bachforellen ganzjährig geschont, Äschen nur vereinzelt. Die Quelle sagt „Laudach“ und nennt die Dürre Laudach als Zufluss dieser Strecke; daraus folgt die Zuordnung zur Äußeren Laudach.",
   "beschreibung": "Kleiner Niederungsbach mit dichtem Uferbewuchs zwischen Kirchham und Vorchdorf, befischbar mit leichtem Fliegengerät.",
   "url": "https://www.oberoesterreich.at/oesterreich-poi/detail/430025849/fliegenfischen-in-der-alm-und-laudach.html",
@@ -63,7 +63,7 @@
   "preise": [],
   "kartenverkauf": "StroblWasser, Marktmühlgasse 30, 4030 Linz (auf Anfrage)",
   "bewirtschafter": "StroblWasser (Linz)",
-  "abschnitt": "Laudach I: Bäckermühlbrücke in Kirchham bis Vorchdorf; Laudach II: ab Vorchdorf",
+  "abschnitt": "Laudach I: Bäckermühlbrücke in Kirchham bis Vorchdorf",
   "hinweis": "Keine aktuellen öffentlichen Preise gefunden. Nur Fliegenfischen mit Haken ohne Widerhaken, Saison 1. April bis 30. November. Bachforellen ganzjährig geschont, Äschen nur vereinzelt. Die Quelle sagt „Laudach“ und nennt die Dürre Laudach als Zufluss dieser Strecke; daraus folgt die Zuordnung zur Äußeren Laudach.",
   "beschreibung": "Kleiner Niederungsbach mit dichtem Uferbewuchs zwischen Kirchham und Vorchdorf, befischbar mit leichtem Fliegengerät.",
   "url": "https://www.oberoesterreich.at/oesterreich-poi/detail/430025849/fliegenfischen-in-der-alm-und-laudach.html",
@@ -72,50 +72,450 @@
   "beleg_ort": "Laudach von Kirchham über Vorchdorf abwärts, Zufluss der Alm (Bezirk Gmunden)"
  },
  {
-  "osm_id": "w56681219",
-  "name": "Inn",
-  "bezirk": "Schärding",
-  "status": "offen",
-  "fischarten": [],
+  "osm_id": "w32807183",
+  "name": "Krems",
+  "bezirk": "Kirchdorf",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "regenbogenforelle",
+   "aesche",
+   "bachsaibling"
+  ],
   "preise": [
    {
-    "art": "Tageskarte Inn (Weyland-Wasser)",
-    "euro": 15
+    "art": "Tageskarte Schlierbach",
+    "euro": 32
    },
    {
-    "art": "Monatskarte Inn (Weyland-Wasser)",
-    "euro": 50
+    "art": "Tageskarte Wartberg",
+    "euro": 37
    },
    {
-    "art": "Jahreskarte Inn (Weyland-Wasser)",
-    "euro": 120
+    "art": "Tageskarte Dipersdorf/Krift bzw. Kremsmünster",
+    "euro": 41
+   },
+   {
+    "art": "10-Tages-Jahreskarte Schlierbach",
+    "euro": 185
+   },
+   {
+    "art": "20-Tages-Jahreskarte Schlierbach",
+    "euro": 330
    }
   ],
-  "kartenverkauf": "Fischerei Pyrofisch, Passauer Straße 15, 4780 Schärding",
-  "bewirtschafter": "",
-  "abschnitt": "Weyland-Wasser: österreichische Seite von der Grenzmarkierung nahe der Antiesenmündung bis Kraftwerk St. Florian/Inn",
-  "hinweis": "Preisliste 2027 nennt keine Fischarten. Ob der OSM-Abschnitt innerhalb der Strecke liegt, ist zu prüfen (Punkt liegt eher unterhalb von Schärding). Keine Kartenausgabe an unbekannte Gastangler laut Vorbemerkung der Liste.",
-  "beschreibung": "",
-  "url": "https://pyrofish.at/data2/kartenpreise.pdf",
-  "quelle": "pyrofish.at",
-  "stand": "2027",
-  "beleg_ort": "Innstrecke im Bezirk Schärding"
+  "kartenverkauf": "OÖ. Landes-Fischereiverein, Mozartstraße 50, 4020 Linz (für Schlierbach, Wartberg und Dipersdorf/Krift auch online über landesfischereiverein.at)",
+  "bewirtschafter": "OÖ. Landes-Fischereiverein, Mozartstraße 50, 4020 Linz",
+  "abschnitt": "Schlierbach: Beindlmayrwehr bis Straßenbrücke Wartberg; Wartberg: bis Straßenbrücke Dipersdorf; Dipersdorf/Krift: bis Bezirksstraßenbrücke oberhalb Kremsmünster; Kremsmünster: bis Holzbrücke beim Anwesen Aumayr",
+  "hinweis": "Fliegenfischen ohne Jig-Haken; Spinnfischen je nach Strecke nur eingeschränkt. Tageskarten ab 1. Mai, Schlierbach bis 14. September, die anderen Strecken bis 30. November. Außerdem kommen Karpfenartige vor.",
+  "beschreibung": "Kleiner Voralpenfluss mit vier aneinandergrenzenden Vereinsstrecken zwischen Schlierbach und Kremsmünster.",
+  "url": "https://www.landesfischereiverein.at/gewasser/krems/krems-bei-schlierbach/",
+  "quelle": "landesfischereiverein.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Vereinsseiten: Krems bei Schlierbach, Wartberg und Kremsmünster (Bezirk Kirchdorf)"
+ },
+ {
+  "osm_id": "w51841967",
+  "name": "Steyr",
+  "bezirk": "Steyr-Land",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "regenbogenforelle",
+   "aesche",
+   "bachsaibling"
+  ],
+  "preise": [
+   {
+    "art": "10-Tagesblock",
+    "euro": 900
+   }
+  ],
+  "kartenverkauf": "OÖ. Landes-Fischereiverein, Mozartstraße 50, 4020 Linz (auch online)",
+  "bewirtschafter": "OÖ. Landes-Fischereiverein, Mozartstraße 50, 4020 Linz",
+  "abschnitt": "Sierning/Neuzeug: Grenzstein Wochenalt (710 m oberhalb des ehem. Lettnerwehrs) bis „Steinerne Kapelle“ in Gründberg",
+  "hinweis": "Nur Fliegenfischen mit Schonhaken, 1. Mai bis 30. November. Keine Tageskarten gefunden, sehr begrenzte Ausgabe. Äsche und Bachforelle ganzjährig geschont, Bachsaibling nur vereinzelt.",
+  "beschreibung": "Voralpenfluss der Äschenregion bei Sierning und Neuzeug.",
+  "url": "https://www.landesfischereiverein.at/gewasser/steyr/steyr-sierning-neuzeug/",
+  "quelle": "landesfischereiverein.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Steyr Sierning/Neuzeug (Bezirk Steyr-Land)"
+ },
+ {
+  "osm_id": "w294422309",
+  "name": "Aschach",
+  "bezirk": "Grieskirchen",
+  "status": "geprueft",
+  "fischarten": [
+   "hecht",
+   "flussbarsch",
+   "zander",
+   "aal",
+   "karpfen",
+   "schleie",
+   "brachse",
+   "nase"
+  ],
+  "preise": [
+   {
+    "art": "30-Tage-Karte Manzing/Leithenbach",
+    "euro": 120
+   },
+   {
+    "art": "20-Tage-Jahreskarte Steinwänd",
+    "euro": 350
+   }
+  ],
+  "kartenverkauf": "OÖ. Landes-Fischereiverein, Mozartstraße 50, 4020 Linz (auch online)",
+  "bewirtschafter": "OÖ. Landes-Fischereiverein, Mozartstraße 50, 4020 Linz",
+  "abschnitt": "Manzing: alte Leithenbachmündung bis Mündung des Grabenweberbaches (unterhalb Löwengrub), dazu Leithenbach ab Weidstegbrücke. Weitere Vereinsstrecke „Steinwänd“: Dunzing bis Seirerbach (nur Fliege)",
+  "hinweis": "Manzing ganzjährig, Nachtfischen erlaubt, Raubfisch erst ab 1. September, Nase ganzjährig geschont. Außerdem Salmoniden.",
+  "beschreibung": "Fluss der Barbenregion mit Vereinsstrecken im Raum Waizenkirchen.",
+  "url": "https://www.landesfischereiverein.at/gewasser/aschach/aschach-schurrer-prambach/",
+  "quelle": "landesfischereiverein.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Vereinsseite nennt Löwengrub und Leithenbach; OSM-Abschnitt bei Waizenkirchen, Ortsangabe Gemeinde fehlt auf der Seite"
  },
  {
   "osm_id": "w80879556",
   "name": "Antiesen",
   "bezirk": "Ried",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "regenbogenforelle",
+   "aesche"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte Gast",
+    "euro": 50
+   },
+   {
+    "art": "Tageskarte Mitglieder",
+    "euro": 25
+   },
+   {
+    "art": "Jahreskarte (nur Mitglieder)",
+    "euro": 349
+   }
+  ],
+  "kartenverkauf": "Fischerei Pyrofisch, Passauer Straße 15, 4780 Schärding; Angelshop Hofinger, Schmiedweg 13, Pocking (Bayern)",
+  "bewirtschafter": "Bezirksfischereiverein Passau u. U. (Pachtstrecke)",
+  "abschnitt": "ca. 16 km von Ried bis Antiesenhofen",
+  "hinweis": "Nur Fliegenfischen mit einem Haken ohne Widerhaken, Äsche ganzjährig geschont. Die Vereinsseite nennt sowohl eine Entnahme von 2 Fischen (30–45 cm) als auch Catch & Release – vorher klären. Pyrofisch gibt laut Preisliste 2027 nur noch Karten an bekannte Kunden aus.",
+  "beschreibung": "Fliegenstrecke im Innviertel zwischen Ried im Innkreis und der Mündung in den Inn.",
+  "url": "https://www.bfv-passau.de/antiesen-ooe/",
+  "quelle": "bfv-passau.de",
+  "stand": "2027",
+  "beleg_ort": "Vereinsseite: Bezirk Ried im Innkreis, Pachtstrecke Ried bis Antiesenhofen; Preise aus pyrofish.at/data2/kartenpreise.pdf"
+ },
+ {
+  "osm_id": "w56681219",
+  "name": "Inn",
+  "bezirk": "Schärding",
+  "status": "geprueft",
+  "fischarten": [
+   "aal",
+   "hecht",
+   "zander",
+   "huchen"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte Gast",
+    "euro": 20
+   },
+   {
+    "art": "Tageskarte Mitglieder",
+    "euro": 12
+   },
+   {
+    "art": "Jahreskarte (nur Mitglieder)",
+    "euro": 171
+   }
+  ],
+  "kartenverkauf": "Fischerei Pyrofisch, Passauer Straße 15, 4780 Schärding; Angelshop Hofinger, Pocking (Bayern)",
+  "bewirtschafter": "Bezirksfischereiverein Passau u. U.",
+  "abschnitt": "„Inn Wernstein“: vom Johannisfelsen (Fluss-km 11,77) flussabwärts bis Passau, auch österreichisches Ufer",
+  "hinweis": "Auf der österreichischen Seite OÖ Jahresfischerkarte nötig. Kunstköder, Köderfisch und Fetzen vom 15.2. bis 31.5. verboten (Fliege erlaubt). Außerdem Forellen und Weißfische. Flussaufwärts bei Schärding gibt es die Weyland-Strecke (Tageskarte 15 €). Pyrofisch gibt nur an bekannte Kunden aus.",
+  "beschreibung": "Inn bei Wernstein mit Stauraum und frei fließendem Teil vor Passau.",
+  "url": "https://www.bfv-passau.de/inn/",
+  "quelle": "bfv-passau.de",
+  "stand": "2027",
+  "beleg_ort": "Vereinsseite nennt Wernstein/OÖ; Preise aus pyrofish.at/data2/kartenpreise.pdf"
+ },
+ {
+  "osm_id": "w165810142",
+  "name": "Krumme Steyrling",
+  "bezirk": "Kirchdorf",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "regenbogenforelle",
+   "aesche",
+   "bachsaibling"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 55
+   }
+  ],
+  "kartenverkauf": "Marktgemeindeamt Molln, Marktstraße 1, 4591 Molln",
+  "bewirtschafter": "Verein Gradauer Fliegenfischer",
+  "abschnitt": "Molln: von der Wehranlage beim Bad bis zur Mündung in die Steyr",
+  "hinweis": "Nur Fliegenrute mit Schonhaken, 1. Mai bis 15. September. Äsche ganzjährig geschont, höchstens 2 Fische. Wenige Karten pro Tag, OÖ Fischerkarte und Jahresabgabe nötig.",
+  "beschreibung": "Kleiner Wildfluss bei Molln, befischt mit der Fliege.",
+  "url": "https://www.molln.at/Fischen_in_der_Krummen_Steyrling",
+  "quelle": "molln.at",
+  "stand": "2026",
+  "beleg_ort": "Gemeindeseite Molln (Bezirk Kirchdorf)"
+ },
+ {
+  "osm_id": "w86499114",
+  "name": "Große Naarn",
+  "bezirk": "Freistadt",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "regenbogenforelle",
+   "aesche"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte Große Naarn",
+    "euro": 460
+   },
+   {
+    "art": "Tageskarte Gast (nur mit Mitglied)",
+    "euro": 40
+   }
+  ],
+  "kartenverkauf": "Angelsportverein Naarn-Donau; auch bei Angelsport Weitgasser und Fisherman’s Partner (Linz)",
+  "bewirtschafter": "Angelsportverein Naarn-Donau",
+  "abschnitt": "Kurve nahe Pierbach (Tafel) bis ca. 1 km unterhalb Raabmühle",
+  "hinweis": "Spinn- und Fliegenfischen, 16. März bis 30. November, ein Fischtag pro Woche. Gäste nur gemeinsam mit einem Mitglied.",
+  "beschreibung": "Vereinsstrecke der Naarn im Raum Pierbach.",
+  "url": "https://naarn-donau.at/wp-content/uploads/2025/11/Jahreskarte-Grosse-Naarn.pdf",
+  "quelle": "naarn-donau.at",
+  "stand": "2027",
+  "beleg_ort": "Bestimmungen nennen Pierbach (Bezirk Freistadt); Preise aus Lizenzpreise 2027"
+ },
+ {
+  "osm_id": "w1065352436",
+  "name": "Enns",
+  "bezirk": "Perg",
+  "status": "geprueft",
+  "fischarten": [
+   "hecht",
+   "flussbarsch",
+   "zander",
+   "wolgazander",
+   "bachforelle",
+   "regenbogenforelle",
+   "bachsaibling",
+   "aesche",
+   "barbe",
+   "karpfen",
+   "brachse",
+   "rapfen",
+   "huchen"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte (30 Tage) unterhalb Hilfswehr",
+    "euro": 190
+   }
+  ],
+  "kartenverkauf": "OÖ. Landes-Fischereiverein, Mozartstraße 50, 4020 Linz (auch online)",
+  "bewirtschafter": "OÖ. Landes-Fischereiverein, Mozartstraße 50, 4020 Linz",
+  "abschnitt": "Beidseitig vom Hilfswehr in Enns bis Enns-km 1,846 (Ennshafen)",
+  "hinweis": "Ganzjährig, rechtes Ufer nur mit niederösterreichischer Fischerkarte. Huchen darf nicht entnommen werden. Keine Tageskarte gefunden.",
+  "beschreibung": "Unterste Enns zwischen Äschen- und Barbenregion.",
+  "url": "https://www.landesfischereiverein.at/gewasser/enns/3789-2/",
+  "quelle": "landesfischereiverein.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Vereinsseite: Hilfswehr Enns bis Ennshafen (Grenzfluss bei Mauthausen)"
+ },
+ {
+  "osm_id": "w70559860",
+  "name": "Donau",
+  "bezirk": "Linz-Land",
+  "status": "geprueft",
+  "fischarten": [
+   "flussbarsch",
+   "hecht",
+   "huchen",
+   "reinanke",
+   "wolgazander",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte",
+    "euro": 130
+   },
+   {
+    "art": "Jugendjahreskarte",
+    "euro": 60
+   }
+  ],
+  "kartenverkauf": "OÖ. Landes-Fischereiverein, Mozartstraße 50, 4020 Linz",
+  "bewirtschafter": "OÖ. Landes-Fischereiverein, Mozartstraße 50, 4020 Linz",
+  "abschnitt": "Abwindner Recht: km 2121,15 bis 2118,6 (rechtes Ufer, Gemeindegrenze Luftenberg/Enns), dazu Mitterwasser bei Asten",
+  "hinweis": "Vom Ufer, Raubfisch mit Kunstköder oder totem Fisch vom 1.2. bis 31.5. verboten. Keine Tageskarte gefunden. Der Kartenpunkt kann abseits dieser Strecke liegen.",
+  "beschreibung": "Donaustrecke bei Asten und Enns samt Altarm.",
+  "url": "https://www.lfvooe.at/reviere-und-gewaesser/donau-c/abwindner-fischereirecht/",
+  "quelle": "lfvooe.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Verbandsseite: Gemeindegrenze Luftenberg/Enns (Bezirk Linz-Land, rechtes Ufer); Preis von landesfischereiverein.at/gewasser/donau/donau-abwindnerrecht/"
+ },
+ {
+  "osm_id": "w835819844",
+  "name": "Donau",
+  "bezirk": "Urfahr-Umgebung",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "10-Tage-Lizenz",
+    "euro": 90
+   },
+   {
+    "art": "20-Tage-Lizenz",
+    "euro": 135
+   },
+   {
+    "art": "60-Tage-Lizenz",
+    "euro": 270
+   },
+   {
+    "art": "Raubfischlizenz (Zusatz)",
+    "euro": 110
+   }
+  ],
+  "kartenverkauf": "OÖ. Landes-Fischereiverein, Mozartstraße 50, 4020 Linz (auch online)",
+  "bewirtschafter": "OÖ. Landes-Fischereiverein, Mozartstraße 50, 4020 Linz",
+  "abschnitt": "Ottensheim II: linkes Ufer Rodlmündung bis Haltestelle Dürnberg, Altarm unterhalb der Pesenbachmündung",
+  "hinweis": "Fischarten nur pauschal („alle Donaufische“). Raubfischangeln 1.2. bis 31.5. verboten.",
+  "beschreibung": "",
+  "url": "https://www.landesfischereiverein.at/gewasser/donau/donau-ottensheim-ii/",
+  "quelle": "landesfischereiverein.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Ottensheim"
+ },
+ {
+  "osm_id": "w88378501",
+  "name": "Trattnach",
+  "bezirk": "Eferding",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Halbtageskarte (Prummer-Wasser)",
+    "euro": 8
+   },
+   {
+    "art": "Tageskarte (Prummer-Wasser)",
+    "euro": 10
+   },
+   {
+    "art": "Saisonkarte (Prummer-Wasser)",
+    "euro": 160
+   }
+  ],
+  "kartenverkauf": "Beim Bewirtschafter des Prummer-Wassers in Wallern an der Trattnach (Kontakt auf der Quellseite)",
+  "bewirtschafter": "",
+  "abschnitt": "ca. 2,5 km zwischen Bad Schallerbach und Wallern",
+  "hinweis": "März bis Dezember. Fischarten nicht genannt; Preise ohne Datum. Der Heeressportverein Wels hat ebenfalls eine Trattnach-Jahreskarte (210 €, bei Die Schuppe).",
+  "beschreibung": "",
+  "url": "https://www.oberoesterreich.at/oesterreich-poi/detail/430028215/fischen-in-der-trattnach-prummer-wasser.html",
+  "quelle": "oberoesterreich.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Tourismusseite: Wallern/Bad Schallerbach"
+ },
+ {
+  "osm_id": "w29427848",
+  "name": "Welser Mühlbach",
+  "bezirk": "Wels",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Jahreskarte Mühlbach",
+    "euro": 190
+   }
+  ],
+  "kartenverkauf": "Die Schuppe – Anglerbedarf",
+  "bewirtschafter": "Heeressportverein Wels, Zweigverein Fischen",
+  "abschnitt": "",
+  "hinweis": "Strecke und Fischarten noch nicht belegt (Vereinsseite hat ein abgelaufenes Sicherheitszertifikat).",
+  "beschreibung": "",
+  "url": "https://www.die-schuppe.at/lizenzen",
+  "quelle": "die-schuppe.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Händlerliste unter Wels"
+ },
+ {
+  "osm_id": "w319279829",
+  "name": "Schwemmbach",
+  "bezirk": "Braunau",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Jahreskarte inkl. Mitgliedsbeitrag",
+    "euro": 350
+   }
+  ],
+  "kartenverkauf": "Schalchner Angler Club (nur Jahreskarten)",
+  "bewirtschafter": "Schalchner Angler Club (Teilstrecke)",
+  "abschnitt": "Furth bis Uttendorf",
+  "hinweis": "Fischarten nicht genannt.",
+  "beschreibung": "",
+  "url": "https://www.sac-schalchen.com/bestimmungen-tageskarten-und-preise/schwemmbach-scheiterbach/",
+  "quelle": "sac-schalchen.com",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Furth bis Uttendorf"
+ },
+ {
+  "osm_id": "w198774480",
+  "name": "Gaflenzbach",
+  "bezirk": "Steyr-Land",
   "status": "offen",
   "fischarten": [],
   "preise": [],
-  "kartenverkauf": "Fischerei Pyrofisch, Schärding (Karte „Antiesen Fliegenfischen“)",
-  "bewirtschafter": "Bezirksfischereiverein Passau",
+  "kartenverkauf": "Casting-Club Steyr (Lizenz nur für geübte Fliegenfischer auf Empfehlung eines Mitglieds)",
+  "bewirtschafter": "Casting-Club Steyr",
   "abschnitt": "",
-  "hinweis": "Preisliste 2027 führt „Antiesen Fliegenfischen“ (Tageskarte 50 €, Mitglieder 25 €), nennt aber weder Strecke noch Fischarten.",
+  "hinweis": "Seite nennt „Gaflenz“ ohne Streckengrenzen, Fischarten oder Preise.",
   "beschreibung": "",
-  "url": "https://pyrofish.at/data2/kartenpreise.pdf",
-  "quelle": "pyrofish.at",
-  "stand": "2027",
-  "beleg_ort": ""
+  "url": "http://www.casting-club-steyr.at/der-club/lizenzen/index.html",
+  "quelle": "casting-club-steyr.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "„Gaflenz“"
+ },
+ {
+  "osm_id": "w40917575",
+  "name": "Vöckla",
+  "bezirk": "Vöcklabruck",
+  "status": "offen",
+  "fischarten": [
+   "bachforelle",
+   "regenbogenforelle",
+   "aesche",
+   "bachsaibling"
+  ],
+  "preise": [],
+  "kartenverkauf": "Lizenzausgabe in Neukirchen an der Vöckla (Angabe von 2009)",
+  "bewirtschafter": "",
+  "abschnitt": "ca. 6 km bei Neukirchen an der Vöckla (Fliegenstrecke)",
+  "hinweis": "Angaben von 2009, vorher nachfragen. Nur Fliege, keine Entnahme.",
+  "beschreibung": "",
+  "url": "http://oberoesterreich.anglerinfo.at/html/body_vb_voeckla_koettl_wasser.html",
+  "quelle": "anglerinfo.at",
+  "stand": "2009",
+  "beleg_ort": "Neukirchen an der Vöckla"
  }
 ]

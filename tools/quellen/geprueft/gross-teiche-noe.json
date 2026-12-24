@@ -1,0 +1,165 @@
+[
+ {
+  "osm_id": "w35310981",
+  "name": "Schalbreitenteich",
+  "bezirk": "Baden",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "zander",
+   "schleie",
+   "wels",
+   "hecht",
+   "brachse"
+  ],
+  "preise": [
+   {
+    "art": "Jahreslizenz Schönauerteiche I–III & Schalbreite",
+    "euro": 650
+   }
+  ],
+  "kartenverkauf": "Lizenzantrag über die Website des Sportfischereivereins Baden",
+  "bewirtschafter": "Sportfischereiverein Baden",
+  "abschnitt": "",
+  "hinweis": "Keine Tageskarten. Lizenzen nach Verfügbarkeit, amtliche NÖ Fischerkarte nötig. Preis laut Seite /einfachlizenzen/ des Vereins; die Revierseite spricht teils davon, dass nur Mitglieder und Mehrfachlizenznehmer Karten bekommen.",
+  "beschreibung": "Vereinsgewässer des Sportfischereivereins Baden am Ortsrand von Schönau an der Triesting.",
+  "url": "https://sportfischereiverein-baden.com/angeln-am-rande-von-schoenau",
+  "quelle": "sportfischereiverein-baden.com",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Verein nennt Schönauerteiche I–III und Schalbreite am Ortsrand von Schönau an der Triesting"
+ },
+ {
+  "osm_id": "w12151400",
+  "name": "Figurteich",
+  "bezirk": "Mödling",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "hecht",
+   "zander",
+   "flussbarsch",
+   "schleie",
+   "rotauge",
+   "rotfeder",
+   "laube"
+  ],
+  "preise": [
+   {
+    "art": "Jahreslizenz 2027",
+    "euro": 345
+   }
+  ],
+  "kartenverkauf": "Fischerverein Guntramsdorf (Anfrage über die Vereinsseite)",
+  "bewirtschafter": "Fischerverein Guntramsdorf",
+  "abschnitt": "",
+  "hinweis": "Der Teich steht unter Naturschutz. Jugendliche zahlen die Hälfte; Kombilizenzen möglich (Preise auf /general-9). Keine Tageskarte für diesen Teich auf den gelesenen Seiten.",
+  "beschreibung": "Ehemaliger Ziegelteich des Fischervereins Guntramsdorf zwischen B17 und Südbahn.",
+  "url": "https://www.fischervereinguntramsdorf.at/kopie-von-wt",
+  "quelle": "fischervereinguntramsdorf.at",
+  "stand": "2027",
+  "beleg_ort": "Verein nennt den Teich zwischen B17 und Südbahn in Guntramsdorf"
+ },
+ {
+  "osm_id": "w13853545",
+  "name": "Windradlteich",
+  "bezirk": "Mödling",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "hecht",
+   "zander",
+   "flussbarsch",
+   "schleie",
+   "rotauge",
+   "rotfeder",
+   "laube"
+  ],
+  "preise": [
+   {
+    "art": "Jahreslizenz 2027",
+    "euro": 345
+   }
+  ],
+  "kartenverkauf": "Fischerverein Guntramsdorf (Anfrage über die Vereinsseite)",
+  "bewirtschafter": "Fischerverein Guntramsdorf",
+  "abschnitt": "",
+  "hinweis": "Auch Badeteich. Jugendliche zahlen die Hälfte; Kombilizenzen möglich (Preise auf /general-9). Keine Tageskarte für diesen Teich auf den gelesenen Seiten.",
+  "beschreibung": "Ehemaliger Ziegelteich des Fischervereins Guntramsdorf zwischen B17 und Südbahn.",
+  "url": "https://www.fischervereinguntramsdorf.at/kopie-von-rohrteich",
+  "quelle": "fischervereinguntramsdorf.at",
+  "stand": "2027",
+  "beleg_ort": "Verein nennt den Teich zwischen B17 und Südbahn in Guntramsdorf"
+ },
+ {
+  "osm_id": "w12151518",
+  "name": "Ozean",
+  "bezirk": "Mödling",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "schleie",
+   "hecht",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte Gäste",
+    "euro": 30
+   },
+   {
+    "art": "Tageskarte Mitglieder",
+    "euro": 15
+   }
+  ],
+  "kartenverkauf": "Cafe Alex, Umreichs Angelerfachmarkt oder Kuvert-Einwurf beim Vereinscontainer am Rinketeich",
+  "bewirtschafter": "Sportfischerverein Ocean Guntramsdorf",
+  "abschnitt": "",
+  "hinweis": "NÖ Fischerkarte nötig, Nachtfischen verboten, in der Badesaison (1.5.–30.9.) Teile gesperrt. Die Quelle nennt auch Forellen (Art nicht genannt). Fischarten laut /ocean-teich.",
+  "beschreibung": "Seit 1965 vom Sportfischerverein Ocean befischter Teich in Guntramsdorf.",
+  "url": "https://www.sfv-ocean.at/kopie-tageskarten",
+  "quelle": "sfv-ocean.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Verein: Fischwasser Ocean in 2354 Guntramsdorf an der B17"
+ },
+ {
+  "osm_id": "w13501889",
+  "name": "Weyerteich",
+  "bezirk": "Zwettl",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "hecht",
+   "zander",
+   "schleie",
+   "graskarpfen",
+   "silberkarpfen"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 40
+   },
+   {
+    "art": "2-Tageskarte",
+    "euro": 80
+   },
+   {
+    "art": "Wochenkarte",
+    "euro": 180
+   },
+   {
+    "art": "Jahreskarte",
+    "euro": 550
+   }
+  ],
+  "kartenverkauf": "Haus Schützenmühle (täglich 7–8 Uhr), telefonische Bestellung möglich",
+  "bewirtschafter": "Fischerfreunde Weyrerteich",
+  "abschnitt": "",
+  "hinweis": "OSM schreibt „Weyerteich“, die Quelle „Weyrerteich“ (ca. 12 ha). Stör, Amur und Tolstolob sind ganzjährig geschont; Salmoniden ohne Artangabe.",
+  "beschreibung": "Alter Fischteich (Weyrerteich) der Fischerfreunde Weyrerteich im Wald bei Ottenschlag.",
+  "url": "https://www.weyrerteich.at/angellizenzen.html",
+  "quelle": "weyrerteich.at",
+  "stand": "2027",
+  "beleg_ort": "Verein: Waldviertel, Lizenzausgabe in Neuhof (Haus Schützenmühle), Telefonvorwahl 02872; Lagekarte bei 48,45/15,18 nahe Ottenschlag"
+ }
+]

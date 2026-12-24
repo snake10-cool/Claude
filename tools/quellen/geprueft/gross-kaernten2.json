@@ -1,0 +1,822 @@
+[
+ {
+  "osm_id": "r1105072",
+  "name": "Silbersee",
+  "bezirk": "Villach",
+  "status": "geprueft",
+  "fischarten": [
+   "flussbarsch",
+   "karpfen"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte (Mitglieder)",
+    "euro": 240
+   }
+  ],
+  "kartenverkauf": "Jahreskarten nur im Vereinshaus des SZF, Ossiacherstraße 138, Villach-Landskron; Ausgabestellen u. a. Falle (Villach, Klagenfurt), Angelsport Freithofer Feldkirchen, Camping Berghof, Gemeinde Ossiach, Gemeinde Moosburg",
+  "bewirtschafter": "Sport- und Zuchtfischereiverein Villach",
+  "abschnitt": "",
+  "hinweis": "Nur vom Ufer, keine Boote; Barsche geschützt; Fischverbot 8.–11.4. und 1.6.–15.9.; 2 Ruten. Forellen werden erwähnt, ohne Art. Preise sind Jahreskarten für Vereinsmitglieder (Mitgliedsbeitrag 35 €, Beitritt einmalig 100 €).",
+  "beschreibung": "Vereinsgewässer des SZF Villach mit Karpfen- und Salmonidenfischerei.",
+  "url": "https://www.sportfischerei-villach.at/silbersee/",
+  "quelle": "sportfischerei-villach.at",
+  "stand": "2026",
+  "beleg_ort": "Vereinsseite führt den Silbersee als Gewässer des Villacher Vereins (Preisseite: https://www.sportfischerei-villach.at/lizenzen-fuer-mitglieder-2/)"
+ },
+ {
+  "osm_id": "r2940525",
+  "name": "Mitterteich",
+  "bezirk": "Klagenfurt-Land",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte Moosburger Teiche (Mitglieder)",
+    "euro": 330
+   }
+  ],
+  "kartenverkauf": "Jahreskarten nur im Vereinshaus des SZF, Ossiacherstraße 138, Villach-Landskron; Ausgabestellen u. a. Falle (Villach, Klagenfurt), Angelsport Freithofer Feldkirchen, Camping Berghof, Gemeinde Ossiach, Gemeinde Moosburg",
+  "bewirtschafter": "Sport- und Zuchtfischereiverein Villach",
+  "abschnitt": "Mühl- und Mitterteich; im Mitterteich ausgeschilderte Schutzzone",
+  "hinweis": "Nur vom Ufer. Vom 1.6. bis 31.8. nur im grün markierten Bereich. Preise sind Jahreskarten für Vereinsmitglieder (Mitgliedsbeitrag 35 €, Beitritt einmalig 100 €).",
+  "beschreibung": "Moosburger Teich, vom SZF Villach befischt.",
+  "url": "https://www.sportfischerei-villach.at/muehl-und-mitterteich/",
+  "quelle": "sportfischerei-villach.at",
+  "stand": "2026",
+  "beleg_ort": "Verein nennt die Teiche als Moosburger Teiche (Preisseite, Ausgabe Gemeinde Moosburg)"
+ },
+ {
+  "osm_id": "w105542879",
+  "name": "Damnigteich",
+  "bezirk": "Klagenfurt-Land",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Jahreskarte (Mitglieder)",
+    "euro": 390
+   }
+  ],
+  "kartenverkauf": "Jahreskarten nur im Vereinshaus des SZF, Ossiacherstraße 138, Villach-Landskron; Ausgabestellen u. a. Falle (Villach, Klagenfurt), Angelsport Freithofer Feldkirchen, Camping Berghof, Gemeinde Ossiach, Gemeinde Moosburg",
+  "bewirtschafter": "Sport- und Zuchtfischereiverein Villach",
+  "abschnitt": "",
+  "hinweis": "Nur Catch and Release, 1.3. bis 31.12., Jahreskarten begrenzt auf 40 Personen, auf Anfrage. Keine Fischarten genannt. Preise sind Jahreskarten für Vereinsmitglieder (Mitgliedsbeitrag 35 €, Beitritt einmalig 100 €).",
+  "beschreibung": "Vereinsteich mit reiner Fang-und-Zurücksetz-Fischerei.",
+  "url": "https://www.sportfischerei-villach.at/damnigteich/",
+  "quelle": "sportfischerei-villach.at",
+  "stand": "2026",
+  "beleg_ort": "Vereinsseite SZF; Gemeinde auf der Seite nicht genannt"
+ },
+ {
+  "osm_id": "w48135174",
+  "name": "Drau",
+  "bezirk": "Villach-Land",
+  "status": "geprueft",
+  "fischarten": [
+   "hecht",
+   "huchen",
+   "karpfen",
+   "aalrutte"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte Obere Drau (Mitglieder)",
+    "euro": 300
+   },
+   {
+    "art": "Huchenkarte Jahr",
+    "euro": 155
+   }
+  ],
+  "kartenverkauf": "Jahreskarten nur im Vereinshaus des SZF, Ossiacherstraße 138, Villach-Landskron; Ausgabestellen u. a. Falle (Villach, Klagenfurt), Angelsport Freithofer Feldkirchen, Camping Berghof, Gemeinde Ossiach, Gemeinde Moosburg",
+  "bewirtschafter": "Sport- und Zuchtfischereiverein Villach",
+  "abschnitt": "Rechtsufrig von der Autobahnbrücke Mauthbrücke bis zur Mündung des Rauschenbaches",
+  "hinweis": "Huchen 1.6. bis 31.1. Das linke Ufer Mauthbrücke–Feistritz bewirtschaftet der Fischereiverein Paternion-Feistritz/Drau (https://draufischer.at/): Revier 1 bis Kraftwerk Paternion, Revier 2 bis Feistritz; laut seeundberg.at Karten online bzw. Gemeindeamt Paternion. Preise sind Jahreskarten für Vereinsmitglieder (Mitgliedsbeitrag 35 €, Beitritt einmalig 100 €).",
+  "beschreibung": "Draustrecke bei Töplitsch mit Huchen- und Karpfenfischerei.",
+  "url": "https://www.sportfischerei-villach.at/draurevier-toeplitsch/",
+  "quelle": "sportfischerei-villach.at",
+  "stand": "2026",
+  "beleg_ort": "Vereinsseite: Obere Drau, Mauthbrücke bis Rauschenbach (Preise: https://www.sportfischerei-villach.at/lizenzen-fuer-mitglieder-2/)"
+ },
+ {
+  "osm_id": "w29960039",
+  "name": "Gail",
+  "bezirk": "Hermagor",
+  "status": "offen",
+  "fischarten": [
+   "huchen"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte Fliegenreviere (Mitglieder)",
+    "euro": 500
+   }
+  ],
+  "kartenverkauf": "Jahreskarten nur im Vereinshaus des SZF, Ossiacherstraße 138, Villach-Landskron",
+  "bewirtschafter": "Sport- und Zuchtfischereiverein Villach",
+  "abschnitt": "Beidufrig Görtschacher Brücke bis Bezirksgrenze Villach (Fliegenrevier Gail)",
+  "hinweis": "Nur Fliegenrute, 1.4. bis 31.12.; Äsche ganzjährig geschützt; Catch-and-Release-Strecke Nieselacher bis Vorderberger Brücke. Anderes Gail-Revier als Gail-Ost; Bezirkszuordnung des Abschnitts prüfen (Seite nennt keinen Bezirk, nur Grenze zu Villach). Preise sind Jahreskarten für Vereinsmitglieder (Mitgliedsbeitrag 35 €, Beitritt einmalig 100 €).",
+  "beschreibung": "Fliegenstrecke an der Gail mit Huchen.",
+  "url": "https://www.sportfischerei-villach.at/fliegenrevier-gail-2/",
+  "quelle": "sportfischerei-villach.at",
+  "stand": "2026",
+  "beleg_ort": "Vereinsseite: Görtschacher Brücke (Gemeindegrenze) bis Bezirksgrenze Villach"
+ },
+ {
+  "osm_id": "w195933655",
+  "name": "Seebach",
+  "bezirk": "Villach",
+  "status": "geprueft",
+  "fischarten": [
+   "aalrutte"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte Seebach/Drau Stau 1/Schleife (Mitglieder)",
+    "euro": 265
+   }
+  ],
+  "kartenverkauf": "Jahreskarten nur im Vereinshaus des SZF, Ossiacherstraße 138, Villach-Landskron; Ausgabestellen u. a. Falle (Villach, Klagenfurt), Angelsport Freithofer Feldkirchen, Camping Berghof, Gemeinde Ossiach, Gemeinde Moosburg",
+  "bewirtschafter": "Sport- und Zuchtfischereiverein Villach",
+  "abschnitt": "Beidufrig ab Mündung Treffnerbach bis in die Drau",
+  "hinweis": "Aalruttenfischen ab der Eisenbahnbrücke abwärts; die Vereinsbestimmungen führen Aalrutten beim Fanglimit aber als geschont – vor Ort klären. 1.4. bis 31.12., 1 Rute. Preise sind Jahreskarten für Vereinsmitglieder (Mitgliedsbeitrag 35 €, Beitritt einmalig 100 €).",
+  "beschreibung": "Abfluss des Ossiacher Sees in Villach.",
+  "url": "https://www.sportfischerei-villach.at/seebach-drau-stau-1-und-wernberger-schleife/",
+  "quelle": "sportfischerei-villach.at",
+  "stand": "2026",
+  "beleg_ort": "Vereinsseite: Seebach vom Treffnerbach bis zur Drau"
+ },
+ {
+  "osm_id": "w37245106",
+  "name": "Drauschleife",
+  "bezirk": "Villach",
+  "status": "offen",
+  "fischarten": [
+   "flussbarsch"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte Seebach/Drau Stau 1/Schleife (Mitglieder)",
+    "euro": 265
+   }
+  ],
+  "kartenverkauf": "Jahreskarten nur im Vereinshaus des SZF, Ossiacherstraße 138, Villach-Landskron; Ausgabestellen u. a. Falle (Villach, Klagenfurt), Angelsport Freithofer Feldkirchen, Camping Berghof, Gemeinde Ossiach, Gemeinde Moosburg",
+  "bewirtschafter": "Sport- und Zuchtfischereiverein Villach",
+  "abschnitt": "Gesamter Bogen Drauschleife Wernberg",
+  "hinweis": "Nur Barsch genannt (geschützt), Artenliste fehlt. 1.5. bis 31.12.; Tageskartenfischer vom Schloss Wernberg haben eigenen Abschnitt. Preise sind Jahreskarten für Vereinsmitglieder (Mitgliedsbeitrag 35 €, Beitritt einmalig 100 €).",
+  "beschreibung": "Altarmbogen der Drau bei Wernberg.",
+  "url": "https://www.sportfischerei-villach.at/seebach-drau-stau-1-und-wernberger-schleife/",
+  "quelle": "sportfischerei-villach.at",
+  "stand": "2026",
+  "beleg_ort": "Vereinsseite: Drauschleife Wernberg"
+ },
+ {
+  "osm_id": "w204544352",
+  "name": "Treffner Bach",
+  "bezirk": "Villach-Land",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "Jahreskarten nur im Vereinshaus des SZF, Ossiacherstraße 138, Villach-Landskron; Ausgabestellen u. a. Falle (Villach, Klagenfurt), Angelsport Freithofer Feldkirchen, Camping Berghof, Gemeinde Ossiach, Gemeinde Moosburg",
+  "bewirtschafter": "Sport- und Zuchtfischereiverein Villach",
+  "abschnitt": "Jugendrevier: Autobahnbrücke bis Mündung in den Seebach",
+  "hinweis": "Für Tageskarteninhaber laut Vereinsseite; 1.4. bis 15.9., 1 Rute. Keine Fischarten und keine Preise für dieses Revier; Lage des OSM-Stücks prüfen.",
+  "beschreibung": "Jugendrevier am Treffnerbach.",
+  "url": "https://www.sportfischerei-villach.at/jugendrevier-treffnerbach/",
+  "quelle": "sportfischerei-villach.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Vereinsseite: Jugendrevier Treffnerbach"
+ },
+ {
+  "osm_id": "w47092254",
+  "name": "Treffner Bach",
+  "bezirk": "Villach",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "Jahreskarten nur im Vereinshaus des SZF, Ossiacherstraße 138, Villach-Landskron; Ausgabestellen u. a. Falle (Villach, Klagenfurt), Angelsport Freithofer Feldkirchen, Camping Berghof, Gemeinde Ossiach, Gemeinde Moosburg",
+  "bewirtschafter": "Sport- und Zuchtfischereiverein Villach",
+  "abschnitt": "Jugendrevier: Autobahnbrücke bis Mündung in den Seebach",
+  "hinweis": "Für Tageskarteninhaber laut Vereinsseite; 1.4. bis 15.9., 1 Rute. Keine Fischarten und keine Preise für dieses Revier; Lage des OSM-Stücks prüfen.",
+  "beschreibung": "Jugendrevier am Treffnerbach.",
+  "url": "https://www.sportfischerei-villach.at/jugendrevier-treffnerbach/",
+  "quelle": "sportfischerei-villach.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Vereinsseite: Jugendrevier Treffnerbach"
+ },
+ {
+  "osm_id": "w27992751",
+  "name": "Tiebel",
+  "bezirk": "Feldkirchen",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Jahreskarte Tiebelrevier (Mitglieder)",
+    "euro": 295
+   }
+  ],
+  "kartenverkauf": "Jahreskarten nur im Vereinshaus des SZF, Ossiacherstraße 138, Villach-Landskron; Ausgabestellen u. a. Falle (Villach, Klagenfurt), Angelsport Freithofer Feldkirchen, Camping Berghof, Gemeinde Ossiach, Gemeinde Moosburg",
+  "bewirtschafter": "Sport- und Zuchtfischereiverein Villach",
+  "abschnitt": "30 m unter dem E-Werk bis Straßenbrücke Steindorf–Alt-Ossiach",
+  "hinweis": "Nur Äsche als geschützt genannt, sonst keine Arten. 1.4. bis 31.12., 1 Rute. Preise sind Jahreskarten für Vereinsmitglieder (Mitgliedsbeitrag 35 €, Beitritt einmalig 100 €).",
+  "beschreibung": "Forellenrevier an der Tiebel.",
+  "url": "https://www.sportfischerei-villach.at/forellenrevier-tiebel/",
+  "quelle": "sportfischerei-villach.at",
+  "stand": "2026",
+  "beleg_ort": "Vereinsseite: Strecke Steindorf–Alt-Ossiach"
+ },
+ {
+  "osm_id": "w27446051",
+  "name": "Ossiacher See",
+  "bezirk": "Feldkirchen",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Jahreskarte Ossiachersee West (Mitglieder)",
+    "euro": 260
+   },
+   {
+    "art": "Jahreskarte Ossiachersee Ost (Mitglieder)",
+    "euro": 230
+   },
+   {
+    "art": "Jahreskarte Ossiachersee gesamt (Mitglieder)",
+    "euro": 310
+   }
+  ],
+  "kartenverkauf": "Jahreskarten nur im Vereinshaus des SZF, Ossiacherstraße 138, Villach-Landskron; Ausgabestellen u. a. Falle (Villach, Klagenfurt), Angelsport Freithofer Feldkirchen, Camping Berghof, Gemeinde Ossiach, Gemeinde Moosburg",
+  "bewirtschafter": "Sport- und Zuchtfischereiverein Villach",
+  "abschnitt": "SZF-Parzellen: Berghof–Annenheim, Sattendorf, Bodensdorf, St. Urban, Tiebelmündung, Ossiach",
+  "hinweis": "Ergänzung zum Eintrag der Äsche: zweiter Verein am See. Nachtfischen erlaubt, Schleppen ab 1.5. Seite nennt keine Arten. Preise sind Jahreskarten für Vereinsmitglieder (Mitgliedsbeitrag 35 €, Beitritt einmalig 100 €).",
+  "beschreibung": "Uferparzellen des SZF Villach am Ossiacher See.",
+  "url": "https://www.sportfischerei-villach.at/ossiachersee/",
+  "quelle": "sportfischerei-villach.at",
+  "stand": "2026",
+  "beleg_ort": "Vereinsseite SZF, Ossiacher See"
+ },
+ {
+  "osm_id": "r2896390",
+  "name": "Völkermarkter Stausee",
+  "bezirk": "Völkermarkt",
+  "status": "geprueft",
+  "fischarten": [
+   "regenbogenforelle",
+   "schleie",
+   "zander",
+   "barbe",
+   "karausche",
+   "nase"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 25
+   },
+   {
+    "art": "Wochenkarte",
+    "euro": 50
+   },
+   {
+    "art": "4-Wochen-Karte",
+    "euro": 80
+   },
+   {
+    "art": "Jahreskarte",
+    "euro": 200
+   },
+   {
+    "art": "Tageskarte Jugend bis 16",
+    "euro": 15
+   },
+   {
+    "art": "Wochenkarte Jugend bis 16",
+    "euro": 33
+   },
+   {
+    "art": "4-Wochen-Karte Jugend bis 16",
+    "euro": 52
+   },
+   {
+    "art": "Jahreskarte Jugend bis 16",
+    "euro": 130
+   }
+  ],
+  "kartenverkauf": "Büro der Kommunalgesellschaft, Hauptplatz 2, Völkermarkt; Miki's Angelshop Völkermarkt; Zoohandel Geiger St. Gertraud; Stauseecamping Edling (April–Oktober); Falle Fischertreff Klagenfurt",
+  "bewirtschafter": "Kommunalgesellschaft Völkermarkt GmbH",
+  "abschnitt": "Reviere 11 und 13, linkes Drauufer (Neudenstein bis Wernzach/Lorenzibach)",
+  "hinweis": "Preisstand 2025. Arten aus der veröffentlichten Besatzliste 2023–2025. Zusätzlich behördliche Fischerkarte bzw. Gastkarte.",
+  "beschreibung": "Stauseerevier bei Völkermarkt mit regelmäßigem Besatz.",
+  "url": "https://www.kommunal-vk.at/fischerei",
+  "quelle": "kommunal-vk.at",
+  "stand": "2025",
+  "beleg_ort": "Seite: Völkermarkter Stausee, Drau linksufrig"
+ },
+ {
+  "osm_id": "r2896390",
+  "name": "Völkermarkter Stausee",
+  "bezirk": "Völkermarkt",
+  "status": "geprueft",
+  "fischarten": [
+   "barbe",
+   "brachse",
+   "aitel",
+   "flussbarsch",
+   "hecht",
+   "karausche",
+   "karpfen",
+   "laube",
+   "nase",
+   "rapfen",
+   "regenbogenforelle",
+   "rotauge",
+   "rotfeder",
+   "schleie",
+   "schneider",
+   "wels",
+   "zander",
+   "guester"
+  ],
+  "preise": [
+   {
+    "art": "12-Stunden-Karte",
+    "euro": 17
+   },
+   {
+    "art": "24-Stunden-Karte",
+    "euro": 25
+   },
+   {
+    "art": "Wochenkarte",
+    "euro": 55
+   },
+   {
+    "art": "Monatskarte",
+    "euro": 90
+   }
+  ],
+  "kartenverkauf": "Online über fischerkarte.at / ribiskekarte.si; Revierverwaltung in Neudenstein, Völkermarkt",
+  "bewirtschafter": "Fischereirevier Neudenstein (Revier 10)",
+  "abschnitt": "Draustauraum Edling linksufrig, Völkermarkter Grenze bis Rakollach (Pumpwerk)",
+  "hinweis": "Im Naturschutzgebiet mit den Inseln Fischverbot. Güster steht nur im Beschreibungstext.",
+  "beschreibung": "Breite, strömungsarme Stauraumstrecke mit Brachsen, Karpfen und Raubfisch.",
+  "url": "https://www.fischerkarte.at/richard-sturzenbecher/fischereirevier-sturzenbecher-neudenstein",
+  "quelle": "fischerkarte.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Seite: Revier 10, Völkermarkter Stausee, Adresse 9100 Völkermarkt"
+ },
+ {
+  "osm_id": "w48918443",
+  "name": "Drau",
+  "bezirk": "Spittal an der Drau",
+  "status": "geprueft",
+  "fischarten": [
+   "aesche",
+   "huchen",
+   "regenbogenforelle"
+  ],
+  "preise": [],
+  "kartenverkauf": "Waldpension Putz, Dellach im Drautal (+43 4712 735)",
+  "bewirtschafter": "Waldpension Putz (Revier)",
+  "abschnitt": "Rechtsufrig von der Ortsbrücke Dellach bis zur Berger Draubrücke",
+  "hinweis": "Keine öffentlichen Preise für dieses Revier. Außerdem \"Saibling\" genannt (Art unklar). Weitere Drau-Reviere: Hotel Glocknerhof Berg (+43 4712 7210, ab Draubrücke Berg), Gasthof Pontiller (+43 4710 2244, 20 km ab Osttiroler Grenze bis Irschen).",
+  "beschreibung": "Drau-Strecke im Oberen Drautal mit Äschen und Huchen.",
+  "url": "https://nationalpark-hohetauern.at/sommer/fischen/",
+  "quelle": "nationalpark-hohetauern.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Seite nennt Ortsbrücke Dellach bis Berger Draubrücke"
+ },
+ {
+  "osm_id": "w156342879",
+  "name": "Möll",
+  "bezirk": "Spittal an der Drau",
+  "status": "geprueft",
+  "fischarten": [
+   "regenbogenforelle",
+   "bachforelle",
+   "aesche"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte für Hausgäste (ermäßigt)",
+    "euro": 55
+   }
+  ],
+  "kartenverkauf": "Landgut Moserhof, Penk/Reißeck (Tarif nur für Gäste)",
+  "bewirtschafter": "Verschiedene private Reviere",
+  "abschnitt": "Möll bei Penk (Reißeck)",
+  "hinweis": "Weitere Stellen laut nationalpark-hohetauern.at: Gemeindeamt Stall (+43 4823 8100), Tourismusbüro Flattach/Obervellach, Gut Aichenegg (Mörtschach–Lainach), Döllach/Heiligenblut. Laut Kärnten-Magazinbeitrag auch Huchen (kaernten.at, PetriHeil-PDF 2026); Forellen-/Äschensaison 1.5. bis Mitte November.",
+  "beschreibung": "Gebirgsfluss mit Wildfischbestand, bekannt für Äschen.",
+  "url": "https://landgut-moserhof.at/de/erlebnisse/jagen-und-fischen.php",
+  "quelle": "landgut-moserhof.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Landgut in Moos, 9816 Penk/Reißeck, Möll direkt am Haus"
+ },
+ {
+  "osm_id": "w945822398",
+  "name": "Lieser",
+  "bezirk": "Spittal an der Drau",
+  "status": "offen",
+  "fischarten": [
+   "bachforelle",
+   "regenbogenforelle",
+   "huchen",
+   "hecht",
+   "aesche"
+  ],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "",
+  "abschnitt": "Seebachbrücke in Lieserbrücke bis Mündung in die Drau bei Spittal",
+  "hinweis": "Verkaufsstelle und Preise auf der Seite nicht genannt.",
+  "beschreibung": "Unterlauf der Lieser bei Spittal.",
+  "url": "https://www.seeundberg.at/angeln/",
+  "quelle": "seeundberg.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Seite: Lieser zwischen Lieserbrücke und Spittal"
+ },
+ {
+  "osm_id": "w26820529",
+  "name": "Afritzer See",
+  "bezirk": "Villach-Land",
+  "status": "geprueft",
+  "fischarten": [
+   "hecht",
+   "wels",
+   "zander",
+   "reinanke",
+   "karpfen",
+   "flussbarsch",
+   "schleie",
+   "seeforelle",
+   "seesaibling",
+   "rotfeder",
+   "rotauge"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 30
+   },
+   {
+    "art": "2-Tageskarte",
+    "euro": 45
+   },
+   {
+    "art": "3-Tageskarte",
+    "euro": 55
+   },
+   {
+    "art": "Wochenkarte",
+    "euro": 75
+   },
+   {
+    "art": "2-Wochenkarte",
+    "euro": 88
+   },
+   {
+    "art": "3-Wochenkarte",
+    "euro": 101
+   },
+   {
+    "art": "4-Wochenkarte",
+    "euro": 114
+   },
+   {
+    "art": "Jahreskarte",
+    "euro": 320
+   },
+   {
+    "art": "Tageskarte Jugend 10–14",
+    "euro": 16
+   },
+   {
+    "art": "2-Tageskarte Jugend",
+    "euro": 24
+   },
+   {
+    "art": "Wochenkarte Jugend",
+    "euro": 39
+   },
+   {
+    "art": "2-Wochenkarte Jugend",
+    "euro": 45
+   },
+   {
+    "art": "3-Wochenkarte Jugend",
+    "euro": 51
+   },
+   {
+    "art": "4-Wochenkarte Jugend",
+    "euro": 57
+   },
+   {
+    "art": "Ferienkarte Jugend (1.7.–15.9.)",
+    "euro": 100
+   },
+   {
+    "art": "Jahreskarte Jugend",
+    "euro": 140
+   }
+  ],
+  "kartenverkauf": "Fischzucht Feld am See (Millstätter Straße / Millstätterstraße 35); Trafik Walchensteiner und Haus Hofer (Feld am See); Fischerhof und Camping Bodner (Afritz)",
+  "bewirtschafter": "Kärnten Fisch – Fischzucht Feld am See GmbH",
+  "abschnitt": "",
+  "hinweis": "Eine Lizenz für Brennsee und Afritzer See. Jahreskarten nur in der Fischzucht. Behördliche Karte zusätzlich (8 € bis 1 Woche, 17 € bis 4 Wochen). Artenliste: https://www.seeundberg.at/angeln/",
+  "beschreibung": "Kleiner See im Gegendtal mit Hecht- und Welsbestand.",
+  "url": "https://www.kaerntenfisch.at/preise-verleih",
+  "quelle": "kaerntenfisch.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Preisseite: Karten für Brenn- und Afritzersee, Verkauf in Feld am See und Afritz"
+ },
+ {
+  "osm_id": "w26819187",
+  "name": "Brennsee",
+  "bezirk": "Villach-Land",
+  "status": "geprueft",
+  "fischarten": [
+   "hecht",
+   "wels",
+   "zander",
+   "reinanke",
+   "karpfen",
+   "flussbarsch",
+   "schleie",
+   "seeforelle",
+   "seesaibling",
+   "rotfeder",
+   "rotauge"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 30
+   },
+   {
+    "art": "2-Tageskarte",
+    "euro": 45
+   },
+   {
+    "art": "3-Tageskarte",
+    "euro": 55
+   },
+   {
+    "art": "Wochenkarte",
+    "euro": 75
+   },
+   {
+    "art": "2-Wochenkarte",
+    "euro": 88
+   },
+   {
+    "art": "3-Wochenkarte",
+    "euro": 101
+   },
+   {
+    "art": "4-Wochenkarte",
+    "euro": 114
+   },
+   {
+    "art": "Jahreskarte",
+    "euro": 320
+   },
+   {
+    "art": "Tageskarte Jugend 10–14",
+    "euro": 16
+   },
+   {
+    "art": "2-Tageskarte Jugend",
+    "euro": 24
+   },
+   {
+    "art": "Wochenkarte Jugend",
+    "euro": 39
+   },
+   {
+    "art": "2-Wochenkarte Jugend",
+    "euro": 45
+   },
+   {
+    "art": "3-Wochenkarte Jugend",
+    "euro": 51
+   },
+   {
+    "art": "4-Wochenkarte Jugend",
+    "euro": 57
+   },
+   {
+    "art": "Ferienkarte Jugend (1.7.–15.9.)",
+    "euro": 100
+   },
+   {
+    "art": "Jahreskarte Jugend",
+    "euro": 140
+   }
+  ],
+  "kartenverkauf": "Fischzucht Feld am See (Millstätter Straße / Millstätterstraße 35); Trafik Walchensteiner und Haus Hofer (Feld am See); Fischerhof und Camping Bodner (Afritz)",
+  "bewirtschafter": "Kärnten Fisch – Fischzucht Feld am See GmbH",
+  "abschnitt": "",
+  "hinweis": "Eine Lizenz für Brennsee und Afritzer See. Jahreskarten nur in der Fischzucht. Behördliche Karte zusätzlich (8 € bis 1 Woche, 17 € bis 4 Wochen). Artenliste: https://www.seeundberg.at/angeln/",
+  "beschreibung": "Kleiner See im Gegendtal mit Hecht- und Welsbestand.",
+  "url": "https://www.kaerntenfisch.at/preise-verleih",
+  "quelle": "kaerntenfisch.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Preisseite: Karten für Brenn- und Afritzersee, Verkauf in Feld am See und Afritz"
+ },
+ {
+  "osm_id": "w27640058",
+  "name": "Maltschacher See",
+  "bezirk": "Feldkirchen",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "schleie",
+   "hecht",
+   "zander",
+   "flussbarsch",
+   "rotfeder",
+   "wels"
+  ],
+  "preise": [],
+  "kartenverkauf": "Partnerbetriebe am See, z. B. Feriendorf am Maltschacher See",
+  "bewirtschafter": "Verschiedene Anbieter am See",
+  "abschnitt": "",
+  "hinweis": "Keine öffentlichen Preise gefunden; Preise und Regeln je nach Anbieter. Saison Mai bis Oktober, meist vom Ufer.",
+  "beschreibung": "Kleiner Badesee südlich von Feldkirchen mit Karpfenfischerei.",
+  "url": "https://www.seeundberg.at/angeln/",
+  "quelle": "seeundberg.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Seite: Maltschacher See südlich von Feldkirchen"
+ },
+ {
+  "osm_id": "w30394960",
+  "name": "Längsee",
+  "bezirk": "St. Veit an der Glan",
+  "status": "offen",
+  "fischarten": [
+   "hecht",
+   "wels",
+   "aal",
+   "aitel",
+   "bitterling",
+   "brachse",
+   "karpfen",
+   "laube",
+   "rotauge",
+   "rotfeder",
+   "schleie",
+   "flussbarsch",
+   "zander"
+  ],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Verkaufsstelle und Preise nicht gefunden.",
+  "beschreibung": "Flacher See mit Brachsen- und Hechtbestand.",
+  "url": "https://fisch-sv.at/gewaesser/",
+  "quelle": "fisch-sv.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Fischereirevierverband St. Veit führt den Längsee; laut kaernten.at in St. Georgen"
+ },
+ {
+  "osm_id": "w42430505",
+  "name": "Gurk",
+  "bezirk": "St. Veit an der Glan",
+  "status": "offen",
+  "fischarten": [
+   "bachforelle",
+   "aesche",
+   "regenbogenforelle"
+  ],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Arten für den Ober-/Mittellauf allgemein, nicht für eine Kartenstrecke. Keine Kartenstelle und Preise. Reviere im KAGIS abfragbar.",
+  "beschreibung": "Ober- und Mittellauf der Gurk.",
+  "url": "https://fisch-sv.at/gewaesser/",
+  "quelle": "fisch-sv.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Fischereirevierverband St. Veit an der Glan"
+ },
+ {
+  "osm_id": "w44418987",
+  "name": "Görtschitz",
+  "bezirk": "St. Veit an der Glan",
+  "status": "offen",
+  "fischarten": [
+   "bachforelle"
+  ],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Bachforelle für den Oberlauf genannt; OSM-Abschnitt prüfen. Keine Kartenstelle und Preise. Reviere im KAGIS abfragbar.",
+  "beschreibung": "Gurk-Zubringer mit Bachforellen und Urforelle.",
+  "url": "https://fisch-sv.at/gewaesser/",
+  "quelle": "fisch-sv.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Fischereirevierverband St. Veit an der Glan"
+ },
+ {
+  "osm_id": "w29948878",
+  "name": "Pressegger See",
+  "bezirk": "Hermagor",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "Ausgabestelle Presseggersee 1, 9620 Hermagor (täglich 8–12 Uhr, sonst nach Vereinbarung); für den Ausfluss eigene Ausgabestelle in Görtschach",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Die Seite nennt Bachforelle, Hecht und Huchen nur gemeinsam für Gail und Pressegger See. Preise auf der gelesenen Seite nicht angegeben.",
+  "beschreibung": "Schilfreicher Natursee im Gailtal.",
+  "url": "https://www.nassfeld.at/de/Summer-World/Outdoor-Relax-World/Fischen",
+  "quelle": "nassfeld.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Kartenausgaben \"Pressegger See\", Adresse in Hermagor"
+ },
+ {
+  "osm_id": "r301560",
+  "name": "Wörthersee",
+  "bezirk": "Klagenfurt-Land",
+  "status": "geprueft",
+  "fischarten": [
+   "hecht",
+   "zander",
+   "forellenbarsch"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 25
+   },
+   {
+    "art": "Wochenkarte",
+    "euro": 85
+   },
+   {
+    "art": "Gastfischerkarte",
+    "euro": 10
+   }
+  ],
+  "kartenverkauf": "Ausgabestelle 10.-Oktober-Straße 4, Pörtschach (nur nach telefonischer Anmeldung, +43 4272 2401)",
+  "bewirtschafter": "Pörtschacher Sportfischerverein",
+  "abschnitt": "Fünf Parzellen im Wörthersee und zwei im Mühlbach bei Pörtschach",
+  "hinweis": "Hecht Mindestmaß 70 cm; Hecht und Zander je max. 5 pro Jahr; im April kein Spinnen/Schleppen. Arten aus den Vereinsbestimmungen, keine vollständige Liste.",
+  "beschreibung": "Vereinsparzellen am Wörthersee bei Pörtschach.",
+  "url": "https://www.fischerverein-poertschach.at/",
+  "quelle": "fischerverein-poertschach.at",
+  "stand": "2026",
+  "beleg_ort": "Vereinsseite: Parzellen KG Pörtschach"
+ },
+ {
+  "osm_id": null,
+  "name": "Falkertsee",
+  "bezirk": "",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Tageskarte inkl. 1 Angel",
+    "euro": 40
+   }
+  ],
+  "kartenverkauf": "Rezeption Heidi-Hotel am Falkertsee (Mitte Juni bis Mitte September, 8–18 Uhr)",
+  "bewirtschafter": "Heidi-Alm",
+  "abschnitt": "",
+  "hinweis": "Nur \"Forellen und Saiblinge\" ohne Art; 10 € Kartenpfand, 3 Fische pro Tag. Nicht in der Kandidatenliste, keine Koordinaten.",
+  "beschreibung": "Bergsee in den Nockbergen auf über 1.800 m.",
+  "url": "https://www.seeundberg.at/angeln/",
+  "quelle": "seeundberg.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Seite: Falkertsee, Kärntner Nockberge"
+ },
+ {
+  "osm_id": null,
+  "name": "Turracher See",
+  "bezirk": "",
+  "status": "offen",
+  "fischarten": [
+   "bachforelle",
+   "seesaibling",
+   "bachsaibling",
+   "flussbarsch",
+   "rotauge"
+  ],
+  "preise": [],
+  "kartenverkauf": "Romantikhotel Jägerwirt, Turracher Höhe (Mitte Mai bis Ende Oktober)",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Keine Preise genannt; nur vom Ufer. Liegt an der Grenze zur Steiermark. Nicht in der Kandidatenliste, keine Koordinaten.",
+  "beschreibung": "Hochgebirgssee auf 1.763 m.",
+  "url": "https://www.seeundberg.at/angeln/",
+  "quelle": "seeundberg.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Seite: Turracher See an der Grenze Kärnten/Steiermark"
+ }
+]

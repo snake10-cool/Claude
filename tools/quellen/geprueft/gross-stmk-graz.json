@@ -1,0 +1,773 @@
+[
+ {
+  "osm_id": "w45077039",
+  "name": "Mur",
+  "bezirk": "Graz-Umgebung",
+  "status": "geprueft",
+  "fischarten": [
+   "aesche",
+   "bachforelle",
+   "regenbogenforelle",
+   "huchen",
+   "hecht",
+   "aitel",
+   "barbe",
+   "nase",
+   "aalrutte",
+   "stroemer",
+   "gruendling",
+   "schmerle",
+   "elritze",
+   "ukr_bachneunauge",
+   "bachsaibling",
+   "flussbarsch",
+   "hasel",
+   "karpfen",
+   "rotauge",
+   "brachse",
+   "schneider",
+   "giebel",
+   "karausche",
+   "rotfeder"
+  ],
+  "preise": [
+   {
+    "art": "Mur Nord, Graz und Süd (Jahreslizenz 2027 inkl. Mitgliedschaft)",
+    "euro": 502
+   },
+   {
+    "art": "Generallizenz alle Reviere (Jahreslizenz 2027 inkl. Mitgliedschaft)",
+    "euro": 678
+   }
+  ],
+  "kartenverkauf": "AFV Graz: Vereinslokal GH Buchmesser, Vinzenz-Muchitsch-Straße 24, 8020 Graz (Termin oder Dienstag ab 18 Uhr), oder online im Mitgliederbereich (iFisherie)",
+  "bewirtschafter": "Arbeiter-Fischerei-Verein (AFV) Graz",
+  "abschnitt": "Revier Mur Nord, ca. 26,5 km: Felsenriff Burg Rabenstein bei Frohnleiten bis Staumauer KW Weinzödl (links ab Kronenwehr)",
+  "hinweis": "Fliegenstrecke Kronenwehr bis KW Peggau. 1 Rute, kein Nachtfischen. Südlich von Graz liegt zusätzlich das Revier Mur Süd. Lizenzen nur für Vereinsmitglieder (Preise 2027 inkl. Mitgliedsbeitrag); neue Mitglieder zahlen 107 € Einschreibgebühr und machen eine vereinsinterne Prüfung; steirische Fischerkarte nötig. Gäste nur mit Patenkarte in Begleitung eines Mitglieds, dafür kein Preis gefunden.",
+  "beschreibung": "Großes Mur-Revier mit Stauen und naturnahen Fließstrecken zwischen Frohnleiten und dem Grazer Stadtrand.",
+  "url": "https://www.afv-graz.at/revier/mur-nord/",
+  "quelle": "afv-graz.at",
+  "stand": "2026",
+  "beleg_ort": "Revierseite und Revierübersicht 2026 des AFV Graz (afv-graz.at): Frohnleiten, Peggau, Deutschfeistritz, Gratwein, Gratkorn, bis KW Weinzödl."
+ },
+ {
+  "osm_id": null,
+  "name": "Mur",
+  "bezirk": "Graz-Umgebung",
+  "status": "geprueft",
+  "fischarten": [
+   "barbe",
+   "nase",
+   "aitel",
+   "aalrutte",
+   "karpfen",
+   "aesche",
+   "bachforelle",
+   "regenbogenforelle",
+   "huchen",
+   "hecht",
+   "zander",
+   "flussbarsch",
+   "rotauge",
+   "brachse",
+   "hasel",
+   "nerfling",
+   "streber",
+   "zingel",
+   "weissflossengruendling",
+   "kesslergruendling"
+  ],
+  "preise": [
+   {
+    "art": "Mur Nord, Graz und Süd (Jahreslizenz 2027 inkl. Mitgliedschaft)",
+    "euro": 502
+   },
+   {
+    "art": "Generallizenz alle Reviere (Jahreslizenz 2027 inkl. Mitgliedschaft)",
+    "euro": 678
+   }
+  ],
+  "kartenverkauf": "AFV Graz: Vereinslokal GH Buchmesser, Vinzenz-Muchitsch-Straße 24, 8020 Graz (Termin oder Dienstag ab 18 Uhr), oder online im Mitgliederbereich (iFisherie)",
+  "bewirtschafter": "Arbeiter-Fischerei-Verein (AFV) Graz",
+  "abschnitt": "Revier Mur Süd, 7,5 km: Großsulz bzw. Mündung Fernitzer Mühlgang bis Brücke Wildon",
+  "hinweis": "Keine Huchenentnahme; Fischen von Sonnenaufgang bis Sonnenuntergang. lat/lon ist der obere Reviergrenzpunkt laut Übersichtskarte (Zuordnung aus der Karte abgelesen). Lizenzen nur für Vereinsmitglieder (Preise 2027 inkl. Mitgliedsbeitrag); neue Mitglieder zahlen 107 € Einschreibgebühr und machen eine vereinsinterne Prüfung; steirische Fischerkarte nötig. Gäste nur mit Patenkarte in Begleitung eines Mitglieds, dafür kein Preis gefunden.",
+  "beschreibung": "Mur-Strecke südlich von Graz mit Stauraum Mellach, stärker von Karpfenartigen geprägt.",
+  "url": "https://www.afv-graz.at/revier/mur-sued/",
+  "quelle": "afv-graz.at",
+  "stand": "2026",
+  "beleg_ort": "Revierseite und Revierübersicht 2026 des AFV Graz (afv-graz.at): Großsulz, Werndorf, bis Wildon.",
+  "lat": 46.9379,
+  "lon": 15.5047
+ },
+ {
+  "osm_id": "w32390142",
+  "name": "Mur",
+  "bezirk": "Graz",
+  "status": "geprueft",
+  "fischarten": [
+   "aesche",
+   "bachforelle",
+   "regenbogenforelle",
+   "bachsaibling",
+   "huchen",
+   "barbe",
+   "nase",
+   "aitel",
+   "rotauge",
+   "aalrutte",
+   "brachse",
+   "flussbarsch",
+   "giebel",
+   "hecht",
+   "karausche",
+   "karpfen",
+   "rotfeder"
+  ],
+  "preise": [
+   {
+    "art": "Mur Nord, Graz und Süd (Jahreslizenz 2027 inkl. Mitgliedschaft)",
+    "euro": 502
+   },
+   {
+    "art": "Generallizenz alle Reviere (Jahreslizenz 2027 inkl. Mitgliedschaft)",
+    "euro": 678
+   }
+  ],
+  "kartenverkauf": "AFV Graz: Vereinslokal GH Buchmesser, Vinzenz-Muchitsch-Straße 24, 8020 Graz (Termin oder Dienstag ab 18 Uhr), oder online im Mitgliederbereich (iFisherie)",
+  "bewirtschafter": "Arbeiter-Fischerei-Verein (AFV) Graz",
+  "abschnitt": "Revier Mur Graz, ca. 6 km: Staumauer KW Weinzödl bis Schule Albert Schweitzer (Grieskai, unterhalb Augartenbrücke)",
+  "hinweis": "Kein Nachtfischen. Gilt nicht für die Mur südlich des Grieskais. Lizenzen nur für Vereinsmitglieder (Preise 2027 inkl. Mitgliedsbeitrag); neue Mitglieder zahlen 107 € Einschreibgebühr und machen eine vereinsinterne Prüfung; steirische Fischerkarte nötig. Gäste nur mit Patenkarte in Begleitung eines Mitglieds, dafür kein Preis gefunden.",
+  "beschreibung": "Freie Fließstrecke der Mur mitten durch Graz ohne Staustufe.",
+  "url": "https://www.afv-graz.at/revier/mur-graz/",
+  "quelle": "afv-graz.at",
+  "stand": "2026",
+  "beleg_ort": "Revierseite: beidufrig KW Weinzödl bis Grieskai, Graz."
+ },
+ {
+  "osm_id": "w828072977",
+  "name": "Kainach",
+  "bezirk": "Voitsberg",
+  "status": "geprueft",
+  "fischarten": [
+   "aesche",
+   "bachforelle",
+   "bachsaibling",
+   "regenbogenforelle",
+   "barbe",
+   "nase",
+   "aitel",
+   "hasel",
+   "stroemer",
+   "schneider",
+   "schmerle",
+   "steinbeisser",
+   "ukr_bachneunauge",
+   "huchen",
+   "hecht",
+   "karpfen",
+   "flussbarsch",
+   "rotauge",
+   "laube",
+   "aalrutte"
+  ],
+  "preise": [
+   {
+    "art": "Kombi West: Stainz, Gleinz, Laßnitz, Lannach, Kainach (Jahreslizenz 2027 inkl. Mitgliedschaft)",
+    "euro": 450
+   },
+   {
+    "art": "Kombi Fluss (Jahreslizenz 2027 inkl. Mitgliedschaft)",
+    "euro": 617
+   },
+   {
+    "art": "Generallizenz alle Reviere (Jahreslizenz 2027 inkl. Mitgliedschaft)",
+    "euro": 678
+   }
+  ],
+  "kartenverkauf": "AFV Graz: Vereinslokal GH Buchmesser, Vinzenz-Muchitsch-Straße 24, 8020 Graz (Termin oder Dienstag ab 18 Uhr), oder online im Mitgliederbereich (iFisherie)",
+  "bewirtschafter": "Arbeiter-Fischerei-Verein (AFV) Graz",
+  "abschnitt": "Kainach 1 (ca. 3 km, Voitsberg Zimmerei Preschan bis Teigitschmündung, nur Fliege), Kainach 2 (ca. 7,5 km, bis Muggaubachmündung bei Bubendorf), Kainach 3 (ca. 9,6 km, Schmuckfichte bis Brücke in Kainach)",
+  "hinweis": "Fischverbot 1.1. bis 15.3. (Kainach 3: offen 1.4. bis 31.12.). Kainach 3 oberhalb Beingrübl-Wehr gesperrt. Lizenzen nur für Vereinsmitglieder (Preise 2027 inkl. Mitgliedsbeitrag); neue Mitglieder zahlen 107 € Einschreibgebühr und machen eine vereinsinterne Prüfung; steirische Fischerkarte nötig. Gäste nur mit Patenkarte in Begleitung eines Mitglieds, dafür kein Preis gefunden.",
+  "beschreibung": "Kainach rund um Voitsberg und Gaisfeld in drei Vereinsrevieren der Äschenregion.",
+  "url": "https://www.afv-graz.at/revier/kainach-2/",
+  "quelle": "afv-graz.at",
+  "stand": "2026",
+  "beleg_ort": "Revierseiten Kainach 1, 2, 3 und Revierübersicht 2026 des AFV Graz (afv-graz.at): Voitsberg, Krottendorf-Gaisfeld, Mooskirchen."
+ },
+ {
+  "osm_id": "w26361303",
+  "name": "Stainzbach",
+  "bezirk": "Deutschlandsberg",
+  "status": "geprueft",
+  "fischarten": [
+   "barbe",
+   "nase",
+   "aitel",
+   "hasel",
+   "laube",
+   "schneider",
+   "gruendling",
+   "karpfen",
+   "brachse",
+   "guester",
+   "rotauge",
+   "rotfeder",
+   "aalrutte",
+   "rapfen",
+   "hecht",
+   "flussbarsch",
+   "bachforelle",
+   "regenbogenforelle",
+   "huchen"
+  ],
+  "preise": [
+   {
+    "art": "Stainz, Gleinz, Laßnitz (Jahreslizenz 2027 inkl. Mitgliedschaft)",
+    "euro": 306
+   },
+   {
+    "art": "Kombi Fluss (Jahreslizenz 2027 inkl. Mitgliedschaft)",
+    "euro": 617
+   },
+   {
+    "art": "Generallizenz alle Reviere (Jahreslizenz 2027 inkl. Mitgliedschaft)",
+    "euro": 678
+   }
+  ],
+  "kartenverkauf": "AFV Graz: Vereinslokal GH Buchmesser, Vinzenz-Muchitsch-Straße 24, 8020 Graz (Termin oder Dienstag ab 18 Uhr), oder online im Mitgliederbereich (iFisherie)",
+  "bewirtschafter": "Arbeiter-Fischerei-Verein (AFV) Graz",
+  "abschnitt": "Ca. 4,5 km von der Teiplbachmündung bis zur Mündung in die Laßnitz",
+  "hinweis": "Nur der Unterlauf gehört zum Revier, nicht die Strecke beim Ort Stainz. Nachtfischen erlaubt. Lizenzen nur für Vereinsmitglieder (Preise 2027 inkl. Mitgliedsbeitrag); neue Mitglieder zahlen 107 € Einschreibgebühr und machen eine vereinsinterne Prüfung; steirische Fischerkarte nötig. Gäste nur mit Patenkarte in Begleitung eines Mitglieds, dafür kein Preis gefunden.",
+  "beschreibung": "Ruhiger Unterlauf der Stainz bei Preding mit tiefen Kolken.",
+  "url": "https://www.afv-graz.at/revier/stainz/",
+  "quelle": "afv-graz.at",
+  "stand": "2026",
+  "beleg_ort": "Revierseite und Revierübersicht 2026 des AFV Graz (afv-graz.at): Teiplmündung bis Laßnitz bei Preding/Wohlsdorf."
+ },
+ {
+  "osm_id": "w26361298",
+  "name": "Laßnitz",
+  "bezirk": "Deutschlandsberg",
+  "status": "geprueft",
+  "fischarten": [
+   "barbe",
+   "nase",
+   "aitel",
+   "hasel",
+   "laube",
+   "schneider",
+   "gruendling",
+   "karpfen",
+   "brachse",
+   "rotauge",
+   "aalrutte",
+   "rapfen",
+   "zander",
+   "hecht",
+   "flussbarsch",
+   "bachforelle",
+   "regenbogenforelle",
+   "huchen",
+   "frauennerfling",
+   "nerfling",
+   "russnase",
+   "bitterling",
+   "steinbeisser",
+   "weissflossengruendling",
+   "kesslergruendling",
+   "steingressling",
+   "kaulbarsch",
+   "ukr_bachneunauge",
+   "rotfeder"
+  ],
+  "preise": [
+   {
+    "art": "Stainz, Gleinz, Laßnitz (Jahreslizenz 2027 inkl. Mitgliedschaft)",
+    "euro": 306
+   },
+   {
+    "art": "Kombi Fluss (Jahreslizenz 2027 inkl. Mitgliedschaft)",
+    "euro": 617
+   },
+   {
+    "art": "Generallizenz alle Reviere (Jahreslizenz 2027 inkl. Mitgliedschaft)",
+    "euro": 678
+   }
+  ],
+  "kartenverkauf": "AFV Graz: Vereinslokal GH Buchmesser, Vinzenz-Muchitsch-Straße 24, 8020 Graz (Termin oder Dienstag ab 18 Uhr), oder online im Mitgliederbereich (iFisherie)",
+  "bewirtschafter": "Arbeiter-Fischerei-Verein (AFV) Graz",
+  "abschnitt": "Ca. 4,5 km von der Stainzmündung oberhalb Preding bis zur Schatzmühlbrücke",
+  "hinweis": "Nachtfischen erlaubt. Lizenzen nur für Vereinsmitglieder (Preise 2027 inkl. Mitgliedsbeitrag); neue Mitglieder zahlen 107 € Einschreibgebühr und machen eine vereinsinterne Prüfung; steirische Fischerkarte nötig. Gäste nur mit Patenkarte in Begleitung eines Mitglieds, dafür kein Preis gefunden.",
+  "beschreibung": "Artenreiche Laßnitz-Strecke der Barbenregion bei Preding.",
+  "url": "https://www.afv-graz.at/revier/lassnitz/",
+  "quelle": "afv-graz.at",
+  "stand": "2026",
+  "beleg_ort": "Revierseite und Revierübersicht 2026 des AFV Graz (afv-graz.at) (Bezirk Deutschlandsberg)."
+ },
+ {
+  "osm_id": "w151383365",
+  "name": "Gleinzbach",
+  "bezirk": "Deutschlandsberg",
+  "status": "geprueft",
+  "fischarten": [
+   "barbe",
+   "nase",
+   "aitel",
+   "hasel",
+   "laube",
+   "schneider",
+   "gruendling",
+   "karpfen",
+   "brachse",
+   "guester",
+   "rotauge",
+   "rotfeder",
+   "aalrutte",
+   "rapfen",
+   "zander",
+   "hecht",
+   "flussbarsch",
+   "frauennerfling",
+   "nerfling",
+   "bitterling",
+   "steinbeisser",
+   "weissflossengruendling",
+   "kesslergruendling",
+   "steingressling",
+   "kaulbarsch",
+   "ukr_bachneunauge",
+   "graskarpfen",
+   "silberkarpfen",
+   "marmorkarpfen",
+   "giebel",
+   "sonnenbarsch",
+   "zwergwels",
+   "blaubandbaerbling"
+  ],
+  "preise": [
+   {
+    "art": "Stainz, Gleinz, Laßnitz (Jahreslizenz 2027 inkl. Mitgliedschaft)",
+    "euro": 306
+   },
+   {
+    "art": "Kombi Fluss (Jahreslizenz 2027 inkl. Mitgliedschaft)",
+    "euro": 617
+   },
+   {
+    "art": "Generallizenz alle Reviere (Jahreslizenz 2027 inkl. Mitgliedschaft)",
+    "euro": 678
+   }
+  ],
+  "kartenverkauf": "AFV Graz: Vereinslokal GH Buchmesser, Vinzenz-Muchitsch-Straße 24, 8020 Graz (Termin oder Dienstag ab 18 Uhr), oder online im Mitgliederbereich (iFisherie)",
+  "bewirtschafter": "Arbeiter-Fischerei-Verein (AFV) Graz",
+  "abschnitt": "Gesamter Lauf vom Ursprung bis zur Mündung in die Laßnitz (18,5 km)",
+  "hinweis": "Nachtfischen erlaubt. Einige Arten stammen als Fremdfische aus Teichwirtschaften. Lizenzen nur für Vereinsmitglieder (Preise 2027 inkl. Mitgliedsbeitrag); neue Mitglieder zahlen 107 € Einschreibgebühr und machen eine vereinsinterne Prüfung; steirische Fischerkarte nötig. Gäste nur mit Patenkarte in Begleitung eines Mitglieds, dafür kein Preis gefunden.",
+  "beschreibung": "Regulierter, aber sehr artenreicher Niederungsbach zur Laßnitz.",
+  "url": "https://www.afv-graz.at/revier/gleinz/",
+  "quelle": "afv-graz.at",
+  "stand": "2026",
+  "beleg_ort": "Revierseite und Revierübersicht 2026 des AFV Graz (afv-graz.at): gesamter Gleinzbach (Michlgleinz bis Laßnitz)."
+ },
+ {
+  "osm_id": "w222171276",
+  "name": "Gleinzbach",
+  "bezirk": "Leibnitz",
+  "status": "geprueft",
+  "fischarten": [
+   "barbe",
+   "nase",
+   "aitel",
+   "hasel",
+   "laube",
+   "schneider",
+   "gruendling",
+   "karpfen",
+   "brachse",
+   "guester",
+   "rotauge",
+   "rotfeder",
+   "aalrutte",
+   "rapfen",
+   "zander",
+   "hecht",
+   "flussbarsch",
+   "frauennerfling",
+   "nerfling",
+   "bitterling",
+   "steinbeisser",
+   "weissflossengruendling",
+   "kesslergruendling",
+   "steingressling",
+   "kaulbarsch",
+   "ukr_bachneunauge",
+   "graskarpfen",
+   "silberkarpfen",
+   "marmorkarpfen",
+   "giebel",
+   "sonnenbarsch",
+   "zwergwels",
+   "blaubandbaerbling"
+  ],
+  "preise": [
+   {
+    "art": "Stainz, Gleinz, Laßnitz (Jahreslizenz 2027 inkl. Mitgliedschaft)",
+    "euro": 306
+   },
+   {
+    "art": "Kombi Fluss (Jahreslizenz 2027 inkl. Mitgliedschaft)",
+    "euro": 617
+   },
+   {
+    "art": "Generallizenz alle Reviere (Jahreslizenz 2027 inkl. Mitgliedschaft)",
+    "euro": 678
+   }
+  ],
+  "kartenverkauf": "AFV Graz: Vereinslokal GH Buchmesser, Vinzenz-Muchitsch-Straße 24, 8020 Graz (Termin oder Dienstag ab 18 Uhr), oder online im Mitgliederbereich (iFisherie)",
+  "bewirtschafter": "Arbeiter-Fischerei-Verein (AFV) Graz",
+  "abschnitt": "Gesamter Lauf vom Ursprung bis zur Mündung in die Laßnitz (18,5 km)",
+  "hinweis": "Nachtfischen erlaubt. Einige Arten stammen als Fremdfische aus Teichwirtschaften. Lizenzen nur für Vereinsmitglieder (Preise 2027 inkl. Mitgliedsbeitrag); neue Mitglieder zahlen 107 € Einschreibgebühr und machen eine vereinsinterne Prüfung; steirische Fischerkarte nötig. Gäste nur mit Patenkarte in Begleitung eines Mitglieds, dafür kein Preis gefunden.",
+  "beschreibung": "Regulierter, aber sehr artenreicher Niederungsbach zur Laßnitz.",
+  "url": "https://www.afv-graz.at/revier/gleinz/",
+  "quelle": "afv-graz.at",
+  "stand": "2026",
+  "beleg_ort": "Revierseite und Revierübersicht 2026 des AFV Graz (afv-graz.at): gesamter Gleinzbach (Michlgleinz bis Laßnitz)."
+ },
+ {
+  "osm_id": "w436343771",
+  "name": "Oisnitzbach",
+  "bezirk": "Deutschlandsberg",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Stainz, Gleinz, Laßnitz (Jahreslizenz 2027 inkl. Mitgliedschaft)",
+    "euro": 306
+   },
+   {
+    "art": "Kombi Fluss (Jahreslizenz 2027 inkl. Mitgliedschaft)",
+    "euro": 617
+   },
+   {
+    "art": "Generallizenz alle Reviere (Jahreslizenz 2027 inkl. Mitgliedschaft)",
+    "euro": 678
+   }
+  ],
+  "kartenverkauf": "AFV Graz: Vereinslokal GH Buchmesser, Vinzenz-Muchitsch-Straße 24, 8020 Graz (Termin oder Dienstag ab 18 Uhr), oder online im Mitgliederbereich (iFisherie)",
+  "bewirtschafter": "Arbeiter-Fischerei-Verein (AFV) Graz",
+  "abschnitt": "Bahnhaltestelle Alling-Tobisegg bis Mündung in die Stainz",
+  "hinweis": "Fischarten für die Oisnitz nicht eigens genannt. Teil des Reviers Stainz. Lizenzen nur für Vereinsmitglieder (Preise 2027 inkl. Mitgliedsbeitrag); neue Mitglieder zahlen 107 € Einschreibgebühr und machen eine vereinsinterne Prüfung; steirische Fischerkarte nötig. Gäste nur mit Patenkarte in Begleitung eines Mitglieds, dafür kein Preis gefunden.",
+  "beschreibung": "",
+  "url": "https://www.afv-graz.at/revier/stainz/",
+  "quelle": "afv-graz.at",
+  "stand": "2026",
+  "beleg_ort": "Revierübersicht 2026 des AFV Graz (afv-graz.at): Oisnitz im Revier Stainz."
+ },
+ {
+  "osm_id": "w860425915",
+  "name": "Saubach",
+  "bezirk": "Deutschlandsberg",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Stainz, Gleinz, Laßnitz (Jahreslizenz 2027 inkl. Mitgliedschaft)",
+    "euro": 306
+   },
+   {
+    "art": "Kombi Fluss (Jahreslizenz 2027 inkl. Mitgliedschaft)",
+    "euro": 617
+   },
+   {
+    "art": "Generallizenz alle Reviere (Jahreslizenz 2027 inkl. Mitgliedschaft)",
+    "euro": 678
+   }
+  ],
+  "kartenverkauf": "AFV Graz: Vereinslokal GH Buchmesser, Vinzenz-Muchitsch-Straße 24, 8020 Graz (Termin oder Dienstag ab 18 Uhr), oder online im Mitgliederbereich (iFisherie)",
+  "bewirtschafter": "Arbeiter-Fischerei-Verein (AFV) Graz",
+  "abschnitt": "Bahnhof Wettmannstätten bis Mündung in die Laßnitz",
+  "hinweis": "Fischarten nicht genannt; Zuordnung zum OSM-Teilstück unsicher. Teil des Reviers Laßnitz. Lizenzen nur für Vereinsmitglieder (Preise 2027 inkl. Mitgliedsbeitrag); neue Mitglieder zahlen 107 € Einschreibgebühr und machen eine vereinsinterne Prüfung; steirische Fischerkarte nötig. Gäste nur mit Patenkarte in Begleitung eines Mitglieds, dafür kein Preis gefunden.",
+  "beschreibung": "",
+  "url": "https://www.afv-graz.at/revier/lassnitz/",
+  "quelle": "afv-graz.at",
+  "stand": "2026",
+  "beleg_ort": "Revierübersicht 2026 des AFV Graz (afv-graz.at): Saubach (Hastingbach) bei Wettmannstätten."
+ },
+ {
+  "osm_id": "w230216360",
+  "name": "Lahnbach",
+  "bezirk": "Graz-Umgebung",
+  "status": "geprueft",
+  "fischarten": [
+   "schleie",
+   "karpfen",
+   "karausche",
+   "hecht",
+   "rotauge",
+   "rotfeder"
+  ],
+  "preise": [
+   {
+    "art": "Lannacher Weiher (gilt auch für den Lahnbach) (Jahreslizenz 2027 inkl. Mitgliedschaft)",
+    "euro": 383
+   },
+   {
+    "art": "Generallizenz alle Reviere (Jahreslizenz 2027 inkl. Mitgliedschaft)",
+    "euro": 678
+   }
+  ],
+  "kartenverkauf": "AFV Graz: Vereinslokal GH Buchmesser, Vinzenz-Muchitsch-Straße 24, 8020 Graz (Termin oder Dienstag ab 18 Uhr), oder online im Mitgliederbereich (iFisherie)",
+  "bewirtschafter": "Arbeiter-Fischerei-Verein (AFV) Graz",
+  "abschnitt": "Von der B76/Radlpaßstraße bei Lieboch bis zur Mündung in die Kainach",
+  "hinweis": "Catch and Release bis Januar 2029; 1.5. bis 31.12., Sonnenaufgang bis -untergang. OSM-Teilstück nach Lage zugeordnet, bitte Geometrie prüfen. Lizenzen nur für Vereinsmitglieder (Preise 2027 inkl. Mitgliedsbeitrag); neue Mitglieder zahlen 107 € Einschreibgebühr und machen eine vereinsinterne Prüfung; steirische Fischerkarte nötig. Gäste nur mit Patenkarte in Begleitung eines Mitglieds, dafür kein Preis gefunden.",
+  "beschreibung": "Altarmsystem der Kainach im Raum Lieboch.",
+  "url": "https://www.afv-graz.at/revier/lahnbach/",
+  "quelle": "afv-graz.at",
+  "stand": "2026",
+  "beleg_ort": "Revierseite: Lahnbach im Raum Lieboch bis zur Kainach."
+ },
+ {
+  "osm_id": null,
+  "name": "Lannacher Weiher",
+  "bezirk": "Deutschlandsberg",
+  "status": "geprueft",
+  "fischarten": [
+   "brachse",
+   "hecht",
+   "karpfen",
+   "schleie",
+   "sonnenbarsch",
+   "zander",
+   "giebel",
+   "graskarpfen",
+   "zwergwels"
+  ],
+  "preise": [
+   {
+    "art": "Lannacher Weiher (Jahreslizenz 2027 inkl. Mitgliedschaft)",
+    "euro": 383
+   },
+   {
+    "art": "Kombi Still: Roman See, Gralla, Lannach (Jahreslizenz 2027 inkl. Mitgliedschaft)",
+    "euro": 448
+   },
+   {
+    "art": "Generallizenz alle Reviere (Jahreslizenz 2027 inkl. Mitgliedschaft)",
+    "euro": 678
+   }
+  ],
+  "kartenverkauf": "AFV Graz: Vereinslokal GH Buchmesser, Vinzenz-Muchitsch-Straße 24, 8020 Graz (Termin oder Dienstag ab 18 Uhr), oder online im Mitgliederbereich (iFisherie)",
+  "bewirtschafter": "Arbeiter-Fischerei-Verein (AFV) Graz",
+  "abschnitt": "",
+  "hinweis": "Gut 2 ha. Nachtfischen 1.6. bis 31.10.; kein Spinnfischen 1.1. bis 31.5. Koordinaten aus der Revierübersicht. Lizenzen nur für Vereinsmitglieder (Preise 2027 inkl. Mitgliedsbeitrag); neue Mitglieder zahlen 107 € Einschreibgebühr und machen eine vereinsinterne Prüfung; steirische Fischerkarte nötig. Gäste nur mit Patenkarte in Begleitung eines Mitglieds, dafür kein Preis gefunden.",
+  "beschreibung": "Parkartig gepflegter Vereinsweiher bei Lannach, bekannt für Karpfen, Schleien und Zander.",
+  "url": "https://www.afv-graz.at/revier/lannacher-weiher/",
+  "quelle": "afv-graz.at",
+  "stand": "2026",
+  "beleg_ort": "Revierseite: Lannach, Teichstraße bei Weinzettl; Koordinaten aus Revierübersicht 2026 des AFV Graz (afv-graz.at).",
+  "lat": 46.94339,
+  "lon": 15.34192
+ },
+ {
+  "osm_id": null,
+  "name": "Gralla-Weiher",
+  "bezirk": "Leibnitz",
+  "status": "geprueft",
+  "fischarten": [
+   "brachse",
+   "flussbarsch",
+   "hecht",
+   "karpfen",
+   "rotauge",
+   "rotfeder",
+   "schleie",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Gralla-Weiher (Jahreslizenz 2027 inkl. Mitgliedschaft)",
+    "euro": 342
+   },
+   {
+    "art": "Kombi Süd: Roman See, Gralla, Laßnitz Süd (Jahreslizenz 2027 inkl. Mitgliedschaft)",
+    "euro": 427
+   },
+   {
+    "art": "Generallizenz alle Reviere (Jahreslizenz 2027 inkl. Mitgliedschaft)",
+    "euro": 678
+   }
+  ],
+  "kartenverkauf": "AFV Graz: Vereinslokal GH Buchmesser, Vinzenz-Muchitsch-Straße 24, 8020 Graz (Termin oder Dienstag ab 18 Uhr), oder online im Mitgliederbereich (iFisherie)",
+  "bewirtschafter": "Arbeiter-Fischerei-Verein (AFV) Graz",
+  "abschnitt": "",
+  "hinweis": "2 ha, 3 bis 4 m tief. Nachtfischen 1.6. bis 31.10.; kein Spinnfischen 1.1. bis 31.5. Koordinaten aus der Revierübersicht. Lizenzen nur für Vereinsmitglieder (Preise 2027 inkl. Mitgliedsbeitrag); neue Mitglieder zahlen 107 € Einschreibgebühr und machen eine vereinsinterne Prüfung; steirische Fischerkarte nötig. Gäste nur mit Patenkarte in Begleitung eines Mitglieds, dafür kein Preis gefunden.",
+  "beschreibung": "Stillgelegte Schottergrube im Murauwald bei Gralla, bekannt für große Karpfen.",
+  "url": "https://www.afv-graz.at/revier/gralla-weiher/",
+  "quelle": "afv-graz.at",
+  "stand": "2026",
+  "beleg_ort": "Revierseite: Gralla, Richtung Ragnitz; Koordinaten aus Revierübersicht 2026 des AFV Graz (afv-graz.at).",
+  "lat": 46.83514,
+  "lon": 15.56503
+ },
+ {
+  "osm_id": null,
+  "name": "Roman-Gallin-See",
+  "bezirk": "Leibnitz",
+  "status": "geprueft",
+  "fischarten": [
+   "brachse",
+   "giebel",
+   "hecht",
+   "karausche",
+   "karpfen",
+   "rotauge",
+   "rotfeder",
+   "wels",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Kombi Still: Roman See, Gralla, Lannach (Jahreslizenz 2027 inkl. Mitgliedschaft)",
+    "euro": 448
+   },
+   {
+    "art": "Kombi Süd: Roman See, Gralla, Laßnitz Süd (Jahreslizenz 2027 inkl. Mitgliedschaft)",
+    "euro": 427
+   },
+   {
+    "art": "Generallizenz alle Reviere (Jahreslizenz 2027 inkl. Mitgliedschaft)",
+    "euro": 678
+   }
+  ],
+  "kartenverkauf": "AFV Graz: Vereinslokal GH Buchmesser, Vinzenz-Muchitsch-Straße 24, 8020 Graz (Termin oder Dienstag ab 18 Uhr), oder online im Mitgliederbereich (iFisherie)",
+  "bewirtschafter": "Arbeiter-Fischerei-Verein (AFV) Graz",
+  "abschnitt": "",
+  "hinweis": "14 ha, Nachtfischen erlaubt; kein Spinnfischen 1.1. bis 31.5. Keine Einzellizenz. Koordinaten aus der Übersichtskarte. Lizenzen nur für Vereinsmitglieder (Preise 2027 inkl. Mitgliedsbeitrag); neue Mitglieder zahlen 107 € Einschreibgebühr und machen eine vereinsinterne Prüfung; steirische Fischerkarte nötig. Gäste nur mit Patenkarte in Begleitung eines Mitglieds, dafür kein Preis gefunden.",
+  "beschreibung": "Großer Schottersee bei Jöss/Lebring für Fried- und Raubfischangler.",
+  "url": "https://www.afv-graz.at/revier/roman-gallin-see/",
+  "quelle": "afv-graz.at",
+  "stand": "2026",
+  "beleg_ort": "Revierseite: Anfahrt Lebring-Jöss; Koordinaten aus Revierübersicht 2026 des AFV Graz (afv-graz.at).",
+  "lat": 46.82553,
+  "lon": 15.53563
+ },
+ {
+  "osm_id": "w67887325",
+  "name": "Laßnitz",
+  "bezirk": "Leibnitz",
+  "status": "offen",
+  "fischarten": [
+   "barbe",
+   "nase",
+   "russnase",
+   "huchen",
+   "rapfen",
+   "aitel",
+   "hasel",
+   "laube",
+   "karpfen",
+   "aalrutte",
+   "rotauge",
+   "flussbarsch",
+   "kaulbarsch",
+   "zander",
+   "hecht",
+   "frauennerfling",
+   "nerfling",
+   "steinbeisser",
+   "bitterling",
+   "weissflossengruendling",
+   "kesslergruendling",
+   "ukr_bachneunauge",
+   "graskarpfen",
+   "silberkarpfen",
+   "marmorkarpfen",
+   "giebel",
+   "sonnenbarsch",
+   "aal",
+   "zwergwels",
+   "blaubandbaerbling"
+  ],
+  "preise": [
+   {
+    "art": "Laßnitz Süd (Jahreslizenz 2027 inkl. Mitgliedschaft)",
+    "euro": 381
+   },
+   {
+    "art": "Kombi Süd: Roman See, Gralla, Laßnitz Süd (Jahreslizenz 2027 inkl. Mitgliedschaft)",
+    "euro": 427
+   },
+   {
+    "art": "Generallizenz alle Reviere (Jahreslizenz 2027 inkl. Mitgliedschaft)",
+    "euro": 678
+   }
+  ],
+  "kartenverkauf": "AFV Graz: Vereinslokal GH Buchmesser, Vinzenz-Muchitsch-Straße 24, 8020 Graz (Termin oder Dienstag ab 18 Uhr), oder online im Mitgliederbereich (iFisherie)",
+  "bewirtschafter": "Arbeiter-Fischerei-Verein (AFV) Graz",
+  "abschnitt": "Revier Laßnitz Süd: Brücke in Lang bis Eiserne Pforte",
+  "hinweis": "Zusatzfund: Für diesen Eintrag gibt es bereits einen geprüften Eintrag (FV Leibnitz, steiermark-fluesse.json), hier nicht ersetzen. Lizenzen nur für Vereinsmitglieder (Preise 2027 inkl. Mitgliedsbeitrag); neue Mitglieder zahlen 107 € Einschreibgebühr und machen eine vereinsinterne Prüfung; steirische Fischerkarte nötig. Gäste nur mit Patenkarte in Begleitung eines Mitglieds, dafür kein Preis gefunden.",
+  "beschreibung": "",
+  "url": "https://www.afv-graz.at/revier/lassnitz-sued/",
+  "quelle": "afv-graz.at",
+  "stand": "2026",
+  "beleg_ort": "Revierseite und Revierübersicht 2026 des AFV Graz (afv-graz.at) (Bezirk Leibnitz, Lang)."
+ },
+ {
+  "osm_id": null,
+  "name": "Schirka-Lahn",
+  "bezirk": "Leibnitz",
+  "status": "geprueft",
+  "fischarten": [
+   "brachse",
+   "guester",
+   "hecht",
+   "karpfen",
+   "laube",
+   "rotauge",
+   "rotfeder",
+   "schleie",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Laßnitz Süd (Jahreslizenz 2027 inkl. Mitgliedschaft)",
+    "euro": 381
+   },
+   {
+    "art": "Kombi Süd: Roman See, Gralla, Laßnitz Süd (Jahreslizenz 2027 inkl. Mitgliedschaft)",
+    "euro": 427
+   },
+   {
+    "art": "Generallizenz alle Reviere (Jahreslizenz 2027 inkl. Mitgliedschaft)",
+    "euro": 678
+   }
+  ],
+  "kartenverkauf": "AFV Graz: Vereinslokal GH Buchmesser, Vinzenz-Muchitsch-Straße 24, 8020 Graz (Termin oder Dienstag ab 18 Uhr), oder online im Mitgliederbereich (iFisherie)",
+  "bewirtschafter": "Arbeiter-Fischerei-Verein (AFV) Graz",
+  "abschnitt": "Ca. 400 m Altarm vom Hochsitz bis zur Mündung in die Laßnitz",
+  "hinweis": "Teil von Laßnitz Süd; Nachtfischen erlaubt. Koordinate aus der Übersichtskarte. Lizenzen nur für Vereinsmitglieder (Preise 2027 inkl. Mitgliedsbeitrag); neue Mitglieder zahlen 107 € Einschreibgebühr und machen eine vereinsinterne Prüfung; steirische Fischerkarte nötig. Gäste nur mit Patenkarte in Begleitung eines Mitglieds, dafür kein Preis gefunden.",
+  "beschreibung": "Verlandender Altarm der Laßnitz bei Lang.",
+  "url": "https://www.afv-graz.at/revier/schirka-lahn/",
+  "quelle": "afv-graz.at",
+  "stand": "2026",
+  "beleg_ort": "Revierseite; Koordinaten aus Revierübersicht 2026 des AFV Graz (afv-graz.at).",
+  "lat": 46.82561,
+  "lon": 15.50553
+ },
+ {
+  "osm_id": "w30534051",
+  "name": "Vereinigte Traun",
+  "bezirk": "Liezen",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Preisliste 2026 nennt nur Altausseer, Grundlseer, Kainisch- und Koppentraun (Tageslizenz 80 €, Abendlizenz 45 €, Saison 15.4. bis 15.10., Ausgabe u. a. Tourismusbüro Bad Aussee); die Vereinigte Traun ist nicht genannt.",
+  "beschreibung": "",
+  "url": "https://www.steiermark.com/download/asset?id=6333407",
+  "quelle": "steiermark.com",
+  "stand": "2026",
+  "beleg_ort": "Traunflüsse im Ausseerland."
+ }
+]

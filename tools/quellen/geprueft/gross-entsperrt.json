@@ -1,0 +1,769 @@
+[
+ {
+  "osm_id": "w39473328",
+  "name": "Lünersee",
+  "bezirk": "Bludenz",
+  "status": "geprueft",
+  "fischarten": [
+   "regenbogenforelle",
+   "bachforelle"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 30
+   }
+  ],
+  "kartenverkauf": "Lünerseebahn Tal- und Bergstation; Fa. Keckeis Jagd und Fischerei, Bludenz; Online-Shop",
+  "bewirtschafter": "Golm Silvretta Lünersee Tourismus",
+  "abschnitt": "",
+  "hinweis": "Höchstens eine Tageskarte je Person, Fanglimit 6 Fische.",
+  "beschreibung": "Hochalpiner Stausee im Rätikon, mit der Lünerseebahn erreichbar.",
+  "url": "https://www.luenersee.at/de/erlebnisse/fischen",
+  "quelle": "luenersee.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Seite zum Fischen am Lünersee (Rätikon, Lünerseebahn, Ausgabe in Bludenz)"
+ },
+ {
+  "osm_id": null,
+  "name": "Taubensee",
+  "bezirk": "Kitzbühel",
+  "status": "geprueft",
+  "fischarten": [
+   "hecht",
+   "karpfen",
+   "schleie"
+  ],
+  "preise": [],
+  "kartenverkauf": "Tageskarten bei der Taubenseehütte",
+  "bewirtschafter": "Fischerverein Kössen",
+  "abschnitt": "",
+  "hinweis": "Kein Preis für die Tageskarte angegeben.",
+  "beschreibung": "Bergsee des Fischervereins Kössen mit Blick über den Talkessel.",
+  "url": "https://www.fischerverein-koessen.at/taubensee/",
+  "quelle": "fischerverein-koessen.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Seite des Fischervereins Kössen zum eigenen Bergsee Taubensee"
+ },
+ {
+  "osm_id": null,
+  "name": "Aufeldteich",
+  "bezirk": "Kitzbühel",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "regenbogenforelle",
+   "seeforelle",
+   "karpfen",
+   "schleie",
+   "graskarpfen",
+   "flussbarsch",
+   "brachse",
+   "zander",
+   "aitel",
+   "hecht",
+   "karausche",
+   "aal",
+   "rotauge",
+   "rotfeder"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 28
+   }
+  ],
+  "kartenverkauf": "Vereinshütte am Aufeldteich",
+  "bewirtschafter": "Fischerverein Kössen",
+  "abschnitt": "",
+  "hinweis": "Kein Angelschein nötig; mittwochs geschlossen.",
+  "beschreibung": "Vereinsteich in Kössen mit Friedfischen, Forellen und Raubfischen.",
+  "url": "https://www.fischerverein-koessen.at/aufeldteich/",
+  "quelle": "fischerverein-koessen.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Teich in Kössen bei Bichlach"
+ },
+ {
+  "osm_id": "w226679773",
+  "name": "Lech",
+  "bezirk": "Reutte",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "regenbogenforelle",
+   "aesche"
+  ],
+  "preise": [],
+  "kartenverkauf": "Online",
+  "bewirtschafter": "1. Außerferner Fischereiverein Höfen",
+  "abschnitt": "Weißenbach bis Lechaschau (Revier 7009)",
+  "hinweis": "Kein Preis auf der Seite; Tiroler Prüfungs-/Unterweisungsnachweis nötig. Die Quelle nennt zusätzlich Saiblinge ohne Art.",
+  "beschreibung": "Wildflussabschnitt des Lech bei Höfen.",
+  "url": "https://www.lech-plansee.at/gewaesser.html",
+  "quelle": "lech-plansee.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Revier 7009: Lech zwischen Weißenbach und Lechaschau"
+ },
+ {
+  "osm_id": "w108226782",
+  "name": "Angelteich am Gächtle",
+  "bezirk": "Reutte",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 5
+   },
+   {
+    "art": "Fisch je kg",
+    "euro": 14
+   }
+  ],
+  "kartenverkauf": "Fischerhütte am Teich",
+  "bewirtschafter": "1. Außerferner Fischereiverein Höfen",
+  "abschnitt": "",
+  "hinweis": "Quelle nennt nur Forellen und Saiblinge ohne Art.",
+  "beschreibung": "Forellen- und Saiblingsteich ohne Prüfungspflicht.",
+  "url": "https://www.lech-plansee.at/angelteich.html",
+  "quelle": "lech-plansee.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Teich zwischen Höfen und Weißenbach"
+ },
+ {
+  "osm_id": "w157909627",
+  "name": "Subersach",
+  "bezirk": "Bregenz",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Tageskarte Einzelrevier",
+    "euro": 50
+   },
+   {
+    "art": "Tagesgeneralkarte",
+    "euro": 60
+   }
+  ],
+  "kartenverkauf": "Flyfish Bregenzerwald, Egg",
+  "bewirtschafter": "Fischereiverein Bregenzerwald",
+  "abschnitt": "",
+  "hinweis": "Keine Fischarten für die Subersach genannt (nur allgemeiner Hinweis zur Äsche); je 10 Euro Kaution.",
+  "beschreibung": "Nebenfluss der Bregenzerach mit zwei Revieren.",
+  "url": "https://fv-bregenzerwald.at/tageskarten/",
+  "quelle": "fv-bregenzerwald.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Reviere Subersach 1 und 2 im Bregenzerwald"
+ },
+ {
+  "osm_id": "r387196",
+  "name": "Brenjursee",
+  "bezirk": "Imst",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "graskarpfen"
+  ],
+  "preise": [
+   {
+    "art": "Nachtkarte Nicht-Mitglieder",
+    "euro": 25
+   },
+   {
+    "art": "Nachtkarte Mitglieder",
+    "euro": 13
+   }
+  ],
+  "kartenverkauf": "beim Ausschuss des 1. Gurgltaler Sportfischervereins",
+  "bewirtschafter": "1. Gurgltaler Sportfischerverein Brenjursee Tarrenz",
+  "abschnitt": "",
+  "hinweis": "Preise 2026 für Nachtkarten; Tageskartenpreis nicht auf den gelesenen Seiten.",
+  "beschreibung": "Kleiner Karpfensee bei Tarrenz, auch mit Amurbesatz.",
+  "url": "https://www.brenjursee.at/nachtfischen/",
+  "quelle": "brenjursee.at",
+  "stand": "2026",
+  "beleg_ort": "Brenjursee südwestlich von Tarrenz im Gurgltal (https://www.brenjursee.at/)"
+ },
+ {
+  "osm_id": "w146610969",
+  "name": "Herzsee",
+  "bezirk": "Innsbruck-Land",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "schleie",
+   "flussbarsch",
+   "zander",
+   "brachse",
+   "wels"
+  ],
+  "preise": [],
+  "kartenverkauf": "Keine Tageskarten; Fischen nur für Mitglieder",
+  "bewirtschafter": "Fischereiverein Tyrol",
+  "abschnitt": "",
+  "hinweis": "Laut Verein seit Jahren keine Tageskarten. Außerdem Störe genannt.",
+  "beschreibung": "Kleiner Waldsee in Aldrans.",
+  "url": "https://www.fischereiverein-tyrol.at/unsere-gewässer/herzsee/",
+  "quelle": "fischereiverein-tyrol.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Herzsee in Aldrans oberhalb des Ortszentrums"
+ },
+ {
+  "osm_id": "w159153360",
+  "name": "Leutascher Ache",
+  "bezirk": "Innsbruck-Land",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle"
+  ],
+  "preise": [],
+  "kartenverkauf": "Zwei Gastkarten je Tag am Angelsee in Weidach (Leutasch)",
+  "bewirtschafter": "Fischereiverein Tyrol",
+  "abschnitt": "Ursprung im Gaistal bis Grenze Mittenwald, ca. 20 km",
+  "hinweis": "Kein Preis genannt; die Quelle nennt auch Saiblinge ohne Art.",
+  "beschreibung": "Reines Fliegenwasser im Gaistal und Leutaschtal.",
+  "url": "https://www.fischereiverein-tyrol.at/unsere-gewässer/fremdreviere/leutascher-ache/",
+  "quelle": "fischereiverein-tyrol.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Leutascher Ache vom Gaistal durch Leutasch bis zur Grenze bei Mittenwald"
+ },
+ {
+  "osm_id": "w1346398393",
+  "name": "Oberbergbach",
+  "bezirk": "Innsbruck-Land",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "aesche",
+   "regenbogenforelle",
+   "bachsaibling"
+  ],
+  "preise": [],
+  "kartenverkauf": "Tageskarten für Revier 2041 online (hejfish, laut Verein); auch Gemeindeamt Neustift",
+  "bewirtschafter": "Fischereiverein Neustift",
+  "abschnitt": "Oberbergbach im Revier 2041, ca. 9 km",
+  "hinweis": "Fischarten gelten für das Revier 2041 insgesamt; Äschen nicht entnehmen.",
+  "beschreibung": "Seitenbach der Ruetz, weniger oft durch Gletscherwasser getrübt.",
+  "url": "https://www.fischereiverein-neustift.at/revier-ruetz/",
+  "quelle": "fischereiverein-neustift.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Revier 2041 in Neustift im Stubaital, Abschnitt Oberbergbach ausdrücklich genannt"
+ },
+ {
+  "osm_id": "r1879492",
+  "name": "Tassenbach-See",
+  "bezirk": "Lienz",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "regenbogenforelle"
+  ],
+  "preise": [],
+  "kartenverkauf": "Reservierung über den Forellenhof (Strassen)",
+  "bewirtschafter": "Fischereiverein Tyrol (eigene Fischerei)",
+  "abschnitt": "Bereich Speicher Tassenbach",
+  "hinweis": "Kein Preis genannt; die Quelle nennt auch Saiblinge ohne Art. Nur Fliegenfischen, Unterweisungsnachweis nötig.",
+  "beschreibung": "Speichersee der Drau bei Tassenbach, Fliegenwasser.",
+  "url": "https://www.fischereiverein-tyrol.at/unsere-gewässer/fremdreviere/osttirol/",
+  "quelle": "fischereiverein-tyrol.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Speicher Tassenbach und Drau in Osttirol; Revier 9012 laut osttirol.com bei Strassen/Heinfels"
+ },
+ {
+  "osm_id": "w154740725",
+  "name": "Drau",
+  "bezirk": "Lienz",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "regenbogenforelle"
+  ],
+  "preise": [],
+  "kartenverkauf": "Reservierung über den Forellenhof (Strassen)",
+  "bewirtschafter": "Fischereiverein Tyrol (eigene Fischerei)",
+  "abschnitt": "Bereich Speicher Tassenbach",
+  "hinweis": "Kein Preis genannt; die Quelle nennt auch Saiblinge ohne Art. Nur Fliegenfischen, Unterweisungsnachweis nötig.",
+  "beschreibung": "Fliegenwasser im Osttiroler Hochpustertal.",
+  "url": "https://www.fischereiverein-tyrol.at/unsere-gewässer/fremdreviere/osttirol/",
+  "quelle": "fischereiverein-tyrol.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Speicher Tassenbach und Drau in Osttirol; Revier 9012 laut osttirol.com bei Strassen/Heinfels"
+ },
+ {
+  "osm_id": null,
+  "name": "Westlicher Balcketeich",
+  "bezirk": "Hallein",
+  "status": "geprueft",
+  "fischarten": [
+   "regenbogenforelle",
+   "bachforelle",
+   "seeforelle",
+   "karpfen",
+   "schleie"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 24
+   }
+  ],
+  "kartenverkauf": "Angelcenter Salzburg; Angelshop Kuchl (Sport Wimmer); Fisherman's Partner; GH Pointwirt Unterscheffau; Putz Angelsport",
+  "bewirtschafter": "Tennengauer Fischereiverein",
+  "abschnitt": "",
+  "hinweis": "Seite ohne Datum, Preis vor Ort prüfen. Außerdem Saiblinge ohne Art; Stör geschont.",
+  "beschreibung": "Teich des Tennengauer Fischereivereins im Lammertal.",
+  "url": "https://fischen.fischereiverband.at/node/41",
+  "quelle": "fischen.fischereiverband.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Westlicher Balcketeich in Unterscheffau im Lammertal"
+ },
+ {
+  "osm_id": "w105785377",
+  "name": "Oberer Landawirsee",
+  "bezirk": "Tamsweg",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "Gasthof Lackner, Göriach (Tageskarte)",
+  "bewirtschafter": "Gasthof Lackner",
+  "abschnitt": "",
+  "hinweis": "Keine Fischarten und kein Preis genannt.",
+  "beschreibung": "Bergsee bei Göriach.",
+  "url": "https://fischen.fischereiverband.at/node/29",
+  "quelle": "fischen.fischereiverband.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Oberer Landawirsee, Göriach, Bezirk Lungau"
+ },
+ {
+  "osm_id": "w341457046",
+  "name": "Riedersbacher Lacke",
+  "bezirk": "Braunau",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "schleie",
+   "flussbarsch",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte Gäste",
+    "euro": 35
+   },
+   {
+    "art": "24-Stunden-Karte Gäste",
+    "euro": 40
+   },
+   {
+    "art": "Tageskarte Mitglieder",
+    "euro": 25
+   }
+  ],
+  "kartenverkauf": "Online (hejfish), Kartenausgabestellen des SSFV oder Vereinsbüro in Seekirchen",
+  "bewirtschafter": "Salzburger Sportfischerei-Verein",
+  "abschnitt": "",
+  "hinweis": "Zusätzlich Gastfischerkarte bzw. Fischerkarte nötig.",
+  "beschreibung": "Rund 1,8 ha großes Augewässer mit gutem Zanderbestand.",
+  "url": "https://ssfv.at/gewaesser/riedersbacher-lacken",
+  "quelle": "ssfv.at",
+  "stand": "2026",
+  "beleg_ort": "Südlich des Kraftwerks Riedersbach in den Salzachauen, Oberösterreich; Preise auf https://ssfv.at/tageskarten"
+ },
+ {
+  "osm_id": "w102570319",
+  "name": "Pesenbach",
+  "bezirk": "Urfahr-Umgebung",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "regenbogenforelle",
+   "bachsaibling",
+   "hecht"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 45
+   }
+  ],
+  "kartenverkauf": "Vereinslokal „Wirt in Pesenbach“",
+  "bewirtschafter": "Fliegenfischerrunde Pesenbach",
+  "abschnitt": "Revier bei Goldwörth",
+  "hinweis": "Fliegenfischen; Tageskarte ab 1. Mai, Lizenzbuch nötig. Forellen und Saibling laut Fangverzeichnis der Tageskarte, Hecht laut Sonderbestimmung.",
+  "beschreibung": "Rund 10 m breiter Bach mit träge bis rasch fließenden Abschnitten und Gumpen.",
+  "url": "https://fliegenfischen-pesenbach.at/lizenzen/",
+  "quelle": "fliegenfischen-pesenbach.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Revier bei Goldwörth nahe Ottensheim, ca. 10 km Fließstrecke (https://fliegenfischen-pesenbach.at/unser-revier/)"
+ },
+ {
+  "osm_id": "w474432896",
+  "name": "Traun",
+  "bezirk": "Gmunden",
+  "status": "geprueft",
+  "fischarten": [
+   "hecht",
+   "huchen"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte Nichtmitglieder",
+    "euro": 90
+   }
+  ],
+  "kartenverkauf": "Ausgabestellen in Gmunden, Steyrermühl und Laakirchen; Tageskarten online (hejfish)",
+  "bewirtschafter": "Freunde der Gmundner Traun",
+  "abschnitt": "Kraftwerk Theresienthal abwärts, über 14 km",
+  "hinweis": "Fliegenfischen; Huchen laut eigener Saisonkarte, Hecht laut Gewässerbeschreibung. Preis ohne Jahresangabe.",
+  "beschreibung": "Gut strukturierte Voralpenfluss-Strecke mit Rinnen, Zügen und Staubereichen.",
+  "url": "https://www.freundedergmundnertraun.at/deutsch/gewässer/gmundner-traun/",
+  "quelle": "freundedergmundnertraun.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Gmundner Traun unterhalb des Kraftwerks Theresienthal bis Traunfall-Bereich; Preise auf .../deutsch/karten/"
+ },
+ {
+  "osm_id": "r4633494",
+  "name": "Nussensee",
+  "bezirk": "Gmunden",
+  "status": "geprueft",
+  "fischarten": [
+   "regenbogenforelle",
+   "bachforelle",
+   "seesaibling",
+   "bachsaibling",
+   "karpfen",
+   "schleie",
+   "hecht",
+   "zander",
+   "flussbarsch",
+   "aitel"
+  ],
+  "preise": [
+   {
+    "art": "Tageslizenz Gast",
+    "euro": 30
+   },
+   {
+    "art": "Tageslizenz Jugend",
+    "euro": 20
+   }
+  ],
+  "kartenverkauf": "Angelsport SAMS, Schulgasse 8, Bad Ischl; online",
+  "bewirtschafter": "Fischerclub Nussensee Bad Ischl",
+  "abschnitt": "",
+  "hinweis": "Laut früher gelesener Quelle seit 26. Juli 2026 wegen Munitionsfunden behördlich gesperrt; wegen Wasserstand derzeit keine Gast-Tageskarten. Preise gültig 2025.",
+  "beschreibung": "Quellgespeister See im Naturschutzgebiet mit stark schwankendem Pegel.",
+  "url": "https://www.fc-nussensee.at/Gewaesser/Fischarten/",
+  "quelle": "fc-nussensee.at",
+  "stand": "2025",
+  "beleg_ort": "Nussensee bei Bad Ischl (Seite des Fischerclubs, Koordinaten am See)"
+ },
+ {
+  "osm_id": "w262851475",
+  "name": "Angler-Paradies-Strasser",
+  "bezirk": "Vöcklabruck",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "marmorkarpfen",
+   "silberkarpfen",
+   "graskarpfen"
+  ],
+  "preise": [],
+  "kartenverkauf": "Nur mit Reservierung beim Betreiber",
+  "bewirtschafter": "Angler-Paradies Strasser",
+  "abschnitt": "",
+  "hinweis": "Preisfelder auf der Preisseite sind leer. Saison April bis Oktober.",
+  "beschreibung": "Karpfenteich mit großen Karpfen und Amur, alle Fische werden zurückgesetzt.",
+  "url": "https://www.strasserteich.at/angeln/",
+  "quelle": "strasserteich.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Betreiberseite; Lage Mösendorf, Vöcklamarkt laut früher gelesener Quelle"
+ },
+ {
+  "osm_id": null,
+  "name": "Florianer Stiftsteiche",
+  "bezirk": "Linz-Land",
+  "status": "geprueft",
+  "fischarten": [
+   "regenbogenforelle",
+   "bachforelle"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 15
+   },
+   {
+    "art": "Forellen/Saiblinge je kg",
+    "euro": 13.5
+   }
+  ],
+  "kartenverkauf": "Nur online über hejfish",
+  "bewirtschafter": "Stiftsteiche St. Florian",
+  "abschnitt": "",
+  "hinweis": "Außerdem Saiblinge ohne Art; Karpfenfischen derzeit nicht möglich; Fang wird nach Gewicht abgerechnet.",
+  "beschreibung": "Angelteich für Forellen am Ipfbach.",
+  "url": "https://www.stiftsteiche.at/angeln/",
+  "quelle": "stiftsteiche.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Teiche im Zentrum von St. Florian bei Linz"
+ },
+ {
+  "osm_id": "r93857",
+  "name": "Enns",
+  "bezirk": "Linz-Land",
+  "status": "geprueft",
+  "fischarten": [
+   "huchen"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 25
+   }
+  ],
+  "kartenverkauf": "Landgasthaus Fischerwirt, Ernsthofen; Tageskarten auch online",
+  "bewirtschafter": "Fischerwirt Ernsthofen (Revier Harthaller)",
+  "abschnitt": "Kraftwerk Mühlrading ±1,2 km (Harthaller Wasser)",
+  "hinweis": "Die Seite nennt nur den Huchen (eigene Saisonkarte, keine Huchen-Tageskarte).",
+  "beschreibung": "Stauraum und Unterwasser der Enns bei Ernsthofen.",
+  "url": "https://www.fischerwirt.cc/fischerei-info",
+  "quelle": "fischerwirt.cc",
+  "stand": "2026",
+  "beleg_ort": "Enns am Stausee Ernsthofen, ca. 1,2 km ober- und unterhalb des Kraftwerks Mühlrading, Grenze OÖ/NÖ"
+ },
+ {
+  "osm_id": "w48135174",
+  "name": "Drau",
+  "bezirk": "Villach-Land",
+  "status": "offen",
+  "fischarten": [
+   "huchen"
+  ],
+  "preise": [],
+  "kartenverkauf": "Büro Fischereiverein Äsche (Reitschulgasse 7, Villach); Campingwelt – Angelsport Falle in Villach oder Klagenfurt",
+  "bewirtschafter": "Villacher Fischereiverein Äsche",
+  "abschnitt": "Stadtgebiet Villach",
+  "hinweis": "Reviergrenzen und Preise nicht gefunden; Huchen aus früher gelesener Quelle.",
+  "beschreibung": "Drau-Revier des Villacher Vereins.",
+  "url": "https://aesche.at/wp/unsere-fischgewaesser/",
+  "quelle": "aesche.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Drau im Stadtgebiet Villach (https://aesche.at/wp/wissenswertes/stadtgewasser/); Eintrag liegt laut Bezirk in Villach-Land"
+ },
+ {
+  "osm_id": "w200400407",
+  "name": "Drau",
+  "bezirk": "Völkermarkt",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "regenbogenforelle",
+   "schleie",
+   "zander",
+   "barbe",
+   "karausche",
+   "nase"
+  ],
+  "preise": [],
+  "kartenverkauf": "Büro der Kommunalgesellschaft Völkermarkt und externe Ausgabestellen",
+  "bewirtschafter": "Kommunalgesellschaft Völkermarkt GmbH",
+  "abschnitt": "Reviere 11 und 13, linkes Ufer",
+  "hinweis": "Fischarten aus der Besatzliste 2023–2025 (Karpfen aus früher gelesener Quelle). Preise nicht auf der Seite.",
+  "beschreibung": "Linkes Drauufer am Völkermarkter Stausee.",
+  "url": "https://www.kommunal-vk.at/fischerei",
+  "quelle": "kommunal-vk.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Drau linksufrig bei Völkermarkt, Fischereireviere 11 und 13"
+ },
+ {
+  "osm_id": "w26208499",
+  "name": "Saazer Teich",
+  "bezirk": "Südoststeiermark",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "schleie",
+   "zander",
+   "hecht"
+  ],
+  "preise": [],
+  "kartenverkauf": "Jahreskarten beim Betreiber (Saazer Teiche); keine Tageskarten am großen Teich",
+  "bewirtschafter": "Teichwirtschaft Saazer Teiche",
+  "abschnitt": "",
+  "hinweis": "Nur für Jahreskartenmitglieder. Zander und Hecht aus Quelle von 2021; Störe zusätzlich genannt. Keine Preise gefunden.",
+  "beschreibung": "Großer Produktionsteich mit 25 Angelplätzen.",
+  "url": "https://sportangelzentrum.webnode.at/groser-teich/",
+  "quelle": "sportangelzentrum.webnode.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Saazer Teich (Großer Teich, rund 18 ha), Saaz"
+ },
+ {
+  "osm_id": "w26819187",
+  "name": "Brennsee",
+  "bezirk": "Villach-Land",
+  "status": "geprueft",
+  "fischarten": [
+   "hecht",
+   "wels",
+   "zander",
+   "reinanke",
+   "karpfen",
+   "flussbarsch",
+   "schleie",
+   "seeforelle",
+   "seesaibling",
+   "rotfeder",
+   "rotauge"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 30
+   },
+   {
+    "art": "2-Tageskarte",
+    "euro": 45
+   },
+   {
+    "art": "Wochenkarte",
+    "euro": 75
+   },
+   {
+    "art": "Jugend-Tageskarte",
+    "euro": 16
+   }
+  ],
+  "kartenverkauf": "Kärnten Fisch (Fischzucht Feld am See); Camping Bodner",
+  "bewirtschafter": "Kärnten Fisch – Fischzucht Feld am See GmbH",
+  "abschnitt": "",
+  "hinweis": "Behördliche Fischerkarte zusätzlich nötig.",
+  "beschreibung": "Fischreicher See bei Feld am See, bekannt für große Hechte und Welse.",
+  "url": "https://www.seeundberg.at/angeln/",
+  "quelle": "seeundberg.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Brennsee und Afritzer See bei Feld am See, eine Angellizenz für beide; Preise auf https://www.kaerntenfisch.at/preise-verleih"
+ },
+ {
+  "osm_id": "w26820529",
+  "name": "Afritzer See",
+  "bezirk": "Villach-Land",
+  "status": "geprueft",
+  "fischarten": [
+   "hecht",
+   "wels",
+   "zander",
+   "reinanke",
+   "karpfen",
+   "flussbarsch",
+   "schleie",
+   "seeforelle",
+   "seesaibling",
+   "rotfeder",
+   "rotauge"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 30
+   },
+   {
+    "art": "2-Tageskarte",
+    "euro": 45
+   },
+   {
+    "art": "Wochenkarte",
+    "euro": 75
+   },
+   {
+    "art": "Jugend-Tageskarte",
+    "euro": 16
+   }
+  ],
+  "kartenverkauf": "Kärnten Fisch (Fischzucht Feld am See); Camping Bodner",
+  "bewirtschafter": "Kärnten Fisch – Fischzucht Feld am See GmbH",
+  "abschnitt": "",
+  "hinweis": "Behördliche Fischerkarte zusätzlich nötig.",
+  "beschreibung": "Fischreicher See bei Feld am See, bekannt für große Hechte und Welse.",
+  "url": "https://www.seeundberg.at/angeln/",
+  "quelle": "seeundberg.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Brennsee und Afritzer See bei Feld am See, eine Angellizenz für beide; Preise auf https://www.kaerntenfisch.at/preise-verleih"
+ },
+ {
+  "osm_id": "w27640058",
+  "name": "Maltschacher See",
+  "bezirk": "Feldkirchen",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "schleie",
+   "hecht",
+   "zander",
+   "flussbarsch",
+   "rotauge",
+   "wels"
+  ],
+  "preise": [],
+  "kartenverkauf": "Unterkunftsbetriebe am See, z. B. Feriendorf Maltschacher See oder Campingplatz",
+  "bewirtschafter": "Anbieter am Maltschacher See",
+  "abschnitt": "",
+  "hinweis": "Preise je nach Anbieter verschieden; Saison Mai bis Oktober.",
+  "beschreibung": "Rund 18 ha großer, warmer Badesee zum Karpfenangeln.",
+  "url": "https://www.seeundberg.at/angeln/",
+  "quelle": "seeundberg.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Maltschacher See südlich von Feldkirchen"
+ },
+ {
+  "osm_id": "w945822398",
+  "name": "Lieser",
+  "bezirk": "Spittal an der Drau",
+  "status": "offen",
+  "fischarten": [
+   "bachforelle",
+   "regenbogenforelle",
+   "huchen",
+   "hecht",
+   "aesche"
+  ],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "",
+  "abschnitt": "Seebachbrücke Lieserbrücke bis Mündung",
+  "hinweis": "Keine Kartenstelle genannt.",
+  "beschreibung": "Unterlauf der Lieser.",
+  "url": "https://www.seeundberg.at/angeln/",
+  "quelle": "seeundberg.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Lieser zwischen Seebachbrücke (Lieserbrücke) und Mündung in die Drau bei Spittal"
+ },
+ {
+  "osm_id": "w39644351",
+  "name": "Gerlosbach",
+  "bezirk": "Schwaz",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Tageskarte (nur Hotelgäste)",
+    "euro": 45
+   },
+   {
+    "art": "Wochenkarte 6 Tage",
+    "euro": 210
+   }
+  ],
+  "kartenverkauf": "Hotel Platzer, Gerlos (nur für Hausgäste)",
+  "bewirtschafter": "Hotel Platzer",
+  "abschnitt": "",
+  "hinweis": "Keine Fischarten für den Bach genannt; zusätzlich Tiroler Gastkarte (25 Euro). Preise ohne Jahresangabe.",
+  "beschreibung": "Privates Fliegenwasser des Gerlosbaches.",
+  "url": "https://www.hotelplatzer.at/de/fischen/fliegenfischen",
+  "quelle": "hotelplatzer.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Privates Fischwasser Gerlos: Gerlosbach mit Schönach, Krummbach, Wimmerbach, Schwarzachbach"
+ }
+]
