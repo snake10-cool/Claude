@@ -1,0 +1,121 @@
+[
+ {
+  "osm_id": "w29143095",
+  "name": "Steyr",
+  "bezirk": "Kirchdorf",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "regenbogenforelle",
+   "aesche"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte Stodertal",
+    "euro": 58
+   },
+   {
+    "art": "3-Tageskarte Stodertal",
+    "euro": 148
+   }
+  ],
+  "kartenverkauf": "Onlineshop „360° Alpenland“ (Kontakt: Alpineum Hinterstoder, Nr. 38, 4573 Hinterstoder) oder bei den Fischerfreunden Kremstal",
+  "bewirtschafter": "",
+  "abschnitt": "Hinterstoder: ab Sagmeisterwehr beim Karlbauerweg bis Schrattentalerbrücke (ca. 3,2 km) bzw. bis zur Brücke der B138 (ca. 6,4 km)",
+  "hinweis": "Saison 1. Juni bis 15. November, ab 16. September nur mit Schonhaken. Äsche ganzjährig geschont. Pro Fischtag 3 Salmoniden ab 30 cm; die Seite nennt auch „Saibling“, ohne die Art zu bestimmen. Die Preise stehen ohne Datum auf der Seite.",
+  "beschreibung": "Salmonidengewässer am Oberlauf der Steyr in Hinterstoder, inmitten der Kulisse des Toten Gebirges.",
+  "url": "https://www.oberoesterreich.at/oesterreich-poi/detail/430037524/angeln-in-der-steyr.html",
+  "quelle": "oberoesterreich.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Tourismusseite „Angeln in der Steyr“, Gemeindegebiet Hinterstoder (Bezirk Kirchdorf)"
+ },
+ {
+  "osm_id": "w29222993",
+  "name": "Äußere Laudach",
+  "bezirk": "Gmunden",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "regenbogenforelle",
+   "aesche"
+  ],
+  "preise": [],
+  "kartenverkauf": "StroblWasser, Marktmühlgasse 30, 4030 Linz (auf Anfrage)",
+  "bewirtschafter": "StroblWasser (Linz)",
+  "abschnitt": "Laudach I: Bäckermühlbrücke in Kirchham bis Vorchdorf; Laudach II: ab Vorchdorf",
+  "hinweis": "Keine aktuellen öffentlichen Preise gefunden. Nur Fliegenfischen mit Haken ohne Widerhaken, Saison 1. April bis 30. November. Bachforellen ganzjährig geschont, Äschen nur vereinzelt. Die Quelle sagt „Laudach“ und nennt die Dürre Laudach als Zufluss dieser Strecke; daraus folgt die Zuordnung zur Äußeren Laudach.",
+  "beschreibung": "Kleiner Niederungsbach mit dichtem Uferbewuchs zwischen Kirchham und Vorchdorf, befischbar mit leichtem Fliegengerät.",
+  "url": "https://www.oberoesterreich.at/oesterreich-poi/detail/430025849/fliegenfischen-in-der-alm-und-laudach.html",
+  "quelle": "oberoesterreich.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Laudach von Kirchham über Vorchdorf abwärts, Zufluss der Alm (Bezirk Gmunden)"
+ },
+ {
+  "osm_id": "w29222994",
+  "name": "Außere Laudach",
+  "bezirk": "Gmunden",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "regenbogenforelle",
+   "aesche"
+  ],
+  "preise": [],
+  "kartenverkauf": "StroblWasser, Marktmühlgasse 30, 4030 Linz (auf Anfrage)",
+  "bewirtschafter": "StroblWasser (Linz)",
+  "abschnitt": "Laudach I: Bäckermühlbrücke in Kirchham bis Vorchdorf; Laudach II: ab Vorchdorf",
+  "hinweis": "Keine aktuellen öffentlichen Preise gefunden. Nur Fliegenfischen mit Haken ohne Widerhaken, Saison 1. April bis 30. November. Bachforellen ganzjährig geschont, Äschen nur vereinzelt. Die Quelle sagt „Laudach“ und nennt die Dürre Laudach als Zufluss dieser Strecke; daraus folgt die Zuordnung zur Äußeren Laudach.",
+  "beschreibung": "Kleiner Niederungsbach mit dichtem Uferbewuchs zwischen Kirchham und Vorchdorf, befischbar mit leichtem Fliegengerät.",
+  "url": "https://www.oberoesterreich.at/oesterreich-poi/detail/430025849/fliegenfischen-in-der-alm-und-laudach.html",
+  "quelle": "oberoesterreich.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Laudach von Kirchham über Vorchdorf abwärts, Zufluss der Alm (Bezirk Gmunden)"
+ },
+ {
+  "osm_id": "w56681219",
+  "name": "Inn",
+  "bezirk": "Schärding",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Tageskarte Inn (Weyland-Wasser)",
+    "euro": 15
+   },
+   {
+    "art": "Monatskarte Inn (Weyland-Wasser)",
+    "euro": 50
+   },
+   {
+    "art": "Jahreskarte Inn (Weyland-Wasser)",
+    "euro": 120
+   }
+  ],
+  "kartenverkauf": "Fischerei Pyrofisch, Passauer Straße 15, 4780 Schärding",
+  "bewirtschafter": "",
+  "abschnitt": "Weyland-Wasser: österreichische Seite von der Grenzmarkierung nahe der Antiesenmündung bis Kraftwerk St. Florian/Inn",
+  "hinweis": "Preisliste 2027 nennt keine Fischarten. Ob der OSM-Abschnitt innerhalb der Strecke liegt, ist zu prüfen (Punkt liegt eher unterhalb von Schärding). Keine Kartenausgabe an unbekannte Gastangler laut Vorbemerkung der Liste.",
+  "beschreibung": "",
+  "url": "https://pyrofish.at/data2/kartenpreise.pdf",
+  "quelle": "pyrofish.at",
+  "stand": "2027",
+  "beleg_ort": "Innstrecke im Bezirk Schärding"
+ },
+ {
+  "osm_id": "w80879556",
+  "name": "Antiesen",
+  "bezirk": "Ried",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "Fischerei Pyrofisch, Schärding (Karte „Antiesen Fliegenfischen“)",
+  "bewirtschafter": "Bezirksfischereiverein Passau",
+  "abschnitt": "",
+  "hinweis": "Preisliste 2027 führt „Antiesen Fliegenfischen“ (Tageskarte 50 €, Mitglieder 25 €), nennt aber weder Strecke noch Fischarten.",
+  "beschreibung": "",
+  "url": "https://pyrofish.at/data2/kartenpreise.pdf",
+  "quelle": "pyrofish.at",
+  "stand": "2027",
+  "beleg_ort": ""
+ }
+]
