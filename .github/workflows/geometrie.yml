@@ -1,0 +1,48 @@
+name: Gewässer-Umrisse
+
+# Erzeugt apps/austro_angler/assets/daten/geometrie.json.gz (Antippen auf der
+# Karte) aus OpenStreetMap. Von Hand starten.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  umrisse:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Werkzeuge
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq osmium-tool
+          pip install shapely numpy
+
+      - name: OSM-Daten laden und filtern
+        run: |
+          curl -sSL --retry 3 -o austria.osm.pbf https://download.geofabrik.de/europe/austria-latest.osm.pbf
+          osmium tags-filter austria.osm.pbf \
+            w/waterway=river,stream,canal \
+            wr/natural=water wr/landuse=reservoir \
+            r/boundary=administrative \
+            -o gefiltert.osm.pbf
+          osmium export gefiltert.osm.pbf -f geojsonseq -a type,id \
+            --geometry-types=linestring,polygon -o daten.geojsonseq
+
+      - name: Umrisse erzeugen
+        run: python tools/geometrie_holen.py daten.geojsonseq
+
+      - name: Ins Repo übernehmen
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add apps/austro_angler/assets/daten/geometrie.json.gz
+          git commit -m "austro_angler: Gewässer-Umrisse [skip ci]"
+          git pull --no-rebase --no-edit
+          git push
