@@ -1,0 +1,44 @@
+[
+ {
+  "osm_id": "w67818178",
+  "name": "Kartellspeicher",
+  "bezirk": "Landeck",
+  "status": "offen",
+  "fischarten": [
+   "bachforelle",
+   "regenbogenforelle",
+   "bachsaibling"
+  ],
+  "preise": [],
+  "kartenverkauf": "Gastkarten über den Zimmervermieter oder den Kassier des SFC St. Anton am Arlberg",
+  "bewirtschafter": "Sportfischerclub St. Anton am Arlberg",
+  "url": "http://www.flyfishing-arlberg.at/file/Etikette.html; http://www.flyfishing-arlberg.at/file/Gaste.html",
+  "quelle": "flyfishing-arlberg.at",
+  "stand": "abgerufen 12/2026",
+  "abschnitt": "",
+  "hinweis": "Gastkarten nur für Gäste von St. Anton und St. Jakob oder in Begleitung eines Clubmitglieds, höchstens 2 pro Tag; Fischerprüfung und Tiroler Verbandsabgabe nötig. Keine sicher aktuellen Preise: die undatierte Clubseite nennt widersprüchliche Beträge. Fischarten aus den Mindestmaßen, die der Club für sein ganzes Revier angibt. Entnahme höchstens 5 Fische pro Tag; Spinnfischen erlaubt.",
+  "beschreibung": "Hochalpiner Stausee im Moostal bei St. Anton, vom örtlichen Sportfischerclub bewirtschaftet.",
+  "beleg_ort": "Quelle: Kartellsee bzw. Kartellstausee im Moostal, Revier des SFC St. Anton am Arlberg; passt zu Sankt Anton am Arlberg."
+ },
+ {
+  "osm_id": "w30275473",
+  "name": "Rosanna",
+  "bezirk": "Landeck",
+  "status": "offen",
+  "fischarten": [
+   "bachforelle",
+   "regenbogenforelle",
+   "bachsaibling"
+  ],
+  "preise": [],
+  "kartenverkauf": "Gastkarten über den Zimmervermieter oder den Kassier des SFC St. Anton am Arlberg",
+  "bewirtschafter": "Sportfischerclub St. Anton am Arlberg",
+  "url": "http://www.flyfishing-arlberg.at/file/Etikette.html; http://www.flyfishing-arlberg.at/file/Gaste.html",
+  "quelle": "flyfishing-arlberg.at",
+  "stand": "abgerufen 12/2026",
+  "abschnitt": "Revier St. Anton: von der östlichen Reviergrenze am Giasi bis zum Ursprung im Schönverwall",
+  "hinweis": "Gastkarten nur für Gäste von St. Anton und St. Jakob oder in Begleitung eines Clubmitglieds, höchstens 2 pro Tag; Fischerprüfung und Tiroler Verbandsabgabe nötig. Keine sicher aktuellen Preise: die undatierte Clubseite nennt widersprüchliche Beträge. Fischarten aus den Mindestmaßen, die der Club für sein ganzes Revier angibt. Für Gäste nur Fliegenfischen ohne Widerhaken und ohne Entnahme. Weiter flussab (Pettneu, Schnann) gelten eigene Reviere mit anderer Kartenausgabe.",
+  "beschreibung": "Gebirgsfluss im Stanzertal; der Oberlauf bei St. Anton ist eine Fliegenstrecke des örtlichen Fischerclubs.",
+  "beleg_ort": "Quelle: Rosanna im Revier des SFC St. Anton am Arlberg (Bezirk Landeck)."
+ }
+]

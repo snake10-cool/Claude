@@ -70,6 +70,24 @@ def lage(geo, lat, lon):
     return (round(neu.y, 5), round(neu.x, 5)), m
 
 
+def teil_merken(teil, e, osm, fische):
+    """Belegte Angaben offener Einträge sammeln (nur mit gelesener Seite)."""
+    i = f"{e.get('osm_id')}|{e.get('bezirk')}"
+    if i not in osm or not str(e.get('url', '')).startswith('http'):
+        return
+    neu = dict(e)
+    neu['fischarten'] = [f for f in e.get('fischarten') or [] if f in fische]
+    neu['preise'] = [p for p in e.get('preise') or []
+                     if isinstance(p.get('euro'), (int, float))
+                     and 0 < p['euro'] < 5000 and p.get('art')]
+    if not any(neu.get(k) for k in ('fischarten', 'preise', 'kartenverkauf')):
+        return
+    alt = teil.setdefault(i, neu)
+    for k, v in neu.items():
+        if v and not alt.get(k):
+            alt[k] = v
+
+
 def norm(s):
     return re.sub(r'[^a-zäöüß]', '', s.lower())
 
@@ -84,13 +102,14 @@ def main():
     fische = set(re.findall(r"id: '([^']+)'",
                             (APP / 'lib/data/fische.dart').read_text()))
 
-    gut, weg, offen = {}, [], 0
+    gut, weg, offen, teil = {}, [], 0, {}
     for datei in sorted(ORDNER.glob('*.json')):
         if datei.name in ('geometrie.json', 'hand.json'):
             continue
         for e in json.loads(datei.read_text()):
             if e.get('status') != 'geprueft':
                 offen += 1
+                teil_merken(teil, e, osm, fische)
                 continue
             i, fehler = f"{e.get('osm_id')}|{e.get('bezirk')}", []
             if i not in osm:
@@ -159,11 +178,32 @@ def main():
             a['hinweis'] = hinweis
         aus[i] = a
 
+    # Halbfertiges: ohne grünes Häkchen, aber nichts geht verloren.
+    teil = {i: e for i, e in teil.items() if i not in aus}
+    geo = geometrien(sorted({i.split('|')[0] for i in teil}))
+    for i, e in teil.items():
+        g, x = geo.get(i.split('|')[0]), osm[i]
+        punkt, m = lage(g, x[3], x[4]) if g else (None, None)
+        if not punkt or m > 300:
+            punkt = (x[3], x[4])
+        a = {'lat': punkt[0], 'lon': punkt[1], 'gruen': False,
+             'hinweis': 'Teilweise recherchiert, noch nicht vollständig '
+                        'geprüft – bitte vor dem Fischen nachfragen.'}
+        for ziel, feld in (('fische', 'fischarten'), ('kauf', 'kartenverkauf'),
+                           ('quelle', 'quelle'), ('url', 'url'),
+                           ('stand', 'stand')):
+            if e.get(feld):
+                a[ziel] = e[feld] if feld == 'fischarten' else str(e[feld])
+        if e.get('preise'):
+            a['preise'] = [[p['art'], p['euro']] for p in e['preise']]
+        aus[i] = a
+
     ZIEL.write_text(json.dumps({'gewaesser': aus}, ensure_ascii=False,
                                separators=(',', ':'), sort_keys=True))
     for w in weg:
         print('KEIN HÄKCHEN', *w)
-    print(f'{len(aus)} mit Häkchen ({len(hand)} von Hand gepflegte geprüft), '
+    print(f'{len(teil)} weitere mit Teil-Infos ohne Häkchen')
+    print(f'{len(aus) - len(teil)} mit Häkchen ({len(hand)} von Hand gepflegte geprüft), '
           f'{len(weg)} abgelehnt, {offen} offen')
 
 

@@ -170,13 +170,21 @@ class Gewaesser {
         kartenverkauf: p['kauf'] as String? ?? kartenverkauf,
         quelle: p['quelle'] as String? ?? quelle,
         stand: p['stand'] as String? ?? stand,
-        hinweis: p.containsKey('fische') ? p['hinweis'] as String? : hinweis,
+        hinweis: p.containsKey('fische') || p.containsKey('hinweis')
+            ? p['hinweis'] as String?
+            : hinweis,
         lizenzUrl: p['url'] as String? ?? lizenzUrl,
         bezirk: bezirk,
         gemeinden: gemeinden,
         groesse: groesse,
         ausOsm: ausOsm,
-        geprueft: true,
+        // `gruen: false` = nur Teil-Infos, noch kein Häkchen.
+        geprueft: p['gruen'] != false,
+        fischQuelle: p['fische'] == null
+            ? fischQuelle
+            : p['gruen'] != false
+                ? FischQuelle.geprueft
+                : FischQuelle.bekannt,
       );
 
   /// Kopie mit Bezirk und Gemeinden (für die geprüften Gewässer).

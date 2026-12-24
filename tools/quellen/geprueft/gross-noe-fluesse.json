@@ -1,0 +1,252 @@
+[
+ {
+  "osm_id": "w120778434",
+  "name": "Lainsitz",
+  "bezirk": "Gmünd",
+  "status": "geprueft",
+  "fischarten": [
+   "koppe",
+   "bachneunauge",
+   "elritze"
+  ],
+  "preise": [],
+  "kartenverkauf": "Stadtgemeinde Gmünd, Schremser Straße 6 (Abschnitt II/1); weitere Abschnitte ab Weitra über den Fischerverein Schrems",
+  "bewirtschafter": "Stadtgemeinde Gmünd (Miteigentümerin Revier II/1); Fischerverein Schrems",
+  "abschnitt": "Ab Weitra in mehrere Reviere geteilt: Fliegenstrecke vom Tiefenbach (Weitra) bis Straßenbrücke Ehrendorf, Forellenrevier bis Bodensdorfer Wehr, II/1 von Ehrendorf bis Breitensee",
+  "hinweis": "Keine aktuellen öffentlichen Preise auf den gelesenen Seiten. Die Quelle nennt nur Begleitfischarten (Koppe, Neunauge, Elritze) namentlich. Bis Weitra nur Fliegenfischen. Zeitungsartikel ohne aktuellen Stand, vor dem Kauf nachfragen.",
+  "beschreibung": "Waldviertler Fluss mit mehreren Revieren zwischen Weitra und der tschechischen Grenze. Unterhalb Weitra gibt es eine reine Fliegenstrecke ohne Widerhaken.",
+  "url": "https://www.meinbezirk.at/gmuend/c-lokales/fliegenfischen-in-der-lainsitz_a4022208",
+  "quelle": "meinbezirk.at (Arten, Reviere); waldviertel.at (Kartenverkauf II/1)",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Quellen nennen Weitra, Ehrendorf, Gmünd und Breitensee (Bezirk Gmünd)"
+ },
+ {
+  "osm_id": "w7601186",
+  "name": "Große Tulln",
+  "bezirk": "Tulln",
+  "status": "geprueft",
+  "fischarten": [
+   "regenbogenforelle",
+   "barbe",
+   "nase",
+   "aitel",
+   "bachforelle",
+   "perlfisch",
+   "karpfen",
+   "wels"
+  ],
+  "preise": [],
+  "kartenverkauf": "Trafik Pfiel, Wilhelmstraße 30, Tulln; Angelsport Fishing Tackle, Tullner Straße 23, Langenrohr",
+  "bewirtschafter": "Tullner Fischereikonsortium (Revier Donau I/1, samt Großer Tulln)",
+  "abschnitt": "Große Tulln im Gemeindegebiet Tulln laut Stadt Tulln; Artenangaben aus der Gegend Judenau bis Langenrohr",
+  "hinweis": "Die Stadt Tulln nennt keine aktuellen Preise. Für die Strecke flussauf außerhalb Tullns ist mit dieser Karte nichts belegt. Kein Raubfischfang von 1. Februar bis 30. April.",
+  "beschreibung": "Niederungsfluss zur Donau, ab Plankenberg stark reguliert. Im Tullner Abschnitt mit der Tages- oder Jahreskarte der Stadt befischbar.",
+  "url": "https://www.tulln.at/en/experience/nature-exercise/sports/fishing-1",
+  "quelle": "tulln.at; meinbezirk.at/tulln (Flussserie, Arten); tulln.at Fischereiordnung (Konsortium, Schonzeit)",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Stadt Tulln nennt die Große Tulln; der Artikel Judenau und Langenrohr (Bezirk Tulln)"
+ },
+ {
+  "osm_id": "w1557859603",
+  "name": "Perschling-Hochwasserkanal",
+  "bezirk": "Tulln",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "zander",
+   "regenbogenforelle",
+   "bachforelle",
+   "hecht",
+   "wels",
+   "schleie"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte",
+    "euro": 530
+   },
+   {
+    "art": "Tageskarte",
+    "euro": 55
+   }
+  ],
+  "kartenverkauf": "Fishing Tackle, Tullner Straße 23, Langenrohr; Monster-Fish, Kranzbichlerstraße 39-41, St. Pölten",
+  "bewirtschafter": "Österreichische Fischereigesellschaft gegr. 1880 (ÖFG)",
+  "abschnitt": "Entlastungsgerinne der Perschling bei Atzenbrugg, Teil des Reviers PER I/7 (Tautendorf bis Eisenbahnbrücke Tulln–St. Pölten)",
+  "hinweis": "Tageskarten 1. Juni bis 31. Dezember. Nachtfischen nur eingeschränkt. ÖFG-Jahreskarten nur für Mitglieder, Tageskartenpreise hier für Nichtmitglieder. Arten und Preise gelten für das gesamte Revier.",
+  "beschreibung": "Entlastungsgerinne der Perschling bei Atzenbrugg. Es gehört zum Perschling-Revier der Österreichischen Fischereigesellschaft.",
+  "url": "https://www.noe-lfv.at/angelplaetze.php",
+  "quelle": "noe-lfv.at, oefg1880.at (Preisliste und Fischereiordnung 2027)",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Verband und ÖFG nennen Atzenbrugg samt Entlastungsgerinne"
+ },
+ {
+  "osm_id": "w999061662",
+  "name": "Sattelbach",
+  "bezirk": "Baden",
+  "status": "offen",
+  "fischarten": [
+   "bachforelle",
+   "regenbogenforelle"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte Schwechat I/1–I/3 + Sattelbach",
+    "euro": 670
+   }
+  ],
+  "kartenverkauf": "Büro Sportfischereiverein Baden, Am Krautgarten 2, Kottingbrunn",
+  "bewirtschafter": "Sportfischereiverein Baden",
+  "abschnitt": "Als Teil der Lizenz Schwechat I/1+I/2+I/3 und Sattelbach",
+  "hinweis": "Nur in der Jahreslizenz enthalten, die Tageskarte Schwechat gilt ausdrücklich nicht für den Sattelbach. Besatz auch mit Saiblingen (Art nicht genannt). Die Quelle nennt keine Gemeinde für den Sattelbach.",
+  "beschreibung": "Zubringer der Schwechat im Wienerwald. Befischbar nur mit der Jahreslizenz des Sportfischereivereins Baden.",
+  "url": "https://sportfischereiverein-baden.com/einfachlizenzen/",
+  "quelle": "sportfischereiverein-baden.com (einfachlizenzen, tageskarten)",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Verein führt Sattelbach gemeinsam mit den Schwechat-Revieren oberhalb von Baden; passt zu Heiligenkreuz"
+ },
+ {
+  "osm_id": "w184556040",
+  "name": "Hößgang",
+  "bezirk": "Amstetten",
+  "status": "geprueft",
+  "fischarten": [
+   "aitel",
+   "bachforelle",
+   "barbe",
+   "flussbarsch",
+   "brachse",
+   "hecht",
+   "karpfen",
+   "nase",
+   "regenbogenforelle",
+   "rotauge",
+   "rotfeder",
+   "rapfen",
+   "schleie",
+   "wels",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte",
+    "euro": 271
+   },
+   {
+    "art": "Jahreskarte Jugend",
+    "euro": 135
+   }
+  ],
+  "kartenverkauf": "VÖAFV, Lenaugasse 14, 1080 Wien, bzw. Verein Amstetten",
+  "bewirtschafter": "Verband Österreichischer Arbeiter-Fischerei-Vereine (VÖAFV), Verein Amstetten",
+  "abschnitt": "Hößgang-Ausstand im Revier Donau-Freyenstein: Strom-km 2075,5 (gegenüber St. Nikola) bis Gemeindegrenze Freyenstein",
+  "hinweis": "Arten und Preise gelten für das gesamte Revier inklusive Donaustrom. Nur Jahreskarten angeführt.",
+  "beschreibung": "Ausstand der Donau gegenüber von St. Nikola. Laut Verband für Fried- und Raubfischangeln geeignet.",
+  "url": "https://www.fischundwasser.at/reviere/donau-freyenstein-inkl-hoessgang/",
+  "quelle": "fischundwasser.at, noe-lfv.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Revier gegenüber St. Nikola bis Freyenstein, rechtes Ufer (Bezirk Amstetten/Melk-Grenze), passt zu Neustadtl"
+ },
+ {
+  "osm_id": "w903939251",
+  "name": "Krems",
+  "bezirk": "Tulln",
+  "status": "geprueft",
+  "fischarten": [
+   "aalrutte",
+   "aitel",
+   "bachforelle",
+   "barbe",
+   "flussbarsch",
+   "brachse",
+   "hecht",
+   "karpfen",
+   "nase",
+   "regenbogenforelle",
+   "rotauge",
+   "rotfeder",
+   "rapfen",
+   "schleie",
+   "wels",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte Linke Donau Theiß",
+    "euro": 321
+   },
+   {
+    "art": "Jahreskarte Jugend",
+    "euro": 160
+   },
+   {
+    "art": "Tageskarte Donau ohne Teiche, Gäste",
+    "euro": 48
+   },
+   {
+    "art": "Tageskarte Donau ohne Teiche, Mitglieder",
+    "euro": 36
+   }
+  ],
+  "kartenverkauf": "VÖAFV, Lenaugasse 14, 1080 Wien, bzw. Verein Krems und Umgebung",
+  "bewirtschafter": "Verband Österreichischer Arbeiter-Fischerei-Vereine (VÖAFV), Verein Krems und Umgebung",
+  "abschnitt": "Revier Linke Donau Theiß: Hochwasserbett der Krems ab Altweidlinger Brücke bis Donau-km 1989,5",
+  "hinweis": "Artenliste und Preise gelten für das ganze Revier mit Donau. Ob die Tageskarte auch für die Krems gilt, vor dem Kauf klären.",
+  "beschreibung": "Unterlauf der Krems neben der Donau, mitbewirtschaftet im Donaurevier Theiß.",
+  "url": "https://www.fischundwasser.at/reviere/linke-donau-theiss-inkl-teiche-theiss/",
+  "quelle": "fischundwasser.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Revier ab Altweidlinger Brücke bis rund 1 km oberhalb der Straße Grafenwörth–Traismauer, passt zu Grafenwörth"
+ },
+ {
+  "osm_id": "w29295310",
+  "name": "Krems",
+  "bezirk": "St. Pölten",
+  "status": "geprueft",
+  "fischarten": [
+   "aalrutte",
+   "aitel",
+   "bachforelle",
+   "barbe",
+   "flussbarsch",
+   "brachse",
+   "hecht",
+   "karpfen",
+   "nase",
+   "regenbogenforelle",
+   "rotauge",
+   "rotfeder",
+   "rapfen",
+   "schleie",
+   "wels",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte Linke Donau Theiß",
+    "euro": 321
+   },
+   {
+    "art": "Jahreskarte Jugend",
+    "euro": 160
+   },
+   {
+    "art": "Tageskarte Donau ohne Teiche, Gäste",
+    "euro": 48
+   },
+   {
+    "art": "Tageskarte Donau ohne Teiche, Mitglieder",
+    "euro": 36
+   }
+  ],
+  "kartenverkauf": "VÖAFV, Lenaugasse 14, 1080 Wien, bzw. Verein Krems und Umgebung",
+  "bewirtschafter": "Verband Österreichischer Arbeiter-Fischerei-Vereine (VÖAFV), Verein Krems und Umgebung",
+  "abschnitt": "Revier Linke Donau Theiß: Hochwasserbett der Krems ab Altweidlinger Brücke bis Donau-km 1989,5",
+  "hinweis": "Artenliste und Preise gelten für das ganze Revier mit Donau. Ob die Tageskarte auch für die Krems gilt, vor dem Kauf klären.",
+  "beschreibung": "Unterlauf der Krems neben der Donau, mitbewirtschaftet im Donaurevier Theiß.",
+  "url": "https://www.fischundwasser.at/reviere/linke-donau-theiss-inkl-teiche-theiss/",
+  "quelle": "fischundwasser.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Revier ab Altweidlinger Brücke bis rund 1 km oberhalb der Straße Grafenwörth–Traismauer, passt zu Traismauer"
+ }
+]

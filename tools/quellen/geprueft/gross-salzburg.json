@@ -1,0 +1,147 @@
+[
+ {
+  "osm_id": "w117586832",
+  "name": "Speicher Durlaßboden",
+  "bezirk": "Zell am See",
+  "status": "geprueft",
+  "fischarten": [
+   "seeforelle",
+   "aesche"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 30
+   },
+   {
+    "art": "Halbtageskarte ab 14 Uhr",
+    "euro": 24
+   },
+   {
+    "art": "Jugendtageskarte bis 15 Jahre",
+    "euro": 21
+   }
+  ],
+  "kartenverkauf": "Fischereigeschäft Hotel Bräurup, Kirchgasse 9, Mittersill; Hotel Platzer, Gerlos",
+  "bewirtschafter": "Hotel Bräurup; Hotel Platzer (Gerlos)",
+  "abschnitt": "",
+  "hinweis": "Preise laut Bräurup-Preisliste 2026 (Gerlos Stausee), dazu die Umlage für die Gastfischerkarte. Die Seite der Zillertal Arena nennt ohne Jahresangabe 32 € beim Hotel Platzer und verlangt eine Tiroler Fischerkarte; vorher klären, welche Karte nötig ist. Die Quelle nennt Forellen allgemein, namentlich Seeforelle und Äsche.",
+  "beschreibung": "Stausee an der Grenze zwischen Krimml und Gerlos, als Mischgewässer befischt.",
+  "url": "https://www.zillertalarena.com/fileadmin/userdaten/docs/04-wald-koenigsleiten/Preisliste-Fischen.pdf",
+  "quelle": "zillertalarena.com",
+  "stand": "2026",
+  "beleg_ort": "Preisliste „Gerlos Stausee“ (Hotel Bräurup); https://www.zillertalarena.com/en/zell/the-village/infrastructure/details/infrastructure/fishing-krimml-hochkrimml/ führt das Durlaßboden-Reservoir bei Krimml/Gerlos"
+ },
+ {
+  "osm_id": "w10682556",
+  "name": "Finkausee",
+  "bezirk": "Zell am See",
+  "status": "geprueft",
+  "fischarten": [
+   "aesche"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte Fliege",
+    "euro": 50
+   },
+   {
+    "art": "Jugendtageskarte bis 15 Jahre",
+    "euro": 38
+   }
+  ],
+  "kartenverkauf": "Fischereigeschäft Hotel Bräurup, Kirchgasse 9, Mittersill",
+  "bewirtschafter": "Hotel Bräurup",
+  "abschnitt": "",
+  "hinweis": "Nur Fliegenfischen, 1. Mai bis 30. September, 1 Stück Entnahme je Tag. Die Äsche ist durch den Laichfischfang des Äschenprojekts belegt (Salzburgs Fischerei 3/2025); weitere Arten wurden nicht belegt.",
+  "beschreibung": "Natursee im Raum Gerlos/Krimml, reines Fliegengewässer.",
+  "url": "https://www.zillertalarena.com/fileadmin/userdaten/docs/04-wald-koenigsleiten/Preisliste-Fischen.pdf",
+  "quelle": "zillertalarena.com",
+  "stand": "2026",
+  "beleg_ort": "Magazin Salzburgs Fischerei 3/2025, Bezirk Pinzgau: „Finkausee (Gerlos)“"
+ },
+ {
+  "osm_id": "w93233218",
+  "name": "Stubach",
+  "bezirk": "Zell am See",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "aesche",
+   "bachsaibling",
+   "regenbogenforelle"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte Bräurup-Strecke (Fliege, ohne Entnahme)",
+    "euro": 26
+   },
+   {
+    "art": "Jugendtageskarte bis 15 Jahre",
+    "euro": 23
+   }
+  ],
+  "kartenverkauf": "Fischereigeschäft Hotel Bräurup, Kirchgasse 9, Mittersill",
+  "bewirtschafter": "Hotel Bräurup",
+  "abschnitt": "Unterer Stubache-Arm ab dem Sägewerk (Sagmühl), eigene Bräurup-Lizenz",
+  "hinweis": "Die Fischarten nennt die Verbandsseite für die Stubache insgesamt, nicht gesondert für den unteren Arm. 1. Mai bis 30. September.",
+  "beschreibung": "Unterlauf der Stubache bei Uttendorf.",
+  "url": "https://fischen.fischereiverband.at/node/166",
+  "quelle": "fischen.fischereiverband.at",
+  "stand": "2026",
+  "beleg_ort": "Seite „Stubach & Mühlbach“, Pinzgau; Preise: https://www.zillertalarena.com/fileadmin/userdaten/docs/04-wald-koenigsleiten/Preisliste-Fischen.pdf"
+ },
+ {
+  "osm_id": "w325187179",
+  "name": "Pleißling",
+  "bezirk": "St. Johann im Pongau",
+  "status": "offen",
+  "fischarten": [
+   "bachforelle"
+  ],
+  "preise": [
+   {
+    "art": "ÖBf-Lizenz ab (Kartenart nicht angegeben)",
+    "euro": 300
+   }
+  ],
+  "kartenverkauf": "Österreichische Bundesforste (Angebotsseite Fischerei)",
+  "bewirtschafter": "Österreichische Bundesforste",
+  "abschnitt": "ÖBf-Revier „Pleißling II“",
+  "hinweis": "Fliege und Spinnfischen. Die Angebotsliste nennt weder Kartenart noch Reviergrenzen, nur einen Kartenpunkt bei Flachau.",
+  "beschreibung": "Bach bei Flachau mit Bachforellen.",
+  "url": "https://www.bundesforste.at/leistungen/fischerei/angebote.html",
+  "quelle": "bundesforste.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "ÖBf-Eintrag „Pleißling II“, Salzburg, Koordinate 47.2857 N 13.4052 O"
+ },
+ {
+  "osm_id": "w54050330",
+  "name": "Enns",
+  "bezirk": "St. Johann im Pongau",
+  "status": "offen",
+  "fischarten": [
+   "bachforelle",
+   "koppe",
+   "regenbogenforelle",
+   "aesche",
+   "elritze",
+   "bachsaibling"
+  ],
+  "preise": [
+   {
+    "art": "ÖBf-Lizenz ab (Kartenart nicht angegeben)",
+    "euro": 320
+   }
+  ],
+  "kartenverkauf": "Österreichische Bundesforste (Angebotsseite Fischerei)",
+  "bewirtschafter": "Österreichische Bundesforste",
+  "abschnitt": "ÖBf-Revier „Enns II“",
+  "hinweis": "Fliege und Spinnfischen. Die Angebotsliste nennt weder Kartenart noch Reviergrenzen, nur einen Kartenpunkt bei Flachau. Vor dem Kauf die genaue Strecke klären.",
+  "beschreibung": "Oberlauf der Enns im Pongau.",
+  "url": "https://www.bundesforste.at/leistungen/fischerei/angebote.html",
+  "quelle": "bundesforste.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "ÖBf-Eintrag „Enns II“, Salzburg, Koordinate 47.3447 N 13.3921 O"
+ }
+]
