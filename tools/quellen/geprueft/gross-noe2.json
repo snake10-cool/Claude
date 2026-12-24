@@ -129,7 +129,7 @@
   "osm_id": "w232581635",
   "name": "Schwechater Werksbach",
   "bezirk": "Mödling",
-  "status": "geprueft",
+  "status": "offen",
   "fischarten": [
    "karpfen",
    "schleie",
@@ -156,7 +156,7 @@
   "osm_id": "w426199111",
   "name": "Schwechat-Werksbach",
   "bezirk": "Mödling",
-  "status": "geprueft",
+  "status": "offen",
   "fischarten": [
    "karpfen",
    "schleie",
@@ -499,7 +499,7 @@
   "osm_id": "w94990528",
   "name": "Schwechater Werksbach (Nebengew.2)",
   "bezirk": "Bruck an der Leitha",
-  "status": "geprueft",
+  "status": "offen",
   "fischarten": [
    "aalrutte",
    "aitel",

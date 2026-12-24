@@ -51,6 +51,8 @@ flutter:
     - assets/icon/app.png
     - assets/daten/gewaesser_at.json.gz
     - assets/daten/geprueft.json
+    - assets/daten/reviere.json.gz
+    - assets/daten/geometrie.json.gz
     - assets/schriften/OFL-BebasNeue.txt
     - assets/schriften/OFL-Barlow.txt
   fonts:

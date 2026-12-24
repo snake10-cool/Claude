@@ -1,0 +1,675 @@
+[
+ {
+  "osm_id": "w87322523",
+  "name": "Huberteich",
+  "bezirk": "Gänserndorf",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "graskarpfen",
+   "silberkarpfen",
+   "schleie",
+   "hecht",
+   "wels",
+   "zander",
+   "brachse",
+   "karausche"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte Erwachsene",
+    "euro": 30
+   },
+   {
+    "art": "Halbe Erwachsenen-Tageskarte (1 Rute)",
+    "euro": 19
+   },
+   {
+    "art": "Tageskarte Kind",
+    "euro": 15
+   }
+  ],
+  "kartenverkauf": "Fischertraum Nexing, Gasthof Oase am Teich / Gut Nexing, Zur Höll 1, 2224 Nexing",
+  "bewirtschafter": "Urani Nexing Fisch- und Freizeit GmbH",
+  "abschnitt": "",
+  "hinweis": "Laut Betreiber keine amtliche Fischerkarte nötig; nur Barzahlung. Preise gemeinsam für die Teiche 2-4.",
+  "beschreibung": "Tageskartenteich 2 der Teichanlage Nexing, befischbar ohne Reservierung von 6 bis 18 Uhr.",
+  "url": "https://www.fischertraum.at/fischen/tageskartenteiche/",
+  "quelle": "fischertraum.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Betreiber: Nexing, Zur Höll 1, 2224 Nexing (Gemeinde Sulz im Weinviertel); Teichname laut Teichplan Nr. 2"
+ },
+ {
+  "osm_id": "w30201833",
+  "name": "Winterteich",
+  "bezirk": "Gänserndorf",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "graskarpfen",
+   "silberkarpfen",
+   "schleie",
+   "hecht",
+   "wels",
+   "zander",
+   "brachse",
+   "karausche"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte Erwachsene",
+    "euro": 30
+   },
+   {
+    "art": "Halbe Erwachsenen-Tageskarte (1 Rute)",
+    "euro": 19
+   },
+   {
+    "art": "Tageskarte Kind",
+    "euro": 15
+   }
+  ],
+  "kartenverkauf": "Fischertraum Nexing, Gasthof Oase am Teich / Gut Nexing, Zur Höll 1, 2224 Nexing",
+  "bewirtschafter": "Urani Nexing Fisch- und Freizeit GmbH",
+  "abschnitt": "",
+  "hinweis": "Laut Betreiber keine amtliche Fischerkarte nötig; nur Barzahlung. Preise gemeinsam für die Teiche 2-4.",
+  "beschreibung": "Tageskartenteich 3 der Teichanlage Nexing, befischbar ohne Reservierung von 6 bis 18 Uhr.",
+  "url": "https://www.fischertraum.at/fischen/tageskartenteiche/",
+  "quelle": "fischertraum.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Betreiber: Nexing, Zur Höll 1, 2224 Nexing (Gemeinde Sulz im Weinviertel); Teichname laut Teichplan Nr. 3"
+ },
+ {
+  "osm_id": "w30201834",
+  "name": "Fritschteich",
+  "bezirk": "Gänserndorf",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "graskarpfen",
+   "silberkarpfen",
+   "schleie",
+   "hecht",
+   "wels",
+   "zander",
+   "brachse",
+   "karausche"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte Erwachsene",
+    "euro": 30
+   },
+   {
+    "art": "Halbe Erwachsenen-Tageskarte (1 Rute)",
+    "euro": 19
+   },
+   {
+    "art": "Tageskarte Kind",
+    "euro": 15
+   }
+  ],
+  "kartenverkauf": "Fischertraum Nexing, Gasthof Oase am Teich / Gut Nexing, Zur Höll 1, 2224 Nexing",
+  "bewirtschafter": "Urani Nexing Fisch- und Freizeit GmbH",
+  "abschnitt": "",
+  "hinweis": "Laut Betreiber keine amtliche Fischerkarte nötig; nur Barzahlung. Preise gemeinsam für die Teiche 2-4.",
+  "beschreibung": "Tageskartenteich 4 der Teichanlage Nexing, befischbar ohne Reservierung von 6 bis 18 Uhr.",
+  "url": "https://www.fischertraum.at/fischen/tageskartenteiche/",
+  "quelle": "fischertraum.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Betreiber: Nexing, Zur Höll 1, 2224 Nexing (Gemeinde Sulz im Weinviertel); Teichname laut Teichplan Nr. 4"
+ },
+ {
+  "osm_id": "r13918702",
+  "name": "Mühlteich",
+  "bezirk": "Gänserndorf",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "hecht",
+   "zander",
+   "wels"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte Teich 1 und 5 kombiniert",
+    "euro": 490
+   },
+   {
+    "art": "Jugend-/Halbjahreskarte",
+    "euro": 290
+   }
+  ],
+  "kartenverkauf": "Fischertraum Nexing, Gasthof Oase am Teich / Gut Nexing, Zur Höll 1, 2224 Nexing",
+  "bewirtschafter": "Urani Nexing Fisch- und Freizeit GmbH",
+  "abschnitt": "",
+  "hinweis": "Keine Tageskarten für diesen Teich genannt.",
+  "beschreibung": "Jahreskartenteich (Teich 1) der Teichanlage Nexing mit erlaubter Fischentnahme.",
+  "url": "https://www.fischertraum.at/fischen/jahreskartenteich/",
+  "quelle": "fischertraum.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Betreiber: Nexing, Zur Höll 1, 2224 Nexing (Gemeinde Sulz im Weinviertel); Teichname laut Teichplan Nr. 1 (Mühlteich)"
+ },
+ {
+  "osm_id": "w33129953",
+  "name": "Monsterteich",
+  "bezirk": "Gänserndorf",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "graskarpfen",
+   "silberkarpfen",
+   "schleie",
+   "hecht",
+   "wels",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 23
+   },
+   {
+    "art": "Nachtkarte (nur mit folgendem Tag)",
+    "euro": 23
+   },
+   {
+    "art": "Wochenkarte",
+    "euro": 220
+   },
+   {
+    "art": "Jahreskarte",
+    "euro": 390
+   }
+  ],
+  "kartenverkauf": "Fischertraum Nexing, Gasthof Oase am Teich / Gut Nexing, Zur Höll 1, 2224 Nexing",
+  "bewirtschafter": "Urani Nexing Fisch- und Freizeit GmbH",
+  "abschnitt": "",
+  "hinweis": "Amtliche Fischerlizenz und Lichtbildausweis nötig. Arten laut Brittelmaßliste zu Teich 5 (Seite jahreskartenteich).",
+  "beschreibung": "Sport- und Jahreskartenteich (Teich 5) in Nexing, Catch and Release für Tages- und Nachtkarten.",
+  "url": "https://www.fischertraum.at/fischen/sportfischteiche/",
+  "quelle": "fischertraum.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Betreiber: Nexing, Zur Höll 1, 2224 Nexing (Gemeinde Sulz im Weinviertel); Teichname laut Teichplan Nr. 5 (Monster Teich)"
+ },
+ {
+  "osm_id": "w30201843",
+  "name": "Relaxe-Teich",
+  "bezirk": "Gänserndorf",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "hecht",
+   "wels",
+   "graskarpfen",
+   "zander",
+   "schleie"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 25
+   },
+   {
+    "art": "Nachtkarte (nur mit folgendem Tag)",
+    "euro": 25
+   },
+   {
+    "art": "Wochenkarte",
+    "euro": 240
+   }
+  ],
+  "kartenverkauf": "Fischertraum Nexing, Gasthof Oase am Teich / Gut Nexing, Zur Höll 1, 2224 Nexing",
+  "bewirtschafter": "Urani Nexing Fisch- und Freizeit GmbH",
+  "abschnitt": "",
+  "hinweis": "Amtliche Fischerlizenz nötig, keine Entnahme. Arten laut weinviertel.at für die Sportteiche: https://www.weinviertel.at/en/excursions/fischertraum-teichwirtschaft-nexing",
+  "beschreibung": "Reiner Sportfischteich (Teich 14) in Nexing mit nummerierten Plätzen und Reservierungspflicht.",
+  "url": "https://www.fischertraum.at/fischen/sportfischteiche/",
+  "quelle": "fischertraum.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Betreiber: Nexing, Zur Höll 1, 2224 Nexing (Gemeinde Sulz im Weinviertel); Teichname laut Teichplan Nr. 14"
+ },
+ {
+  "osm_id": "w30201841",
+  "name": "Zanglerteich",
+  "bezirk": "Gänserndorf",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen"
+  ],
+  "preise": [
+   {
+    "art": "Teichmiete Gruppe bis ca. 34 Personen, 6-18 Uhr",
+    "euro": 250
+   }
+  ],
+  "kartenverkauf": "Fischertraum Nexing, Gasthof Oase am Teich / Gut Nexing, Zur Höll 1, 2224 Nexing",
+  "bewirtschafter": "Urani Nexing Fisch- und Freizeit GmbH",
+  "abschnitt": "",
+  "hinweis": "Nur als ganzer Teich mietbar, keine Einzelkarten, keine Fischentnahme.",
+  "beschreibung": "Mietteich (Teich 13) in Nexing für Vereine und Gruppen.",
+  "url": "https://www.fischertraum.at/fischen/mietteich/",
+  "quelle": "fischertraum.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Betreiber: Nexing, Zur Höll 1, 2224 Nexing (Gemeinde Sulz im Weinviertel); Teichname laut Teichplan Nr. 13 (Zanglerteich)"
+ },
+ {
+  "osm_id": "w32699495",
+  "name": "Güfelsee",
+  "bezirk": "Feldkirch",
+  "status": "offen",
+  "fischarten": [
+   "regenbogenforelle",
+   "flussbarsch"
+  ],
+  "preise": [],
+  "kartenverkauf": "Angelparadies Güfel, Meiningen",
+  "bewirtschafter": "Angelparadies Güfel",
+  "abschnitt": "",
+  "hinweis": "Keine öffentlichen Angelpreise gefunden. Betreiber nennt nur Forellen; Arten stammen aus Nutzerangaben (alleangeln.de/gewaesser/angelparadies-güfel). Ob der OSM-Güfelsee der Angelteich ist, nicht belegt.",
+  "beschreibung": "Angelteich eines Betriebs mit Fischzucht und Restaurant; Angeln laut Betreiber ohne Angelschein.",
+  "url": "https://www.angelparadies.guefel.com/",
+  "quelle": "angelparadies.guefel.com",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Angelparadies Güfel, 6812 Meiningen"
+ },
+ {
+  "osm_id": "r7689781",
+  "name": "Angelsee Ranftl",
+  "bezirk": "Ried",
+  "status": "offen",
+  "fischarten": [
+   "karpfen",
+   "flussbarsch",
+   "zander",
+   "regenbogenforelle",
+   "wels",
+   "brachse",
+   "schleie"
+  ],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Nur Nutzerangaben; keine Betreiberseite (nur Facebook), keine Preise.",
+  "beschreibung": "Kommerzieller Angelsee bei Mühlheim am Inn.",
+  "url": "https://www.alleangeln.de/gewaesser/angelsee-ranftl-m%C3%BChlheim-am-inn",
+  "quelle": "alleangeln.de",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Titel: Angelsee Ranftl (Mühlheim am Inn)"
+ },
+ {
+  "osm_id": "w187655637",
+  "name": "Huber Teich",
+  "bezirk": "Vöcklabruck",
+  "status": "offen",
+  "fischarten": [
+   "regenbogenforelle"
+  ],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "Fischzucht Huber (nicht bestätigt)",
+  "abschnitt": "",
+  "hinweis": "Nur Nutzerangaben (auch Stör genannt); Betreiberdomain fischzucht-huber.at ist aufgegeben. Preise nicht aus lesbarer Quelle belegt.",
+  "beschreibung": "Angelteich der Fischzucht Huber in Frankenburg.",
+  "url": "https://www.alleangeln.de/gewaesser/fischzucht-huber-frankenburg",
+  "quelle": "alleangeln.de",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Eintrag Fischzucht Huber (Frankenburg)"
+ },
+ {
+  "osm_id": "w124575330",
+  "name": "Forellenstation Prefelnigteich",
+  "bezirk": "Feldkirchen",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "Forellenstation am Prefelnigteich, Ossiach",
+  "bewirtschafter": "Forellenstation Prefelnig",
+  "abschnitt": "",
+  "hinweis": "Betreiber nennt nur Forellen ohne Art; keine Preise.",
+  "beschreibung": "Kleiner Teich am Ossiacher See, an dem man Forellen selbst fangen und im Betrieb essen oder mitnehmen kann.",
+  "url": "https://www.prefelnig.at/forellenstation/",
+  "quelle": "prefelnig.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Am östlichen Ende des Ossiacher Sees"
+ },
+ {
+  "osm_id": "w146497352",
+  "name": "Roter Stein",
+  "bezirk": "Bludenz",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Tageskarten werden erwähnt, aber ohne Verkaufsstelle, Preis und Arten.",
+  "beschreibung": "Baggerteich im Montafon, auch Hosasee genannt.",
+  "url": "https://montafon.at/en/further-experiences/angling-fishing",
+  "quelle": "montafon.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Roter Stein quarry pond im Montafon"
+ },
+ {
+  "osm_id": "r6844731",
+  "name": "Rieplerweiher",
+  "bezirk": "Braunau",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Zuordnung unsicher; laut Suchauszug soll der Teich abgelassen worden sein.",
+  "beschreibung": "Möglicherweise das frühere Anglerparadies Riepler.",
+  "url": "https://www.alleangeln.de/gewaesser/anglerparadies-riepler",
+  "quelle": "alleangeln.de",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Keine Ortsangabe gelesen"
+ },
+ {
+  "osm_id": "w534262105",
+  "name": "Fischteich der Österreichischen Bundesforste",
+  "bezirk": "Oberwart",
+  "status": "offen",
+  "fischarten": [
+   "regenbogenforelle"
+  ],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Nur Nutzerangaben; keine Kartenstelle, keine Preise.",
+  "beschreibung": "Teich in Pinkafeld.",
+  "url": "https://www.alleangeln.de/gewaesser/fischteich-der-%C3%B6sterreichischen-bundesforste-pinkafeld",
+  "quelle": "alleangeln.de",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Eintrag (Pinkafeld)"
+ },
+ {
+  "osm_id": null,
+  "name": "Angelparadies Mongo-Teich",
+  "bezirk": "Braunau",
+  "status": "offen",
+  "fischarten": [
+   "karpfen",
+   "aal",
+   "aalrutte",
+   "aitel",
+   "graskarpfen",
+   "bachforelle",
+   "flussbarsch",
+   "brachse",
+   "giebel",
+   "hecht",
+   "laube",
+   "regenbogenforelle",
+   "reinanke",
+   "rotauge",
+   "rotfeder",
+   "schleie",
+   "seeforelle",
+   "silberkarpfen",
+   "wels",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "5-Stunden-Karte",
+    "euro": 20
+   },
+   {
+    "art": "Tages-/Nachtkarte",
+    "euro": 40
+   },
+   {
+    "art": "Wochenendkarte",
+    "euro": 70
+   },
+   {
+    "art": "Jahreskarte 2027",
+    "euro": 340
+   },
+   {
+    "art": "Gastfischerkarte",
+    "euro": 20
+   }
+  ],
+  "kartenverkauf": "Am Teich (Automat) bzw. Buchung über mongo-teich.at",
+  "bewirtschafter": "Angelparadies Mongo-Teich",
+  "abschnitt": "",
+  "hinweis": "Kein passender Eintrag im Datensatz, keine Koordinaten in der Quelle. Preise Saison 2027; zusätzlich JFK-Abgabe oder Gastfischerkarte nötig. Arten laut /schonzeiten (auch Stör, Saibling).",
+  "beschreibung": "Gepachteter Angelteich mit 1,6 ha in Gundholling mit Fried- und Raubfischen.",
+  "url": "https://www.mongo-teich.at/kartenpreise",
+  "quelle": "mongo-teich.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Gundholling, Gemeinde Mining"
+ },
+ {
+  "osm_id": null,
+  "name": "Fishery Steffan (Lagune/Altarm an der Drau)",
+  "bezirk": "Völkermarkt",
+  "status": "offen",
+  "fischarten": [
+   "karpfen",
+   "brachse",
+   "rapfen",
+   "hecht"
+  ],
+  "preise": [
+   {
+    "art": "24h-Lizenz (Hausgäste, Drau und Altarm)",
+    "euro": 45
+   },
+   {
+    "art": "24h Angelstelle Lagune, zusätzlich",
+    "euro": 20
+   },
+   {
+    "art": "Tageskarte Drau",
+    "euro": 35
+   }
+  ],
+  "kartenverkauf": "Fishery Steffan, Seidendorf 1, 9122 St. Kanzian",
+  "bewirtschafter": "Fishery Steffan GmbH",
+  "abschnitt": "",
+  "hinweis": "Kein passender Eintrag im Datensatz, keine Koordinaten in der Quelle. Preise 2027. Möglicher Datensatz-Teich Seidendorfer Teich (w106566390) nicht belegt. Arten laut alleangeln.de (Nutzerangaben).",
+  "beschreibung": "Angelbetrieb mit Karpfenlagune, Draustrecke, Altarm und Blockhütten.",
+  "url": "https://fishery-steffan.at/preise/",
+  "quelle": "fishery-steffan.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Seidendorf 1, St. Kanzian am Klopeiner See"
+ },
+ {
+  "osm_id": null,
+  "name": "Enser's Karpfenparadies",
+  "bezirk": "Grieskirchen",
+  "status": "offen",
+  "fischarten": [
+   "karpfen",
+   "brachse",
+   "graskarpfen"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte (2 Ruten)",
+    "euro": 8
+   },
+   {
+    "art": "Halbtageskarte",
+    "euro": 5
+   },
+   {
+    "art": "Jahreskarte",
+    "euro": 150
+   },
+   {
+    "art": "Kinder-Tageskarte",
+    "euro": 4
+   }
+  ],
+  "kartenverkauf": "Telefonische Anmeldung beim Betrieb, Paschallern 3",
+  "bewirtschafter": "Enser’s Karpfenparadies",
+  "abschnitt": "",
+  "hinweis": "Kein passender Eintrag im Datensatz, keine Koordinaten in der Quelle. ",
+  "beschreibung": "Karpfenteich etwas außerhalb von Grieskirchen.",
+  "url": "https://www.enser-karpfenparadies.at/",
+  "quelle": "enser-karpfenparadies.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Bezirk Grieskirchen; Paschallern 3 laut oberoesterreich.at"
+ },
+ {
+  "osm_id": null,
+  "name": "Angelteiche Rupp/Hofmann",
+  "bezirk": "Vöcklabruck",
+  "status": "offen",
+  "fischarten": [
+   "karpfen",
+   "schleie",
+   "hecht",
+   "zander",
+   "wels"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte Erwachsene",
+    "euro": 19
+   },
+   {
+    "art": "Tageskarte Kind unter 12",
+    "euro": 15
+   },
+   {
+    "art": "Karte großer Teich",
+    "euro": 26
+   }
+  ],
+  "kartenverkauf": "Am Betrieb, Ottokönigen 19, Frankenburg",
+  "bewirtschafter": "Angelteiche Rupp/Hofmann",
+  "abschnitt": "",
+  "hinweis": "Kein passender Eintrag im Datensatz, keine Koordinaten in der Quelle. Außerdem Forellen und Störe.",
+  "beschreibung": "Anlage mit zwei großen Teichen, zwei Forellenteichen und Kinderteich.",
+  "url": "https://www.oberoesterreich.at/oesterreich-poi/detail/430037752/angelteiche-rupp-hofmann.html",
+  "quelle": "oberoesterreich.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Ottokönigen, 4873 Frankenburg am Hausruck"
+ },
+ {
+  "osm_id": null,
+  "name": "Forellenhof Laussa Fischteich",
+  "bezirk": "Steyr-Land",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 7
+   },
+   {
+    "art": "Forellen je kg",
+    "euro": 14.5
+   },
+   {
+    "art": "Saiblinge je kg",
+    "euro": 15.5
+   }
+  ],
+  "kartenverkauf": "Forellenhof Laussa (Gasthof)",
+  "bewirtschafter": "Forellenhof Laussa",
+  "abschnitt": "",
+  "hinweis": "Kein passender Eintrag im Datensatz, keine Koordinaten in der Quelle. Nur Forellen und Saiblinge ohne Art genannt.",
+  "beschreibung": "Angelteich eines Gasthofs mit Leihruten.",
+  "url": "http://www.forellenhof-laussa.at/fischteich",
+  "quelle": "forellenhof-laussa.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "4461 Laussa"
+ },
+ {
+  "osm_id": null,
+  "name": "Forellenteich Gosau",
+  "bezirk": "Gmunden",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Gästemitgliedskarte (Saison)",
+    "euro": 5
+   },
+   {
+    "art": "Forellen je kg",
+    "euro": 13.6
+   }
+  ],
+  "kartenverkauf": "Am Teich, Klaushofweg, Gosau",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Kein passender Eintrag im Datensatz, keine Koordinaten in der Quelle. Forellenart nicht genannt.",
+  "beschreibung": "Etwa 0,5 ha großer Forellenteich am Eingang des Gosautals; jeder Fang muss gekauft werden.",
+  "url": "https://www.oberoesterreich.at/oesterreich-poi/detail/430008395/forellenteich-gosau.html",
+  "quelle": "oberoesterreich.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "4824 Gosau, Vorderes Gosautal"
+ },
+ {
+  "osm_id": null,
+  "name": "Fischzucht & Angelteich Eckerstorfer",
+  "bezirk": "Urfahr-Umgebung",
+  "status": "offen",
+  "fischarten": [
+   "karpfen",
+   "hecht"
+  ],
+  "preise": [],
+  "kartenverkauf": "Rading 10, Bad Leonfelden",
+  "bewirtschafter": "Fischzucht Eckerstorfer",
+  "abschnitt": "",
+  "hinweis": "Kein passender Eintrag im Datensatz, keine Koordinaten in der Quelle. Keine öffentlichen Preise gefunden.",
+  "beschreibung": "Fischzucht mit Angelteich und Catch-and-Release-Teich.",
+  "url": "https://www.oberoesterreich.at/oesterreich-poi/detail/430028004/fischzucht-angelteich-eckerstorfer.html",
+  "quelle": "oberoesterreich.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "4190 Bad Leonfelden"
+ },
+ {
+  "osm_id": null,
+  "name": "Kirchdorfer Teich",
+  "bezirk": "Kirchdorf",
+  "status": "offen",
+  "fischarten": [
+   "karpfen"
+  ],
+  "preise": [],
+  "kartenverkauf": "Karpfenteich: Jet-Tankstelle, Am Brauteich 6, Kirchdorf",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Kein passender Eintrag im Datensatz, keine Koordinaten in der Quelle. Keine Preise. OSM-Brauteich (w479500536) nicht sicher identisch.",
+  "beschreibung": "Teichanlage mit Karpfen- und Forellenteich und Gastronomie.",
+  "url": "https://www.oberoesterreich.at/oesterreich-poi/detail/430028416/fischen-am-kirchdorfer-teich.html",
+  "quelle": "oberoesterreich.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "4560 Kirchdorf an der Krems"
+ },
+ {
+  "osm_id": null,
+  "name": "Fischerparadies Kleiner Hechtteich",
+  "bezirk": "Deutschlandsberg",
+  "status": "offen",
+  "fischarten": [
+   "karpfen",
+   "hecht",
+   "zander",
+   "wels"
+  ],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "Fischerverein Kleiner Hecht",
+  "abschnitt": "",
+  "hinweis": "Kein passender Eintrag im Datensatz, keine Koordinaten in der Quelle. Keine Preise.",
+  "beschreibung": "Vereinsteich zwischen Eibiswald und Arnfels, auch Störbesatz.",
+  "url": "https://www.steiermark.com/de/Suedsteiermark/Urlaub-planen/Ausflugsziele/Fischerparadies-Kleiner-Hechtteich-Eibiswald_isd_309529",
+  "quelle": "steiermark.com",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Bischofsegg bei Eibiswald"
+ }
+]

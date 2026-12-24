@@ -1,0 +1,523 @@
+[
+ {
+  "osm_id": "r21363577",
+  "name": "Grasluppteich",
+  "bezirk": "Murau",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "hecht",
+   "zander",
+   "wels"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 38
+   }
+  ],
+  "kartenverkauf": "Gasthof Fischerwirt, Zeutschach 38, 8820 Neumarkt",
+  "bewirtschafter": "Gasthof Fischerwirt",
+  "abschnitt": "",
+  "hinweis": "Laut Tourismusverband keine Fischentnahme; außerdem Störe. 15 Angelplätze.",
+  "beschreibung": "Rund 3,6 ha großer Fischteich direkt neben dem Gasthof; der zweite Teich dient zum Baden.",
+  "url": "https://fischerdorf.at/fischen/; https://www.steiermark.com/de/Murau/Urlaub-planen/Ausflugsziele/Grasluppteich_isd_7016488",
+  "quelle": "fischerdorf.at; steiermark.com",
+  "stand": "2026",
+  "beleg_ort": "Neumarkt in der Steiermark, Zeutschach."
+ },
+ {
+  "osm_id": "w61861251",
+  "name": "Muhrenteich",
+  "bezirk": "Murau",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "wels",
+   "zander",
+   "hecht"
+  ],
+  "preise": [],
+  "kartenverkauf": "Gasthof Fischerwirt, Zeutschach 38, 8820 Neumarkt",
+  "bewirtschafter": "Gasthof Fischerwirt",
+  "abschnitt": "",
+  "hinweis": "Außerdem Störe; Zelten beim Fischen möglich. Preise nicht erhoben: die Angelseite des Betriebs sperrt automatische Zugriffe.",
+  "beschreibung": "Rund 7,6 ha großer Angelteich wenige Minuten vom Gasthof Fischerwirt.",
+  "url": "https://fischerdorf.at/fischen/",
+  "quelle": "fischerdorf.at",
+  "stand": "2026",
+  "beleg_ort": "Teich des Gasthofs Fischerwirt in Zeutschach, Neumarkt in der Steiermark."
+ },
+ {
+  "osm_id": "w763953204",
+  "name": "Gulling",
+  "bezirk": "Liezen",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "regenbogenforelle",
+   "aesche"
+  ],
+  "preise": [],
+  "kartenverkauf": "Gut Puttererseehof, Aigen 13, 8943 Aigen im Ennstal (nur Hausgäste)",
+  "bewirtschafter": "Gut Puttererseehof",
+  "abschnitt": "Rund 2,5 km langer Hausabschnitt des Gullingbachs bei Aigen im Ennstal",
+  "hinweis": "Nur für Hausgäste, Fliegenfischen und laut Betriebsangaben je nach Witterung 15. März bis 15. September. Kein eigener öffentlicher Preis.",
+  "beschreibung": "Kurzer Hotelabschnitt am Gullingbach, wenige Gehminuten vom Gut Puttererseehof.",
+  "url": "https://www.fischwasser.com/hotel/landhotel-gut-puttererseehof-aigen-im-ennstal/",
+  "quelle": "fischwasser.com",
+  "stand": "2026",
+  "beleg_ort": "Gullingbach fünf Gehminuten vom Gut Puttererseehof in Aigen im Ennstal."
+ },
+ {
+  "osm_id": "w166855637",
+  "name": "Stiller Bach",
+  "bezirk": "Landeck",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "regenbogenforelle",
+   "bachsaibling"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte Hotelgäste",
+    "euro": 20
+   },
+   {
+    "art": "Halbtageskarte Hotelgäste",
+    "euro": 18
+   },
+   {
+    "art": "Abgabe Tiroler Fischereiverband (14 Tage)",
+    "euro": 25
+   }
+  ],
+  "kartenverkauf": "Rezeption Hotel Post, Nauders 37, nur mit Voranmeldung",
+  "bewirtschafter": "Hotel Post Nauders",
+  "abschnitt": "Von der italienischen Grenze bis zur Festung Nauders",
+  "hinweis": "Lizenzen laut Quelle für Hotelgäste; 1. Juni bis 30. September, 3 Fische pro Tag.",
+  "beschreibung": "Bergbach bei Nauders, vor allem mit der Fliege befischt.",
+  "url": "https://www.fischwasser.com/hotel/hotel-post-nauders-tirol/",
+  "quelle": "fischwasser.com",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Stillerbach von der italienischen Grenze bis Festung Nauders."
+ },
+ {
+  "osm_id": "w280715575",
+  "name": "Bürgerkanal",
+  "bezirk": "Zell am See",
+  "status": "geprueft",
+  "fischarten": [
+   "regenbogenforelle",
+   "bachsaibling"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 22
+   }
+  ],
+  "kartenverkauf": "Fischereigeschäft im Hotel Bräurup, Kirchgasse 9, 5730 Mittersill",
+  "bewirtschafter": "Hotel Bräurup",
+  "abschnitt": "",
+  "hinweis": "1. März bis 31. Oktober, Entnahme 3 Stück ab 28 cm. Zuzüglich Fischereiumlage Salzburg (Tag 10 €).",
+  "beschreibung": "Kleines Kanalgewässer bei Mittersill aus dem Bräurup-Revier.",
+  "url": "https://hotel-braurup-cdn.b-cdn.net/wp-content/uploads/2026/09/FK-PREISLISTE27.pdf",
+  "quelle": "braurup.at",
+  "stand": "2027",
+  "beleg_ort": "Preisliste des Hotels Bräurup in Mittersill; OSM-Eintrag bei Mittersill/Hollersbach."
+ },
+ {
+  "osm_id": "w72539683",
+  "name": "Hollersbach",
+  "bezirk": "Zell am See",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Hotelgast-Tageskarte Revier (ohne Umlage)",
+    "euro": 45
+   }
+  ],
+  "kartenverkauf": "Fischereigeschäft im Hotel Bräurup, Kirchgasse 9, 5730 Mittersill",
+  "bewirtschafter": "Hotel Bräurup",
+  "abschnitt": "",
+  "hinweis": "Im Bräurup-Revier (nur Fliege, 1 Stück Entnahme); Fischarten für diesen Bach nicht genannt.",
+  "beschreibung": "",
+  "url": "https://app.braurup.at/fluesse/hollersbach/; https://www.fischwasser.com/hotel/hotel-restaurant-braeurup/",
+  "quelle": "braurup.at; fischwasser.com",
+  "stand": "2026",
+  "beleg_ort": "Bergbach aus dem Hollersbachtal."
+ },
+ {
+  "osm_id": "w1015892227",
+  "name": "Amerbach",
+  "bezirk": "Zell am See",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Hotelgast-Tageskarte Revier (ohne Umlage)",
+    "euro": 45
+   }
+  ],
+  "kartenverkauf": "Fischereigeschäft im Hotel Bräurup, Kirchgasse 9, 5730 Mittersill",
+  "bewirtschafter": "Hotel Bräurup",
+  "abschnitt": "",
+  "hinweis": "Im Bräurup-Revier (nur Fliege, ohne Entnahme); Fischarten für diesen Bach nicht genannt.",
+  "beschreibung": "",
+  "url": "https://app.braurup.at/fluesse/amerbach/; https://www.fischwasser.com/hotel/hotel-restaurant-braeurup/",
+  "quelle": "braurup.at; fischwasser.com",
+  "stand": "2026",
+  "beleg_ort": "Fließt entlang der Felbertauernstraße zum Elisabethsee."
+ },
+ {
+  "osm_id": "w378310386",
+  "name": "Trattenbach",
+  "bezirk": "Zell am See",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Hotelgast-Tageskarte Revier (ohne Umlage)",
+    "euro": 45
+   }
+  ],
+  "kartenverkauf": "Fischereigeschäft im Hotel Bräurup, Kirchgasse 9, 5730 Mittersill",
+  "bewirtschafter": "Hotel Bräurup",
+  "abschnitt": "",
+  "hinweis": "Im Bräurup-Revier (nur Fliege); Fischarten nicht genannt. Zuordnung zu diesem Trattenbach ist nicht gesichert, da die Quelle keine Gemeinde nennt.",
+  "beschreibung": "",
+  "url": "https://app.braurup.at/fluesse/trattenbach/; https://www.fischwasser.com/hotel/hotel-restaurant-braeurup/",
+  "quelle": "braurup.at; fischwasser.com",
+  "stand": "2026",
+  "beleg_ort": "Quelle: Gewässer rund um Mittersill."
+ },
+ {
+  "osm_id": "w30653937",
+  "name": "Untersulzbach",
+  "bezirk": "Zell am See",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Hotelgast-Tageskarte Revier (ohne Umlage)",
+    "euro": 45
+   }
+  ],
+  "kartenverkauf": "Fischereigeschäft im Hotel Bräurup, Kirchgasse 9, 5730 Mittersill",
+  "bewirtschafter": "Hotel Bräurup",
+  "abschnitt": "",
+  "hinweis": "Im Bräurup-Revier; Fischarten für diesen Bach nicht genannt.",
+  "beschreibung": "",
+  "url": "https://app.braurup.at/fluesse/untersulzbach/; https://www.fischwasser.com/hotel/hotel-restaurant-braeurup/",
+  "quelle": "braurup.at; fischwasser.com",
+  "stand": "2026",
+  "beleg_ort": "Gewässer des Bräurup-Reviers rund um Mittersill."
+ },
+ {
+  "osm_id": "w24811453",
+  "name": "Obersulzbach",
+  "bezirk": "Zell am See",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Hotelgast-Tageskarte Revier (ohne Umlage)",
+    "euro": 45
+   }
+  ],
+  "kartenverkauf": "Fischereigeschäft im Hotel Bräurup, Kirchgasse 9, 5730 Mittersill",
+  "bewirtschafter": "Hotel Bräurup",
+  "abschnitt": "",
+  "hinweis": "Im Bräurup-Revier als Mischgewässer genannt; Fischarten nicht genannt.",
+  "beschreibung": "",
+  "url": "https://www.fischwasser.com/hotel/hotel-restaurant-braeurup/",
+  "quelle": "braurup.at; fischwasser.com",
+  "stand": "2026",
+  "beleg_ort": "Gewässer des Bräurup-Reviers rund um Mittersill."
+ },
+ {
+  "osm_id": "w319174692",
+  "name": "Blausee",
+  "bezirk": "Zell am See",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 29
+   },
+   {
+    "art": "Jugendtageskarte bis 15 Jahre",
+    "euro": 26
+   }
+  ],
+  "kartenverkauf": "Fischereigeschäft im Hotel Bräurup, Kirchgasse 9, 5730 Mittersill",
+  "bewirtschafter": "Hotel Bräurup",
+  "abschnitt": "",
+  "hinweis": "Nur Fliege, 1 Stück Entnahme; Fischarten nicht genannt.",
+  "beschreibung": "",
+  "url": "https://app.braurup.at/seen/blausee/; https://hotel-braurup-cdn.b-cdn.net/wp-content/uploads/2026/09/FK-PREISLISTE27.pdf",
+  "quelle": "braurup.at; fischwasser.com",
+  "stand": "2026",
+  "beleg_ort": "Kleiner Bergsee ohne Verbindung zum Obersulzbach."
+ },
+ {
+  "osm_id": null,
+  "name": "Verwalterteich (Stuhlfelden)",
+  "bezirk": "Zell am See",
+  "status": "offen",
+  "fischarten": [
+   "hecht",
+   "flussbarsch",
+   "karpfen"
+  ],
+  "preise": [],
+  "kartenverkauf": "Fischereigeschäft im Hotel Bräurup, Kirchgasse 9, 5730 Mittersill",
+  "bewirtschafter": "Hotel Bräurup",
+  "abschnitt": "",
+  "hinweis": "Kein passender OSM-Eintrag und keine Koordinaten in der Quelle.",
+  "beschreibung": "",
+  "url": "https://app.braurup.at/seen/verwalterteich/",
+  "quelle": "braurup.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Verwalter Lacke Stuhlfelden."
+ },
+ {
+  "osm_id": "w189506171",
+  "name": "Gerlosbach",
+  "bezirk": "Schwaz",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 45
+   },
+   {
+    "art": "6-Tage-Karte",
+    "euro": 210
+   },
+   {
+    "art": "Tiroler Gastkarte",
+    "euro": 25
+   }
+  ],
+  "kartenverkauf": "Rezeption Wohlfühlhotel Platzer, Gerlos 198",
+  "bewirtschafter": "Wohlfühlhotel Platzer",
+  "abschnitt": "",
+  "hinweis": "Privates Fischwasser nur für Hotelgäste (Fliegenfischen, Vorreservierung). Fischarten für diesen Bach nicht genannt.",
+  "beschreibung": "",
+  "url": "https://www.hotelplatzer.at/de/fischen/fliegenfischen; https://www.fischwasser.com/hotel/wohlfuehlhotel-platzers-gerlos/",
+  "quelle": "hotelplatzer.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Eines der fünf Gerloser Gewässer des Hotels in Gerlos."
+ },
+ {
+  "osm_id": "w30288096",
+  "name": "Schönach",
+  "bezirk": "Schwaz",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 45
+   },
+   {
+    "art": "6-Tage-Karte",
+    "euro": 210
+   },
+   {
+    "art": "Tiroler Gastkarte",
+    "euro": 25
+   }
+  ],
+  "kartenverkauf": "Rezeption Wohlfühlhotel Platzer, Gerlos 198",
+  "bewirtschafter": "Wohlfühlhotel Platzer",
+  "abschnitt": "",
+  "hinweis": "Privates Fischwasser nur für Hotelgäste (Fliegenfischen, Vorreservierung). Fischarten für diesen Bach nicht genannt.",
+  "beschreibung": "",
+  "url": "https://www.hotelplatzer.at/de/fischen/fliegenfischen; https://www.fischwasser.com/hotel/wohlfuehlhotel-platzers-gerlos/",
+  "quelle": "hotelplatzer.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Eines der fünf Gerloser Gewässer des Hotels in Gerlos."
+ },
+ {
+  "osm_id": "w188742313",
+  "name": "Krummbach",
+  "bezirk": "Schwaz",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 45
+   },
+   {
+    "art": "6-Tage-Karte",
+    "euro": 210
+   },
+   {
+    "art": "Tiroler Gastkarte",
+    "euro": 25
+   }
+  ],
+  "kartenverkauf": "Rezeption Wohlfühlhotel Platzer, Gerlos 198",
+  "bewirtschafter": "Wohlfühlhotel Platzer",
+  "abschnitt": "",
+  "hinweis": "Privates Fischwasser nur für Hotelgäste (Fliegenfischen, Vorreservierung). Fischarten für diesen Bach nicht genannt.",
+  "beschreibung": "",
+  "url": "https://www.hotelplatzer.at/de/fischen/fliegenfischen; https://www.fischwasser.com/hotel/wohlfuehlhotel-platzers-gerlos/",
+  "quelle": "hotelplatzer.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Eines der fünf Gerloser Gewässer des Hotels in Gerlos."
+ },
+ {
+  "osm_id": "w130805840",
+  "name": "Wimmerbach",
+  "bezirk": "Schwaz",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 45
+   },
+   {
+    "art": "6-Tage-Karte",
+    "euro": 210
+   },
+   {
+    "art": "Tiroler Gastkarte",
+    "euro": 25
+   }
+  ],
+  "kartenverkauf": "Rezeption Wohlfühlhotel Platzer, Gerlos 198",
+  "bewirtschafter": "Wohlfühlhotel Platzer",
+  "abschnitt": "",
+  "hinweis": "Privates Fischwasser nur für Hotelgäste (Fliegenfischen, Vorreservierung). Fischarten für diesen Bach nicht genannt.",
+  "beschreibung": "",
+  "url": "https://www.hotelplatzer.at/de/fischen/fliegenfischen; https://www.fischwasser.com/hotel/wohlfuehlhotel-platzers-gerlos/",
+  "quelle": "hotelplatzer.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Eines der fünf Gerloser Gewässer des Hotels in Gerlos."
+ },
+ {
+  "osm_id": "w30288086",
+  "name": "Schwarzach",
+  "bezirk": "Schwaz",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 45
+   },
+   {
+    "art": "6-Tage-Karte",
+    "euro": 210
+   },
+   {
+    "art": "Tiroler Gastkarte",
+    "euro": 25
+   }
+  ],
+  "kartenverkauf": "Rezeption Wohlfühlhotel Platzer, Gerlos 198",
+  "bewirtschafter": "Wohlfühlhotel Platzer",
+  "abschnitt": "",
+  "hinweis": "Privates Fischwasser nur für Hotelgäste (Fliegenfischen, Vorreservierung). Fischarten für diesen Bach nicht genannt.",
+  "beschreibung": "",
+  "url": "https://www.hotelplatzer.at/de/fischen/fliegenfischen; https://www.fischwasser.com/hotel/wohlfuehlhotel-platzers-gerlos/",
+  "quelle": "hotelplatzer.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Eines der fünf Gerloser Gewässer des Hotels in Gerlos."
+ },
+ {
+  "osm_id": "w59179682",
+  "name": "Patscher Bach",
+  "bezirk": "Lienz",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 47
+   },
+   {
+    "art": "6 Tageskarten",
+    "euro": 225
+   }
+  ],
+  "kartenverkauf": "Hotel Jesacherhof, St. Jakob in Defereggen",
+  "bewirtschafter": "Hotel Jesacherhof",
+  "abschnitt": "",
+  "hinweis": "Hotelgewässer, nur Fliege; Fischarten nennt die aktuelle Seite nur für alle Gewässer gemeinsam. Ob Gäste von außen Karten bekommen, ist unklar.",
+  "beschreibung": "",
+  "url": "https://www.jesacherhof.at/aktivurlaub/fliegenfischen",
+  "quelle": "jesacherhof.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Patscherbach im Defereggental."
+ },
+ {
+  "osm_id": null,
+  "name": "Stanglwirt-Gewässer (Bergbach in Going)",
+  "bezirk": "Kitzbühel",
+  "status": "offen",
+  "fischarten": [
+   "bachforelle",
+   "regenbogenforelle",
+   "bachsaibling",
+   "aesche",
+   "huchen"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte Hotelgäste",
+    "euro": 90
+   },
+   {
+    "art": "Tageskarte Nicht-Hotelgäste",
+    "euro": 110
+   },
+   {
+    "art": "Fischereiabgabe (jährlich)",
+    "euro": 25
+   }
+  ],
+  "kartenverkauf": "Concierge Bio-Hotel Stanglwirt, Going",
+  "bewirtschafter": "Stanglwirt",
+  "abschnitt": "Rund 14 km langer Bergbach",
+  "hinweis": "Befischung nur mit Guide. Die Quelle nennt den Bachnamen nicht, daher keine OSM-Zuordnung.",
+  "beschreibung": "",
+  "url": "https://www.stanglwirt.com/en/sport/offer/fishing.html",
+  "quelle": "stanglwirt.com",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Bach aus dem Kaisergebirge über den Grund des Stanglwirts in Going."
+ },
+ {
+  "osm_id": null,
+  "name": "Zeiringerteich",
+  "bezirk": "Liezen",
+  "status": "offen",
+  "fischarten": [
+   "karpfen",
+   "zander",
+   "hecht",
+   "wels",
+   "graskarpfen"
+  ],
+  "preise": [],
+  "kartenverkauf": "Gasthof Zur Gams, Donnersbachwald 69",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Kein passender OSM-Eintrag, keine Koordinaten. Rund 7 ha; Karpfen und Amur zurücksetzen.",
+  "beschreibung": "",
+  "url": "https://www.fischwasser.com/hotel/gasthof-pension-appartements-zur-gams-s/",
+  "quelle": "fischwasser.com",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Südlich von Stainach im Ennstal."
+ }
+]

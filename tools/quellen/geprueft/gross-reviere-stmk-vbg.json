@@ -409,5 +409,197 @@
   "quelle": "fischereiverein-blumenegg.at",
   "stand": "abgerufen 12/2026",
   "beleg_ort": "Schwarzbach in Thüringen"
+ },
+ {
+  "osm_id": "w87979520",
+  "name": "Mur",
+  "bezirk": "Bruck-Mürzzuschlag",
+  "status": "geprueft",
+  "fischarten": [
+   "huchen",
+   "aesche",
+   "aitel"
+  ],
+  "preise": [],
+  "kartenverkauf": "Nur Jahreskarten über den Arbeiter-Fischerei-Verein Bruck an der Mur",
+  "bewirtschafter": "Arbeiter-Fischerei-Verein Bruck an der Mur",
+  "abschnitt": "Mur von oberhalb der Dionysenbrücke (Bezirksgrenze) bis Gabraunbach beim E-Werk Pernegg bzw. linksufrig bis zur Wehr Mixnitz",
+  "hinweis": "Keine öffentlichen Preise. Nur Jahreskarten, steirische Fischerkarte nötig. Die Ordnung nennt auch Forellen ohne Artangabe. Höchstens 20 Äschen im Jahr, ein Huchen.",
+  "beschreibung": "Mur-Reviere des Arbeiter-Fischerei-Vereins Bruck zwischen Oberaich und Mixnitz.",
+  "url": "http://arbeiter-fischerei-verein-bruckmur.at/Fischereiverordnung-und-Revier/",
+  "quelle": "arbeiter-fischerei-verein-bruckmur.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Mur ab Dionysenbrücke bis Pernegg/Mixnitz"
+ },
+ {
+  "osm_id": "w91658984",
+  "name": "Silbersee",
+  "bezirk": "Bruck-Mürzzuschlag",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "graskarpfen",
+   "silberkarpfen",
+   "schleie",
+   "hecht",
+   "zander",
+   "aal",
+   "aitel",
+   "brachse"
+  ],
+  "preise": [],
+  "kartenverkauf": "Nur Jahreskarten über den Arbeiter-Fischerei-Verein Bruck an der Mur",
+  "bewirtschafter": "Arbeiter-Fischerei-Verein Bruck an der Mur",
+  "abschnitt": "Unterer Teil des Silbersees",
+  "hinweis": "Keine öffentlichen Preise, nur Jahreskarten. Arten laut Fanglimits der Revierordnung (Tolstolob als Silberkarpfen erfasst).",
+  "beschreibung": "Toter Murarm bei Bruck an der Mur.",
+  "url": "http://arbeiter-fischerei-verein-bruckmur.at/Fischereiverordnung-und-Revier/",
+  "quelle": "arbeiter-fischerei-verein-bruckmur.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Silbersee (Toter Murarm), Verein Bruck an der Mur"
+ },
+ {
+  "osm_id": "w78542876",
+  "name": "Mur",
+  "bezirk": "Leoben",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "Tages-, Wochen- und Monatskarten werden laut Verein nicht ausgegeben",
+  "bewirtschafter": "Arbeiterfischereiverein Leoben",
+  "abschnitt": "Revier I und II: Hautzenbach bis Bezirksgrenze gegen Bruck",
+  "hinweis": "Keine Fischarten für die Mur genannt. Gastkarten nur beim gemeinsamen Fischen mit einem Vereinsmitglied (http://www.fischereiverein-leoben.com/infos/mitglied-werden/).",
+  "beschreibung": "",
+  "url": "http://www.fischereiverein-leoben.com/revier/revier-i-mur/",
+  "quelle": "fischereiverein-leoben.com",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Mur in Leoben"
+ },
+ {
+  "osm_id": "w129911616",
+  "name": "Mixnitzbach",
+  "bezirk": "Weiz",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "regenbogenforelle"
+  ],
+  "preise": [],
+  "kartenverkauf": "Almgasthof Hotel Teichwirt, Teichalm 41, Fladnitz an der Teichalm (auch Gastkarten)",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Keine öffentlichen Preise. Zusätzlich sind Saiblinge ohne Artangabe genannt. BH-Fischerkarte bzw. Gastkarte erforderlich.",
+  "beschreibung": "Rund 12 km langer Bach mit Quellwasser von der Sommeralm.",
+  "url": "https://www.steiermark.com/de/Oststeiermark/Urlaub-planen/Ausflugsziele/Fischen-im-Mixnitzbach_isd_6076124",
+  "quelle": "steiermark.com",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Mixnitzbach, Fladnitz an der Teichalm"
+ },
+ {
+  "osm_id": "w32350418",
+  "name": "Safen",
+  "bezirk": "Hartberg-Fürstenfeld",
+  "status": "offen",
+  "fischarten": [
+   "bachforelle",
+   "regenbogenforelle",
+   "nase",
+   "barbe",
+   "schleie",
+   "graskarpfen"
+  ],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "",
+  "abschnitt": "Safenbach bei Bad Waltersdorf (Kontakt: Fischen am Safenbach)",
+  "hinweis": "Arten gelten laut Seite allgemein für die Gewässer der Region, nicht ausdrücklich nur für die Safen. Saison März bis November, Würmer verboten, keine Preise.",
+  "beschreibung": "",
+  "url": "https://www.steiermark.com/de/Thermen-Vulkanland/Urlaub-planen/Ausflugsziele/Fischen-in-Bad-Waltersdorf_isd_320624",
+  "quelle": "steiermark.com",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "2-Thermenregion Bad Waltersdorf"
+ },
+ {
+  "osm_id": "w130047788",
+  "name": "Walster",
+  "bezirk": "Bruck-Mürzzuschlag",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "Naturerlebnis Fliegenfischen Pijawetz, Schrackgasse 9, Kindberg",
+  "bewirtschafter": "Pijawetz (Lizenzanbieter)",
+  "abschnitt": "",
+  "hinweis": "Walster als Fliegenwasser mit limitierten Lizenzen genannt; keine Fischarten und Preise auf der Seite.",
+  "beschreibung": "",
+  "url": "https://www.steiermark.com/en/Hochsteiermark/Plan-your-holiday/Excursion-destinations/Nature-experience-fly-fishing-Pijawetz_isd_91003798",
+  "quelle": "steiermark.com",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Mariazellerland"
+ },
+ {
+  "osm_id": "w26329662",
+  "name": "Wölzerbach",
+  "bezirk": "Murau",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 21.8
+   }
+  ],
+  "kartenverkauf": "Stadtamt Oberwölz, Hauptplatz 4",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Regionsprospekt Murau ohne Datum: Tageskarte nur für Einheimische oder Gäste mit mindestens 3 Nächten, 5 Fische. Keine Fischarten je Bach.",
+  "beschreibung": "",
+  "url": "https://bad-gleichenberg.at/download/asset?id=2900860",
+  "quelle": "bad-gleichenberg.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Die Bäche von Oberwölz"
+ },
+ {
+  "osm_id": "w148004671",
+  "name": "Hintereggerbach",
+  "bezirk": "Murau",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 21.8
+   }
+  ],
+  "kartenverkauf": "Stadtamt Oberwölz, Hauptplatz 4",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Regionsprospekt Murau ohne Datum: Tageskarte nur für Einheimische oder Gäste mit mindestens 3 Nächten, 5 Fische. Keine Fischarten je Bach.",
+  "beschreibung": "",
+  "url": "https://bad-gleichenberg.at/download/asset?id=2900860",
+  "quelle": "bad-gleichenberg.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Die Bäche von Oberwölz"
+ },
+ {
+  "osm_id": "w627236901",
+  "name": "Schöttlbach",
+  "bezirk": "Murau",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 21.8
+   }
+  ],
+  "kartenverkauf": "Stadtamt Oberwölz, Hauptplatz 4",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Regionsprospekt Murau ohne Datum: Tageskarte nur für Einheimische oder Gäste mit mindestens 3 Nächten, 5 Fische. Keine Fischarten je Bach.",
+  "beschreibung": "",
+  "url": "https://bad-gleichenberg.at/download/asset?id=2900860",
+  "quelle": "bad-gleichenberg.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Die Bäche von Oberwölz"
  }
 ]

@@ -1,0 +1,192 @@
+[
+ {
+  "osm_id": "w440685290",
+  "name": "Herzoglacke",
+  "bezirk": "Krems",
+  "status": "geprueft",
+  "fischarten": [
+   "hecht",
+   "karpfen",
+   "wels",
+   "wolgazander",
+   "zander",
+   "huchen",
+   "flussbarsch"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte Mitglieder",
+    "euro": 35
+   },
+   {
+    "art": "Tageskarte Nichtmitglieder",
+    "euro": 47
+   },
+   {
+    "art": "Jahreskarte",
+    "euro": 535
+   }
+  ],
+  "kartenverkauf": "ÖFG-Büro, Kienmayergasse 9, 1140 Wien",
+  "bewirtschafter": "Österreichische Fischereigesellschaft gegr. 1880",
+  "abschnitt": "",
+  "hinweis": "Arten laut den Fangzeiten des Reviers Rossatz, in denen die Herzoglacke eigens geführt ist. Huchen in der Herzoglacke 1.6. bis 31.1., Mindestmaß 100 cm. Preise aus https://www.oefg1880.at/reviere/raub-und-friedfischreviere/donau-rossatz/",
+  "beschreibung": "Ausstand der Donau bei Rossatz, Teil des ÖFG-Reviers Donau Rossatz.",
+  "url": "https://www.oefg1880.at/fileadmin/user_upload/pdf/Fischereiordnung_aktuelle_Auflage.pdf",
+  "quelle": "oefg1880.at",
+  "stand": "2027",
+  "beleg_ort": "Fischereiordnung, Revier Donau II/3 Rossatz [R023]: rechte Stromhälfte zwischen Rührsdorf und Rossatz samt Ausständen; Herzoglacke namentlich genannt"
+ },
+ {
+  "osm_id": "w3870694",
+  "name": "Kaiserwasser",
+  "bezirk": "Wien",
+  "status": "geprueft",
+  "fischarten": [
+   "flussbarsch",
+   "hecht",
+   "karpfen",
+   "rapfen",
+   "schleie",
+   "wels",
+   "zander"
+  ],
+  "preise": [],
+  "kartenverkauf": "Österreichische Fischereigesellschaft gegr. 1880, Kienmayergasse 9, 1140 Wien",
+  "bewirtschafter": "Österreichische Fischereigesellschaft gegr. 1880",
+  "abschnitt": "",
+  "hinweis": "Lizenz des Kaiserwassers (Magenscheinlacke) samt Kanälen. Arten laut den Entnahmebestimmungen, die gemeinsam mit der Alten Donau gelten, nicht als eigener Bestandsnachweis. Tageskarten laut Ordnung 1.6. bis 30.9. Keine Preise gelesen.",
+  "beschreibung": "Gewässer beim Kaiserwasser an der Alten Donau, befischt mit Lizenz der ÖFG.",
+  "url": "https://www.oefg1880.at/fileadmin/user_upload/pdf/Fischereiordnung_aktuelle_Auflage.pdf",
+  "quelle": "oefg1880.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Fischereiordnung, Abschnitt Alte Donau Wien: Kaiserwasser namentlich genannt, zählt bei Gerät und Fischentnahme mit der Alten Donau als zusammenhängende Strecke"
+ },
+ {
+  "osm_id": "w3870688",
+  "name": "Schießstattlacke",
+  "bezirk": "Wien",
+  "status": "geprueft",
+  "fischarten": [
+   "flussbarsch",
+   "hecht",
+   "karpfen",
+   "rapfen",
+   "schleie",
+   "wels",
+   "zander"
+  ],
+  "preise": [],
+  "kartenverkauf": "Österreichische Fischereigesellschaft gegr. 1880, Kienmayergasse 9, 1140 Wien",
+  "bewirtschafter": "Österreichische Fischereigesellschaft gegr. 1880",
+  "abschnitt": "",
+  "hinweis": "Für die Schießstattlacke ist eine eigene Lizenz nötig. Arten laut den Entnahmebestimmungen, die gemeinsam mit der Alten Donau gelten, nicht als eigener Bestandsnachweis. Tageskarten laut Ordnung 1.6. bis 30.9. Keine Preise gelesen.",
+  "beschreibung": "Gewässer beim Kaiserwasser an der Alten Donau, befischt mit Lizenz der ÖFG.",
+  "url": "https://www.oefg1880.at/fileadmin/user_upload/pdf/Fischereiordnung_aktuelle_Auflage.pdf",
+  "quelle": "oefg1880.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Fischereiordnung, Abschnitt Alte Donau Wien: Schießstattlacke namentlich genannt, zählt bei Gerät und Fischentnahme mit der Alten Donau als zusammenhängende Strecke"
+ },
+ {
+  "osm_id": "w159153360",
+  "name": "Leutascher Ache",
+  "bezirk": "Innsbruck-Land",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle"
+  ],
+  "preise": [],
+  "kartenverkauf": "Leutascher Fischerei, Weidach 291a, Leutasch (Tageskarten telefonisch reservieren)",
+  "bewirtschafter": "Leutascher Fischerei",
+  "abschnitt": "Gaistal bis Klammgeistbrücke",
+  "hinweis": "Mitte Mai bis Ende September, Tiroler Fischerkarte oder Gastkarte nötig, Jahreskarten auf Anfrage. Die Quelle nennt auch Saiblinge ohne genaue Art. Keine öffentlichen Preise gefunden.",
+  "beschreibung": "Eigenrevier der Leutascher Fischerei, befischt wird nur mit der Fliege.",
+  "url": "https://www.gebirgsforelle.at/leutascher-ache",
+  "quelle": "gebirgsforelle.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Betreiberseite: rund 20 km vom Ursprung im Gaistal (Leutasch) bis zur Klammgeistbrücke"
+ },
+ {
+  "osm_id": "w27633626",
+  "name": "Rauriser Ache",
+  "bezirk": "Zell am See",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "regenbogenforelle"
+  ],
+  "preise": [],
+  "kartenverkauf": "Intersport Pirchner, Marktstraße 51, Rauris",
+  "bewirtschafter": "Ritter von Arlt'sche Fischerei",
+  "abschnitt": "",
+  "hinweis": "Die Artenangabe (nationalpark.at) gilt für Rauriser, Hüttwinkl- und Seidlwinklache gemeinsam, dort auch Saiblinge ohne genaue Art. Keine öffentlichen Preise für diese Strecke gefunden.",
+  "beschreibung": "Gebirgsfluss durch das Raurisertal, Teil eines rund 45 km langen Fischwassernetzes mit Forellen.",
+  "url": "https://rauriserache.at/",
+  "quelle": "rauriserache.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "rauriserache.at: Rauriser Ache, Gastkarten für Rauris nur bei Intersport Pirchner; Arten laut https://www.nationalpark.at/en/holiday/summer/sport-action/fishing (Raurisertal)"
+ },
+ {
+  "osm_id": "w126213385",
+  "name": "Hüttwinklache",
+  "bezirk": "Zell am See",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "regenbogenforelle"
+  ],
+  "preise": [],
+  "kartenverkauf": "Intersport Pirchner, Marktstraße 51, Rauris",
+  "bewirtschafter": "Ritter von Arlt'sche Fischerei",
+  "abschnitt": "Strecken A bis D laut Streckenplan",
+  "hinweis": "Die Anbieterseite nennt ohne Jahresangabe 79 Euro je Tageskarte; aktuellen Preis erfragen. Streckenplan von 2020. Auch Saiblinge ohne genaue Art genannt.",
+  "beschreibung": "Fliegenfischerwasser im Hüttwinkltal bei Rauris mit mehreren ausgewiesenen Strecken.",
+  "url": "https://www.rauris-auszeit.at/de/specials/fliegenfischen",
+  "quelle": "rauris-auszeit.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Streckenplan von Intersport Pirchner (https://www.rauris-auszeit.at/images/downloads/fischen_streckenplan_2020.pdf) zeigt die Strecken A bis D im Hüttwinkltal in Rauris; Verkauf laut https://rauriserache.at/ nur bei Intersport Pirchner"
+ },
+ {
+  "osm_id": "w30143735",
+  "name": "Leithakanal",
+  "bezirk": "Neusiedl am See",
+  "status": "geprueft",
+  "fischarten": [
+   "aalrutte",
+   "aitel",
+   "bachforelle",
+   "barbe",
+   "flussbarsch",
+   "brachse",
+   "hecht",
+   "karpfen",
+   "laube",
+   "nase",
+   "regenbogenforelle",
+   "rotauge",
+   "rapfen",
+   "schleie",
+   "wels",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte Leitha I Erwachsene",
+    "euro": 265
+   },
+   {
+    "art": "Jahreskarte Leitha I Jugendliche",
+    "euro": 132
+   }
+  ],
+  "kartenverkauf": "VÖAFV, Verbandssekretariat Wien, Lenaugasse 14, 1080 Wien",
+  "bewirtschafter": "VÖAFV (betreuender Verein Leitha 7)",
+  "abschnitt": "Leitha I, Leithakanal bei Bruck",
+  "hinweis": "Arten laut Revierseite für das gesamte Leitha-Revier. Von der Gemeindegrenze Wilfleinsdorf/Bruck bis zur Tompamühle nur linksufrig. Vor Ort die Reviertafeln beachten.",
+  "beschreibung": "Kanalarm der Leitha bei Bruck, Teil des Reviers Leitha I.",
+  "url": "https://www.fischundwasser.at/reviere/leitha-i-und-ii/",
+  "quelle": "fischundwasser.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Revierseite Leitha AI/7: Leithakanal (Alte Leitha) zwischen der Gemeindegrenze Wilfleinsdorf/Bruck und dem E-Werk Bruck"
+ }
+]

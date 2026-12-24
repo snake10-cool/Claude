@@ -64,6 +64,7 @@ class Gewaesser {
     this.groesse,
     this.ausOsm = false,
     this.geprueft = false,
+    this.ortUnbekannt = false,
     this.teilInfo = false,
     this.fischQuelle = FischQuelle.geprueft,
   });
@@ -97,6 +98,7 @@ class Gewaesser {
         lizenzUrl = null,
         geprueft = false,
         teilInfo = false,
+        ortUnbekannt = false,
         ausOsm = true;
 
   static String _osmText(String name, GewaesserTyp typ, String bezirk,
@@ -149,6 +151,7 @@ class Gewaesser {
         ausOsm: ausOsm,
         geprueft: gruen ?? geprueft,
         teilInfo: gruen != true && teilInfo,
+        ortUnbekannt: position == null && ortUnbekannt,
         fischQuelle: fischQuelle,
       );
 
@@ -213,6 +216,8 @@ class Gewaesser {
         groesse: groesse,
         geprueft: geprueft,
         teilInfo: teilInfo,
+        ortUnbekannt: ortUnbekannt,
+        ausOsm: ausOsm,
       );
 
   final String id;
@@ -256,6 +261,62 @@ class Gewaesser {
 
   /// Gelb: schon einiges belegt, aber noch nicht genug fürs Häkchen.
   final bool teilInfo;
+
+  /// Nur von Hand bekannte Gewässer, deren genaue Lage fehlt: nicht auf der
+  /// Karte.
+  final bool ortUnbekannt;
+
+  /// Kopie mit dem amtlichen Fischereirevier (gelb).
+  Gewaesser mitRevier(String revier, String quellenangabe) => Gewaesser(
+        id: id,
+        name: name,
+        typ: typ,
+        land: land,
+        ort: ort,
+        position: position,
+        beschreibung: beschreibung,
+        fischarten: fischarten,
+        preise: preise,
+        kartenverkauf: kartenverkauf,
+        quelle: quellenangabe,
+        stand: stand,
+        hinweis: 'Fischereirevier: $revier. Wer dort Karten verkauft, ist '
+            'noch nicht geprüft.',
+        lizenzUrl: lizenzUrl,
+        bezirk: bezirk,
+        gemeinden: gemeinden,
+        groesse: groesse,
+        ausOsm: ausOsm,
+        teilInfo: true,
+        fischQuelle: fischQuelle,
+      );
+
+  /// Kopie, deren genaue Lage unbekannt ist.
+  Gewaesser ohneOrt() => mitOrt(bezirk: bezirk, gemeinden: gemeinden)
+      ._unbekannt();
+
+  Gewaesser _unbekannt() => Gewaesser(
+        id: id,
+        name: name,
+        typ: typ,
+        land: land,
+        ort: ort,
+        position: position,
+        beschreibung: beschreibung,
+        fischarten: fischarten,
+        preise: preise,
+        kartenverkauf: kartenverkauf,
+        quelle: quelle,
+        stand: stand,
+        hinweis: hinweis,
+        lizenzUrl: lizenzUrl,
+        bezirk: bezirk,
+        gemeinden: gemeinden,
+        groesse: groesse,
+        geprueft: geprueft,
+        teilInfo: teilInfo,
+        ortUnbekannt: true,
+      );
 
   /// Zeichen vor dem Namen.
   String get marke => geprueft ? '✅ ' : teilInfo ? '🟡 ' : '';

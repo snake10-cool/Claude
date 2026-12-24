@@ -452,5 +452,26 @@
   "quelle": "atzenbrugg.at",
   "stand": "abgerufen 12/2026",
   "beleg_ort": "Marktgemeinde Atzenbrugg: Badeteichanlage Trasdorf"
+ },
+ {
+  "osm_id": "w96793153",
+  "name": "Puschacherteich",
+  "bezirk": "Melk",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "schleie",
+   "zander"
+  ],
+  "preise": [],
+  "kartenverkauf": "Tageskarten gegen Voranmeldung, Jahreskarten bei den auf der Gemeindeseite genannten Ansprechpartnern (Info: Gemeinde Yspertal, Hauptstraße 9)",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Außerdem „Forelle, Saibling“ ohne Artangabe. Kein Lebendköder, keine Futterspirale, amtliche Fischerkarte nötig. Keine aktuellen Preise gefunden.",
+  "beschreibung": "Naturteich der Gemeinde Yspertal bei Altenmarkt.",
+  "url": "http://www.yspertal.at/Fischen_im_Yspertal",
+  "quelle": "yspertal.gv.at (Gemeindeseite)",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Gemeinde Yspertal: Naturteich Puschacherteich, ca. 3,5 ha"
  }
 ]

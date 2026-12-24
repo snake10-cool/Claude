@@ -1,0 +1,189 @@
+[
+ {
+  "osm_id": "w93261395",
+  "name": "Waldteich",
+  "bezirk": "Oberwart",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "graskarpfen",
+   "schleie",
+   "hecht"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte ohne Fischentnahme",
+    "euro": 10
+   }
+  ],
+  "kartenverkauf": "Direkt am Waldteich bei den anwesenden Vereinsmitgliedern, Bad Tatzmannsdorf",
+  "bewirtschafter": "Fischereiverein vor Ort (Name nicht genannt)",
+  "abschnitt": "",
+  "hinweis": "Karten nur mit gültiger Gastkarte der BH bzw. Fischerkarte. Quelle nennt außerdem Störe (Art nicht angegeben).",
+  "beschreibung": "Kleiner Angelteich am Ortsrand von Bad Tatzmannsdorf, im Winter Eislaufplatz.",
+  "url": "https://www.burgenland.info/dc/detail/POI/waldteich-fischen-eislaufen-stockschiessen-2",
+  "quelle": "burgenland.info",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Teich am Ortsrand von Bad Tatzmannsdorf, Auskunft im Tourismusbüro Bad Tatzmannsdorf"
+ },
+ {
+  "osm_id": "w7995577",
+  "name": "Edlerseeteich",
+  "bezirk": "Horn",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Seite sagt nur, dass sich der See zum Angeln eignet; keine Kartenstelle, Arten oder Preise.",
+  "beschreibung": "Teich mit Campingplatz und Waldbad in Geras.",
+  "url": "https://www.waldviertel.at/ausflug-freizeit/camping-geras-edlersee",
+  "quelle": "waldviertel.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Edlersee beim Campingplatz, 2093 Geras"
+ },
+ {
+  "osm_id": "w145437359",
+  "name": "Magdalensee",
+  "bezirk": "Villach",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Keine Fischarten, Preise oder Kartenstelle speziell für diesen See genannt.",
+  "beschreibung": "",
+  "url": "https://www.visitvillach.at/en/nature-experience-with-fishing.html",
+  "quelle": "visitvillach.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "„lake St. Magdalener See“ als Angelgewässer der Region Villach"
+ },
+ {
+  "osm_id": null,
+  "name": "Goiserer Mühlbach",
+  "bezirk": "Gmunden",
+  "status": "offen",
+  "fischarten": [
+   "regenbogenforelle",
+   "bachforelle",
+   "aesche"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte Gäste",
+    "euro": 55
+   },
+   {
+    "art": "Tageskarte Mitglieder",
+    "euro": 35
+   }
+  ],
+  "kartenverkauf": "Büchsenmacher Struger (Ortszentrum), Wohlfühlhotel Goiserer Mühle, Hotel Goisererhof, Autohaus Alex Putz (alle Bad Goisern)",
+  "bewirtschafter": "Fliegenfischerverein Mühlbach - Bad Goisern",
+  "abschnitt": "",
+  "hinweis": "Kein eindeutiger OSM-Eintrag gefunden. Nur Fliegenfischen ohne Widerhaken. Saiblinge ohne Artangabe.",
+  "beschreibung": "",
+  "url": "https://www.oberoesterreich.at/oesterreich-poi/detail/200179/fliegenfischen-im-muehlbach-in-bad-goisern.html",
+  "quelle": "oberoesterreich.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Mühlbach im Zentrum von Bad Goisern am Hallstättersee"
+ },
+ {
+  "osm_id": null,
+  "name": "Fischteich Altpölla",
+  "bezirk": "Zwettl",
+  "status": "offen",
+  "fischarten": [
+   "karpfen",
+   "zander",
+   "schleie"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 21
+   },
+   {
+    "art": "3-Tageskarte",
+    "euro": 55
+   },
+   {
+    "art": "Saisonkarte",
+    "euro": 210
+   }
+  ],
+  "kartenverkauf": "Gemeindeamt Neupölla 4 und online (hejfish)",
+  "bewirtschafter": "Marktgemeinde Pölla",
+  "abschnitt": "",
+  "hinweis": "Kein OSM-Eintrag gefunden. NÖ Fischerkarte oder Gastkarte nötig.",
+  "beschreibung": "Gemeindeteich in Altpölla mit Tages- und Saisonkarten.",
+  "url": "https://www.poella.at/Fischteich_Altpoella",
+  "quelle": "poella.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Teich in 3593 Altpölla, Marktgemeinde Pölla"
+ },
+ {
+  "osm_id": "w119167475",
+  "name": "Schlesingerteich",
+  "bezirk": "Zwettl",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 35
+   },
+   {
+    "art": "2-Tageskarte",
+    "euro": 60
+   }
+  ],
+  "kartenverkauf": "Einkehrstube Wackelstein, Gemeindeamt Bärnkopf, Kaufhaus „Unser G’schäft“ in Bärnkopf; online (hejfish)",
+  "bewirtschafter": "Gemeinde Bärnkopf",
+  "abschnitt": "",
+  "hinweis": "Besatz außerdem mit Forellen (Art nicht angegeben). Kein Nacht- und Bootsfischen, im Sommer Badebetrieb. Jahreskarte auf Anfrage.",
+  "beschreibung": "Rund 5,5 ha großer, quellgespeister Waldteich bei Bärnkopf mit Karpfen- und Forellenbesatz.",
+  "url": "https://www.baernkopf.gv.at/wp-content/uploads/2026/01/Fischerinfo.png",
+  "quelle": "baernkopf.gv.at (Fischerinfo)",
+  "stand": "2026",
+  "beleg_ort": "Schlesingerteich, Gemeinde Bärnkopf; Gemeindeseite: ca. 1 km südlich von Bärnkopf"
+ },
+ {
+  "osm_id": "w22922061",
+  "name": "Unterer Spintikteich",
+  "bezirk": "Klagenfurt-Land",
+  "status": "geprueft",
+  "fischarten": [
+   "hecht",
+   "zander",
+   "schleie",
+   "wels",
+   "karpfen",
+   "aitel",
+   "rotfeder"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte (24 Stunden)",
+    "euro": 25
+   },
+   {
+    "art": "Wochenkarte (7 Tage)",
+    "euro": 80
+   }
+  ],
+  "kartenverkauf": "Gemeindeamt Keutschach am See (amtlicher Ausweis nötig)",
+  "bewirtschafter": "Gemeinde Keutschach am See",
+  "abschnitt": "",
+  "hinweis": "Karte gemeinsam für Rauschelesee und Spintikteiche; zusätzlich behördliche Fischerkarte bzw. Gastkarte nötig; 10 Euro Kaution für die Fangliste.",
+  "beschreibung": "Kleiner Teich im Keutschacher Seental, befischbar mit der gemeinsamen Karte für Rauschelesee und Spintikteiche.",
+  "url": "https://www.keutschach.gv.at/buergerservice/land-und-forstwirtschaft/fischerei/",
+  "quelle": "keutschach.gv.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "„Rauschelesee und Spintikteiche“, Fischerei der Gemeinde Keutschach am See (OSM-Eintrag liegt in Maria Wörth)"
+ }
+]

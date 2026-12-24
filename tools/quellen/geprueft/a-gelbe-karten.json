@@ -1,0 +1,71 @@
+[
+ {
+  "osm_id": "w61704547",
+  "name": "Nördliche Taurach",
+  "bezirk": "St. Johann im Pongau",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "regenbogenforelle"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte oberer Abschnitt (mit Hundsfeld- und Grünwaldsee)",
+    "euro": 40
+   }
+  ],
+  "kartenverkauf": "Tourismusverband Obertauern oder Gemeindeamt Untertauern (nur oberer Abschnitt)",
+  "bewirtschafter": "Gemeinde Untertauern (Eigentümerin oben); Hotel zur Post, Untertauern (Strecke ab Johanneswasserfall)",
+  "abschnitt": "Öffentliche Tageskarten: Ursprung in Obertauern bis Johanneswasserfall. Vom Johanneswasserfall bis kurz vor Radstadt nur für Gäste des Hotels zur Post.",
+  "hinweis": "Unterhalb des Johanneswasserfalls keine Karten für Außenstehende; dort Catch and Release und nur Fliege bzw. ab der Sportplatzbrücke auch Streamer. Oben 3 Forellen je Tag, Mindestmaß 25 cm, keine Lebendköder. Auch Saiblinge ohne Artangabe.",
+  "beschreibung": "Gebirgsbach vom Radstädter Tauern über Untertauern Richtung Radstadt.",
+  "url": "https://www.kohlmayr.com/de/fliegenfischen/fischwasser-obertauern.php",
+  "quelle": "kohlmayr.com",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Nördliche Taurach in Obertauern/Untertauern bis kurz vor Radstadt (auch https://www.kohlmayr.com/de/fliegenfischen/gewaesser.php)."
+ },
+ {
+  "osm_id": "w26771260",
+  "name": "Ötztaler Ache",
+  "bezirk": "Imst",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "regenbogenforelle"
+  ],
+  "preise": [],
+  "kartenverkauf": "OMV-Tankstelle in Längenfeld (Tageskarten, Reservierung empfohlen)",
+  "bewirtschafter": "",
+  "abschnitt": "Zwischen Aschbach und der Fischbachbrücke in Längenfeld",
+  "hinweis": "Quelle ohne Datum, vor der Anreise nachfragen; täglich nur wenige Karten. Keine öffentlichen Preise gefunden. Auch Saiblinge ohne Artangabe. Daneben gibt es Hotel-Privatreviere nur für Hausgäste.",
+  "beschreibung": "Gletschergeprägter Fluss im Ötztal; Befischung laut Quelle vor allem im Frühjahr und Herbst.",
+  "url": "https://www.outdooractive.com/de/poi/oetztal/trip-reisen-fischen-angeln-angeln-in-der-oetztaler-ache/56677175/",
+  "quelle": "outdooractive.com (Beitrag trip-reisen.com)",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Ötztaler Ache zwischen Aschbach und Längenfeld (Bezirk Imst)."
+ },
+ {
+  "osm_id": "w62183832",
+  "name": "Mährische Thaya",
+  "bezirk": "Waidhofen an der Thaya",
+  "status": "geprueft",
+  "fischarten": [
+   "hecht",
+   "karpfen",
+   "zander",
+   "barbe",
+   "schleie",
+   "wels"
+  ],
+  "preise": [],
+  "kartenverkauf": "Stadtgemeinde Raabs, Hauptstraße 25, 3820 Raabs an der Thaya; laut Folder 2023 auch JUFA Hotel Waldviertel in Raabs",
+  "bewirtschafter": "Thayareviere der Gemeinde Raabs (I/23, Holzermühle I/23A)",
+  "abschnitt": "Raabs aufwärts: I/23 bis zur Reviergrenze Ottergraben, darüber I/23A Holzermühle bis Schulakmühle bei Weikertschlag",
+  "hinweis": "Vor dem Kauf klären, welches Revier für die gewünschte Stelle gilt. Preise nur aus dem Folder von 2023 bekannt, daher nicht übernommen. Artenliste aus der Beschreibung des Reviers I/23.",
+  "beschreibung": "Thayaarm nördlich von Raabs, in mehrere Reviere geteilt.",
+  "url": "https://waldviertelurlaub.com/wp-content/uploads/2023/01/Folder-Fischen-in-und-um-Raabs-1.pdf",
+  "quelle": "waldviertelurlaub.com; raabs-thaya.gv.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Raabs an der Thaya; die Gemeindeseite https://www.raabs-thaya.gv.at/Fischen_in_der_Thaya führt beide Mährische-Thaya-Reviere."
+ }
+]

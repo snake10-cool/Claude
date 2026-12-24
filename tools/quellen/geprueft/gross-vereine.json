@@ -117,5 +117,400 @@
   "quelle": "bundesforste.at",
   "stand": "abgerufen 12/2026",
   "beleg_ort": "Kartenpunkt 48.1435 N, 16.8992 O, etwa 700 m vom Stopfenreuther Arm (Engelhartstetten)"
+ },
+ {
+  "osm_id": "w13769792",
+  "name": "Teich Lobau-Aspern",
+  "bezirk": "Wien",
+  "status": "offen",
+  "fischarten": [
+   "flussbarsch",
+   "brachse",
+   "hecht",
+   "karpfen",
+   "laube",
+   "rotauge",
+   "schleie"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte",
+    "euro": 341
+   }
+  ],
+  "kartenverkauf": "VÖAFV-Sekretariat, Lenaugasse 14, 1080 Wien",
+  "bewirtschafter": "VÖAFV-Fischereiverein Lobau",
+  "abschnitt": "",
+  "hinweis": "Zuordnung zur OSM-Grube Krcal-Grube 1 nur wahrscheinlich (Lage am Krcalweg, 2,7 ha laut Quelle), nicht bestätigt.",
+  "beschreibung": "",
+  "url": "https://www.fischundwasser.at/reviere/lobau-aspern/",
+  "quelle": "fischundwasser.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Teichanlage in der KG Breitenlee zwischen Lackenjöchelgasse und Asparagusweg (Krcalweg) neben der Ostbahn"
+ },
+ {
+  "osm_id": null,
+  "name": "Seliger Teich",
+  "bezirk": "Wien",
+  "status": "offen",
+  "fischarten": [
+   "flussbarsch",
+   "hecht",
+   "karpfen",
+   "laube",
+   "rotauge",
+   "schleie",
+   "wels",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte",
+    "euro": 251
+   }
+  ],
+  "kartenverkauf": "VÖAFV-Sekretariat, Lenaugasse 14, 1080 Wien",
+  "bewirtschafter": "VÖAFV-Fischereiverein Wienerberg",
+  "abschnitt": "",
+  "hinweis": "Gewässer in der Kandidatenliste nicht eindeutig gefunden; Quelle nennt keine Koordinaten.",
+  "beschreibung": "",
+  "url": "https://www.fischundwasser.at/reviere/seliger-teich/",
+  "quelle": "fischundwasser.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Teich bei der Seligersiedlung, Kreuzung Alaudagasse/Ada-Christen-Gasse (Wien-Favoriten)"
+ },
+ {
+  "osm_id": null,
+  "name": "Zierteich Mannswörth",
+  "bezirk": "Bruck an der Leitha",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "VÖAFV-Sekretariat, Lenaugasse 14, 1080 Wien",
+  "bewirtschafter": "VÖAFV-Fischereiverein Mannswörth",
+  "abschnitt": "",
+  "hinweis": "Quelle nennt weder Fischarten noch Preise. Gewässer in der Kandidatenliste nicht eindeutig gefunden; Quelle nennt keine Koordinaten.",
+  "beschreibung": "",
+  "url": "https://www.fischundwasser.at/reviere/zierteich/",
+  "quelle": "fischundwasser.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Teich bei der Ortseinfahrt Mannswörth, links zur Schwechat"
+ },
+ {
+  "osm_id": null,
+  "name": "Kuchelauer Hafen",
+  "bezirk": "Wien",
+  "status": "offen",
+  "fischarten": [
+   "aalrutte",
+   "flussbarsch",
+   "brachse",
+   "hecht",
+   "karpfen",
+   "laube",
+   "regenbogenforelle",
+   "rotauge",
+   "rotfeder",
+   "rapfen",
+   "schleie",
+   "wels",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte",
+    "euro": 211
+   },
+   {
+    "art": "Tageskarte Mitglieder",
+    "euro": 36
+   },
+   {
+    "art": "Tageskarte Gäste",
+    "euro": 48
+   }
+  ],
+  "kartenverkauf": "VÖAFV-Sekretariat, Lenaugasse 14, 1080 Wien; laut Revierseite auch extern online",
+  "bewirtschafter": "VÖAFV-Fischereiverein Heiligenstadt",
+  "abschnitt": "Donau rechtes Ufer Strom-km 1936,3 bis 1935,3 samt Hafen",
+  "hinweis": "Tageskarten 1. Mai bis 30. September. Gewässer in der Kandidatenliste nicht eindeutig gefunden; Quelle nennt keine Koordinaten.",
+  "beschreibung": "",
+  "url": "https://www.fischundwasser.at/reviere/kuchelauer-hafen/",
+  "quelle": "fischundwasser.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Donaurevier und Hafen im Norden von Wien"
+ },
+ {
+  "osm_id": null,
+  "name": "Haslauer Arm",
+  "bezirk": "Bruck an der Leitha",
+  "status": "offen",
+  "fischarten": [
+   "barbe",
+   "flussbarsch",
+   "brachse",
+   "hecht",
+   "karpfen",
+   "laube",
+   "nase",
+   "rotauge",
+   "rapfen",
+   "schleie",
+   "wels",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte",
+    "euro": 350
+   }
+  ],
+  "kartenverkauf": "VÖAFV-Sekretariat, Lenaugasse 14, 1080 Wien",
+  "bewirtschafter": "VÖAFV-Fischereiverein Haslau-Maria Ellend",
+  "abschnitt": "Donau rechtes Ufer und Haslauer Arm, Steintraverse bis Ladisgraben",
+  "hinweis": "Gewässer in der Kandidatenliste nicht eindeutig gefunden; Quelle nennt keine Koordinaten.",
+  "beschreibung": "",
+  "url": "https://www.fischundwasser.at/reviere/donau-haslau-und-haslauer-arm/",
+  "quelle": "fischundwasser.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Nationalpark Donau-Auen bei Haslau"
+ },
+ {
+  "osm_id": null,
+  "name": "Alte Fischa (Haslau)",
+  "bezirk": "Bruck an der Leitha",
+  "status": "offen",
+  "fischarten": [
+   "barbe",
+   "flussbarsch",
+   "brachse",
+   "hecht",
+   "karpfen",
+   "laube",
+   "nase",
+   "rotauge",
+   "rapfen",
+   "schleie",
+   "wels",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte",
+    "euro": 350
+   }
+  ],
+  "kartenverkauf": "VÖAFV-Sekretariat, Lenaugasse 14, 1080 Wien",
+  "bewirtschafter": "VÖAFV-Fischereiverein Haslau-Maria Ellend",
+  "abschnitt": "Alte Fischa von der Steintraverse bis zur Maria Ellender Traverse samt landseitigem Arm",
+  "hinweis": "Fischerei in der Alten Fischa nur von der Zille. Gewässer in der Kandidatenliste nicht eindeutig gefunden; Quelle nennt keine Koordinaten.",
+  "beschreibung": "",
+  "url": "https://www.fischundwasser.at/reviere/alte-fischa-und-donau/",
+  "quelle": "fischundwasser.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Nationalpark Donau-Auen bei Maria Ellend"
+ },
+ {
+  "osm_id": null,
+  "name": "Seekanäle Hundsdorf",
+  "bezirk": "Zell am See",
+  "status": "offen",
+  "fischarten": [
+   "aal",
+   "aitel",
+   "barbe",
+   "flussbarsch",
+   "brachse",
+   "karpfen",
+   "wels",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte",
+    "euro": 235
+   },
+   {
+    "art": "Tageskarte Mitglieder",
+    "euro": 36
+   },
+   {
+    "art": "Tageskarte Gäste",
+    "euro": 48
+   }
+  ],
+  "kartenverkauf": "VÖAFV-Sekretariat, Lenaugasse 14, 1080 Wien",
+  "bewirtschafter": "VÖAFV-Fischereiverein Bruck an der Glocknerstraße",
+  "abschnitt": "Ab Pumpstation Bruck Richtung Zeller See, ca. 3 km",
+  "hinweis": "Tageskarten 1. März bis 30. November. Gewässer in der Kandidatenliste nicht eindeutig gefunden; Quelle nennt keine Koordinaten.",
+  "beschreibung": "",
+  "url": "https://www.fischundwasser.at/reviere/seekanaele-kg-hundsdorf/",
+  "quelle": "fischundwasser.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Seekanäle in der KG Hundsdorf, Bruck an der Glocknerstraße"
+ },
+ {
+  "osm_id": "w78542876",
+  "name": "Mur",
+  "bezirk": "Leoben",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "Arbeiter-Fischereiverein Leoben",
+  "abschnitt": "Revier I und II: linkes/rechtes Murufer ab Hautzenbacherl/Gösserbichl über Proleberbach bis unterhalb der Dionysenwehr (Bezirksgrenze)",
+  "hinweis": "Vereinsseite nennt die Reviergrenzen, aber keine Fischarten und keine Karten für die Mur. Seite ist alt.",
+  "beschreibung": "",
+  "url": "http://www.fischereiverein-leoben.com/revier/revier-i-mur/",
+  "quelle": "fischereiverein-leoben.com",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Mur in Leoben, Grenzen an Proleberbach und Brandgrabenbach"
+ },
+ {
+  "osm_id": null,
+  "name": "Vereinsteich AFV Leoben",
+  "bezirk": "Leoben",
+  "status": "offen",
+  "fischarten": [
+   "karpfen",
+   "zander",
+   "graskarpfen",
+   "silberkarpfen",
+   "schleie",
+   "aitel",
+   "karausche",
+   "hecht",
+   "rotauge",
+   "rotfeder",
+   "flussbarsch"
+  ],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "Arbeiter-Fischereiverein Leoben",
+  "abschnitt": "",
+  "hinweis": "Lage des Teichs nicht angegeben; keine Preise.",
+  "beschreibung": "",
+  "url": "http://www.fischereiverein-leoben.com/revier/teich/",
+  "quelle": "fischereiverein-leoben.com",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Vereinsteich des AFV Leoben, ohne Ortsangabe"
+ },
+ {
+  "osm_id": null,
+  "name": "Alte Mur (Revier III)",
+  "bezirk": "Leoben",
+  "status": "offen",
+  "fischarten": [
+   "karpfen",
+   "graskarpfen",
+   "silberkarpfen",
+   "schleie",
+   "aitel",
+   "karausche",
+   "hecht",
+   "rotauge",
+   "rotfeder",
+   "flussbarsch"
+  ],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "Arbeiter-Fischereiverein Leoben, geteilt mit AFV Bruck/Mur",
+  "abschnitt": "",
+  "hinweis": "Altarm, vom Kohlbrandbach durchflossen; in der Kandidatenliste nicht gefunden, keine Preise.",
+  "beschreibung": "",
+  "url": "http://www.fischereiverein-leoben.com/revier/revier-iii-alte-mur/",
+  "quelle": "fischereiverein-leoben.com",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Altarm der Mur im Raum Leoben/Bruck"
+ },
+ {
+  "osm_id": "w30367082",
+  "name": "Blickner Teich",
+  "bezirk": "Murtal",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 30
+   }
+  ],
+  "kartenverkauf": "Arbeiter Fischerei Verein Knittelfeld (Ausgabestelle laut Vereinsseite)",
+  "bewirtschafter": "Arbeiter Fischerei Verein Knittelfeld",
+  "abschnitt": "",
+  "hinweis": "Keine Fischarten genannt.",
+  "beschreibung": "",
+  "url": "https://afv-knittelfeld.at/teichanlagen/",
+  "quelle": "afv-knittelfeld.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Teichanlagen-Seite des AFV Knittelfeld: Tageskarten Blicknerteich"
+ },
+ {
+  "osm_id": null,
+  "name": "Teich Kendl",
+  "bezirk": "Melk",
+  "status": "offen",
+  "fischarten": [
+   "hecht",
+   "zander",
+   "schleie",
+   "karpfen",
+   "seeforelle",
+   "sterlet"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte Teich (inkl. Mitgliedsbeitrag und Kaution)",
+    "euro": 190
+   }
+  ],
+  "kartenverkauf": "Fischereiverein Ybbs",
+  "bewirtschafter": "VÖAFV-Fischereiverein Ybbs/Donau",
+  "abschnitt": "",
+  "hinweis": "Arten aus den Fangbeschränkungen des Vereins abgeleitet; nennt außerdem nicht näher bestimmte Forellen und Maränen. Für 2027 laut Verein keine Tageskarten. Teich in der Kandidatenliste nicht eindeutig gefunden.",
+  "beschreibung": "",
+  "url": "http://www.fischereiverein-ybbs.at/lizenzen",
+  "quelle": "fischereiverein-ybbs.at",
+  "stand": "2027",
+  "beleg_ort": "Vereinsteich des Fischereivereins Ybbs"
+ },
+ {
+  "osm_id": null,
+  "name": "Praxmarsee",
+  "bezirk": "Innsbruck-Land",
+  "status": "offen",
+  "fischarten": [
+   "bachforelle",
+   "regenbogenforelle"
+  ],
+  "preise": [],
+  "kartenverkauf": "keine Tageskarten",
+  "bewirtschafter": "Fischereiverein Tyrol",
+  "abschnitt": "",
+  "hinweis": "Nur für Vereinsmitglieder. Genannt werden auch Saiblinge (Art nicht bestimmt). Teich nicht in der Kandidatenliste.",
+  "beschreibung": "",
+  "url": "https://www.fischereiverein-tyrol.at/unsere-gew%C3%A4sser/praxmarsee/",
+  "quelle": "fischereiverein-tyrol.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Praxmar in Lüsens, St. Sigmund im Sellrain"
+ },
+ {
+  "osm_id": null,
+  "name": "Melmerteich",
+  "bezirk": "Innsbruck-Land",
+  "status": "offen",
+  "fischarten": [
+   "bachforelle"
+  ],
+  "preise": [],
+  "kartenverkauf": "keine Tageskarten",
+  "bewirtschafter": "Fischereiverein Tyrol",
+  "abschnitt": "",
+  "hinweis": "Nur für Vereinsmitglieder. Genannt werden auch Saiblinge (Art nicht bestimmt). Teich nicht in der Kandidatenliste.",
+  "beschreibung": "",
+  "url": "https://www.fischereiverein-tyrol.at/unsere-gew%C3%A4sser/melmerteich/",
+  "quelle": "fischereiverein-tyrol.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Gegenüber dem Praxmarsee in Lüsens"
  }
 ]

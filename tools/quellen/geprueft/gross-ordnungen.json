@@ -1,0 +1,647 @@
+[
+ {
+  "osm_id": "w28097135",
+  "name": "Großer Annateich",
+  "bezirk": "Graz-Umgebung",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "graskarpfen",
+   "zander",
+   "hecht",
+   "wels",
+   "silberkarpfen",
+   "schleie",
+   "flussbarsch",
+   "rapfen",
+   "rotfeder",
+   "rotauge"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte Erwachsene (2 Ruten)",
+    "euro": 25
+   },
+   {
+    "art": "Tageskarte Raubfisch",
+    "euro": 35
+   },
+   {
+    "art": "24-Stunden-Karte",
+    "euro": 40
+   },
+   {
+    "art": "48 Stunden",
+    "euro": 65
+   },
+   {
+    "art": "72 Stunden",
+    "euro": 90
+   },
+   {
+    "art": "Tageskarte Jugend",
+    "euro": 15
+   },
+   {
+    "art": "Jahreskarte Erwachsene (Mitgliedsbeitrag)",
+    "euro": 280
+   }
+  ],
+  "kartenverkauf": "Teichdienst vor Ort (Wochenende, Feiertag); werktags Anmeldung über das Kontaktformular auf reinerfischerrunde.at",
+  "bewirtschafter": "Verein Reiner Fischerrunde",
+  "abschnitt": "",
+  "hinweis": "Außerdem Forellen (Art nicht genannt). Tagespreise laut Seite gültig seit 2023, Jahreskarten seit 2025. Amtliche Jahresfischerkarte nötig.",
+  "beschreibung": "Rund 5,5 ha großer Vereinsteich (Reinerteich) bei Rein mit Karpfen- und Welsbestand.",
+  "url": "https://www.reinerfischerrunde.at/informationen/preise/",
+  "quelle": "reinerfischerrunde.at",
+  "stand": "2026",
+  "beleg_ort": "Anfahrtsseite: der ca. 5,5 ha große Reinerteich (Großer Annateich) nordwestlich von Graz an der L316 Richtung Schirning; passt zu Gratwein-Straßengel."
+ },
+ {
+  "osm_id": null,
+  "name": "Brettl Teiche (Hauptteich)",
+  "bezirk": "Scheibbs",
+  "status": "offen",
+  "fischarten": [
+   "karpfen",
+   "schleie",
+   "aalrutte",
+   "flussbarsch",
+   "hecht",
+   "wels",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 40
+   },
+   {
+    "art": "Tageskarte Jugend",
+    "euro": 20
+   },
+   {
+    "art": "Jahreskarte",
+    "euro": 300
+   },
+   {
+    "art": "Jahreskarte Jugend",
+    "euro": 150
+   }
+  ],
+  "kartenverkauf": "",
+  "bewirtschafter": "Brettl Teiche",
+  "abschnitt": "",
+  "hinweis": "Teich nicht in der OSM-Liste, Quelle nennt keine Koordinaten.",
+  "beschreibung": "",
+  "url": "https://www.brettl-teiche.at/fischen/",
+  "quelle": "brettl-teiche.at",
+  "stand": "2026",
+  "beleg_ort": "3292 Gaming, Altenreith"
+ },
+ {
+  "osm_id": null,
+  "name": "Weyrerteich",
+  "bezirk": "",
+  "status": "offen",
+  "fischarten": [
+   "bachforelle",
+   "bachsaibling",
+   "brachse",
+   "hecht",
+   "karpfen",
+   "regenbogenforelle",
+   "zander",
+   "graskarpfen",
+   "silberkarpfen",
+   "schleie"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte (2027)",
+    "euro": 40
+   },
+   {
+    "art": "Wochenkarte (2027)",
+    "euro": 180
+   },
+   {
+    "art": "Jahreskarte (2027)",
+    "euro": 550
+   }
+  ],
+  "kartenverkauf": "",
+  "bewirtschafter": "Fischerfreunde Weyrerteich",
+  "abschnitt": "",
+  "hinweis": "Teich im Waldviertel; Lage/Gemeinde auf der Seite nicht genannt, OSM-Zuordnung offen.",
+  "beschreibung": "",
+  "url": "https://www.weyrerteich.at/angellizenzen.html",
+  "quelle": "weyrerteich.at",
+  "stand": "2027",
+  "beleg_ort": ""
+ },
+ {
+  "osm_id": null,
+  "name": "Mongo-Teich",
+  "bezirk": "Braunau am Inn",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "Mongo-Teich, Gundholling (Gemeinde Mining)",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Nicht in der OSM-Liste; Koordinaten nicht genannt. Preise und Arten auf Unterseiten.",
+  "beschreibung": "",
+  "url": "https://www.mongo-teich.at/",
+  "quelle": "mongo-teich.at",
+  "stand": "2027",
+  "beleg_ort": ""
+ },
+ {
+  "osm_id": null,
+  "name": "Dreibirkenteich",
+  "bezirk": "Gänserndorf",
+  "status": "offen",
+  "fischarten": [
+   "karpfen",
+   "schleie",
+   "hecht",
+   "zander",
+   "wels",
+   "regenbogenforelle"
+  ],
+  "preise": [
+   {
+    "art": "Jahreslizenz",
+    "euro": 411
+   },
+   {
+    "art": "Jahreslizenz Jugend",
+    "euro": 190
+   }
+  ],
+  "kartenverkauf": "",
+  "bewirtschafter": "Fischereiverein Dreibirkenteich (VÖAFV)",
+  "abschnitt": "",
+  "hinweis": "Teich in Deutsch-Wagram, nicht in der OSM-Liste gefunden. Fischereiordnung 2026 als PDF gelesen.",
+  "beschreibung": "",
+  "url": "http://www.dreibirkenteich.at/",
+  "quelle": "dreibirkenteich.at",
+  "stand": "2026",
+  "beleg_ort": "Wolkersdorferstraße, 2232 Deutsch-Wagram"
+ },
+ {
+  "osm_id": "w178201091",
+  "name": "Erlenteiche",
+  "bezirk": "Graz",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "graskarpfen",
+   "schleie",
+   "rotauge",
+   "flussbarsch",
+   "hecht",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte Karpfen (2 Ruten)",
+    "euro": 18
+   },
+   {
+    "art": "Tageskarte Karpfen Kinder 9–14",
+    "euro": 12
+   },
+   {
+    "art": "Tageskarte Raubfisch (1 Rute)",
+    "euro": 23
+   },
+   {
+    "art": "Tageskarte Forelle",
+    "euro": 12
+   }
+  ],
+  "kartenverkauf": "Erlenteiche Graz (erlenteiche.at)",
+  "bewirtschafter": "Erlenteiche",
+  "abschnitt": "",
+  "hinweis": "Karpfen und Raubfisch nur Sa/So, Catch & Release; Forellen saisonal am kleinen Teich (Art nicht genannt).",
+  "beschreibung": "Angelanlage in Graz mit einem großen und einem kleinen Teich und Tageskarten.",
+  "url": "https://www.erlenteiche.at/",
+  "quelle": "erlenteiche.at",
+  "stand": "2026",
+  "beleg_ort": "Die Seite nennt die Erlenteiche in Graz."
+ },
+ {
+  "osm_id": null,
+  "name": "Teich Gänseweide",
+  "bezirk": "Gänserndorf",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Tageskarte (Nichtmitglieder)",
+    "euro": 25
+   },
+   {
+    "art": "Tageskarte (Mitglieder)",
+    "euro": 18
+   }
+  ],
+  "kartenverkauf": "Vereinslokal Fischereiverein Marchegg, Bahnstraße 51a, 2294 Marchegg",
+  "bewirtschafter": "Fischereiverein Marchegg",
+  "abschnitt": "",
+  "hinweis": "Karpfenteich, ca. 0,5–0,7 ha; in der OSM-Liste nicht sicher zuzuordnen.",
+  "beschreibung": "",
+  "url": "https://fvmarchegg.eu/index.php/lizenzen/tageskarten-2027",
+  "quelle": "fvmarchegg.eu",
+  "stand": "2027",
+  "beleg_ort": "Vereinsteich des FV Marchegg"
+ },
+ {
+  "osm_id": "w30321468",
+  "name": "Rußbach",
+  "bezirk": "Gänserndorf",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "zander",
+   "wels",
+   "barbe",
+   "hecht"
+  ],
+  "preise": [],
+  "kartenverkauf": "Lizenzanmeldung beim Ersten Marchfelder Fischereiverein (1-mfv.at/anmeldung)",
+  "bewirtschafter": "Erster Marchfelder Fischereiverein",
+  "abschnitt": "ca. 21 km von Leopoldsdorf im Marchfeld bis kurz vor die Mündung in die Donau",
+  "hinweis": "Außerdem Weißfische und Donaufischarten. Keine öffentlichen Preise gefunden.",
+  "beschreibung": "Naturbelassenes Vereinsrevier im Marchfeld, Angeln rund um die Uhr erlaubt.",
+  "url": "https://1-mfv.at/russbach/",
+  "quelle": "1-mfv.at",
+  "stand": "2026",
+  "beleg_ort": "Revier Russbach von Leopoldsdorf im Marchfeld bis kurz vor die Donaumündung; passt zum Marchfeld-Lauf."
+ },
+ {
+  "osm_id": null,
+  "name": "Breitenleer-Teich",
+  "bezirk": "Wien",
+  "status": "offen",
+  "fischarten": [
+   "karpfen",
+   "wels",
+   "hecht",
+   "brachse",
+   "karausche"
+  ],
+  "preise": [],
+  "kartenverkauf": "Lizenzanmeldung beim Ersten Marchfelder Fischereiverein (1-mfv.at/anmeldung)",
+  "bewirtschafter": "Erster Marchfelder Fischereiverein",
+  "abschnitt": "",
+  "hinweis": "Gewässer in der OSM-Liste nicht sicher gefunden; Lage von Hand zuordnen.",
+  "beschreibung": "",
+  "url": "https://1-mfv.at/breitenleer-teich/",
+  "quelle": "1-mfv.at",
+  "stand": "2026",
+  "beleg_ort": "1220 Wien, Breitenleer Straße Richtung Raasdorf, ca. 10,5 ha"
+ },
+ {
+  "osm_id": null,
+  "name": "Teiläcker-Teich",
+  "bezirk": "Wien",
+  "status": "offen",
+  "fischarten": [
+   "karpfen",
+   "wels",
+   "hecht",
+   "brachse",
+   "karausche"
+  ],
+  "preise": [],
+  "kartenverkauf": "Lizenzanmeldung beim Ersten Marchfelder Fischereiverein (1-mfv.at/anmeldung)",
+  "bewirtschafter": "Erster Marchfelder Fischereiverein",
+  "abschnitt": "",
+  "hinweis": "Gewässer in der OSM-Liste nicht sicher gefunden; Lage von Hand zuordnen.",
+  "beschreibung": "",
+  "url": "https://1-mfv.at/teilaecker-teich/",
+  "quelle": "1-mfv.at",
+  "stand": "2026",
+  "beleg_ort": "1220 Wien, Teiläckergasse, ca. 4,5 ha"
+ },
+ {
+  "osm_id": null,
+  "name": "Baumgartner Teich",
+  "bezirk": "Gänserndorf",
+  "status": "offen",
+  "fischarten": [
+   "karpfen",
+   "wels",
+   "hecht"
+  ],
+  "preise": [],
+  "kartenverkauf": "Lizenzanmeldung beim Ersten Marchfelder Fischereiverein (1-mfv.at/anmeldung)",
+  "bewirtschafter": "Erster Marchfelder Fischereiverein",
+  "abschnitt": "",
+  "hinweis": "Gewässer in der OSM-Liste nicht sicher gefunden; Lage von Hand zuordnen.",
+  "beschreibung": "",
+  "url": "https://1-mfv.at/baumgartner-teich/",
+  "quelle": "1-mfv.at",
+  "stand": "2026",
+  "beleg_ort": "an der B49 vor Baumgarten an der March"
+ },
+ {
+  "osm_id": null,
+  "name": "Scheibl (Schotterteich)",
+  "bezirk": "Gänserndorf",
+  "status": "offen",
+  "fischarten": [
+   "karpfen",
+   "hecht",
+   "wels"
+  ],
+  "preise": [],
+  "kartenverkauf": "Lizenzanmeldung beim Ersten Marchfelder Fischereiverein (1-mfv.at/anmeldung)",
+  "bewirtschafter": "Erster Marchfelder Fischereiverein",
+  "abschnitt": "",
+  "hinweis": "Gewässer in der OSM-Liste nicht sicher gefunden; Lage von Hand zuordnen.",
+  "beschreibung": "",
+  "url": "https://1-mfv.at/scheibl/",
+  "quelle": "1-mfv.at",
+  "stand": "2026",
+  "beleg_ort": "zwischen Orth an der Donau und Breitstetten, ca. 2,5 ha"
+ },
+ {
+  "osm_id": null,
+  "name": "Witzelsdorfer Arm",
+  "bezirk": "Gänserndorf",
+  "status": "offen",
+  "fischarten": [
+   "karpfen",
+   "wels",
+   "hecht",
+   "zander",
+   "brachse",
+   "karausche"
+  ],
+  "preise": [],
+  "kartenverkauf": "Lizenzanmeldung beim Ersten Marchfelder Fischereiverein (1-mfv.at/anmeldung)",
+  "bewirtschafter": "Erster Marchfelder Fischereiverein",
+  "abschnitt": "",
+  "hinweis": "Gewässer in der OSM-Liste nicht sicher gefunden; Lage von Hand zuordnen.",
+  "beschreibung": "",
+  "url": "https://1-mfv.at/witzelsdorfer-arm/",
+  "quelle": "1-mfv.at",
+  "stand": "2026",
+  "beleg_ort": "Altarm zwischen Eckartsau und Witzelsdorf"
+ },
+ {
+  "osm_id": null,
+  "name": "Fischteich Altpölla",
+  "bezirk": "Zwettl",
+  "status": "offen",
+  "fischarten": [
+   "karpfen",
+   "zander",
+   "schleie"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 21
+   },
+   {
+    "art": "3-Tageskarte",
+    "euro": 55
+   },
+   {
+    "art": "Saisonkarte",
+    "euro": 210
+   }
+  ],
+  "kartenverkauf": "Gemeindeamt Pölla",
+  "bewirtschafter": "Marktgemeinde Pölla",
+  "abschnitt": "",
+  "hinweis": "OSM-Teich nicht eindeutig (mehrere Teiche in Pölla).",
+  "beschreibung": "",
+  "url": "https://www.poella.at/Fischteich_Altpoella",
+  "quelle": "poella.at",
+  "stand": "2026",
+  "beleg_ort": "3593 Altpölla"
+ },
+ {
+  "osm_id": "w620407793",
+  "name": "Schwarzbach",
+  "bezirk": "Deutschlandsberg",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "bachsaibling",
+   "regenbogenforelle"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte (gesamtes Bachsystem)",
+    "euro": 25
+   }
+  ],
+  "kartenverkauf": "Alpengasthof Strutz, Wielfresen (vormittags, bar)",
+  "bewirtschafter": "Alpengasthof Strutz",
+  "abschnitt": "Teil des rund 22 km langen Bachsystems am Fuße der Koralpe",
+  "hinweis": "Saison 15. März bis 15. September, bis zu drei Forellen; gültige Fischerkarte nötig. Von zwei Schwarzbächen bei Wies wurde der an der Koralpe gewählt.",
+  "beschreibung": "Forellenbach am Fuße der Koralpe, mit derselben Tageskarte wie Weiße Sulm befischbar.",
+  "url": "https://alpengasthof-strutz.at/content/62/42/fischen",
+  "quelle": "alpengasthof-strutz.at",
+  "stand": "2026",
+  "beleg_ort": "Alpengasthof Strutz, Sulmtal/Koralpe: Weiße Sulm, Schwarzbach, Messnitzbach, Fürbassbach."
+ },
+ {
+  "osm_id": "w1177236935",
+  "name": "Mahlbach",
+  "bezirk": "Hermagor",
+  "status": "geprueft",
+  "fischarten": [
+   "regenbogenforelle",
+   "bachforelle",
+   "aesche",
+   "bachsaibling",
+   "seesaibling",
+   "seeforelle"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 12.5
+   }
+  ],
+  "kartenverkauf": "Tourismusinformation Kötschach-Mauthen",
+  "bewirtschafter": "Marktgemeinde Kötschach-Mauthen",
+  "abschnitt": "vom Unterwasserkanal des E-Werks Hasslacher bis zur Mündung in die Gail",
+  "hinweis": "Nur Fliege ohne Widerhaken, derzeit keine Fischentnahme. Artenliste gilt für das gesamte Gemeindefischwasser. Zusätzlich Kärntner Fischerkarte oder Gastkarte.",
+  "beschreibung": "Teil des Gemeindefischwassers Kötschach-Mauthen, gemeinsam mit einem Gail-Abschnitt.",
+  "url": "https://www.koemau.com/de/Summer-World/Outdoor-Specials/Naturerlebnis/Fischen",
+  "quelle": "koemau.com",
+  "stand": "2026",
+  "beleg_ort": "Fischwasser der Marktgemeinde Kötschach-Mauthen."
+ },
+ {
+  "osm_id": "w530108538",
+  "name": "Müllnerbach",
+  "bezirk": "Hermagor",
+  "status": "geprueft",
+  "fischarten": [
+   "regenbogenforelle",
+   "bachforelle",
+   "aesche",
+   "bachsaibling",
+   "seesaibling",
+   "seeforelle"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 12.5
+   }
+  ],
+  "kartenverkauf": "Tourismusinformation Kötschach-Mauthen",
+  "bewirtschafter": "Marktgemeinde Kötschach-Mauthen",
+  "abschnitt": "vom Ursprung bis zur Mündung in den Mahlbach",
+  "hinweis": "Nur Fliege ohne Widerhaken, derzeit keine Fischentnahme. Artenliste gilt für das gesamte Gemeindefischwasser. Zusätzlich Kärntner Fischerkarte oder Gastkarte.",
+  "beschreibung": "Teil des Gemeindefischwassers Kötschach-Mauthen, gemeinsam mit einem Gail-Abschnitt.",
+  "url": "https://www.koemau.com/de/Summer-World/Outdoor-Specials/Naturerlebnis/Fischen",
+  "quelle": "koemau.com",
+  "stand": "2026",
+  "beleg_ort": "Fischwasser der Marktgemeinde Kötschach-Mauthen."
+ },
+ {
+  "osm_id": "w30533646",
+  "name": "Untertalbach",
+  "bezirk": "Liezen",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "regenbogenforelle",
+   "bachsaibling"
+  ],
+  "preise": [],
+  "kartenverkauf": "Gasthof/Hotel Tetter, Untertalerstraße 24, Rohrmoos (Schladming)",
+  "bewirtschafter": "",
+  "abschnitt": "Fliegenstrecke ab Stallfeldbrücke beim Hotel Tetter (Angaben 4 bzw. 7 km)",
+  "hinweis": "Nur Fliege mit Schonhaken, keine Entnahme laut Tourismusseite. Steirische Fischer- oder Gastkarte nötig. Kein verlässlicher Preis gelesen.",
+  "beschreibung": "Fliegenfischerstrecke im Untertal bei Rohrmoos.",
+  "url": "https://www.huettendorf-schladming.com/sommer/fischen-angeln-schladming.html",
+  "quelle": "huettendorf-schladming.com",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Untertalbach in Rohrmoos bei Schladming."
+ },
+ {
+  "osm_id": "r1020789",
+  "name": "Pionierteich",
+  "bezirk": "Wiener Neustadt",
+  "status": "geprueft",
+  "fischarten": [
+   "hecht",
+   "zander",
+   "wels",
+   "graskarpfen"
+  ],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "HSV Angeln & Casting (hsv-angeln.at)",
+  "abschnitt": "",
+  "hinweis": "Keine öffentlichen Preise oder Gastkarten gefunden. Fischen ab April bis zur geschlossenen Eisdecke, ohne lebenden Köderfisch.",
+  "beschreibung": "Über 150 Jahre alter Teich mit Insel im Akademiepark.",
+  "url": "https://hsv-angeln.at/gewasser/pionierteich/",
+  "quelle": "hsv-angeln.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Akademiepark der Theresianischen Militärakademie in Wiener Neustadt."
+ },
+ {
+  "osm_id": null,
+  "name": "Zeiringer Teich",
+  "bezirk": "Liezen",
+  "status": "offen",
+  "fischarten": [
+   "karpfen",
+   "graskarpfen",
+   "hecht",
+   "zander",
+   "wels"
+  ],
+  "preise": [
+   {
+    "art": "Jahreslizenz Teich 1 (mit Hofer Lohe)",
+    "euro": 340
+   }
+  ],
+  "kartenverkauf": "",
+  "bewirtschafter": "Fischereiverein Irdning",
+  "abschnitt": "",
+  "hinweis": "Nicht in der OSM-Liste gefunden.",
+  "beschreibung": "",
+  "url": "https://fischereiverein-irdning.at/reviere/zeiringer-teich-stainach.html",
+  "quelle": "fischereiverein-irdning.at",
+  "stand": "2026",
+  "beleg_ort": "an der B320 bei Stainach"
+ },
+ {
+  "osm_id": null,
+  "name": "Hofer Lohe",
+  "bezirk": "Liezen",
+  "status": "offen",
+  "fischarten": [
+   "karpfen",
+   "hecht"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 25
+   },
+   {
+    "art": "Tageskarte Jugend",
+    "euro": 18
+   }
+  ],
+  "kartenverkauf": "Shell-Tankstelle Trautenfels",
+  "bewirtschafter": "Fischereiverein Irdning",
+  "abschnitt": "",
+  "hinweis": "Altarm der Enns, ca. 2 ha; nicht in der OSM-Liste gefunden.",
+  "beschreibung": "",
+  "url": "https://fischereiverein-irdning.at/reviere/hofer-lohe-puergg-trautenfels.html",
+  "quelle": "fischereiverein-irdning.at",
+  "stand": "2026",
+  "beleg_ort": "Trautenfels"
+ },
+ {
+  "osm_id": null,
+  "name": "Teich 34",
+  "bezirk": "Tulln",
+  "status": "offen",
+  "fischarten": [
+   "brachse",
+   "rotfeder",
+   "karpfen",
+   "hecht",
+   "wels",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Jahreslizenz 2027",
+    "euro": 560
+   },
+   {
+    "art": "Jahreslizenz 2027 Jugend",
+    "euro": 330
+   }
+  ],
+  "kartenverkauf": "",
+  "bewirtschafter": "Klosterneuburger Fischereiverein (fisch-klbg.at)",
+  "abschnitt": "",
+  "hinweis": "Nicht sicher einem OSM-Teich zugeordnet; Arten laut Seite für das gesamte Vereinsrevier.",
+  "beschreibung": "",
+  "url": "https://www.fisch-klbg.at/2026/12/09/kartenausgabe-2027/",
+  "quelle": "fisch-klbg.at",
+  "stand": "2027",
+  "beleg_ort": "Klosterneuburg, Zufahrt über die Rollfährenstraße"
+ }
+]

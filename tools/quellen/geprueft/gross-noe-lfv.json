@@ -104,44 +104,6 @@
   "beleg_ort": "Verein: Pfeiler Lacke und Offiziers Lacke im Revier Rothenhof, Donau-km 2004,5–2001 in Krems; Fischbesatz laut /reviere-lizenzen/, Tageskarten laut /reviere-lizenzen/tageskarten/"
  },
  {
-  "osm_id": "w92783215",
-  "name": "Schönbühler Altarm",
-  "bezirk": "Melk",
-  "status": "geprueft",
-  "fischarten": [
-   "zander",
-   "hecht",
-   "wels",
-   "barbe",
-   "nase",
-   "karpfen",
-   "huchen"
-  ],
-  "preise": [
-   {
-    "art": "Tageskarte Mitglieder 2026",
-    "euro": 30
-   },
-   {
-    "art": "Tageskarte Nichtmitglieder 2026",
-    "euro": 45
-   },
-   {
-    "art": "Jahreslizenz 2026",
-    "euro": 400
-   }
-  ],
-  "kartenverkauf": "MONSTER-FISH Fishing Store, St. Pölten (Tageskarten); Jahreskarten im ÖFG-Sekretariat",
-  "bewirtschafter": "Österreichische Fischereigesellschaft, gegr. 1880",
-  "abschnitt": "Revier Donau Schönbühel",
-  "hinweis": "Fischarten gelten laut Seite für das ganze Revier samt Altarm. Preise laut ÖFG-Preisliste 2026. Tageskarten im Regelfall 1. Juni bis 30. September. Amtliche NÖ Fischerkarte nötig.",
-  "beschreibung": "Ganzjährig durchströmter Donau-Altarm im ÖFG-Revier bei Schloss Schönbühel.",
-  "url": "https://www.oefg1880.at/reviere/raub-und-friedfischreviere/donau-schoenbuehel/",
-  "quelle": "oefg1880.at",
-  "stand": "2026",
-  "beleg_ort": "ÖFG: Revier beim Schloss Schönbühel samt mächtigem Altarm (OSM: Schönbühel-Aggsbach)"
- },
- {
   "osm_id": "w92783205",
   "name": "Donauarm",
   "bezirk": "Melk",
@@ -180,36 +142,6 @@
   "beleg_ort": "ÖFG Revier Donau Schönbühel nennt einen Altarm"
  },
  {
-  "osm_id": "w72477154",
-  "name": "Stausee Wienerbruck",
-  "bezirk": "Lilienfeld",
-  "status": "offen",
-  "fischarten": [],
-  "preise": [
-   {
-    "art": "Tageskarte Mitglieder 2026",
-    "euro": 75
-   },
-   {
-    "art": "Tageskarte Nichtmitglieder 2026",
-    "euro": 95
-   },
-   {
-    "art": "Jahreslizenz 2026",
-    "euro": 530
-   }
-  ],
-  "kartenverkauf": "Naturparkzentrum Ötscher-Basis, Wienerbruck; Klejch Fly Fishing, Wien",
-  "bewirtschafter": "Österreichische Fischereigesellschaft, gegr. 1880",
-  "abschnitt": "",
-  "hinweis": "Nur Fliegenfischen. Die gelesene Revierseite nennt keine Fischarten, daher offen. Tageskarten 16. März bis 15. September.",
-  "beschreibung": "",
-  "url": "https://www.oefg1880.at/reviere/salmoniden-reviere/stausee-wienerbruck-lassingbach/",
-  "quelle": "oefg1880.at",
-  "stand": "2026",
-  "beleg_ort": "ÖFG: ca. 10 ha großer Stausee Wienerbruck am Lassingbach, an der Mariazellerbahn"
- },
- {
   "osm_id": null,
   "name": "Mühlteich Reingers (ÖFG)",
   "bezirk": "Gmünd",
@@ -234,68 +166,6 @@
   "hinweis": "10 ha laut ÖFG. In OSM nicht eindeutig zuordenbar (Müllerteich 8,7 ha in Reingers ist nicht namensgleich).",
   "beschreibung": "",
   "url": "https://www.oefg1880.at/reviere/raub-und-friedfischreviere/teiche-waldviertel/",
-  "quelle": "oefg1880.at",
-  "stand": "2026",
-  "beleg_ort": "ÖFG-Revierseite"
- },
- {
-  "osm_id": null,
-  "name": "Stadlteich Reingers (ÖFG)",
-  "bezirk": "Gmünd",
-  "status": "offen",
-  "fischarten": [
-   "karpfen",
-   "zander"
-  ],
-  "preise": [
-   {
-    "art": "Tageskarte Mitglieder 2026",
-    "euro": 35
-   },
-   {
-    "art": "Tageskarte Nichtmitglieder 2026",
-    "euro": 40
-   },
-   {
-    "art": "Jahreslizenz 2026",
-    "euro": 400
-   }
-  ],
-  "kartenverkauf": "",
-  "bewirtschafter": "Österreichische Fischereigesellschaft, gegr. 1880",
-  "abschnitt": "",
-  "hinweis": "1,8 ha laut ÖFG; kein namensgleicher OSM-Eintrag (Sagteich 1,6 ha nicht belegt). Tageskarten im Gasthof Uitz, Reingers.",
-  "beschreibung": "",
-  "url": "https://www.oefg1880.at/reviere/raub-und-friedfischreviere/teiche-waldviertel/",
-  "quelle": "oefg1880.at",
-  "stand": "2026",
-  "beleg_ort": "ÖFG-Revierseite"
- },
- {
-  "osm_id": null,
-  "name": "Teich Neustift (ÖFG)",
-  "bezirk": "Tulln",
-  "status": "offen",
-  "fischarten": [
-   "hecht",
-   "karpfen"
-  ],
-  "preise": [
-   {
-    "art": "Gasttageskarte 2026",
-    "euro": 57
-   },
-   {
-    "art": "Jahreslizenz 2026",
-    "euro": 860
-   }
-  ],
-  "kartenverkauf": "",
-  "bewirtschafter": "Österreichische Fischereigesellschaft, gegr. 1880",
-  "abschnitt": "",
-  "hinweis": "5 ha Schotterteich bei Kirchberg am Wagram; kein eindeutiger OSM-Eintrag.",
-  "beschreibung": "",
-  "url": "https://www.oefg1880.at/reviere/raub-und-friedfischreviere/teich-neustift/",
   "quelle": "oefg1880.at",
   "stand": "2026",
   "beleg_ort": "ÖFG-Revierseite"
@@ -388,39 +258,6 @@
   "beleg_ort": "Verein Schrems, Reviereinteilung; Gemeinde Gmünd nennt Braunaubach als Vereinsrevier"
  },
  {
-  "osm_id": null,
-  "name": "Höfentöckteich",
-  "bezirk": "Gmünd",
-  "status": "offen",
-  "fischarten": [
-   "karpfen",
-   "zander"
-  ],
-  "preise": [
-   {
-    "art": "Jahreskarte",
-    "euro": 310
-   },
-   {
-    "art": "Tageskarte (April–Oktober)",
-    "euro": 40
-   },
-   {
-    "art": "Wochenkarte (April–Oktober)",
-    "euro": 150
-   }
-  ],
-  "kartenverkauf": "Online und laut Verein u. a. Gasthof Schönauer in Schrems, Gemeindeamt Hoheneich, hejfish",
-  "bewirtschafter": "Fischereiverein Schrems NÖ",
-  "abschnitt": "",
-  "hinweis": "Teich zwischen Schrems und Gmünd; kein namensgleicher OSM-Eintrag.",
-  "beschreibung": "",
-  "url": "https://www.gmuend.at/de/Events/Kultur/Freizeit/Freizeit/Sport/Fischen",
-  "quelle": "gmuend.at",
-  "stand": "abgerufen 12/2026",
-  "beleg_ort": "Stadtgemeinde Gmünd: Höfentöckteich idyllisch zwischen Schrems und Gmünd"
- },
- {
   "osm_id": "w87097402",
   "name": "Mörter Teich",
   "bezirk": "Gmünd",
@@ -443,263 +280,59 @@
   "beleg_ort": "Gemeinde Litschau, Seite Angeln: Mörterteich"
  },
  {
+  "osm_id": "w84465177",
+  "name": "Ausee 1",
+  "bezirk": "Amstetten",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "Fischereiverein Blindenmarkt (Tages-, Jahres-, Jugend- und Mitgliedskarte)",
+  "bewirtschafter": "Sportfischerverein Blindenmarkt (Pachtvertrag mit der Gemeinde)",
+  "abschnitt": "",
+  "hinweis": "Gemeindeseite nennt Karten für Ausee I, II und V, aber weder Fischarten noch Preise.",
+  "beschreibung": "",
+  "url": "https://blindenmarkt.gv.at/vereine/company/fischereiverein",
+  "quelle": "blindenmarkt.gv.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Marktgemeinde Blindenmarkt: Fischen am Ausee I, II und V"
+ },
+ {
+  "osm_id": "w84465175",
+  "name": "Ausee 2",
+  "bezirk": "Amstetten",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "Fischereiverein Blindenmarkt (Tages-, Jahres-, Jugend- und Mitgliedskarte)",
+  "bewirtschafter": "Sportfischerverein Blindenmarkt (Pachtvertrag mit der Gemeinde)",
+  "abschnitt": "",
+  "hinweis": "Gemeindeseite nennt Karten für Ausee I, II und V, aber weder Fischarten noch Preise.",
+  "beschreibung": "",
+  "url": "https://blindenmarkt.gv.at/vereine/company/fischereiverein",
+  "quelle": "blindenmarkt.gv.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Marktgemeinde Blindenmarkt: Fischen am Ausee I, II und V"
+ },
+ {
   "osm_id": null,
-  "name": "Teiche Seebarn (Fischereiverein Krems Umgebung)",
-  "bezirk": "Tulln",
+  "name": "Gassner- und Gemeindelacke",
+  "bezirk": "St. Pölten",
   "status": "offen",
   "fischarten": [
    "karpfen",
-   "hecht",
-   "wels",
-   "regenbogenforelle",
-   "zander",
    "schleie",
-   "aal",
    "flussbarsch",
-   "rotauge",
-   "rotfeder",
-   "brachse",
-   "karausche"
+   "hecht"
   ],
-  "preise": [
-   {
-    "art": "Jahreskarte 2027 Erwachsene (VÖAFV-Mitglieder)",
-    "euro": 301
-   },
-   {
-    "art": "Jahreskarte 2027 Jugendliche",
-    "euro": 150
-   }
-  ],
+  "preise": [],
   "kartenverkauf": "",
-  "bewirtschafter": "Fischereiverein Krems Umgebung (VÖAFV)",
+  "bewirtschafter": "Fischereirevier Traismauer (Haimel)",
   "abschnitt": "",
-  "hinweis": "13,5 ha eingezäunte Teichanlage; kein namensgleicher OSM-Eintrag (mögliche Schottergruben bei Grafenwörth nicht belegt). Laut Preisseite keine Lizenzen mehr verfügbar.",
+  "hinweis": "Augewässer ca. 2 ha, ca. 1,3 km westlich des Hafenbeckens Traismauer; kein namensgleicher OSM-Eintrag. Teil der Gesamtlizenz, Kombikarte und Tageskarten; Preisliste nicht als Text lesbar.",
   "beschreibung": "",
-  "url": "http://www.fischen-krems.at/Reviere/Teiche-Seebarn/",
-  "quelle": "fischen-krems.at",
-  "stand": "2027",
-  "beleg_ort": "Verein: Revier Teiche Seebarn"
- },
- {
-  "osm_id": null,
-  "name": "Theißer Teiche (Linke Donau Theiß)",
-  "bezirk": "Krems",
-  "status": "offen",
-  "fischarten": [
-   "karpfen"
-  ],
-  "preise": [
-   {
-    "art": "Jahreskarte 2027 Erwachsene",
-    "euro": 321
-   },
-   {
-    "art": "Jahreskarte 2027 Jugendliche",
-    "euro": 160
-   }
-  ],
-  "kartenverkauf": "",
-  "bewirtschafter": "Fischereiverein Krems Umgebung (VÖAFV)",
-  "abschnitt": "",
-  "hinweis": "Teiche Theiß nahe Kremsfluss, ohne Einzelnamen; keine OSM-Zuordnung. Raubfische nicht einzeln genannt. Laut Preisseite keine Lizenzen mehr verfügbar; Tageskarten nur im Verbandssekretariat in Wien.",
-  "beschreibung": "",
-  "url": "http://www.fischen-krems.at/Reviere/Theiss-Linke-Donau/",
-  "quelle": "fischen-krems.at",
-  "stand": "2027",
-  "beleg_ort": "Verein: Teiche Theiß nahe Kremsfluss"
- },
- {
-  "osm_id": "w13501889",
-  "name": "Weyerteich",
-  "bezirk": "Zwettl",
-  "status": "geprueft",
-  "fischarten": [
-   "karpfen",
-   "hecht",
-   "zander",
-   "wels",
-   "schleie",
-   "bachforelle",
-   "regenbogenforelle",
-   "seeforelle",
-   "graskarpfen"
-  ],
-  "preise": [
-   {
-    "art": "Tageskarte 2027",
-    "euro": 40
-   },
-   {
-    "art": "2-Tageskarte 2027",
-    "euro": 80
-   },
-   {
-    "art": "3-Tageskarte 2027",
-    "euro": 100
-   },
-   {
-    "art": "Jahreskarte 2027",
-    "euro": 550
-   },
-   {
-    "art": "Tageskarte Jugend 15–18 2027",
-    "euro": 30
-   },
-   {
-    "art": "Tageskarte Kind 10–14 2027",
-    "euro": 20
-   }
-  ],
-  "kartenverkauf": "Tageskarten im Haus Schützenmühle (täglich 7–8 Uhr), Jahreskarten telefonisch beim Verein laut Website",
-  "bewirtschafter": "Fischerfreunde Weyrerteich (Pächter)",
-  "abschnitt": "",
-  "hinweis": "Die Quelle schreibt \"Weyrerteich\" (ca. 12 ha), in OSM \"Weyerteich\" (ca. 10 ha) bei Ottenschlag; einziger passender Teich. Stör, Amur und Tolstolob sind ganzjährig geschont. Saison 20. März (eisfrei) bis 1. November.",
-  "beschreibung": "Rund 500 Jahre alter Waldteich im Waldviertel, von den Fischerfreunden Weyrerteich gepachtet; Zelten am Teich möglich.",
-  "url": "https://www.weyrerteich.at/angellizenzen.html",
-  "quelle": "weyrerteich.at",
-  "stand": "2027",
-  "beleg_ort": "Website: Weyrerteich im Waldviertel, Ausgabe in Neuhof/Schützenmühle (Raum Ottenschlag); Arten auf /besatz.html"
- },
- {
-  "osm_id": null,
-  "name": "Albrechtsberger Teiche (VÖAFV)",
-  "bezirk": "Melk",
-  "status": "offen",
-  "fischarten": [
-   "aal",
-   "flussbarsch",
-   "hecht",
-   "karpfen",
-   "rotauge",
-   "rotfeder",
-   "schleie",
-   "wels",
-   "zander"
-  ],
-  "preise": [
-   {
-    "art": "Jahreskarte Erwachsene",
-    "euro": 285
-   },
-   {
-    "art": "Jahreskarte Jugendliche",
-    "euro": 142
-   }
-  ],
-  "kartenverkauf": "VÖAFV (Lenaugasse 14, 1080 Wien)",
-  "bewirtschafter": "Verband Österreichischer Arbeiter-Fischerei-Vereine (VÖAFV)",
-  "abschnitt": "",
-  "hinweis": "Drei Teiche, ca. 4,5 ha, KG Albrechtsberg bei Loosdorf an der Pielach; keine passenden OSM-Teiche gefunden. Preise ohne Jahresangabe, inkl. Abgaben.",
-  "beschreibung": "",
-  "url": "https://www.fischundwasser.at/reviere/albrechtsberger-teiche/",
-  "quelle": "fischundwasser.at",
+  "url": "https://reviertraismauer.jimdofree.com/gassner-und-gemeindelacke/",
+  "quelle": "reviertraismauer.jimdofree.com",
   "stand": "abgerufen 12/2026",
-  "beleg_ort": "Verein: drei Fischteiche nächst Schloss Albrechtsberg bei Loosdorf, Bezirk Melk"
- },
- {
-  "osm_id": null,
-  "name": "Mitterburger Teich (VÖAFV)",
-  "bezirk": "Melk",
-  "status": "offen",
-  "fischarten": [
-   "flussbarsch",
-   "hecht",
-   "karpfen",
-   "regenbogenforelle",
-   "rotauge",
-   "rotfeder",
-   "schleie",
-   "zander"
-  ],
-  "preise": [
-   {
-    "art": "Jahreskarte Erwachsene",
-    "euro": 291
-   },
-   {
-    "art": "Jahreskarte Jugendliche",
-    "euro": 145
-   }
-  ],
-  "kartenverkauf": "VÖAFV (Lenaugasse 14, 1080 Wien)",
-  "bewirtschafter": "Verband Österreichischer Arbeiter-Fischerei-Vereine (VÖAFV)",
-  "abschnitt": "",
-  "hinweis": "Baggersee ca. 4 ha bei Neumarkt/Ybbs an der Straße nach Mitterburg; kein namensgleicher OSM-Eintrag (Teich Maria oder FKK Badesee nicht belegt). Preise ohne Jahresangabe, inkl. Abgaben.",
-  "beschreibung": "",
-  "url": "https://www.fischundwasser.at/reviere/mitterburger-teich/",
-  "quelle": "fischundwasser.at",
-  "stand": "abgerufen 12/2026",
-  "beleg_ort": "Teich nahe Neumarkt/Ybbs an der Straße nach Mitterburg"
- },
- {
-  "osm_id": null,
-  "name": "Neumarkter See I (VÖAFV)",
-  "bezirk": "Melk",
-  "status": "offen",
-  "fischarten": [
-   "flussbarsch",
-   "hecht",
-   "karpfen",
-   "regenbogenforelle",
-   "rotauge",
-   "rotfeder",
-   "schleie",
-   "zander"
-  ],
-  "preise": [
-   {
-    "art": "Jahreskarte Erwachsene",
-    "euro": 266
-   },
-   {
-    "art": "Jahreskarte Jugendliche",
-    "euro": 133
-   }
-  ],
-  "kartenverkauf": "VÖAFV (Lenaugasse 14, 1080 Wien)",
-  "bewirtschafter": "Verband Österreichischer Arbeiter-Fischerei-Vereine (VÖAFV)",
-  "abschnitt": "",
-  "hinweis": "Westlicher Teil des Teiches an der B1 zwischen Neumarkt/Ybbs und Blindenmarkt; keine eindeutige OSM-Zuordnung. Preise ohne Jahresangabe, inkl. Abgaben.",
-  "beschreibung": "",
-  "url": "https://www.fischundwasser.at/reviere/neumarkter-see-i/",
-  "quelle": "fischundwasser.at",
-  "stand": "abgerufen 12/2026",
-  "beleg_ort": "Teich neben der B1 zwischen Neumarkt/Ybbs und Blindenmarkt"
- },
- {
-  "osm_id": null,
-  "name": "Neumarkter See II (VÖAFV)",
-  "bezirk": "Melk",
-  "status": "offen",
-  "fischarten": [
-   "flussbarsch",
-   "hecht",
-   "karpfen",
-   "regenbogenforelle",
-   "rotauge",
-   "rotfeder",
-   "schleie",
-   "zander"
-  ],
-  "preise": [
-   {
-    "art": "Jahreskarte Erwachsene",
-    "euro": 266
-   },
-   {
-    "art": "Jahreskarte Jugendliche",
-    "euro": 133
-   }
-  ],
-  "kartenverkauf": "VÖAFV (Lenaugasse 14, 1080 Wien)",
-  "bewirtschafter": "Verband Österreichischer Arbeiter-Fischerei-Vereine (VÖAFV)",
-  "abschnitt": "",
-  "hinweis": "Östlicher Teil des Teiches an der B1 zwischen Neumarkt/Ybbs und Blindenmarkt; keine eindeutige OSM-Zuordnung. Preise ohne Jahresangabe, inkl. Abgaben.",
-  "beschreibung": "",
-  "url": "https://www.fischundwasser.at/reviere/neumarkter-see-ii/",
-  "quelle": "fischundwasser.at",
-  "stand": "abgerufen 12/2026",
-  "beleg_ort": "Teich neben der B1 zwischen Neumarkt/Ybbs und Blindenmarkt"
+  "beleg_ort": "Revier Traismauer: Augewässer westlich des Hafenbeckens"
  }
 ]

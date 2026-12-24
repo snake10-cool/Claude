@@ -1,0 +1,236 @@
+[
+ {
+  "osm_id": null,
+  "name": "Taubensee",
+  "bezirk": "Kitzbühel",
+  "status": "geprueft",
+  "fischarten": [
+   "hecht",
+   "karpfen",
+   "schleie"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 25
+   }
+  ],
+  "kartenverkauf": "Tageskarten bei der Taubenseehütte",
+  "bewirtschafter": "Fischerverein Kössen",
+  "abschnitt": "",
+  "hinweis": "Tiroler Fischerkarte oder Gastfischerkarte nötig (Regionalübersicht Stand August 2026). Preise laut https://www.kitzbueheler-alpen.com/media/alle-angelmoeglichkeiten-in-der-umgebung-von-kitzbuehel-kufstein-und-pinzgau.pdf",
+  "beschreibung": "Bergsee des Fischervereins Kössen mit Blick über den Talkessel.",
+  "url": "https://www.fischerverein-koessen.at/taubensee/",
+  "quelle": "fischerverein-koessen.at",
+  "stand": "2026",
+  "beleg_ort": "Seite des Fischervereins Kössen zum eigenen Bergsee Taubensee"
+ },
+ {
+  "osm_id": "w180210571",
+  "name": "Unterer Wildalmsee",
+  "bezirk": "Kitzbühel",
+  "status": "geprueft",
+  "fischarten": [
+   "seeforelle",
+   "bachsaibling",
+   "seesaibling",
+   "bachforelle",
+   "elritze"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte (Reinkarsee, Mittersee, Untersee)",
+    "euro": 45
+   }
+  ],
+  "kartenverkauf": "Nur mit einer Buchung der Rosswildalm (rosswildalm.at)",
+  "bewirtschafter": "Fliegenfischen mit Herz / Rosswildalm",
+  "abschnitt": "Revier 4040 „Untersee“ samt Zuflüssen",
+  "hinweis": "Angeln bei der Rosswildalm, nur Fliegenfischen; Tiroler Fischerkarte oder Gastfischerkarte nötig. Die Übersicht (Stand August 2026) nennt den Preis gemeinsam für mehrere Seen. Der Verband nennt das Revier 4040 „Untersee“ und in der Lizenzliste „Wildalmsee“. Preise laut https://www.kitzbueheler-alpen.com/media/alle-angelmoeglichkeiten-in-der-umgebung-von-kitzbuehel-kufstein-und-pinzgau.pdf",
+  "beschreibung": "Bergsee bei der Rosswildalm in den Kitzbüheler Alpen mit fünf Fischarten.",
+  "url": "https://www.tiroler-fischereiverband.at/fischerei/fischen-in-tageslizenzgewaesser/",
+  "quelle": "tiroler-fischereiverband.at; https://www.tiroler-fischereiverband.at/fischerei/freie-jahreslizenzen/",
+  "stand": "2026",
+  "beleg_ort": "Revier 4040 Untersee = „Wildalmsee“ (Lizenzliste), Bezirk Kitzbühel"
+ },
+ {
+  "osm_id": "w157917904",
+  "name": "Inn",
+  "bezirk": "Landeck",
+  "status": "geprueft",
+  "fischarten": [
+   "regenbogenforelle",
+   "aesche",
+   "bachforelle"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte Inn Revier 6004 Ried (Gäste)",
+    "euro": 50
+   }
+  ],
+  "kartenverkauf": "Pfunds: Fischerei Pfunds (fischereipfunds.at); Ried: OMV Ried im Oberinntal; Prutz: Fischereiverein Prutz",
+  "bewirtschafter": "Je nach Revier: Fischerei Pfunds, Fischerclub Ried, Fischereiverein Prutz und weitere",
+  "abschnitt": "Reviere 6002 Pfunds, 6004 Ried, 6005 Prutz, 6007 Landeck, 6008 Zams, 6009 Schönwies",
+  "hinweis": "Preis gilt nur für das Revier Ried; ein älterer Text derselben Vereinsseite nennt noch 45 €. Pfunds: 4 Tageslizenzen. Landeck und Zams nur Fliegenfischer. Fischarten belegt für Schönwies und die Strecke Vorderrauth–Tösens (Befischung 2014). Preise laut https://fischerclub-ried.com/tageskarte-inn-externe-e-45/",
+  "beschreibung": "Der obere Inn ist in mehrere Reviere geteilt, jedes mit eigener Kartenausgabe.",
+  "url": "https://www.tiroler-fischereiverband.at/fischerei/fischen-in-tageslizenzgewaesser/",
+  "quelle": "tiroler-fischereiverband.at; Fischarten: https://www.tiroler-fischereiverband.at/fischerei/freie-jahreslizenzen/ (Schönwies) und https://www.tiroler-fischereiverband.at/wp-content/uploads/2023/02/Alpaesch_BOKU_Management.pdf (Befischung 2014 Vorderrauth–Tösens)",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Inn/Pfunds, Ried, Prutz, Landeck, Zams, Schönwies"
+ },
+ {
+  "osm_id": "w496690067",
+  "name": "Panoramasee",
+  "bezirk": "Liezen",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "graskarpfen",
+   "silberkarpfen",
+   "schleie",
+   "rotauge",
+   "rotfeder",
+   "karausche",
+   "hecht",
+   "zander",
+   "flussbarsch"
+  ],
+  "preise": [
+   {
+    "art": "1 Nacht Friedfisch",
+    "euro": 35
+   },
+   {
+    "art": "1 Nacht Friedfisch und Raubfisch (ab 1. Juni)",
+    "euro": 60
+   },
+   {
+    "art": "2 Nächte Friedfisch",
+    "euro": 70
+   },
+   {
+    "art": "2 Nächte Friedfisch und Raubfisch",
+    "euro": 95
+   },
+   {
+    "art": "3 Nächte Friedfisch",
+    "euro": 90
+   },
+   {
+    "art": "3 Nächte Friedfisch und Raubfisch",
+    "euro": 115
+   }
+  ],
+  "kartenverkauf": "Online-Karten des Fischereivereins Liezen",
+  "bewirtschafter": "Fischereiverein Liezen und Umgebung",
+  "abschnitt": "",
+  "hinweis": "Preise 2025 laut Verein, Saison 1. Mai bis 30. November, Catch and Release. Auch Stör und Koi. Preise laut https://www.fischereiverein-liezen.at/tageslizenzen.html",
+  "beschreibung": "Flacher, rund 12 Hektar großer See auf einer ehemaligen Torffläche in Admont.",
+  "url": "https://www.steiermark.com/de/Gesaeuse/Urlaub-planen/Ausflugsziele/Fischereiverein-Liezen-Umgebung_isd_11758697",
+  "quelle": "steiermark.com",
+  "stand": "2025",
+  "beleg_ort": "Aigen 106, Admont (Frauenberg)"
+ },
+ {
+  "osm_id": "w30534658",
+  "name": "Palten",
+  "bezirk": "Liezen",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "regenbogenforelle",
+   "bachsaibling",
+   "aesche",
+   "koppe",
+   "elritze",
+   "hecht",
+   "huchen",
+   "aalrutte",
+   "bachneunauge"
+  ],
+  "preise": [
+   {
+    "art": "Fließrevierlizenz Enns/Palten (Tageslizenz)",
+    "euro": 40
+   }
+  ],
+  "kartenverkauf": "Online-Karten des Fischereivereins Liezen",
+  "bewirtschafter": "Fischereiverein Liezen und Umgebung",
+  "abschnitt": "Ab Pöllinger Brücke oberhalb Bärndorf ca. 8,2 km bis zur Mündung des Strechenbachs",
+  "hinweis": "Preise 2025 laut Verein, 3 Stück Fanglimit pro Tag, Fangzeit 16. März bis 31. Dezember laut Preistabelle; abweichende Zeiten je Revier möglich. Preise laut https://www.fischereiverein-liezen.at/tageslizenzen.html",
+  "beschreibung": "Forellenfluss bei Rottenmann mit Äschen und vereinzelt Huchen.",
+  "url": "https://www.steiermark.com/de/Gesaeuse/Urlaub-planen/Ausflugsziele/Fischereiverein-Liezen-Umgebung_isd_11758697",
+  "quelle": "steiermark.com",
+  "stand": "2025",
+  "beleg_ort": "Rottenmann, Bärndorf"
+ },
+ {
+  "osm_id": "w42158393",
+  "name": "Winzendorfer Teiche (Terler-Teiche)",
+  "bezirk": "Hartberg-Fürstenfeld",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "wels",
+   "graskarpfen",
+   "schleie",
+   "zander",
+   "hecht"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 15
+   },
+   {
+    "art": "Raubfischkarte",
+    "euro": 20
+   }
+  ],
+  "kartenverkauf": "Beim Bewirtschafter Angelzentrum Terler in Pöllau erfragen (Kartenausgabe auf der Seite nicht ausdrücklich genannt)",
+  "bewirtschafter": "Angelzentrum Terler",
+  "abschnitt": "",
+  "hinweis": "Preise laut den Teichseiten (Wels-Teich und Höhlen-Teich); die Übersichtsseite https://www.angeln-winzendorf.at/angeln/ nennt abweichend auch 13 € bzw. 25 €. Vor Ort nachfragen. Preise laut https://www.angeln-winzendorf.at/angeln/wels-teich/",
+  "beschreibung": "Alte Teichanlage mit rund 5 ha bei Pöllau, befischbar von Ende März bis Mitte November. Am Wasser gibt es Unterkünfte und Zeltplätze.",
+  "url": "https://www.steiermark.com/de/Oststeiermark/Urlaub-planen/Ausflugsziele/Fischen-Winzendorfer-Teiche_isd_303818",
+  "quelle": "steiermark.com",
+  "stand": "2026",
+  "beleg_ort": "steiermark.com: Winzendorfer Teiche, Winzendorf, 8225 Pöllau (Angelzentrum Terler)."
+ },
+ {
+  "osm_id": null,
+  "name": "Winzendorfer Teiche",
+  "bezirk": "Hartberg-Fürstenfeld",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "wels",
+   "graskarpfen",
+   "schleie",
+   "zander",
+   "hecht"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 15
+   },
+   {
+    "art": "Raubfischkarte",
+    "euro": 20
+   }
+  ],
+  "kartenverkauf": "Fischerhaus am Teich, Winzendorf",
+  "bewirtschafter": "Angelzentrum Terler",
+  "abschnitt": "",
+  "hinweis": "Preise laut den Teichseiten (Wels-Teich und Höhlen-Teich); die Übersichtsseite https://www.angeln-winzendorf.at/angeln/ nennt abweichend auch 13 € bzw. 25 €. Vor Ort nachfragen. Auch Stör und Koi. Preise laut https://www.angeln-winzendorf.at/angeln/wels-teich/",
+  "beschreibung": "Teichanlage mit rund 5 Hektar in Pöllau.",
+  "url": "https://www.steiermark.com/de/Oststeiermark/Urlaub-planen/Ausflugsziele/Fischen-Winzendorfer-Teiche_isd_303818",
+  "quelle": "steiermark.com",
+  "stand": "2026",
+  "beleg_ort": "Winzendorf, Pöllau (Koordinaten von der Quellseite)",
+  "lat": 47.274777,
+  "lon": 15.870517
+ }
+]

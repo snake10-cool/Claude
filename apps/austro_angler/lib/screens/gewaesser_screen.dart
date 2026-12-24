@@ -30,6 +30,7 @@ import '../services/fern_konfig.dart';
 import 'karte_screen.dart';
 import 'beissindex_karte.dart';
 import '../i18n/sprache.dart';
+import 'ort_vorschlagen.dart';
 
 class GewaesserScreen extends StatefulWidget {
   const GewaesserScreen({super.key});
@@ -408,7 +409,7 @@ class _GewaesserKachel extends StatelessWidget {
         ),
         title: Text(tr('${g.marke}${g.nameAnzeige}')),
         subtitle: Text(
-          '${g.typ.name}$groesse · ${g.ortAnzeige}'
+          '${g.typ.name}$groesse · ${g.ortUnbekannt ? 'Ort nicht genau bekannt' : g.ortAnzeige}'
           '${heimat == null ? '' : ' · ${const Distance().as(LengthUnit.Kilometer, heimat!, g.position).round()} km'}',
           maxLines: 2,
           overflow: TextOverflow.ellipsis,
@@ -477,6 +478,17 @@ class GewaesserDetail extends StatelessWidget {
               ].join(' · ')),
               style: text.labelLarge),
           const SizedBox(height: 8),
+          if (g.ortUnbekannt) ...[
+            const HinweisKarte('Ort nicht genau bekannt.',
+                icon: Icons.location_off_outlined),
+            OutlinedButton.icon(
+              onPressed: () => Navigator.of(context).push(
+                  MaterialPageRoute(builder: (_) => OrtVorschlagen(g))),
+              icon: const Icon(Icons.add_location_alt_outlined),
+              label: const T('Ortsvorschlag'),
+            ),
+            const SizedBox(height: 8),
+          ],
           T(g.beschreibung),
           if (g.land.staat == 'IT') ...[
             const SizedBox(height: 12),

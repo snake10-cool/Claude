@@ -1,0 +1,203 @@
+[
+ {
+  "osm_id": "w29507867",
+  "name": "Ziegelteich",
+  "bezirk": "Hartberg-Fürstenfeld",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "schleie",
+   "hecht",
+   "zander",
+   "flussbarsch",
+   "graskarpfen",
+   "karausche"
+  ],
+  "preise": [],
+  "kartenverkauf": "Marktgemeindeamt Burgau, Schlossweg 1; Tageskarten auch bei den Fischereiaufsehern am Teich",
+  "bewirtschafter": "Marktgemeinde Burgau",
+  "abschnitt": "",
+  "hinweis": "Preise auf der Quelle nur mit Stand 2024, daher nicht übernommen. Saison 1. April bis 30. November, Nachtfischen nur nach Absprache.",
+  "beschreibung": "Teich am Ortsrand von Burgau, Karten gibt es beim Gemeindeamt.",
+  "url": "https://www.angel-urlaub.at/angeln/burgau-ziegelteich/",
+  "quelle": "angel-urlaub.at",
+  "stand": "2024",
+  "beleg_ort": "Ziegelteich Burgau, Bezirk Hartberg-Fürstenfeld, Marktgemeindeamt 8291 Burgau"
+ },
+ {
+  "osm_id": "w88801971",
+  "name": "Schlossteich",
+  "bezirk": "Melk",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "schleie",
+   "hecht",
+   "zander",
+   "rapfen"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte Schlossteich",
+    "euro": 38
+   },
+   {
+    "art": "3-Tageskarte",
+    "euro": 95
+   },
+   {
+    "art": "Jahreslizenz Schlossteich",
+    "euro": 375
+   }
+  ],
+  "kartenverkauf": "Fischereiverein Pöggstall; Tageskarten auch bei Friseur Bicker, Hauptplatz 14, Pöggstall",
+  "bewirtschafter": "Fischereiverein Pöggstall",
+  "abschnitt": "",
+  "hinweis": "NÖ Fischerkarte nötig. Fischarten laut den Fang- und Schonregeln der Fischereiordnung. Eigene Forellenkarte für den kleinen Schlossteich.",
+  "beschreibung": "Vom Verein betreuter Teich am Schloss Pöggstall mit Tages- und Jahreskarten.",
+  "url": "https://www.fv-poeggstall.at/lizenzen/fischereiordnung",
+  "quelle": "fv-poeggstall.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Schlossteich des Fischereivereins Pöggstall, Marktgemeinde Pöggstall"
+ },
+ {
+  "osm_id": "r13959539",
+  "name": "Badesee Wildon",
+  "bezirk": "Leibnitz",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Herbstkarte 16.09.-31.12.",
+    "euro": 99
+   }
+  ],
+  "kartenverkauf": "Gemeindeamt Wildon (Bürgerservice), Hauptplatz 61",
+  "bewirtschafter": "Marktgemeinde Wildon",
+  "abschnitt": "",
+  "hinweis": "Karten nur für Wildoner und Mitglieder von Wildoner Vereinen. Fischarten nicht gefunden.",
+  "beschreibung": "Badesee in Wildon, der außerhalb der Badesaison befischt werden darf.",
+  "url": "https://wildon.gv.at/fischerkarten-fur-den-wildoner-badesee-herbst-2026",
+  "quelle": "wildon.gv.at",
+  "stand": "2026",
+  "beleg_ort": "Wildoner Badesee, Marktgemeinde Wildon"
+ },
+ {
+  "osm_id": "w17239733",
+  "name": "Lehmgrube",
+  "bezirk": "Gänserndorf",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "Gemeindeamt Leopoldsdorf im Marchfelde",
+  "bewirtschafter": "Marktgemeinde Leopoldsdorf im Marchfelde",
+  "abschnitt": "",
+  "hinweis": "Tageskarten nur für Personen mit Hauptwohnsitz in der Gemeinde und NÖ Fischerkarte. Preise nur mit Stand 2024, Fischarten nicht genannt.",
+  "beschreibung": "Kleiner Grundwasserteich der Gemeinde mit begrenzter Zahl an Tageskarten.",
+  "url": "https://www.leopoldsdorf.net/Fischen_im_Teich_Lehmgrube_",
+  "quelle": "leopoldsdorf.net",
+  "stand": "2024",
+  "beleg_ort": "Landschaftsteich Lehmgrube, Flugplatzstraße, Leopoldsdorf im Marchfelde"
+ },
+ {
+  "osm_id": "r6497579",
+  "name": "Landschaftsteich Bernhardsthal",
+  "bezirk": "Mistelbach",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "Gemeindeamt Bernhardsthal, Hauptstraße 65",
+  "bewirtschafter": "Marktgemeinde Bernhardsthal",
+  "abschnitt": "",
+  "hinweis": "Nur Jahreskarten. Die Gemeindeseite nennt 300 Euro, die Preisseite ist aber ohne Datum (Adresse enthält 2021). Fischarten nicht gefunden.",
+  "beschreibung": "Großer Teich der Gemeinde mit Jahreskarten vom Gemeindeamt.",
+  "url": "https://www.bernhardsthal.gv.at/Landschaftsteich_Bernhardsthal",
+  "quelle": "bernhardsthal.gv.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Landschaftsteich Bernhardsthal, Marktgemeinde Bernhardsthal"
+ },
+ {
+  "osm_id": null,
+  "name": "Fischteich Altpölla",
+  "bezirk": "Zwettl",
+  "status": "offen",
+  "fischarten": [
+   "zander",
+   "karpfen",
+   "graskarpfen",
+   "schleie"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 21
+   },
+   {
+    "art": "3-Tageskarte",
+    "euro": 55
+   },
+   {
+    "art": "Jahreskarte",
+    "euro": 210
+   }
+  ],
+  "kartenverkauf": "Gemeindeamt Pölla in Neupölla 4; Tageskarten auch im Gasthof Speneder",
+  "bewirtschafter": "Marktgemeinde Pölla",
+  "abschnitt": "",
+  "hinweis": "Teich keinem Eintrag der Gewässerliste sicher zuordenbar. NÖ Fischerkarte oder Gastkarte nötig. Preise ohne Jahresangabe.",
+  "beschreibung": "Gemeindeteich in Altpölla mit Tages- und Jahreskarten.",
+  "url": "https://www.poella.at/Angeln_in_Poella_1",
+  "quelle": "poella.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Fischteich Altpölla, Marktgemeinde Pölla"
+ },
+ {
+  "osm_id": null,
+  "name": "Landschaftssee Krumbach",
+  "bezirk": "Wiener Neustadt",
+  "status": "offen",
+  "fischarten": [
+   "karpfen",
+   "graskarpfen",
+   "schleie",
+   "wels",
+   "hecht"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 25
+   },
+   {
+    "art": "3-Tageskarte",
+    "euro": 110
+   }
+  ],
+  "kartenverkauf": "Telefonische Buchung; Auskunft Marktgemeinde Krumbach",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Lage laut Gemeinde südlich von Krumbach (Siebenlindenstraße). Ob das der Stickelberger See (r7238818) ist, ist nicht belegt.",
+  "beschreibung": "Teich in Krumbach (NÖ) mit Tages- und Mehrtageskarten.",
+  "url": "https://www.krumbach-noe.at/Kultur_Freizeit/Fischen_in_Krumbach",
+  "quelle": "krumbach-noe.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Fischen in Krumbach, Niederösterreich"
+ },
+ {
+  "osm_id": null,
+  "name": "Stausee Urbersdorf",
+  "bezirk": "Güssing",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "Auskunft Landgasthof Kedl, Urbersdorf",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Fehlt in der Gewässerliste; keine Preise, Fischarten oder Koordinaten auf der Stadtseite.",
+  "beschreibung": "Stausee im Ortsteil Urbersdorf.",
+  "url": "https://www.gussing.at/index.php/sportliche-aktivitaeten/277-angeln-und-fischen",
+  "quelle": "gussing.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Ortsteil Urbersdorf, Stadtgemeinde Güssing"
+ }
+]

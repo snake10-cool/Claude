@@ -1,0 +1,226 @@
+[
+ {
+  "osm_id": "w245622187",
+  "name": "Ager",
+  "bezirk": "Wels-Land",
+  "status": "geprueft",
+  "fischarten": [
+   "aitel",
+   "aesche",
+   "bachforelle",
+   "barbe",
+   "regenbogenforelle"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 60
+   },
+   {
+    "art": "Tageskarte Jugend",
+    "euro": 30
+   },
+   {
+    "art": "Saisonkarte",
+    "euro": 550
+   },
+   {
+    "art": "Saisonkarte Jugend",
+    "euro": 380
+   }
+  ],
+  "kartenverkauf": "Fischereiverein Traunsee",
+  "bewirtschafter": "Fischereiverein Traunsee (Pächter)",
+  "abschnitt": "Unterlauf bis zur Mündung in die Traun bei Lambach",
+  "hinweis": "Saison 16. März bis 30. November. Preise laut Vereinsseite. Die Preise gelten für das Revier Ager Lambach (Mündung bis Fluss-km 3,6).",
+  "beschreibung": "Letzter Abschnitt der Ager vor der Traun mit Forellen, Äschen und Barben.",
+  "url": "https://traunseefischer.at/fischgewaesser/ager-lambach/",
+  "quelle": "traunseefischer.at",
+  "stand": "2026",
+  "beleg_ort": "Quelle: Ager bis zur Mündung in die Traun bei Lambach, Bezirk Wels-Land"
+ },
+ {
+  "osm_id": "r13607599",
+  "name": "Karners Angelteich",
+  "bezirk": "Salzburg-Umgebung",
+  "status": "geprueft",
+  "fischarten": [
+   "regenbogenforelle",
+   "seeforelle",
+   "bachforelle"
+  ],
+  "preise": [
+   {
+    "art": "Fangpreis Forellen und Saiblinge je kg",
+    "euro": 18.5
+   }
+  ],
+  "kartenverkauf": "Direkt beim Angelteich Karner, Tiefbrunnaustraße 44a, Faistenau",
+  "bewirtschafter": "Angelteich Karner",
+  "abschnitt": "Ganzer Teich",
+  "hinweis": "Abgerechnet wird der Fang nach Gewicht. Kein Zurücksetzen, Köderfische verboten, Leihruten vorhanden. Saiblinge werden ohne genaue Art genannt.",
+  "beschreibung": "Familienfreundlicher Angelteich in der Tiefbrunnau, mit Fischen aus eigener Zucht und Stüberl.",
+  "url": "http://karners-angelteich.at/index.php/preise.html",
+  "quelle": "karners-angelteich.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Seite nennt Tiefbrunnau in Faistenau; Adresse aus Salzburgs Fischerei 4/2024, S. 40"
+ },
+ {
+  "osm_id": "w884020150",
+  "name": "Hinterer Rettenbach",
+  "bezirk": "Kirchdorf",
+  "status": "geprueft",
+  "fischarten": [
+   "aesche",
+   "bachforelle",
+   "regenbogenforelle"
+  ],
+  "preise": [
+   {
+    "art": "Lizenz ab (Kartenart nicht genannt)",
+    "euro": 62
+   }
+  ],
+  "kartenverkauf": "Österreichische Bundesforste (Fischerei, Forstbetrieb Steyrtal in Molln)",
+  "bewirtschafter": "Österreichische Bundesforste",
+  "abschnitt": "„Lange Brücke“ bis zur Mündung in die Teichl (ca. 3,5 km)",
+  "hinweis": "Fliegenfischen; Tages-, Mehrtages- und Jahreslizenzen bei den Bundesforsten, veröffentlicht ist nur ein „ab“-Preis. Die Streckengrenzen stammen von der Verbandsseite (Stand 2021) und können älter sein.",
+  "beschreibung": "Kalter Gebirgsbach, der in die Teichl mündet und in deren Lizenz enthalten ist.",
+  "url": "https://www.bundesforste.at/leistungen/fischerei/angebote.html",
+  "quelle": "bundesforste.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Quelle: Rettenbach bis zur Mündung in die Teichl; die Revierseite nennt den Hinteren Rettenbach als Teichl-Zufluss; Bundesforste-Karte: 47.7500, 14.2496 (an der Mündung in die Teichl)",
+  "offen_weil": "Punkt der Bundesforste liegt 3,5 km neben der OSM-Linie"
+ },
+ {
+  "osm_id": "r12123576",
+  "name": "Ausgleichsbecken Wiestal",
+  "bezirk": "Hallein",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte Gäste (ohne Fliegenrevier)",
+    "euro": 40
+   },
+   {
+    "art": "Tageskarte Vereinsmitglieder (ohne Fliegenrevier)",
+    "euro": 30
+   }
+  ],
+  "kartenverkauf": "Rote Einwurfkästen für Tageskarten direkt am Wasser; Angelsport Putz (Hallein); Auskunft im Vereinsheim, Pingitzerkai 14, Hallein",
+  "bewirtschafter": "Fischereiverein Hallein",
+  "abschnitt": "Ausgleichsbecken/Almsee im Wiestal (Angelrevier AA)",
+  "hinweis": "Preise laut Revierblatt Alm 2026 des Vereins; das Ausgleichsbecken liegt im Revier A1. Außer auf Karpfen wird auf Forellen gefischt. Langer Kescher empfohlen.",
+  "beschreibung": "Kleiner Stausee unterhalb des Wiestalstausees. Im Frühjahr wird auf Forellen gefischt, später lohnt der Ansitz auf Karpfen.",
+  "url": "https://www.fischereiverein-hallein.at/www.fischereiverein-hallein.at/wp-content/uploads/2025/12/Gewaesseruebersicht_FVH_Alm_2026.pdf",
+  "quelle": "fischereiverein-hallein.at",
+  "stand": "2026",
+  "beleg_ort": "Salzburgs Fischerei 3/2025, S. 53: Ausgleichsbecken an der Wiestal-Landesstraße"
+ },
+ {
+  "osm_id": null,
+  "name": "Teich der Anglerfreunde Bad Leonfelden",
+  "bezirk": "Urfahr-Umgebung",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "graskarpfen",
+   "zander",
+   "schleie",
+   "silberkarpfen",
+   "karausche",
+   "rotfeder",
+   "flussbarsch"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte Nichtmitglieder",
+    "euro": 29
+   },
+   {
+    "art": "Tageskarte Mitglieder",
+    "euro": 25
+   },
+   {
+    "art": "Jahreskarte Nichtmitglieder",
+    "euro": 260
+   },
+   {
+    "art": "Jahreskarte Mitglieder",
+    "euro": 210
+   }
+  ],
+  "kartenverkauf": "OMV-Tankstelle Bad Leonfelden (laut Seite auch online über hejfish)",
+  "bewirtschafter": "Anglerfreunde Bad Leonfelden",
+  "abschnitt": "",
+  "hinweis": "Saison 15. März bis 15. November. Karten online, bei der OMV-Tankstelle Bad Leonfelden oder beim Vereinskassier.",
+  "beschreibung": "Rund 1 ha großer Vereinsteich mit 0,75 bis 2,5 m Tiefe und gemischtem Besatz.",
+  "url": "https://anglerfreunde-badleonfelden.at/fischerkarte-kaufen/",
+  "quelle": "anglerfreunde-badleonfelden.at",
+  "stand": "2026",
+  "beleg_ort": "Vereinsteich in Bad Leonfelden, Zufluss aus der Großen Rodl; Koordinaten von der Tourismusseite",
+  "lat": 48.524352,
+  "lon": 14.313614
+ },
+ {
+  "osm_id": "w51844556",
+  "name": "Enns",
+  "bezirk": "Steyr",
+  "status": "geprueft",
+  "fischarten": [
+   "aesche",
+   "bachforelle",
+   "regenbogenforelle"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte Steyrer Stadtwasser Nichtmitglieder",
+    "euro": 70
+   },
+   {
+    "art": "Tageskarte Steyrer Stadtwasser Mitglieder",
+    "euro": 45
+   }
+  ],
+  "kartenverkauf": "ASV Steyr (Ausgabestellen auf der Vereinsseite)",
+  "bewirtschafter": "ASV Steyr 1923",
+  "abschnitt": "Steyrer Stadtwasser: Neutorbrücke bis zur Mündung des Ramingbachs",
+  "hinweis": "Preise laut Vereinsseite (ohne Jahresangabe) für die Lizenz „Steyrer Stadtwasser Enns“. Unterhalb folgt eine Strecke nur für Vereinsmitglieder bzw. mit eigener Lizenz.",
+  "beschreibung": "Fliegenstrecke mitten durch die Stadt Steyr, offen von April bis November. Entnommen werden dürfen zwei Fische pro Tag.",
+  "url": "https://neuhomeasv.asv-steyr.at/?page_id=70",
+  "quelle": "asv-steyr.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Quelle nennt Steyr, Neutorbrücke und Ramingbachmündung"
+ },
+ {
+  "osm_id": "r6319207",
+  "name": "Almsee",
+  "bezirk": "Gmunden",
+  "status": "geprueft",
+  "fischarten": [
+   "aesche",
+   "bachforelle",
+   "bachsaibling",
+   "regenbogenforelle",
+   "seesaibling"
+  ],
+  "preise": [
+   {
+    "art": "Halbtageskarte mit Boot und Begleitperson",
+    "euro": 120
+   }
+  ],
+  "kartenverkauf": "Oö. Landesfischereiverein (Linz)",
+  "bewirtschafter": "Oö. Landesfischereiverein",
+  "abschnitt": "",
+  "hinweis": "Preis laut Tourismusseite ohne Jahresangabe. Begrenzte Lizenzen, Befischung vom Boot mit Begleitperson.",
+  "beschreibung": "Rund 83 ha großer, kalter Bergsee am Fuß des Toten Gebirges, reiner Salmonidensee.",
+  "url": "https://www.salzkammergut.at/oesterreich-poi/detail/201312/fischen-am-almsee.html",
+  "quelle": "salzkammergut.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "LFV: Almsee am Fuß des Toten Gebirges, 83 ha; passt zu Grünau im Almtal"
+ }
+]

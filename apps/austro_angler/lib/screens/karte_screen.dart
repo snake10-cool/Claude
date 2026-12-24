@@ -1,4 +1,5 @@
 import 'dart:io' show Platform;
+import 'dart:math';
 import 'dart:ui' as ui;
 
 import 'package:flutter/foundation.dart';
@@ -12,6 +13,7 @@ import '../models/gewaesser.dart';
 import '../services/alle_gewaesser.dart';
 import '../services/karten_filter.dart';
 import '../services/karten_gruppen.dart';
+import '../services/umrisse.dart';
 import 'gewaesser_screen.dart';
 import '../services/fern_konfig.dart';
 import 'widgets.dart';
@@ -56,15 +58,70 @@ class _KarteScreenState extends State<KarteScreen> {
       ? _Art.geprueft
       : g.teilInfo
           ? _Art.teil
-          : g.typ.fliesst
-          ? _Art.fluss
-          : _Art.see;
+          : _Art.ort;
+
+  /// Grauer Punkt (Google hat kein Grau).
+  BitmapDescriptor? _grau;
+
+  /// Umriss des angetippten Gewässers.
+  Set<Polyline> _linien = const {};
+  Set<Polygon> _flaechen = const {};
+  Gewaesser? _karteGewaehlt;
+
+  bool _zeigen(Gewaesser g, bool Function(String) favorit) =>
+      !g.ortUnbekannt && _filter.passt(g, favorit: favorit(g.id));
+
+  /// Antippen irgendwo auf dem See oder Bach.
+  Future<void> _angetippt(LatLng p) async {
+    FocusScope.of(context).unfocus();
+    final umrisse = await Umrisse.laden();
+    if (!mounted) return;
+    final favorit = SpeicherScope.of(context).istFavorit;
+    final nach = <String, Gewaesser>{
+      for (final g in alleGewaesser.liste)
+        if (_zeigen(g, favorit)) g.ausOsm ? '${g.id}|${g.bezirk}' : g.id: g,
+    };
+    // Etwa 20 Bildpunkte neben das Gewässer tippen reicht.
+    final meter =
+        20 * 156543 * cos(p.latitude * pi / 180) / pow(2, _zoom).toDouble();
+    final k = umrisse?.treffer(p.latitude, p.longitude, meter,
+        erlaubt: nach.containsKey);
+    final form = k == null ? null : umrisse!.form(k);
+    final farbe = Theme.of(context).colorScheme.primary;
+    final teile = [
+      for (final t in form?.teile ?? const <List<(double, double)>>[])
+        [for (final (lat, lon) in t) LatLng(lat, lon)],
+    ];
+    setState(() {
+      _karteGewaehlt = k == null ? null : nach[k];
+      _linien = {
+        if (form != null && !form.flaeche)
+          for (var i = 0; i < teile.length; i++)
+            Polyline(
+                polylineId: PolylineId('$k$i'),
+                points: teile[i],
+                color: farbe,
+                width: 6),
+      };
+      _flaechen = {
+        if (form != null && form.flaeche)
+          for (var i = 0; i < teile.length; i++)
+            Polygon(
+                polygonId: PolygonId('$k$i'),
+                points: teile[i],
+                strokeColor: farbe,
+                strokeWidth: 3,
+                fillColor: farbe.withValues(alpha: 0.3)),
+      };
+    });
+  }
 
   @override
   void initState() {
     super.initState();
     alleGewaesser.laden();
     alleGewaesser.addListener(_neuZeichnen);
+    Umrisse.laden();
   }
 
   @override
@@ -85,11 +142,11 @@ class _KarteScreenState extends State<KarteScreen> {
     if (!mounted || lauf != _lauf) return;
     final gewaehlt = _gewaehlt;
     final speicher = SpeicherScope.of(context);
+    _grau ??= await _grauBild(dichte);
+    if (!mounted || lauf != _lauf) return;
     final gruppen = kartenGruppen(
-      alleGewaesser.liste
-          .where((g) =>
-              !identical(g, gewaehlt) &&
-              _filter.passt(g, favorit: speicher.istFavorit(g.id))),
+      alleGewaesser.liste.where((g) =>
+          !identical(g, gewaehlt) && _zeigen(g, speicher.istFavorit)),
       ort: (g) => (g.position.latitude, g.position.longitude),
       zoom: _zoom,
       sued: b.southwest.latitude,
@@ -118,7 +175,9 @@ class _KarteScreenState extends State<KarteScreen> {
   Marker _pin(Gewaesser g) => Marker(
         markerId: MarkerId('${g.id}|${g.bezirk}'),
         position: LatLng(g.position.latitude, g.position.longitude),
-        icon: BitmapDescriptor.defaultMarkerWithHue(_art(g).farbton),
+        icon: _art(g).farbton == null
+            ? _grau!
+            : BitmapDescriptor.defaultMarkerWithHue(_art(g).farbton!),
         infoWindow: InfoWindow(
           title: '${g.marke}${g.anzeigeName}',
           snippet: [
@@ -140,7 +199,7 @@ class _KarteScreenState extends State<KarteScreen> {
         ? const Color(0xFF2E7D32)
         : x.punkte.any((g) => g.teilInfo)
             ? const Color(0xFFF9A825)
-            : const Color(0xFF1565C0);
+            : const Color(0xFF757575);
     final ziel = LatLng(x.lat, x.lon);
     return Marker(
       markerId: MarkerId('${x.id}${farbe.toARGB32()}'),
@@ -152,6 +211,27 @@ class _KarteScreenState extends State<KarteScreen> {
       onTap: () => _karte?.animateCamera(CameraUpdate.newLatLngZoom(
           ziel, (_zoom + 2).clamp(0, zoomOhneGruppen.toDouble()))),
     );
+  }
+
+  static Future<BitmapDescriptor> _grauBild(double dichte) async {
+    final rekorder = ui.PictureRecorder();
+    final spitze = Path()
+      ..moveTo(5, 16)
+      ..lineTo(14, 36)
+      ..lineTo(23, 16)
+      ..close();
+    final farbe = Paint()..color = const Color(0xFF8A8A8A);
+    Canvas(rekorder)
+      ..scale(dichte)
+      ..drawPath(spitze, farbe)
+      ..drawCircle(const Offset(14, 13), 12, farbe)
+      ..drawCircle(const Offset(14, 13), 4.5, Paint()..color = Colors.white);
+    final bild = await rekorder
+        .endRecording()
+        .toImage((28 * dichte).ceil(), (37 * dichte).ceil());
+    final png = await bild.toByteData(format: ui.ImageByteFormat.png);
+    return BitmapDescriptor.bytes(png!.buffer.asUint8List(),
+        imagePixelRatio: dichte);
   }
 
   static Future<BitmapDescriptor> _kreisBild(
@@ -200,7 +280,8 @@ class _KarteScreenState extends State<KarteScreen> {
     final t = text.trim().toLowerCase();
     if (t.length < 2) return const [];
     final liste = alleGewaesser.liste
-        .where((g) => g.anzeigeName.toLowerCase().contains(t))
+        .where((g) =>
+            !g.ortUnbekannt && g.anzeigeName.toLowerCase().contains(t))
         .toList()
       ..sort((a, b) {
         final aa = a.anzeigeName.toLowerCase().startsWith(t);
@@ -271,6 +352,9 @@ class _KarteScreenState extends State<KarteScreen> {
                   initialCameraPosition:
                       CameraPosition(target: _start(context), zoom: 11),
                   markers: _punkte,
+                  polylines: _linien,
+                  polygons: _flaechen,
+                  onTap: _angetippt,
                   mapToolbarEnabled: false,
                   zoomControlsEnabled: false,
                   myLocationButtonEnabled: false,
@@ -325,6 +409,29 @@ class _KarteScreenState extends State<KarteScreen> {
                     ],
                   ),
                 ),
+                if (_karteGewaehlt case final g?)
+                  Positioned(
+                    left: 8,
+                    right: 64,
+                    bottom: 8,
+                    child: Card(
+                      child: ListTile(
+                        title: T('${g.marke}${g.anzeigeName}'),
+                        subtitle: Text(tr('Antippen für Details')),
+                        onTap: () => Navigator.of(context).push(
+                            MaterialPageRoute(
+                                builder: (_) => GewaesserDetail(g))),
+                        trailing: IconButton(
+                          icon: const Icon(Icons.close),
+                          onPressed: () => setState(() {
+                            _karteGewaehlt = null;
+                            _linien = const {};
+                            _flaechen = const {};
+                          }),
+                        ),
+                      ),
+                    ),
+                  ),
               ],
             ),
       floatingActionButton: handy
@@ -343,11 +450,12 @@ class _KarteScreenState extends State<KarteScreen> {
 enum _Art {
   geprueft(BitmapDescriptor.hueGreen),
   teil(BitmapDescriptor.hueYellow),
-  fluss(BitmapDescriptor.hueAzure),
-  see(BitmapDescriptor.hueCyan);
+
+  /// Nur der Ort ist bekannt: grau.
+  ort(null);
 
   const _Art(this.farbton);
-  final double farbton;
+  final double? farbton;
 }
 
 /// Alle Filter der Karte zum Auswählen. Gibt den neuen Filter zurück.

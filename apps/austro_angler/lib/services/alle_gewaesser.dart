@@ -106,6 +106,12 @@ class AlleGewaesser extends ChangeNotifier {
             const {};
       } catch (_) {}
       try {
+        final r = await rootBundle.load('assets/daten/reviere.json.gz');
+        _reviere = await compute(_entpacken, r.buffer.asUint8List());
+      } catch (e) {
+        debugPrint('Reviere nicht geladen: $e');
+      }
+      try {
         _uebernehmen(roh,
             neu.length >= mitgeliefert.length * 0.9 ? neu : mitgeliefert);
       } catch (e) {
@@ -129,6 +135,21 @@ class AlleGewaesser extends ChangeNotifier {
     _korrekturenAnwenden();
     geladen = true;
     notifyListeners();
+  }
+
+  /// Amtliche Fischereireviere je OSM-ID: [Land, Nummer, Name].
+  Map<String, dynamic> _reviere = const {};
+
+  /// Von Hand gepflegte Gewässer, deren genaue Lage noch fehlt.
+  static const _ohneOrt = {'enknach-teiche', 'baggersee-pfaffstaett'};
+
+  Gewaesser _ergaenzt(Gewaesser g) {
+    if (_ohneOrt.contains(g.id)) return g.ohneOrt();
+    final r = g.ausOsm ? _reviere[g.id] as List? : null;
+    if (r == null || r[0] != g.land.name) return g;
+    final name = '${r[2]}'.isEmpty ? '${r[1]}' : '${r[2]} (${r[1]})';
+    return g.mitRevier(
+        name, 'Reviergrenzen: Land ${r[0]}, data.gv.at (CC BY 4.0)');
   }
 
   static const _quelle = 'https://raw.githubusercontent.com/snake10-cool/'
@@ -273,7 +294,7 @@ class AlleGewaesser extends ChangeNotifier {
         if (pruefung[g.ausOsm ? '${g.id}|${g.bezirk}' : g.id] case final Map<String, dynamic> p)
           g.mitPruefung(p)
         else
-          g,
+          _ergaenzt(g),
     ];
 
     // Filter-Listen
