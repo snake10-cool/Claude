@@ -1,0 +1,230 @@
+[
+ {
+  "osm_id": "w3870527",
+  "name": "Pichlinger See",
+  "bezirk": "Linz",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "graskarpfen",
+   "schleie",
+   "hecht",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte",
+    "euro": 330
+   },
+   {
+    "art": "Jahreskarte Jugend",
+    "euro": 180
+   },
+   {
+    "art": "Jahreskarte Tag und Nacht",
+    "euro": 700
+   },
+   {
+    "art": "Jahreskarte Tag und Nacht Jugend",
+    "euro": 250
+   }
+  ],
+  "kartenverkauf": "Angelsportverein ASKÖ Naarn-Donau; laut Preislisten auch Angelgeräte Weitgasser (Leonding) und Fisherman's Partner (Linz)",
+  "bewirtschafter": "ASKÖ Naarn-Donau Angelsportverein",
+  "abschnitt": "",
+  "hinweis": "Preise 2027 laut https://naarn-donau.at/wp-content/uploads/2026/11/Lizenzpreise-2027.pdf, Arten und Regeln laut Lizenzbuch 2027 (https://naarn-donau.at/wp-content/uploads/2026/11/Lizenzbuch-2027-original.pdf). Keine eigene Tageskarte für diesen See in der Preisliste. Mai gesperrt, im Sommer nur früh morgens und abends; nur vom Ufer.",
+  "beschreibung": "Badesee in Linz-Pichling, den der Angelsportverein Naarn-Donau befischt. Vergeben werden Jahreskarten, unter anderem auch für das Nachtfischen.",
+  "url": "https://naarn-donau.at/pichlingersee/",
+  "quelle": "naarn-donau.at",
+  "stand": "2027",
+  "beleg_ort": "Verein führt 'Pichlingersee' als Vereinsgewässer; LFV-Revier Donau C: Pichlingersee bei Linz."
+ },
+ {
+  "osm_id": "w3870488",
+  "name": "Großer Weikerlsee",
+  "bezirk": "Linz",
+  "status": "geprueft",
+  "fischarten": [
+   "schleie",
+   "hecht",
+   "zander",
+   "flussbarsch",
+   "wels"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte Weikerlsee",
+    "euro": 250
+   },
+   {
+    "art": "Kombi-Jahreskarte Traun und Weikerlsee",
+    "euro": 330
+   },
+   {
+    "art": "Kombi-Jahreskarte Jugend (Tagfischen)",
+    "euro": 80
+   }
+  ],
+  "kartenverkauf": "Weitgasser Jagen & Fischen (Leonding), Fisherman's Partner (Linz); laut Verein eine weitere Ausgabestelle",
+  "bewirtschafter": "Oö. Landesfischereiverein",
+  "abschnitt": "Weikerlseen ohne das Fischereirecht O'Donell im Ostteil",
+  "hinweis": "Seite ohne Datum; Kombipreise stehen gleich in der Gewässerliste 2026 von weitgasser.at. Mai ganz gesperrt. Außerdem laut Quelle weitere Karpfenartige. Keine Tageskarte genannt.",
+  "beschreibung": "Einer der beiden Weikerlseen im Süden von Linz, mit Karpfenfischen und Raubfischen. Die Karte gilt für die Weikerlseen gemeinsam.",
+  "url": "https://www.landesfischereiverein.at/gewasser/seen/groser-weikerlsee/",
+  "quelle": "landesfischereiverein.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Seite 'Weikerlseen' mit Bildern von Großem und Kleinem Weikerlsee; en.wikipedia.org/wiki/Weikerlsee verortet sie in Linz-Ebelsberg."
+ },
+ {
+  "osm_id": "w8043919",
+  "name": "Kleiner Weikerlsee",
+  "bezirk": "Linz",
+  "status": "geprueft",
+  "fischarten": [
+   "schleie",
+   "hecht",
+   "zander",
+   "flussbarsch",
+   "wels"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte Weikerlsee",
+    "euro": 250
+   },
+   {
+    "art": "Kombi-Jahreskarte Traun und Weikerlsee",
+    "euro": 330
+   },
+   {
+    "art": "Kombi-Jahreskarte Jugend (Tagfischen)",
+    "euro": 80
+   }
+  ],
+  "kartenverkauf": "Weitgasser Jagen & Fischen (Leonding), Fisherman's Partner (Linz); laut Verein eine weitere Ausgabestelle",
+  "bewirtschafter": "Oö. Landesfischereiverein",
+  "abschnitt": "Weikerlseen ohne das Fischereirecht O'Donell im Ostteil",
+  "hinweis": "Seite ohne Datum; Kombipreise stehen gleich in der Gewässerliste 2026 von weitgasser.at. Mai ganz gesperrt. Außerdem laut Quelle weitere Karpfenartige. Keine Tageskarte genannt.",
+  "beschreibung": "Einer der beiden Weikerlseen im Süden von Linz, mit Karpfenfischen und Raubfischen. Die Karte gilt für die Weikerlseen gemeinsam.",
+  "url": "https://www.landesfischereiverein.at/gewasser/seen/groser-weikerlsee/",
+  "quelle": "landesfischereiverein.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Seite 'Weikerlseen' mit Bildern von Großem und Kleinem Weikerlsee; en.wikipedia.org/wiki/Weikerlsee verortet sie in Linz-Ebelsberg."
+ },
+ {
+  "osm_id": "w486396674",
+  "name": "Ennshafenbecken West",
+  "bezirk": "Linz-Land",
+  "status": "geprueft",
+  "fischarten": [
+   "aal",
+   "aalrutte",
+   "aesche",
+   "bachforelle",
+   "bachsaibling",
+   "hecht",
+   "huchen",
+   "karpfen",
+   "regenbogenforelle",
+   "reinanke",
+   "schleie",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte Erwachsene",
+    "euro": 100
+   },
+   {
+    "art": "Jahreskarte Jugend",
+    "euro": 70
+   }
+  ],
+  "kartenverkauf": "Wertgarner 1820 (Enns); Weitgasser Jagen & Fischen (Leonding)",
+  "bewirtschafter": "Schiefnerwasser (Egger/Breitenfellner)",
+  "abschnitt": "Ennsfluss unterhalb von Enns, Fkm 1,846 bis 0,2, bis zur Mitte des Hafenbeckens West",
+  "hinweis": "Das Fischrecht reicht nur bis zur Mitte des Beckens. Preise aus der Gewässerliste 2026 (https://www.weitgasser.at/_files/ugd/430e03_d0408c6843d74e879e0aec95badaa339.pdf, Eintrag 'Enns Hafen, Schiefnerwasser'). Fischarten gelten für die ganze Strecke.",
+  "beschreibung": "Hafenbecken an der Ennsmündung, das zur Hälfte zur Ennsstrecke des Schiefnerwassers gehört.",
+  "url": "https://www.lfvooe.at/reviere-und-gewaesser/enns-linz/ennsfluss-unterhalb-von-enns-egger-breitenfellner-schiefnerwasser/",
+  "quelle": "lfvooe.at",
+  "stand": "2026",
+  "beleg_ort": "LFV: Grenze in OÖ bis zur Mitte des Hafenbeckens West, Lizenzausgabe in Enns."
+ },
+ {
+  "osm_id": "w29145535",
+  "name": "Entenlacke",
+  "bezirk": "Perg",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "hecht"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 35
+   }
+  ],
+  "kartenverkauf": "Fisherman's Partner Linz, Weitgasser (Leonding), Ennser Tierecke, Agrarprodukte Lang",
+  "bewirtschafter": "ASKÖ Naarn-Donau Angelsportverein (Fischwasser der Herrschaft Clam)",
+  "abschnitt": "Schwemmnaarn und Entenlacke ab 333 m oberhalb der Saxendorfer Brücke",
+  "hinweis": "Preis 2027 (https://naarn-donau.at/wp-content/uploads/2026/11/Lizenzpreise-2027.pdf); die Tageskarte gilt wahlweise für eines von mehreren Vereinsgewässern. Arten aus den gemeinsamen Bestimmungen für Schwemmnaarn und Entenlacke. Achtung: Der Oö. Landesfischereiverband beschreibt die Lacke als teils nur 10 bis 20 cm tief und kaum noch befischbar (https://www.lfvooe.at/reviere-und-gewaesser/klam-dim-giessenbach/).",
+  "beschreibung": "Verlandender Altarm bei Saxen nahe der Naarn. Der Angelsportverein Naarn-Donau gibt dafür Tageskarten aus, der Wasserstand ist aber oft sehr niedrig.",
+  "url": "https://naarn-donau.at/wp-content/uploads/2026/11/Lizenzbuch-2027-original.pdf",
+  "quelle": "naarn-donau.at",
+  "stand": "2027",
+  "beleg_ort": "Lizenzbuch: 'Schwemmnaarn und Entenlacke', Beginn oberhalb der Saxendorfer Brücke; LFV: Saxendorfer Entenlacke, rund 10 ha."
+ },
+ {
+  "osm_id": "w28514596",
+  "name": "Rutzinger See",
+  "bezirk": "Linz-Land",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "hecht",
+   "flussbarsch"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte",
+    "euro": 290
+   }
+  ],
+  "kartenverkauf": "Weitgasser Jagen & Fischen, Welser Straße 15, Leonding",
+  "bewirtschafter": "ASKÖ Hörsching Angelsport",
+  "abschnitt": "rund zwei Drittel des Sees sind für Fischer reserviert",
+  "hinweis": "Preis aus der Gewässerliste 2026 (https://www.weitgasser.at/_files/ugd/430e03_d0408c6843d74e879e0aec95badaa339.pdf). Verein und Fischarten aus einem Zeitungsartikel von 2016.",
+  "beschreibung": "Baggersee in Hörsching mit getrenntem Bade- und Angelbereich. Gefangen werden vor allem Karpfen, Hechte und Barsche.",
+  "url": "https://www.meinbezirk.at/linz-land/c-lokales/rutzinger-see-der-friede-kehrt-ein_a1836769",
+  "quelle": "meinbezirk.at",
+  "stand": "2026 (Preis), 2016 (Arten)",
+  "beleg_ort": "meinbezirk.at: Rutzinger See, Gemeinde Hörsching, Verein ASKÖ Hörsching Angelsport."
+ },
+ {
+  "osm_id": "w432329186",
+  "name": "Zone B - Fischen",
+  "bezirk": "Linz-Land",
+  "status": "offen",
+  "fischarten": [
+   "karpfen",
+   "hecht",
+   "flussbarsch"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte",
+    "euro": 290
+   }
+  ],
+  "kartenverkauf": "Weitgasser Jagen & Fischen, Welser Straße 15, Leonding",
+  "bewirtschafter": "ASKÖ Hörsching Angelsport",
+  "abschnitt": "rund zwei Drittel des Sees sind für Fischer reserviert",
+  "hinweis": "Fischereizone des Rutzinger Sees laut OSM-Name und Lage; die Quellen nennen keine 'Zone B', sondern den durch Bojen abgegrenzten Fischerbereich. Preis aus der Gewässerliste 2026 (https://www.weitgasser.at/_files/ugd/430e03_d0408c6843d74e879e0aec95badaa339.pdf). Verein und Fischarten aus einem Zeitungsartikel von 2016.",
+  "beschreibung": "Baggersee in Hörsching mit getrenntem Bade- und Angelbereich. Gefangen werden vor allem Karpfen, Hechte und Barsche.",
+  "url": "https://www.meinbezirk.at/linz-land/c-lokales/rutzinger-see-der-friede-kehrt-ein_a1836769",
+  "quelle": "meinbezirk.at",
+  "stand": "2026 (Preis), 2016 (Arten)",
+  "beleg_ort": "meinbezirk.at: Rutzinger See, Gemeinde Hörsching, Verein ASKÖ Hörsching Angelsport."
+ }
+]

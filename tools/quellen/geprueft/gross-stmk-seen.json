@@ -1,0 +1,224 @@
+[
+ {
+  "osm_id": "w30533197",
+  "name": "Putterersee",
+  "bezirk": "Liezen",
+  "status": "geprueft",
+  "fischarten": [
+   "aal",
+   "flussbarsch",
+   "hecht",
+   "karpfen",
+   "schleie",
+   "wels",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte (externe Gäste)",
+    "euro": 30
+   }
+  ],
+  "kartenverkauf": "Landhotel Gut Puttererseehof, Aigen im Ennstal (nur mit gültiger Fischereiprüfung)",
+  "bewirtschafter": "Landhotel Gut Puttererseehof",
+  "abschnitt": "",
+  "hinweis": "Saison 15. Mai (Karpfen ab 1. Mai) bis 26. Oktober. Nachtfischen nur für Hausgäste. Preis 30 Euro auch auf puttererseehof.at/de/fischen/ (Fischerpreise 2026).",
+  "beschreibung": "Moorsee mit rund 13 ha bei Aigen im Ennstal. Gastkarten gibt es im Landhotel am See.",
+  "url": "https://puttererseehof.at/putterersee/putterersee-fischen/",
+  "quelle": "puttererseehof.at",
+  "stand": "2026",
+  "beleg_ort": "Seite des Puttererseehofs in Aigen im Ennstal: Angeln am Putterersee, 13 ha"
+ },
+ {
+  "osm_id": "w145796258",
+  "name": "Badesee Mühlen",
+  "bezirk": "Murau",
+  "status": "geprueft",
+  "fischarten": [
+   "hecht",
+   "zander",
+   "wels",
+   "karpfen",
+   "graskarpfen"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 25
+   }
+  ],
+  "kartenverkauf": "Camping am Badesee, Hitzmannsdorf 2, 8822 Mühlen; OMV-Tankstelle in Neumarkt",
+  "bewirtschafter": "Camping am Badesee Mühlen",
+  "abschnitt": "",
+  "hinweis": "Eigene Fischerzone. Angelsaison 1. Mai bis Ende September.",
+  "beschreibung": "Badesee in Mühlen mit abgetrennter Angelzone. Gefischt wird auf Raubfische und Karpfenartige.",
+  "url": "https://www.steiermark.com/en/Murau/Plan-your-holidays/Excursion-destinations/Swimming-lake-Muhlen_isd_7016903",
+  "quelle": "steiermark.com",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "steiermark.com: Swimming lake Mühlen in Mühlen (Murau), Karten beim Camping, Hitzmannsdorf 2"
+ },
+ {
+  "osm_id": "w75897613",
+  "name": "Etrachsee",
+  "bezirk": "Murau",
+  "status": "offen",
+  "fischarten": [
+   "bachforelle",
+   "seesaibling",
+   "bachsaibling",
+   "regenbogenforelle"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte Besucher",
+    "euro": 30
+   },
+   {
+    "art": "Tageskarte Hausgäste",
+    "euro": 20
+   },
+   {
+    "art": "Wochenkarte Hausgäste",
+    "euro": 100
+   }
+  ],
+  "kartenverkauf": "Betrieb am See, Krakauhintermühlen 18, 8854 Krakau, Tel. +43 3535 8377",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Nur Fliegenfischen, keine Entnahme, Schonmaß 24 cm. Fischarten aus https://www.meinbezirk.at/murau/c-regionauten-community/morgenstimmung-am-etrachsee_a8888746 (Leserbeitrag, der sich auf Wikipedia beruft); Preise aus steiermark.com.",
+  "beschreibung": "Flacher Bergsee im Krakautal. Befischt wird er mit der Fliege, auch vom Ruderboot aus.",
+  "url": "https://www.steiermark.com/de/Murau/Urlaub-planen/Ausflugsziele/Fliegenfischen-am-Etrachsee_isd_43827116",
+  "quelle": "steiermark.com",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "steiermark.com: Fliegenfischen am Etrachsee in Krakau (Murau)"
+ },
+ {
+  "osm_id": "w10045843",
+  "name": "Turracher See",
+  "bezirk": "Murau",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "regenbogenforelle"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 35
+   }
+  ],
+  "kartenverkauf": "Romantik Seehotel Jägerwirt, Turracher Höhe",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Saison Mitte Mai bis Mitte Oktober, Fanglimit 4 Fische. Laut https://www.turracherhoehe.at/de/aktuelles/a-bis-z auch Saiblinge (Art nicht genannt). Eine zweite steiermark.com-Seite nennt 30 Euro bei 5 Fischen.",
+  "beschreibung": "Bergsee auf der Turracher Höhe mit Forellen und Saiblingen. Karten gibt es direkt am See.",
+  "url": "https://www.steiermark.com/en/Murau/Plan-your-holidays/Excursion-destinations/Fishing-at-the-Turracher-See_isd_19764030",
+  "quelle": "steiermark.com",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "steiermark.com: Turracher See in Stadl-Predlitz; turracherhoehe.at nennt Bach-, Regenbogenforellen und Saiblinge"
+ },
+ {
+  "osm_id": "w85614755",
+  "name": "Trabocher See",
+  "bezirk": "Leoben",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "zander",
+   "schleie",
+   "hecht",
+   "graskarpfen"
+  ],
+  "preise": [],
+  "kartenverkauf": "Kartenautomat direkt am See (Tageskarten), Freizeitzentrum Trabochersee",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Kartenautomat laut https://www.steiermark.com/en/Erzberg-Leoben/Activities/Summer-activities/Swimming-and-bathing. Graskarpfen (Amur) laut Besatz-/Fangbericht 2015: https://www.meinbezirk.at/leoben/c-lokales/erfolgreicher-fischbesatz-als-abschluss-der-angelsaison-am-trabochersee_a1575010. Kein Preis auf den gelesenen Seiten.",
+  "beschreibung": "Freizeitsee in Traboch mit Karpfen- und Raubfischbestand. Tageskarten kommen aus dem Automaten am See.",
+  "url": "https://www.meinbezirk.at/leoben/c-leute/der-trabochersee-hat-viel-zu-bieten_a2790224",
+  "quelle": "meinbezirk.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "meinbezirk.at: Freizeitsee Traboch, rund 7 ha, Freizeitzentrum Trabochersee"
+ },
+ {
+  "osm_id": "r2174934",
+  "name": "Schwarzlsee",
+  "bezirk": "Graz-Umgebung",
+  "status": "geprueft",
+  "fischarten": [
+   "wels",
+   "karpfen"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte",
+    "euro": 550
+   }
+  ],
+  "kartenverkauf": "Schwarzl Freizeitzentrum, Premstätten (begrenztes Kontingent)",
+  "bewirtschafter": "Schwarzl Freizeitzentrum",
+  "abschnitt": "",
+  "hinweis": "Tageskarten nur in Begleitung eines Jahreskartenfischers; dafür kein Preis genannt. Von Mai bis September nur 20 bis 8 Uhr oder bei Schlechtwetter. Die Seite nennt Wels, Karpfen und 'andere Fische'.",
+  "beschreibung": "Schottersee südlich von Graz im Freizeitzentrum. Geangelt wird mit Jahreskarte, im Sommer vor allem nachts.",
+  "url": "https://www.schwarzlsee.at/sport-fun/action-im-wasser/fischen",
+  "quelle": "schwarzlsee.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "schwarzlsee.at: Schwarzl Freizeitzentrum, Premstätten"
+ },
+ {
+  "osm_id": "w171624602",
+  "name": "Ingeringsee",
+  "bezirk": "Murtal",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Laut meinbezirk.at-Themenseite ist Fischen dort untersagt (kein amtlicher Beleg). Nicht als Angelgewässer führen, ohne das zu klären.",
+  "beschreibung": "",
+  "url": "https://www.meinbezirk.at/tag/ingeringsee",
+  "quelle": "meinbezirk.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Gebirgssee in Gaal"
+ },
+ {
+  "osm_id": "w30533229",
+  "name": "Großsee",
+  "bezirk": "Liezen",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Tageskarte Spinnfischen",
+    "euro": 35
+   }
+  ],
+  "kartenverkauf": "Hotel Hierzegger, Tauplitzalm",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Seite nennt nur Forelle und Saibling ohne Art. Saison 1. Juli bis 15. September.",
+  "beschreibung": "",
+  "url": "https://www.steiermark.com/de/Ausseerland-Salzkammergut/Urlaub-planen/Ausflugsziele/Fischen-am-Grosssee_isd_4165009",
+  "quelle": "steiermark.com",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Tauplitzalm, Bad Mitterndorf"
+ },
+ {
+  "osm_id": "w24752055",
+  "name": "Grüner See",
+  "bezirk": "Bruck-Mürzzuschlag",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "Auskunft laut Seite: Tourismusbüro Tragöß und Seegasthof Wenninger",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Seite erwähnt Angeln, aber keine Fischarten und keine Preise.",
+  "beschreibung": "",
+  "url": "https://www.steiermark.com/en/Erzberg-Leoben/Activities/Summer-activities/Swimming-and-bathing",
+  "quelle": "steiermark.com",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Tragöß"
+ }
+]

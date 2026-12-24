@@ -1,0 +1,225 @@
+[
+ {
+  "osm_id": "w22921847",
+  "name": "Oberer Spintikteich",
+  "bezirk": "Klagenfurt-Land",
+  "status": "geprueft",
+  "fischarten": [
+   "hecht",
+   "zander",
+   "karpfen"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte (24 Stunden)",
+    "euro": 25
+   },
+   {
+    "art": "Wochenkarte (7 Tage)",
+    "euro": 80
+   }
+  ],
+  "kartenverkauf": "Seental Keutschach Information, Keutschach 1; Gasthof Maria, Höflein 14",
+  "bewirtschafter": "Gemeinde Keutschach am See",
+  "abschnitt": "",
+  "hinweis": "Zusätzlich behördliche Fischerkarte bzw. Fischergastkarte nötig. Erlaubnisschein gilt auch für den Rauschelesee. Kein Bootsfischen am Spintikteich.",
+  "beschreibung": "Teich im Keutschacher Seental, der gemeinsam mit dem Rauschelesee befischt wird. Hecht, Zander und Karpfen unterliegen einer Tagesfangbeschränkung.",
+  "url": "https://www.keutschach.gv.at/wp-content/uploads/2025/03/Fischereiordnung_2025.pdf",
+  "quelle": "keutschach.gv.at",
+  "stand": "2025",
+  "beleg_ort": "Fischereiordnung der Gemeinde Keutschach am See für Rauschelesee und oberen Spintikteich"
+ },
+ {
+  "osm_id": "w30266668",
+  "name": "Mühlteich",
+  "bezirk": "Klagenfurt-Land",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "schleie"
+  ],
+  "preise": [],
+  "kartenverkauf": "Ausgabestellen in Moosburg (u. a. Moosburg-Service, Restaurant Dammwirt)",
+  "bewirtschafter": "Sport- und Zuchtfischereiverein Villach",
+  "abschnitt": "",
+  "hinweis": "Keine eigenen Preise für den Mühlteich gefunden (die veröffentlichten Tarife nennen nur den Mitterteich). Karpfen und Schleien dürfen nicht entnommen werden. Juni bis August nur im gekennzeichneten Bereich, nur vom Ufer. Kärntner Fischer(gast)karte nötig.",
+  "beschreibung": "Vereinsgewässer in Moosburg, ganzjährig außer bei Eis befischbar.",
+  "url": "https://www.sportfischerei-villach.at/muehl-und-mitterteich/",
+  "quelle": "sportfischerei-villach.at; woerthersee.com (Lage Moosburg, Kartenausgabe)",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "woerthersee.com: Mühl- und Mitterteich in Moosburg, Pächter SZFV Villach"
+ },
+ {
+  "osm_id": "w31361465",
+  "name": "Liebmannteich",
+  "bezirk": "Südoststeiermark",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "graskarpfen",
+   "hecht",
+   "zander",
+   "wels"
+  ],
+  "preise": [],
+  "kartenverkauf": "Liebmannsee, Liebmannseestraße 17, 8490 Bad Radkersburg",
+  "bewirtschafter": "Betreiber der Anlage Liebmannsee",
+  "abschnitt": "",
+  "hinweis": "Keine öffentlichen Angelpreise gefunden (nur Badeeintritt). Vorher beim Betreiber nachfragen.",
+  "beschreibung": "Ehemaliger Schotterteich bei Bad Radkersburg, der als Bade- und Angelteich genutzt wird.",
+  "url": "https://www.steiermark.com/de/Thermen-Vulkanland/Urlaub-planen/Ausflugsziele/Liebmann-See_isd_4164957",
+  "quelle": "steiermark.com",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "steiermark.com: Liebmann See, Bad Radkersburg"
+ },
+ {
+  "osm_id": "w147966786",
+  "name": "Fischsee",
+  "bezirk": "Murau",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 49
+   }
+  ],
+  "kartenverkauf": "Forstgut Rothenfels, Bromach 1, 8832 Oberwölz",
+  "bewirtschafter": "Forstgut Rothenfels",
+  "abschnitt": "",
+  "hinweis": "Fischarten nicht genannt. Saison 1. Mai bis 15. September, 2 Fische.",
+  "beschreibung": "Hochgebirgssee bei Oberwölz, nur zu Fuß erreichbar.",
+  "url": "https://www.steiermark.com/de/Murau/Urlaub-planen/Ausflugsziele/Fischsee-Steiner-Burg-Rothenfels_isd_28055782",
+  "quelle": "steiermark.com",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "steiermark.com: Fischsee Steiner, Oberwölz, 1.800 m"
+ },
+ {
+  "osm_id": "w88597650",
+  "name": "Wochenspeicher Hollersbach",
+  "bezirk": "Zell am See",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 28
+   },
+   {
+    "art": "Jugendtageskarte bis 15 Jahre",
+    "euro": 24
+   }
+  ],
+  "kartenverkauf": "Hotel Bräurup, Kirchgasse 9, 5730 Mittersill",
+  "bewirtschafter": "Fischerei Bräurup",
+  "abschnitt": "",
+  "hinweis": "Fischarten nicht eindeutig: eine Regionsübersicht (kitzbueheler-alpen.com) nennt nur 'Forellen, Saiblinge'. Gleichsetzung 'Stausee Hollersbach' = OSM-Wochenspeicher noch prüfen. Preise zuzüglich Gastfischerkarte.",
+  "beschreibung": "Stausee in Hollersbach, ganzjährig befischbar laut Preisliste.",
+  "url": "https://www.zillertalarena.com/fileadmin/userdaten/docs/04-wald-koenigsleiten/Preisliste-Fischen.pdf",
+  "quelle": "zillertalarena.com (Preisliste Bräurup 2026)",
+  "stand": "2026",
+  "beleg_ort": "Preisliste: Hollersbach Stausee; Kitzbüheler-Alpen-Übersicht: Stausee Hollersbach"
+ },
+ {
+  "osm_id": "w73212248",
+  "name": "Grünwaldsee",
+  "bezirk": "St. Johann im Pongau",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "Tourismusverband Obertauern; Gemeindeamt Untertauern",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Fischarten nur allgemein für die Region (Forellen, Saiblinge), kein Preis für den See.",
+  "beschreibung": "Bergsee an der Grünwaldkopf-Bergstation in Obertauern.",
+  "url": "https://www.obertauern.com/en/summer-vacation/summer-activities/fishing.html",
+  "quelle": "obertauern.com",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "obertauern.com: Grünwaldsee bei der Grünwaldkopf-Bergstation"
+ },
+ {
+  "osm_id": "r2928025",
+  "name": "Steirerteich",
+  "bezirk": "Hartberg-Fürstenfeld",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "Steirerteich Kaindorf, Kaindorf 238, 8224 Kaindorf",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Angeln genannt, aber weder Fischarten noch Preise.",
+  "beschreibung": "Teichanlage mit Gastronomie in Kaindorf.",
+  "url": "https://www.steiermark.com/de/Oststeiermark/Urlaub-planen/Ausflugsziele/Steirerteich-Kaindorf_isd_43442707",
+  "quelle": "steiermark.com",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "steiermark.com: Kaindorf"
+ },
+ {
+  "osm_id": "r2992286",
+  "name": "Freizeitsee Großsteinbach",
+  "bezirk": "Hartberg-Fürstenfeld",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Laut Seite gibt es einen abgegrenzten Angelbereich; Fischarten, Karten und Preise fehlen.",
+  "beschreibung": "Badesee mit Freizeitanlage.",
+  "url": "https://www.steiermark.com/de/Oststeiermark/Urlaub-planen/Ausflugsziele/Freizeitzentrum-Schachblumenwelt_isd_15208645",
+  "quelle": "steiermark.com",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "steiermark.com: Teichweg 190, Großsteinbach"
+ },
+ {
+  "osm_id": "w27446052",
+  "name": "Ossiacher Tauernteich",
+  "bezirk": "Feldkirchen",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "Sport- und Zuchtfischereiverein Villach (Gewässer 'Tauernteich')",
+  "abschnitt": "",
+  "hinweis": "Vereinsseite nennt weder Ort noch Fischarten noch Preise; Zuordnung nicht gesichert.",
+  "beschreibung": "",
+  "url": "https://www.sportfischerei-villach.at/tauernteich/",
+  "quelle": "sportfischerei-villach.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Keine Ortsangabe auf der Seite"
+ },
+ {
+  "osm_id": "w27711728",
+  "name": "Leonharder See",
+  "bezirk": "Villach",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "Tourismusinformationen Villach",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Nur als Angelgewässer 'St. Leonharder See' erwähnt; Fischarten, Bewirtschafter und Preise fehlen.",
+  "beschreibung": "",
+  "url": "https://www.visitvillach.at/en/nature-experience-with-fishing.html",
+  "quelle": "visitvillach.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "visitvillach.at: Region Villach"
+ },
+ {
+  "osm_id": "w168093099",
+  "name": "Trattnigteich",
+  "bezirk": "Klagenfurt-Land",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "Gemeindeamt Schiefling am See",
+  "bewirtschafter": "Fischereiverein Trattnigteich",
+  "abschnitt": "",
+  "hinweis": "Fischarten und Preise fehlen. Fischen laut Quelle 5 bis 22 Uhr.",
+  "beschreibung": "Teich in Schiefling am Wörthersee, von einem Verein bewirtschaftet.",
+  "url": "https://www.woerthersee.com/schiefling/en/dc-new/detail/Article/angeln-am-woerthersee-und-keutschacher-seental",
+  "quelle": "woerthersee.com",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "woerthersee.com: Schiefling am See, Trattnigteich"
+ }
+]

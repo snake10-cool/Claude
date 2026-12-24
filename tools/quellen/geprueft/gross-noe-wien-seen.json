@@ -1,0 +1,248 @@
+[
+ {
+  "osm_id": "r1744878",
+  "name": "Ottensteiner Stausee",
+  "bezirk": "Krems",
+  "status": "geprueft",
+  "fischarten": [
+   "flussbarsch",
+   "zander",
+   "hecht",
+   "karpfen",
+   "brachse",
+   "guester",
+   "rotauge",
+   "rotfeder",
+   "laube",
+   "wels"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte 1 Gerte, Revier II",
+    "euro": 39
+   },
+   {
+    "art": "Tageskarte 2 Gerten, Revier II",
+    "euro": 56
+   },
+   {
+    "art": "Tageskarte 1 Gerte, Revier III",
+    "euro": 51
+   },
+   {
+    "art": "Tageskarte 2 Gerten, Revier III",
+    "euro": 68
+   },
+   {
+    "art": "Wochenkarte 1 Gerte, Revier II",
+    "euro": 127
+   },
+   {
+    "art": "Saisonkarte 1 Gerte, Revier II",
+    "euro": 771
+   },
+   {
+    "art": "Tageskarte Revier IV (Gut Niedernondorf)",
+    "euro": 50
+   }
+  ],
+  "kartenverkauf": "Revier II/III: u. a. Waffen Enengl (Landstraße 32, Zwettl), AVIA-Tankstelle Zwettl, Infozentrum Region Kampseen (Peygarten-Ottenstein 215, Rastenfeld), Pension Neumeister (Peygarten), Seecamp Ottenstein; Revier IV: Campingplatz Lichtenfels / Guts- und Forstbetrieb Niedernondorf; auch online",
+  "bewirtschafter": "Gut Ottenstein (Windhag Stipendienstiftung für NÖ); Revier IV: Guts- und Forstbetrieb Niedernondorf",
+  "abschnitt": "Revier II und III (Gut Ottenstein), Revier IV (ca. 70 ha, Ruine Lichtenfels bis Purzelkamp bei Rastenfeld)",
+  "hinweis": "Preise II/III laut Lizenzpreisliste ab 2026; Revier IV laut thurnforst.at-Preisliste 2026, Tageskarten dort nur Juli und August. Für Revier IV nennt thurnforst.at nur Hecht, Zander, Barsch, Wels, Karpfen. Revier III: Lizenzen über die Stauseefischerei des Guts.",
+  "beschreibung": "Größter der Kamptal-Stauseen mit mehreren Angelrevieren. Bekannt für Raubfische.",
+  "url": "https://www.ottenstein.at/produkte/angellizenzen/stausee-lizenzen/",
+  "quelle": "ottenstein.at, thurnforst.at",
+  "stand": "2026",
+  "beleg_ort": "Stausee Ottenstein bei Rastenfeld (ottenstein.at, thurnforst.at/fischerei)"
+ },
+ {
+  "osm_id": "r2044826",
+  "name": "Stausee Dobra",
+  "bezirk": "Zwettl",
+  "status": "geprueft",
+  "fischarten": [
+   "flussbarsch",
+   "zander",
+   "hecht",
+   "karpfen",
+   "brachse",
+   "guester",
+   "rotauge",
+   "rotfeder",
+   "laube",
+   "wels"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte 1 Gerte",
+    "euro": 39
+   },
+   {
+    "art": "Tageskarte 2 Gerten",
+    "euro": 56
+   },
+   {
+    "art": "Wochenkarte 1 Gerte",
+    "euro": 127
+   },
+   {
+    "art": "Saisonkarte 1 Gerte",
+    "euro": 666
+   }
+  ],
+  "kartenverkauf": "Forstamt Ottenstein (Schloss Waldreichs), Seecamp Dobra, Waffen Enengl und AVIA-Tankstelle (Zwettl), Infozentrum Region Kampseen (Rastenfeld); auch online",
+  "bewirtschafter": "Gut Ottenstein (Windhag Stipendienstiftung für NÖ)",
+  "abschnitt": "Revier I (Dobra)",
+  "hinweis": "Preise laut Lizenzpreisliste ab 2026, Kurzzeitkarten 1. Juni bis 15. November.",
+  "beschreibung": "Schmaler Kamp-Stausee unterhalb von Ottenstein, befischt als Revier I des Guts Ottenstein.",
+  "url": "https://www.ottenstein.at/produkte/angellizenzen/stausee-lizenzen/",
+  "quelle": "ottenstein.at",
+  "stand": "2026",
+  "beleg_ort": "Stausee Dobra, anschließend an den Ottensteiner Stausee Richtung Krumau (ottenstein.at, waldviertel.at/ausflug-freizeit/stausee-dobra)"
+ },
+ {
+  "osm_id": "r68228",
+  "name": "Donausee Weitenegg",
+  "bezirk": "Melk",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "hecht",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte Emmersdorf und Grimsing, Mitglieder",
+    "euro": 55
+   },
+   {
+    "art": "Tageskarte Emmersdorf und Grimsing, Nichtmitglieder",
+    "euro": 75
+   }
+  ],
+  "kartenverkauf": "Österreichische Fischereigesellschaft, Kienmayergasse 9, 1140 Wien",
+  "bewirtschafter": "Österreichische Fischereigesellschaft, gegr. 1880",
+  "abschnitt": "Teil des ÖFG-Reviers Donau Emmersdorf (Großer Luberegger Ausstand, ca. 30 ha)",
+  "hinweis": "Die Quelle nennt den Ausstand 'Großer Luberegger Ausstand'; Zuordnung zum OSM-Donausee Weitenegg über Lage (Weitenbachmündung) und Größe (30 ha). Tageskarten für Gäste 1. Juni bis 30. September, limitiert; NÖ Fischerkarte/Gastkarte nötig. Preise laut ÖFG-Preisliste 2027.",
+  "beschreibung": "Großer Donau-Ausstand bei Emmersdorf, Teil eines ÖFG-Donaureviers.",
+  "url": "https://www.oefg1880.at/reviere/raub-und-friedfischreviere/donau-emmersdorf/",
+  "quelle": "oefg1880.at",
+  "stand": "2027",
+  "beleg_ort": "Revier Donau Emmersdorf, Ebersdorfer Graben bis Donaubrücke Melk, mit Großem Luberegger Ausstand (30 ha)"
+ },
+ {
+  "osm_id": "r1763025",
+  "name": "Mühlwasser",
+  "bezirk": "Wien",
+  "status": "geprueft",
+  "fischarten": [
+   "aal",
+   "flussbarsch",
+   "brachse",
+   "hecht",
+   "karpfen",
+   "laube",
+   "rotauge",
+   "rotfeder",
+   "rapfen",
+   "schleie",
+   "wels",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte Mühlwasser Lobau",
+    "euro": 241
+   },
+   {
+    "art": "Jahreskarte Unteres Mühlwasser Stadlau",
+    "euro": 251
+   },
+   {
+    "art": "Jahreskarte Mühlwasser Aspern",
+    "euro": 261
+   }
+  ],
+  "kartenverkauf": "VÖAFV, Verbandssekretariat Lenaugasse 14, 1080 Wien",
+  "bewirtschafter": "VÖAFV (Vereine Donaustadt, Donaukanal, Lobau)",
+  "abschnitt": "Mühlwasser in mehreren Revieren (Unteres Stadlau, Aspern, Lobau)",
+  "hinweis": "Das Mühlwasser ist auf mehrere VÖAFV-Reviere aufgeteilt; angeführt sind nur die in allen drei genannten Arten. Vor Kartenkauf das passende Revier wählen.",
+  "beschreibung": "Altarm in der Donaustadt, als mehrere Fischereireviere vergeben.",
+  "url": "https://www.fischundwasser.at/reviere/muehlwasser-aspern/",
+  "quelle": "fischundwasser.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Reviere Mühlwasser in Wien-Donaustadt (Stadlau, Aspern, Lobau)"
+ },
+ {
+  "osm_id": "w30564144",
+  "name": "Haidhofteich",
+  "bezirk": "Baden",
+  "status": "geprueft",
+  "fischarten": [
+   "flussbarsch",
+   "brachse",
+   "hecht",
+   "karpfen",
+   "regenbogenforelle",
+   "rotauge",
+   "rotfeder",
+   "schleie",
+   "wels",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte Erwachsene",
+    "euro": 371
+   },
+   {
+    "art": "Jahreskarte Jugendliche",
+    "euro": 185
+   }
+  ],
+  "kartenverkauf": "VÖAFV, Verbandssekretariat Lenaugasse 14, 1080 Wien",
+  "bewirtschafter": "VÖAFV, Verein Albern",
+  "abschnitt": "",
+  "hinweis": "Im Verzeichnis als 'Badner Teich' geführt (Teiche bei der Haidhofsiedlung; großer Teich ca. 3 ha und ein kleiner). Nur Jahreskarten angegeben.",
+  "beschreibung": "Teichanlage nahe der Haidhofsiedlung bei Baden.",
+  "url": "https://www.fischundwasser.at/reviere/badner-teich/",
+  "quelle": "fischundwasser.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Teiche nahe der Haidhofsiedlung bei Baden bei Wien, Autobahnabfahrt Baden"
+ },
+ {
+  "osm_id": "r9684319",
+  "name": "Geschirrwasser",
+  "bezirk": "Tulln",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Lage fällt nach Kartenvergleich vermutlich ins Revier 'Untere Donau I/4b rechts' des Fischerei-Vereins Klosterneuburg (nur Jahreslizenzen), die Quelle nennt das Geschirrwasser aber nicht namentlich.",
+  "beschreibung": "",
+  "url": "https://www.fisch-klbg.at/revier/",
+  "quelle": "fisch-klbg.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Revierplan Klosterneuburg"
+ },
+ {
+  "osm_id": "w30564258",
+  "name": "Schönauer Teich",
+  "bezirk": "Baden",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Sportfischereiverein Baden führt 'Schönauerteiche I-III' (zusammen 3,85 ha, keine Tageskarten); Größe passt nicht zum 20-ha-Eintrag, Zuordnung unsicher.",
+  "beschreibung": "",
+  "url": "https://sportfischereiverein-baden.com/reviere/teichreviere/",
+  "quelle": "sportfischereiverein-baden.com",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Schönau an der Triesting"
+ }
+]
