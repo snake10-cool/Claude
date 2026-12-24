@@ -1,0 +1,255 @@
+[
+ {
+  "osm_id": "w10045843",
+  "name": "Turrachsee",
+  "bezirk": "Murau",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "regenbogenforelle"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 35
+   }
+  ],
+  "kartenverkauf": "Romantik Seehotel Jägerwirt, Turracher Höhe",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Saison Mitte Mai bis Mitte Oktober, Fanglimit 4 Fische. Laut https://www.turracherhoehe.at/de/aktuelles/a-bis-z auch Saiblinge (Art nicht genannt). Eine zweite steiermark.com-Seite nennt 30 Euro bei 5 Fischen.",
+  "beschreibung": "Bergsee auf der Turracher Höhe mit Forellen und Saiblingen. Karten gibt es direkt am See.",
+  "url": "https://www.steiermark.com/en/Murau/Plan-your-holidays/Excursion-destinations/Fishing-at-the-Turracher-See_isd_19764030",
+  "quelle": "steiermark.com",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "steiermark.com: Turracher See in Stadl-Predlitz; turracherhoehe.at nennt Bach-, Regenbogenforellen und Saiblinge"
+ },
+ {
+  "osm_id": "w125433269",
+  "name": "Schlegeisspeicher",
+  "bezirk": "Schwaz",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "bachsaibling",
+   "regenbogenforelle",
+   "seeforelle",
+   "seesaibling"
+  ],
+  "preise": [],
+  "kartenverkauf": "Appartementhaus Sonnenschein, Laubichl 154, Mayrhofen; Landhaus Brugger, Hollenzen 112, Mayrhofen",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Saison laut Angelportal 15. Mai bis 26. Oktober. Gastfischerkarte für Tirol nötig. Keine sicher aktuellen Preise gefunden. Verkaufsstelle vorher nachfragen.",
+  "beschreibung": "Hochgebirgsspeicher im Zillertal mit Forellen und Saiblingen.",
+  "url": "https://www.angel-urlaub.at/angeln/schlegeis-speicher/",
+  "quelle": "angel-urlaub.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Angelportal: Schlegeis Speicher in Dornauberg (Zillertal, Tirol), Karten in Mayrhofen (Seite zuletzt 2019 aktualisiert); Verkaufsstelle Sonnenschein laut Tiroler Fischereiverband."
+ },
+ {
+  "osm_id": "w37245106",
+  "name": "Drauschleife",
+  "bezirk": "Villach",
+  "status": "geprueft",
+  "fischarten": [
+   "flussbarsch",
+   "hecht",
+   "zander",
+   "wels"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte Seebach/Drau Stau 1/Schleife (Mitglieder)",
+    "euro": 265
+   }
+  ],
+  "kartenverkauf": "Jahreskarten nur im Vereinshaus des SZF, Ossiacherstraße 138, Villach-Landskron; Ausgabestellen u. a. Falle (Villach, Klagenfurt), Angelsport Freithofer Feldkirchen, Camping Berghof, Gemeinde Ossiach, Gemeinde Moosburg",
+  "bewirtschafter": "Sport- und Zuchtfischereiverein Villach",
+  "abschnitt": "Gesamter Bogen Drauschleife Wernberg",
+  "hinweis": "1. Mai bis 31. Dezember. Barsch ist geschützt. Entnahme in der Drauschleife höchstens 3 Hechte, 2 Zander, 10 Welse. Tageskartenfischer vom Schloss Wernberg haben einen eigenen Abschnitt. Preise sind Jahreskarten für Vereinsmitglieder (Mitgliedsbeitrag 35 €, Beitritt einmalig 100 €). Fischarten laut https://www.sportfischerei-villach.at/vereinsbestimmungen/",
+  "beschreibung": "Altarmbogen der Drau bei Wernberg.",
+  "url": "https://www.sportfischerei-villach.at/seebach-drau-stau-1-und-wernberger-schleife/",
+  "quelle": "sportfischerei-villach.at",
+  "stand": "2026",
+  "beleg_ort": "Vereinsbestimmungen und Reviersseite des SZF Villach nennen die Drauschleife Wernberg (Bezirk Villach-Land/Villach)."
+ },
+ {
+  "osm_id": "w30275473",
+  "name": "Rosanna",
+  "bezirk": "Landeck",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "regenbogenforelle"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte Flirsch",
+    "euro": 25
+   },
+   {
+    "art": "Tageskarte Pettneu/Schnann",
+    "euro": 28
+   },
+   {
+    "art": "Halbtageskarte Pettneu/Schnann",
+    "euro": 19
+   },
+   {
+    "art": "Tageskarte St. Anton",
+    "euro": 65
+   }
+  ],
+  "kartenverkauf": "Hotel Troschana, Flirsch; Restaurant Kirchplatz'l, Pettneu",
+  "bewirtschafter": "",
+  "abschnitt": "Reviere St. Anton, Flirsch und Pettneu/Schnann",
+  "hinweis": "Jede Strecke hat eigene Karten; Preise ohne Jahresangabe. Saison in St. Anton meist Mitte Juni bis Ende September.",
+  "beschreibung": "Gebirgsfluss am Arlberg mit Bach- und Regenbogenforellen.",
+  "url": "https://www.arlberg.com/en/topics/sommer-aktivitaten/fischen",
+  "quelle": "arlberg.com",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "arlberg.com: Rosanna in St. Anton, Flirsch und Pettneu/Schnann (Bezirk Landeck)."
+ },
+ {
+  "osm_id": "w197180052",
+  "name": "Fagge",
+  "bezirk": "Landeck",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "regenbogenforelle"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte vorderer Faggenbach (2 Fische)",
+    "euro": 35
+   }
+  ],
+  "kartenverkauf": "Hotel Edelweiss, Feichten 170, Kaunertal (+43 5475 5550)",
+  "bewirtschafter": "",
+  "abschnitt": "Watzebach bis Feltlinbach (Hotel Edelweiss); Inn-Mündung bis Feltlinbach (vorderer Faggenbach)",
+  "hinweis": "Nur Fliegenfischen, Unterweisungsnachweis nötig. Auch Saiblinge ohne Artangabe. Äschen dürfen nicht entnommen werden. Preis gilt für den vorderen Faggenbach, ohne Jahresangabe (https://www.kaunertal.com/de/Ihr-Kaunertal/im-Sommer/Summercards/Fischen-Angeln-vorderer-Faggenbach-Faggen_i-4767).",
+  "beschreibung": "Gebirgsbach im Kaunertal mit heimischen Bachforellen.",
+  "url": "https://www.kaunertal.com/de/Ihr-Kaunertal/im-Sommer/Summercards/Fischen-Angeln-vorderer-Faggenbach-Faggen_i-4767",
+  "quelle": "kaunertal.com",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "kaunertal.com: Faggenbach von der Inn-Mündung in Faggen/Prutz bis Feltlinbach im Kaunertal (Bezirk Landeck)."
+ },
+ {
+  "osm_id": "w1234932989",
+  "name": "Freibacher Stausee",
+  "bezirk": "Klagenfurt-Land",
+  "status": "geprueft",
+  "fischarten": [
+   "aesche",
+   "aitel",
+   "bachforelle",
+   "bachsaibling",
+   "flussbarsch",
+   "regenbogenforelle",
+   "rotauge",
+   "seeforelle"
+  ],
+  "preise": [],
+  "kartenverkauf": "Stauseewirt (Gasthof Kaiser), Zell-Homölisch 6, 9170 Zell-Sele, Tel. 04226 20120",
+  "bewirtschafter": "Fischereiverein Freibach",
+  "abschnitt": "",
+  "hinweis": "Tageskarten beim Stauseewirt. Keine aktuellen Preise gefunden (die gelesene Preisangabe ist von 2022). Saison und Regeln vor Ort erfragen.",
+  "beschreibung": "Stausee im Freibachtal südlich des Rosentals mit Forellen, Äschen, Saiblingen und Weißfischen.",
+  "url": "https://www.angel-urlaub.at/angeln/freibach-stausee/",
+  "quelle": "angel-urlaub.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Angelportal (aktualisiert 9/2024): Freibacher Stausee, Gemeinde Zell (Zell-Sele), Bezirk Klagenfurt-Land."
+ },
+ {
+  "osm_id": "w27752814",
+  "name": "Erlaufstausee",
+  "bezirk": "Lilienfeld",
+  "status": "geprueft",
+  "fischarten": [
+   "aesche",
+   "aitel",
+   "bachforelle",
+   "bachsaibling",
+   "flussbarsch",
+   "hecht",
+   "karpfen",
+   "regenbogenforelle",
+   "rotauge",
+   "rotfeder",
+   "seeforelle",
+   "seesaibling",
+   "wels",
+   "zander"
+  ],
+  "preise": [],
+  "kartenverkauf": "Tourismusverein Mitterbach, 3224 Mitterbach am Erlaufsee, Tel. 03882/344 38; online über hejfish",
+  "bewirtschafter": "",
+  "abschnitt": "Erlaufmündung bis Staumauer",
+  "hinweis": "Nachtfischen nur nach Anmeldung am Vortag. Keine aktuellen Preise gefunden (die gelesene Preisliste ist von 2024).",
+  "beschreibung": "Rund 3,5 km langer Stausee (Erlaufklause) bei Mitterbach mit Forellen, Saiblingen, Hecht, Zander und Wels.",
+  "url": "https://www.angel-urlaub.at/angeln/erlaufstausee/",
+  "quelle": "angel-urlaub.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Angelportal (aktualisiert 9/2024): Erlaufstausee, Mitterbach am Erlaufsee, Bezirk Lilienfeld."
+ },
+ {
+  "osm_id": "w75897613",
+  "name": "Etrachsee",
+  "bezirk": "Murau",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "regenbogenforelle",
+   "seesaibling",
+   "bachsaibling",
+   "koppe"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte Hausgäste",
+    "euro": 20
+   },
+   {
+    "art": "Tageskarte Besucher",
+    "euro": 30
+   },
+   {
+    "art": "Wochenkarte Hausgäste",
+    "euro": 100
+   }
+  ],
+  "kartenverkauf": "Betrieb am See, Krakauhintermühlen 18, 8854 Krakau, Tel. +43 3535 8377",
+  "bewirtschafter": "Landhaus Etrachsee",
+  "abschnitt": "",
+  "hinweis": "Nur Fliegenfischen, keine Entnahme, Schonmaß 24 cm. Saison 1. Mai bis 20. September.",
+  "beschreibung": "Flacher Bergsee im Krakautal. Befischt wird er mit der Fliege, auch vom Ruderboot aus.",
+  "url": "https://etrachsee.at/aktivitaeten",
+  "quelle": "etrachsee.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "etrachsee.at und steiermark.com: Etrachsee, Krakauhintermühlen 18, Krakau (Murau)."
+ },
+ {
+  "osm_id": "w884020150",
+  "name": "Hinterer Rettenbach",
+  "bezirk": "Kirchdorf",
+  "status": "geprueft",
+  "fischarten": [
+   "aesche",
+   "bachforelle",
+   "regenbogenforelle"
+  ],
+  "preise": [],
+  "kartenverkauf": "Österreichische Bundesforste (Fischerei, Forstbetrieb Steyrtal in Molln)",
+  "bewirtschafter": "Österreichische Bundesforste",
+  "abschnitt": "„Lange Brücke“ bis zur Mündung in die Teichl (ca. 3,5 km)",
+  "hinweis": "Fliegenfischen; Tages-, Mehrtages- und Jahreslizenzen bei den Bundesforsten, nur ein „ab“-Preis genannt. Die Streckengrenzen stammen von der Verbandsseite (Stand 2021) und können älter sein.",
+  "beschreibung": "Kalter Gebirgsbach, der in die Teichl mündet und in deren Lizenz enthalten ist.",
+  "url": "https://www.bundesforste.at/leistungen/fischerei/angebote.html",
+  "quelle": "bundesforste.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Quelle: Rettenbach bis zur Mündung in die Teichl; die Revierseite nennt den Hinteren Rettenbach als Teichl-Zufluss; Bundesforste-Karte: 47.7500, 14.2496 (an der Mündung in die Teichl)",
+  "offen_weil": "Punkt der Bundesforste liegt 3,5 km neben der OSM-Linie"
+ }
+]

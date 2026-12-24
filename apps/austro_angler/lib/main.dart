@@ -43,6 +43,7 @@ Future<void> main() async {
   Wecker.instanz.alleEinplanen(speicher.bundesland).catchError((_) {});
   // Alle Gewässer Österreichs im Hintergrund laden.
   alleGewaesser.laden();
+  alleGewaesser.nachladen();
   Konto? konto;
   if (firebaseKonfiguriert) {
     try {

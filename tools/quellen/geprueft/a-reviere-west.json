@@ -1,0 +1,188 @@
+[
+ {
+  "osm_id": "w88597650",
+  "name": "Wochenspeicher Hollersbach",
+  "bezirk": "Zell am See",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "aesche",
+   "bachsaibling",
+   "regenbogenforelle",
+   "seeforelle",
+   "aalrutte"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte (2026)",
+    "euro": 28
+   },
+   {
+    "art": "Jugendtageskarte bis 15 Jahre (2026)",
+    "euro": 24
+   }
+  ],
+  "kartenverkauf": "Fischereigeschäft im Hotel Restaurant Bräurup, Kirchgasse 9, 5730 Mittersill",
+  "bewirtschafter": "Hotel Bräurup, Mittersill",
+  "abschnitt": "",
+  "hinweis": "Preise zuzüglich Gast- oder Jahresfischerkarte. 3 Stück Entnahme pro Tag; Einlauf und Staumauer nur mit der Fliege. Gleichsetzung mit dem in der Datenbank beschriebenen \"Stausee Hollersbach\" (ca. 3,5 ha, Beginn des Hollersbachtals) über Lage und Größe.",
+  "beschreibung": "Kleiner Stausee am Eingang des Hollersbachtals, ganzjährig befischbar und auch mit dem Belly Boat nutzbar.",
+  "url": "https://fischen.fischereiverband.at/node/55; https://www.zillertalarena.com/fileadmin/userdaten/docs/04-wald-koenigsleiten/Preisliste-Fischen.pdf",
+  "quelle": "fischen.fischereiverband.at; Preisliste Bräurup 2026",
+  "stand": "2026",
+  "beleg_ort": "Datenbank: Stausee am Anfang des Hollersbacher Tals, Pinzgau, ca. 3,5 ha"
+ },
+ {
+  "osm_id": "w40140600",
+  "name": "Badesee Hollersbach",
+  "bezirk": "Zell am See",
+  "status": "geprueft",
+  "fischarten": [
+   "flussbarsch",
+   "rapfen",
+   "hausen"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte (2026)",
+    "euro": 26
+   },
+   {
+    "art": "Jugendtageskarte bis 15 Jahre (2026)",
+    "euro": 23
+   },
+   {
+    "art": "Nachtfisch-Zulage",
+    "euro": 15
+   }
+  ],
+  "kartenverkauf": "Fischereigeschäft im Hotel Restaurant Bräurup, Kirchgasse 9, 5730 Mittersill",
+  "bewirtschafter": "Hotel Bräurup, Mittersill",
+  "abschnitt": "",
+  "hinweis": "Mit 1 Rute, 2 Stück Entnahme pro Tag, Saison 1. April bis ca. 5. November; zuzüglich Gast- oder Jahresfischerkarte. Die Liste nennt nur die ganzjährig geschonten Arten (auch Schwarzbarsch und Krebse); Artenangabe daher unvollständig.",
+  "beschreibung": "Badesee in Hollersbach, an dem auch mit Tageskarte gefischt werden darf.",
+  "url": "https://www.zillertalarena.com/fileadmin/userdaten/docs/04-wald-koenigsleiten/Preisliste-Fischen.pdf",
+  "quelle": "Preisliste Bräurup 2026",
+  "stand": "2026",
+  "beleg_ort": "Preisliste nennt Badesee Hollersbach"
+ },
+ {
+  "osm_id": "w699232509",
+  "name": "Zierteich",
+  "bezirk": "Zell am See",
+  "status": "geprueft",
+  "fischarten": [
+   "regenbogenforelle",
+   "bachsaibling",
+   "hecht"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte (2026)",
+    "euro": 18
+   }
+  ],
+  "kartenverkauf": "Fischereigeschäft im Hotel Restaurant Bräurup, Kirchgasse 9, 5730 Mittersill",
+  "bewirtschafter": "Hotel Bräurup, Mittersill",
+  "abschnitt": "",
+  "hinweis": "Saison 1. März bis 31. Oktober; Entnahme 3 Regenbogenforellen oder Bachsaiblinge ab 28 cm oder 1 Hecht ab 80 cm. Zuzüglich Gast- oder Jahresfischerkarte.",
+  "beschreibung": "Kleiner Angelteich in Mittersill mit Forellen, Saiblingen und Hecht.",
+  "url": "https://www.zillertalarena.com/fileadmin/userdaten/docs/04-wald-koenigsleiten/Preisliste-Fischen.pdf",
+  "quelle": "Preisliste Bräurup 2026",
+  "stand": "2026",
+  "beleg_ort": "Preisliste des Mittersiller Fischereigeschäfts nennt den Zierteich; OSM-Zierteich liegt in Mittersill"
+ },
+ {
+  "osm_id": "w3868891",
+  "name": "Unterer Rotgüldensee",
+  "bezirk": "Tamsweg",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Datenbank führt den \"Rotgüldensee, Muhr\" nur für Gäste eines Hotels in St. Michael (keine öffentlichen Karten). Unklar, ob Unterer oder Oberer See gemeint ist. Keine Fischarten genannt.",
+  "beschreibung": "",
+  "url": "https://fischen.fischereiverband.at/node/28",
+  "quelle": "fischen.fischereiverband.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Rotgüldensee in Muhr, Lungau"
+ },
+ {
+  "osm_id": "w154483972",
+  "name": "Kleine Drau",
+  "bezirk": "Klagenfurt-Land",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "aalrutte",
+   "koppe"
+  ],
+  "preise": [
+   {
+    "art": "Jahreserlaubnisschein KFV (2026)",
+    "euro": 250
+   }
+  ],
+  "kartenverkauf": "Kärntner Fischereivereinigung; Abholung u. a. beim Fischertreff Falle, Völkermarkter Straße 144, Klagenfurt",
+  "bewirtschafter": "Kärntner Fischereivereinigung (KFV)",
+  "abschnitt": "Vorflutgerinne Seidolach (Hafen) vom Ursprung bis zum Dükereinfluss bei der Rottensteiner Brücke",
+  "hinweis": "Keine Tageskarten: nur für Inhaber einer KFV-Jahreskarte, Aufzuchtgewässer, nur Fliegenfischen, Bachforellen Catch and Release. Behördliche Jahresfischerkarte nötig.",
+  "beschreibung": "Aufzuchtgerinne neben dem Draustau Annabrücke, als reines Fliegenwasser geführt.",
+  "url": "https://www.kaerntner-fischerei.at/pachtgewaesser/",
+  "quelle": "kaerntner-fischerei.at",
+  "stand": "2026",
+  "beleg_ort": "Vorfluter/Kleine Drau bei Seidolach und Rottensteiner Brücke (Raum Ferlach/Maria Rain)"
+ },
+ {
+  "osm_id": "w71231939",
+  "name": "Schwarzfischer - Anglerzentrum Stams",
+  "bezirk": "Imst",
+  "status": "geprueft",
+  "fischarten": [
+   "regenbogenforelle",
+   "bachsaibling"
+  ],
+  "preise": [],
+  "kartenverkauf": "Fischerei Schwarzfischer in Stams, direkt am Teich",
+  "bewirtschafter": "Schwarzfischer Stams",
+  "abschnitt": "",
+  "hinweis": "Angeln ohne Tageskarte, abgerechnet wird nach Gewicht; keine Kilopreise auf den gelesenen Seiten gefunden. Laut Betreiber auch Lachsforellen und Störe. Winterpause bis 12. Februar 2027.",
+  "beschreibung": "Angelteiche mit Restaurant und Fischverkauf unterhalb des Stifts Stams.",
+  "url": "https://www.schwarzfischer-stams.at/; https://www.tiroler-fischereiverband.at/fischerei/angelteiche/bezirk-imst/",
+  "quelle": "schwarzfischer-stams.at; tiroler-fischereiverband.at",
+  "stand": "2026",
+  "beleg_ort": "Schwarzfischer, Stams (Tiroler Fischereiverband, Bezirk Imst)"
+ },
+ {
+  "osm_id": "w20576852",
+  "name": "Treimischer Teich",
+  "bezirk": "Klagenfurt am Wörthersee",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Tageskarte (2026)",
+    "euro": 20
+   },
+   {
+    "art": "Saisonbeitrag (2026)",
+    "euro": 230
+   },
+   {
+    "art": "Ersteinstieg",
+    "euro": 50
+   }
+  ],
+  "kartenverkauf": "Kärntner Jagdstuben (Bahnhofstraße 26), OMV-Tankstelle (Keutschacher Straße 135, Viktring), Fischertreff Falle (Völkermarkter Straße 144), Klagenfurt",
+  "bewirtschafter": "Sportgemeinschaft Magistrat Klagenfurt, Sektion Fischen",
+  "abschnitt": "",
+  "hinweis": "Fischarten auf der Vereinsseite nicht genannt. Tageskarten ab 1. Mai.",
+  "beschreibung": "Teich in Klagenfurt, für den der Magistrats-Sportverein Tageskarten ausgibt.",
+  "url": "https://sgfischerei-klagenfurt.at/",
+  "quelle": "sgfischerei-klagenfurt.at",
+  "stand": "2026",
+  "beleg_ort": "Vereinsseite der Klagenfurter Magistratsfischer nennt den Treimischer Teich"
+ }
+]

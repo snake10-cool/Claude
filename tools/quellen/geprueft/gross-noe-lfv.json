@@ -441,5 +441,265 @@
   "quelle": "litschau.at",
   "stand": "abgerufen 12/2026",
   "beleg_ort": "Gemeinde Litschau, Seite Angeln: Mörterteich"
+ },
+ {
+  "osm_id": null,
+  "name": "Teiche Seebarn (Fischereiverein Krems Umgebung)",
+  "bezirk": "Tulln",
+  "status": "offen",
+  "fischarten": [
+   "karpfen",
+   "hecht",
+   "wels",
+   "regenbogenforelle",
+   "zander",
+   "schleie",
+   "aal",
+   "flussbarsch",
+   "rotauge",
+   "rotfeder",
+   "brachse",
+   "karausche"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte 2027 Erwachsene (VÖAFV-Mitglieder)",
+    "euro": 301
+   },
+   {
+    "art": "Jahreskarte 2027 Jugendliche",
+    "euro": 150
+   }
+  ],
+  "kartenverkauf": "",
+  "bewirtschafter": "Fischereiverein Krems Umgebung (VÖAFV)",
+  "abschnitt": "",
+  "hinweis": "13,5 ha eingezäunte Teichanlage; kein namensgleicher OSM-Eintrag (mögliche Schottergruben bei Grafenwörth nicht belegt). Laut Preisseite keine Lizenzen mehr verfügbar.",
+  "beschreibung": "",
+  "url": "http://www.fischen-krems.at/Reviere/Teiche-Seebarn/",
+  "quelle": "fischen-krems.at",
+  "stand": "2027",
+  "beleg_ort": "Verein: Revier Teiche Seebarn"
+ },
+ {
+  "osm_id": null,
+  "name": "Theißer Teiche (Linke Donau Theiß)",
+  "bezirk": "Krems",
+  "status": "offen",
+  "fischarten": [
+   "karpfen"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte 2027 Erwachsene",
+    "euro": 321
+   },
+   {
+    "art": "Jahreskarte 2027 Jugendliche",
+    "euro": 160
+   }
+  ],
+  "kartenverkauf": "",
+  "bewirtschafter": "Fischereiverein Krems Umgebung (VÖAFV)",
+  "abschnitt": "",
+  "hinweis": "Teiche Theiß nahe Kremsfluss, ohne Einzelnamen; keine OSM-Zuordnung. Raubfische nicht einzeln genannt. Laut Preisseite keine Lizenzen mehr verfügbar; Tageskarten nur im Verbandssekretariat in Wien.",
+  "beschreibung": "",
+  "url": "http://www.fischen-krems.at/Reviere/Theiss-Linke-Donau/",
+  "quelle": "fischen-krems.at",
+  "stand": "2027",
+  "beleg_ort": "Verein: Teiche Theiß nahe Kremsfluss"
+ },
+ {
+  "osm_id": "w13501889",
+  "name": "Weyerteich",
+  "bezirk": "Zwettl",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "hecht",
+   "zander",
+   "wels",
+   "schleie",
+   "bachforelle",
+   "regenbogenforelle",
+   "seeforelle",
+   "graskarpfen"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte 2027",
+    "euro": 40
+   },
+   {
+    "art": "2-Tageskarte 2027",
+    "euro": 80
+   },
+   {
+    "art": "3-Tageskarte 2027",
+    "euro": 100
+   },
+   {
+    "art": "Jahreskarte 2027",
+    "euro": 550
+   },
+   {
+    "art": "Tageskarte Jugend 15–18 2027",
+    "euro": 30
+   },
+   {
+    "art": "Tageskarte Kind 10–14 2027",
+    "euro": 20
+   }
+  ],
+  "kartenverkauf": "Tageskarten im Haus Schützenmühle (täglich 7–8 Uhr), Jahreskarten telefonisch beim Verein laut Website",
+  "bewirtschafter": "Fischerfreunde Weyrerteich (Pächter)",
+  "abschnitt": "",
+  "hinweis": "Die Quelle schreibt \"Weyrerteich\" (ca. 12 ha), in OSM \"Weyerteich\" (ca. 10 ha) bei Ottenschlag; einziger passender Teich. Stör, Amur und Tolstolob sind ganzjährig geschont. Saison 20. März (eisfrei) bis 1. November.",
+  "beschreibung": "Rund 500 Jahre alter Waldteich im Waldviertel, von den Fischerfreunden Weyrerteich gepachtet; Zelten am Teich möglich.",
+  "url": "https://www.weyrerteich.at/angellizenzen.html",
+  "quelle": "weyrerteich.at",
+  "stand": "2027",
+  "beleg_ort": "Website: Weyrerteich im Waldviertel, Ausgabe in Neuhof/Schützenmühle (Raum Ottenschlag); Arten auf /besatz.html"
+ },
+ {
+  "osm_id": null,
+  "name": "Albrechtsberger Teiche (VÖAFV)",
+  "bezirk": "Melk",
+  "status": "offen",
+  "fischarten": [
+   "aal",
+   "flussbarsch",
+   "hecht",
+   "karpfen",
+   "rotauge",
+   "rotfeder",
+   "schleie",
+   "wels",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte Erwachsene",
+    "euro": 285
+   },
+   {
+    "art": "Jahreskarte Jugendliche",
+    "euro": 142
+   }
+  ],
+  "kartenverkauf": "VÖAFV (Lenaugasse 14, 1080 Wien)",
+  "bewirtschafter": "Verband Österreichischer Arbeiter-Fischerei-Vereine (VÖAFV)",
+  "abschnitt": "",
+  "hinweis": "Drei Teiche, ca. 4,5 ha, KG Albrechtsberg bei Loosdorf an der Pielach; keine passenden OSM-Teiche gefunden. Preise ohne Jahresangabe, inkl. Abgaben.",
+  "beschreibung": "",
+  "url": "https://www.fischundwasser.at/reviere/albrechtsberger-teiche/",
+  "quelle": "fischundwasser.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Verein: drei Fischteiche nächst Schloss Albrechtsberg bei Loosdorf, Bezirk Melk"
+ },
+ {
+  "osm_id": null,
+  "name": "Mitterburger Teich (VÖAFV)",
+  "bezirk": "Melk",
+  "status": "offen",
+  "fischarten": [
+   "flussbarsch",
+   "hecht",
+   "karpfen",
+   "regenbogenforelle",
+   "rotauge",
+   "rotfeder",
+   "schleie",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte Erwachsene",
+    "euro": 291
+   },
+   {
+    "art": "Jahreskarte Jugendliche",
+    "euro": 145
+   }
+  ],
+  "kartenverkauf": "VÖAFV (Lenaugasse 14, 1080 Wien)",
+  "bewirtschafter": "Verband Österreichischer Arbeiter-Fischerei-Vereine (VÖAFV)",
+  "abschnitt": "",
+  "hinweis": "Baggersee ca. 4 ha bei Neumarkt/Ybbs an der Straße nach Mitterburg; kein namensgleicher OSM-Eintrag (Teich Maria oder FKK Badesee nicht belegt). Preise ohne Jahresangabe, inkl. Abgaben.",
+  "beschreibung": "",
+  "url": "https://www.fischundwasser.at/reviere/mitterburger-teich/",
+  "quelle": "fischundwasser.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Teich nahe Neumarkt/Ybbs an der Straße nach Mitterburg"
+ },
+ {
+  "osm_id": null,
+  "name": "Neumarkter See I (VÖAFV)",
+  "bezirk": "Melk",
+  "status": "offen",
+  "fischarten": [
+   "flussbarsch",
+   "hecht",
+   "karpfen",
+   "regenbogenforelle",
+   "rotauge",
+   "rotfeder",
+   "schleie",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte Erwachsene",
+    "euro": 266
+   },
+   {
+    "art": "Jahreskarte Jugendliche",
+    "euro": 133
+   }
+  ],
+  "kartenverkauf": "VÖAFV (Lenaugasse 14, 1080 Wien)",
+  "bewirtschafter": "Verband Österreichischer Arbeiter-Fischerei-Vereine (VÖAFV)",
+  "abschnitt": "",
+  "hinweis": "Westlicher Teil des Teiches an der B1 zwischen Neumarkt/Ybbs und Blindenmarkt; keine eindeutige OSM-Zuordnung. Preise ohne Jahresangabe, inkl. Abgaben.",
+  "beschreibung": "",
+  "url": "https://www.fischundwasser.at/reviere/neumarkter-see-i/",
+  "quelle": "fischundwasser.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Teich neben der B1 zwischen Neumarkt/Ybbs und Blindenmarkt"
+ },
+ {
+  "osm_id": null,
+  "name": "Neumarkter See II (VÖAFV)",
+  "bezirk": "Melk",
+  "status": "offen",
+  "fischarten": [
+   "flussbarsch",
+   "hecht",
+   "karpfen",
+   "regenbogenforelle",
+   "rotauge",
+   "rotfeder",
+   "schleie",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte Erwachsene",
+    "euro": 266
+   },
+   {
+    "art": "Jahreskarte Jugendliche",
+    "euro": 133
+   }
+  ],
+  "kartenverkauf": "VÖAFV (Lenaugasse 14, 1080 Wien)",
+  "bewirtschafter": "Verband Österreichischer Arbeiter-Fischerei-Vereine (VÖAFV)",
+  "abschnitt": "",
+  "hinweis": "Östlicher Teil des Teiches an der B1 zwischen Neumarkt/Ybbs und Blindenmarkt; keine eindeutige OSM-Zuordnung. Preise ohne Jahresangabe, inkl. Abgaben.",
+  "beschreibung": "",
+  "url": "https://www.fischundwasser.at/reviere/neumarkter-see-ii/",
+  "quelle": "fischundwasser.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Teich neben der B1 zwischen Neumarkt/Ybbs und Blindenmarkt"
  }
 ]

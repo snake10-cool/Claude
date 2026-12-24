@@ -1,0 +1,92 @@
+[
+ {
+  "osm_id": "w246273940",
+  "name": "Etrachbach",
+  "bezirk": "Murau",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 30
+   }
+  ],
+  "kartenverkauf": "Landhaus Etrachsee, Krakauebene 18, 8854 Krakau",
+  "bewirtschafter": "",
+  "abschnitt": "4 km unterhalb des Seeauslaufs und 2 km oberhalb (linker Arm) laut steiermark.com",
+  "hinweis": "Fischarten für den Bach nicht genannt. Gemeinsames Fischwasser mit dem Etrachsee: nur Fliege, keine Entnahme. Abschnittsangabe: https://www.steiermark.com/de/Murau/Urlaub-planen/Ausflugsziele/Fliegenfischen-am-Etrachsee_isd_43827116",
+  "beschreibung": "Gebirgsbach im Krakautal, der zusammen mit dem Etrachsee mit der Fliege befischt wird.",
+  "url": "https://www.steiermark.com/download/asset?id=2900860",
+  "quelle": "steiermark.com",
+  "stand": "2025",
+  "beleg_ort": "Angelfolder Region Murau, Abschnitt Krakau"
+ },
+ {
+  "osm_id": null,
+  "name": "Sportfischerei Peinhaupt",
+  "bezirk": "Murau",
+  "status": "offen",
+  "fischarten": [
+   "karpfen"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte ab",
+    "euro": 19
+   }
+  ],
+  "kartenverkauf": "Betrieb am Teich, Zeutschach 64, 8820 Neumarkt",
+  "bewirtschafter": "Sportfischerei Peinhaupt",
+  "abschnitt": "",
+  "hinweis": "Nicht namentlich in der Kandidatenliste, keine Koordinaten in der Quelle. Neben Karpfen nennt der Folder sieben große Störarten ohne Artnamen. Keine Fischentnahme.",
+  "beschreibung": "Kleiner Angelteich in Zeutschach mit Karpfen und Stören.",
+  "url": "https://www.steiermark.com/download/asset?id=2900860",
+  "quelle": "steiermark.com",
+  "stand": "2025",
+  "beleg_ort": "Folder: Zeutschach, Gemeinde Neumarkt"
+ },
+ {
+  "osm_id": null,
+  "name": "Öflerteich",
+  "bezirk": "Murau",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Forelle je kg",
+    "euro": 15
+   }
+  ],
+  "kartenverkauf": "Betrieb am Teich, Auen 7, 8850 Laßnitz bei Murau",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Nicht in der Kandidatenliste, keine Koordinaten. Folder nennt nur Forelle ohne Art. Abrechnung nach Gewicht, keine Fischerkarte nötig.",
+  "beschreibung": "Angelteich in Laßnitz bei Murau.",
+  "url": "https://www.steiermark.com/download/asset?id=2900860",
+  "quelle": "steiermark.com",
+  "stand": "2025",
+  "beleg_ort": "Folder: Laßnitz-Auen"
+ },
+ {
+  "osm_id": null,
+  "name": "Fischteiche Preberhof",
+  "bezirk": "Murau",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "je Fisch",
+    "euro": 10
+   }
+  ],
+  "kartenverkauf": "Preberhof, Krakauschatten 1, 8854 Krakau (nur mit Voranmeldung)",
+  "bewirtschafter": "Preberhof",
+  "abschnitt": "",
+  "hinweis": "Nicht in der Kandidatenliste, keine Koordinaten, keine Fischarten genannt. Keine Fischerkarte nötig.",
+  "beschreibung": "Drei Quellwasserteiche zum Angeln in der Krakau.",
+  "url": "https://www.steiermark.com/download/asset?id=2900860",
+  "quelle": "steiermark.com",
+  "stand": "2025",
+  "beleg_ort": "Folder: Krakauschatten"
+ }
+]

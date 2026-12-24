@@ -1,9 +1,11 @@
 import 'dart:convert';
-import 'dart:io' show gzip;
+import 'dart:io' show File, gzip;
 
 import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
+import 'package:http/http.dart' as http;
 import 'package:latlong2/latlong.dart';
+import 'package:path_provider/path_provider.dart';
 
 import '../data/bekannte_fische.dart';
 import '../data/gewaesser.dart';
@@ -88,14 +90,28 @@ class AlleGewaesser extends ChangeNotifier {
     try {
       final daten = await rootBundle.load('assets/daten/gewaesser_at.json.gz');
       final roh = await compute(_entpacken, daten.buffer.asUint8List());
-      var pruefung = const <String, dynamic>{};
+      var mitgeliefert = const <String, dynamic>{};
       try {
-        pruefung = jsonDecode(await rootBundle.loadString(
-            'assets/daten/geprueft.json')) as Map<String, dynamic>;
+        mitgeliefert = pruefungLesen(await rootBundle
+                .loadString('assets/daten/geprueft.json')) ??
+            const {};
       } catch (e) {
         debugPrint('Geprüfte Gewässer nicht geladen: $e');
       }
-      _uebernehmen(roh, pruefung['gewaesser'] as Map<String, dynamic>? ?? {});
+      // Die nachgeladene Liste gilt, außer sie ist viel kleiner als die
+      // mitgelieferte (kaputt oder älter als ein App-Update).
+      var neu = const <String, dynamic>{};
+      try {
+        neu = pruefungLesen(await (await _speicher()).readAsString()) ??
+            const {};
+      } catch (_) {}
+      try {
+        _uebernehmen(roh,
+            neu.length >= mitgeliefert.length * 0.9 ? neu : mitgeliefert);
+      } catch (e) {
+        debugPrint('Nachgeladene Liste unbrauchbar: $e');
+        _uebernehmen(roh, mitgeliefert);
+      }
     } catch (e) {
       debugPrint('Gewässerliste nicht geladen: $e');
       liste = [
@@ -113,6 +129,42 @@ class AlleGewaesser extends ChangeNotifier {
     _korrekturenAnwenden();
     geladen = true;
     notifyListeners();
+  }
+
+  static const _quelle = 'https://raw.githubusercontent.com/snake10-cool/'
+      'Claude/claude/new-session-8dgc2q/apps/austro_angler/assets/daten/'
+      'geprueft.json';
+
+  Future<File> _speicher() async => File(
+      '${(await getApplicationSupportDirectory()).path}/geprueft.json');
+
+  /// Die Einträge aus einer geprueft.json; `null`, wenn sie unbrauchbar ist.
+  static Map<String, dynamic>? pruefungLesen(String text) {
+    try {
+      final j = jsonDecode(text);
+      final g = j is Map ? j['gewaesser'] : null;
+      if (g is! Map<String, dynamic> || g.values.any((v) => v is! Map)) {
+        return null;
+      }
+      return g;
+    } catch (_) {
+      return null;
+    }
+  }
+
+  /// Holt die neueste Prüfliste; sie gilt ab dem nächsten Start.
+  Future<void> nachladen() async {
+    try {
+      final antwort = await http
+          .get(Uri.parse(_quelle))
+          .timeout(const Duration(seconds: 30));
+      if (antwort.statusCode != 200) return;
+      final text = utf8.decode(antwort.bodyBytes);
+      if (pruefungLesen(text)?.isEmpty ?? true) return;
+      await (await _speicher()).writeAsString(text, flush: true);
+    } catch (e) {
+      debugPrint('Prüfliste nicht nachgeladen: $e');
+    }
   }
 
   void _uebernehmen(

@@ -1,0 +1,274 @@
+[
+ {
+  "osm_id": "w141307758",
+  "name": "Kaiserwinkl Fischteiche (Quellfisch), Schwendt",
+  "bezirk": "Kitzbühel",
+  "status": "geprueft",
+  "fischarten": [
+   "regenbogenforelle",
+   "bachforelle",
+   "seeforelle"
+  ],
+  "preise": [
+   {
+    "art": "Geländekarte Tageskarte, Fang wird extra nach Gewicht verrechnet",
+    "euro": 6
+   }
+  ],
+  "kartenverkauf": "Vor Ort bei den Kaiserwinkl Fischteichen, Kohlentalstraße 12, Schwendt",
+  "bewirtschafter": "Kaiserwinkl Fischteiche",
+  "abschnitt": "",
+  "hinweis": "Außerdem Saibling, Lachs-, Gold- und Tigerforelle sowie Stör laut Preisliste. Gefangene Fische werden nach Art und Gewicht bezahlt und nicht zurückgesetzt. Winterpause, Angeln wieder ab Frühjahr 2027.",
+  "beschreibung": "Angelteich mit Bergquellwasser und Restaurant in Schwendt.",
+  "url": "https://www.kaiserwinkl-fischteiche.at/pcms/files/Angler-Preisliste26.pdf",
+  "quelle": "kaiserwinkl-fischteiche.at",
+  "stand": "2026",
+  "beleg_ort": "Kohlentalstraße 12, 6385 Schwendt; das Gebäude mit dieser Adresse liegt laut OSM/Nominatim unmittelbar am Teich w141307758."
+ },
+ {
+  "osm_id": "w143857549",
+  "name": "Aufeldteich",
+  "bezirk": "Kitzbühel",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "regenbogenforelle",
+   "seeforelle",
+   "karpfen",
+   "schleie",
+   "graskarpfen",
+   "flussbarsch",
+   "brachse",
+   "zander",
+   "aitel",
+   "hecht",
+   "karausche",
+   "aal",
+   "rotauge",
+   "rotfeder"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 28
+   }
+  ],
+  "kartenverkauf": "Vereinshütte am Aufeldteich oder online",
+  "bewirtschafter": "Fischerverein Kössen",
+  "abschnitt": "",
+  "hinweis": "Kein Angelschein nötig; mittwochs geschlossen; Karpfen, Schleien und Brachsen dürfen nicht entnommen werden. Winterpause im Dezember.",
+  "beschreibung": "Stammteich des Fischervereins Kössen im Ortsteil Bichlach.",
+  "url": "https://www.fischerverein-koessen.at/aufeldteich/",
+  "quelle": "fischerverein-koessen.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Teich in Kössen bei Bichlach. Die auf https://www.fischerverein-koessen.at/anfahrt/ eingebettete Karte zeigt den Verein bei 47.6511/12.3737; w143857549 ist laut OSM der einzige große Teich dort, die Bichlacher Angelteiche sind eigene kleine Flächen rund 600 m südlich."
+ },
+ {
+  "osm_id": "w180210558",
+  "name": "Mittlerer Wildalmsee (Mittersee)",
+  "bezirk": "Kitzbühel",
+  "status": "geprueft",
+  "fischarten": [
+   "seesaibling",
+   "bachforelle"
+  ],
+  "preise": [
+   {
+    "art": "Tageslizenz Wildalmseen, nur mit Hüttenaufenthalt oder Guiding",
+    "euro": 45
+   }
+  ],
+  "kartenverkauf": "Fliegenfischen mit Herz, im Zuge der Buchung der Rosswildalm",
+  "bewirtschafter": "Fliegenfischen mit Herz / Rosswildalm",
+  "abschnitt": "",
+  "hinweis": "Nur Fliegenfischen für Gäste der Rosswildalm, höchstens zwei Lizenzen pro Tag. Tiroler Fischerkarte oder Gastfischerkarte nötig.",
+  "beschreibung": "Hochgelegener Bergsee über der Kelchsau.",
+  "url": "https://www.ffmh.at/de/gebirgsseen-rosswildalm-guiding/",
+  "quelle": "ffmh.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Wildalmseen (Untersee und Mittersee) über der Kelchsau bei der Rosswildalm; Mittersee dem OSM-Eintrag Mittlerer Wildalmsee zugeordnet."
+ },
+ {
+  "osm_id": null,
+  "name": "Angelteich der Forellenranch Pillersee",
+  "bezirk": "Kitzbühel",
+  "status": "geprueft",
+  "fischarten": [
+   "seeforelle",
+   "regenbogenforelle"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte Erwachsene, Fang extra nach Gewicht",
+    "euro": 12
+   },
+   {
+    "art": "Tageskarte Kinder",
+    "euro": 7
+   }
+  ],
+  "kartenverkauf": "Forellenranch, Niedersee 4, St. Ulrich am Pillersee",
+  "bewirtschafter": "Forellenranch",
+  "abschnitt": "",
+  "hinweis": "Außerdem Saiblinge und Lachsforellen. Mittwoch bis Sonntag 10 bis 17 Uhr, bis Ende September. Regenbogenforelle laut Pillerseetal-Broschüre (kitzbueheler-alpen.com).",
+  "beschreibung": "Forellenteich am Restaurant, gespeist vom Pillersee.",
+  "url": "https://www.forellenranch.at/de/angelteich-pillerseetal",
+  "quelle": "forellenranch.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Niedersee 4, St. Ulrich am Pillersee. Koordinaten aus der Anfahrtskarte https://www.forellenranch.at/de/kontakt/anfahrt-forellenranch (Standort der Forellenranch).",
+  "lat": 47.549692,
+  "lon": 12.569
+ },
+ {
+  "osm_id": null,
+  "name": "Bichlacher Angelteiche",
+  "bezirk": "Kitzbühel",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Tageskarte Teiche 1+2 mit Fischguthaben",
+    "euro": 16
+   },
+   {
+    "art": "Tageskarte Teiche 1-4 mit Fischguthaben",
+    "euro": 31
+   }
+  ],
+  "kartenverkauf": "Vor Ort, Bichlacher Angelteiche, Kössen",
+  "bewirtschafter": "Bichlacher Angelteiche",
+  "abschnitt": "",
+  "hinweis": "Nur Forellen und Lachsforellen ohne bestimmbare Art. Kein Angelschein nötig. 4 kleine Teiche, nicht im Kartenbestand.",
+  "beschreibung": "",
+  "url": "https://www.angelteiche.at/",
+  "quelle": "angelteiche.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Kössen; eingebettete Karte der Betreiberseite bei etwa 47.6456/12.3723."
+ },
+ {
+  "osm_id": "w148672081",
+  "name": "Erlensee",
+  "bezirk": "Kitzbühel",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Tageskarte inkl. 1 kg Fisch",
+    "euro": 17
+   }
+  ],
+  "kartenverkauf": "Restaurant Fischerstadl am See",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Nur Forellen und Saiblinge ohne Art. Laut Regionsseite 9 bis 18 Uhr, jedes weitere kg 15 Euro; die PDF-Übersicht 8/2026 nennt 18 Euro.",
+  "beschreibung": "",
+  "url": "https://www.kitzbueheler-alpen.com/de/bri/so/aktiv.html",
+  "quelle": "kitzbueheler-alpen.com",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Erlensee in Brixen im Thale"
+ },
+ {
+  "osm_id": "w233497451",
+  "name": "Lärchenteich",
+  "bezirk": "Kitzbühel",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "Vor Ort am Lärchenteich, Hopfgarten",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Nur „Forellen“ ohne Art; Abrechnung nach Stück oder Gewicht. Eigene Website derzeit ohne Inhalt.",
+  "beschreibung": "",
+  "url": "https://www.kitzbueheler-alpen.com/de/hosa/infra/a-z/laerchenteich-hopfgarten.html",
+  "quelle": "kitzbueheler-alpen.com",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Teich in Hopfgarten neben der Brixentaler Ache"
+ },
+ {
+  "osm_id": "w146177252",
+  "name": "Moorsee",
+  "bezirk": "Kufstein",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "Vor Ort am Moorsee, Söll",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Nur „Forellen“ ohne Art. Preise widersprüchlich: PDF-Übersicht 8/2026 nennt 10 Euro (30 Euro Kaution, Verrechnung nach Kilo), eine undatierte Tourismusseite 30 Euro inkl. Fisch.",
+  "beschreibung": "",
+  "url": "https://www.kitzbueheler-alpen.com/media/alle-angelmoeglichkeiten-in-der-umgebung-von-kitzbuehel-kufstein-und-pinzgau.pdf",
+  "quelle": "kitzbueheler-alpen.com (PDF)",
+  "stand": "2026",
+  "beleg_ort": "Moorsee, Söll"
+ },
+ {
+  "osm_id": "w95793014",
+  "name": "Aschauer Ache",
+  "bezirk": "Kitzbühel",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 40
+   }
+  ],
+  "kartenverkauf": "Hotel Kirchberger Hof, Kirchberg in Tirol",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Nur „Forellen“ ohne Art, höchstens 6. Nur Fliegenfischen, Tiroler Fischerkarte oder Gastfischerkarte nötig. Keine neue Artangabe gefunden.",
+  "beschreibung": "",
+  "url": "https://www.kitzbueheler-alpen.com/de/bri/so/aktiv.html",
+  "quelle": "kitzbueheler-alpen.com",
+  "stand": "2026",
+  "beleg_ort": "Spertentaler Ache von Aschau bis Klausen"
+ },
+ {
+  "osm_id": "w88597650",
+  "name": "Stausee Hollersbach",
+  "bezirk": "Zell am See",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Tageskarte Stausee",
+    "euro": 31
+   },
+   {
+    "art": "Jugendkarte bis 15 Jahre",
+    "euro": 27
+   }
+  ],
+  "kartenverkauf": "Fischereigeschäft im Hotel Bräurup, Kirchgasse 9, Mittersill",
+  "bewirtschafter": "Fischerei Bräurup",
+  "abschnitt": "",
+  "hinweis": "Lage nun passend (Betreiber: rund 3,5 ha; OSM-Fläche 3,8 ha). Arten nicht genau belegt: nur „Forellen, Saiblinge“, Preisliste nennt Lachsforelle. Preise 2027 zuzüglich 10 Euro Fischereiumlage.",
+  "beschreibung": "",
+  "url": "https://hotel-braurup-cdn.b-cdn.net/wp-content/uploads/2026/09/FK-PREISLISTE27.pdf",
+  "quelle": "braurup.at (Preisliste 2027)",
+  "stand": "2027",
+  "beleg_ort": "Hollersbach Stausee; Beschreibung auf https://www.braurup.at/fischen/die-10-schoensten-fischerplaetze/"
+ },
+ {
+  "osm_id": null,
+  "name": "Mühlkanal Lofer",
+  "bezirk": "Zell am See",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 25
+   }
+  ],
+  "kartenverkauf": "Online oder Österreichische Bundesforste, Pinzgau",
+  "bewirtschafter": "Österreichische Bundesforste AG",
+  "abschnitt": "",
+  "hinweis": "Nur „Forellen“ ohne Art. Zuordnung zu einer OSM-Geometrie nicht belegt (möglicher Kandidat: Mühlbach w236705934). Salzburger Fischerkarte oder Gastfischerkarte nötig.",
+  "beschreibung": "",
+  "url": "https://www.kitzbueheler-alpen.com/media/alle-angelmoeglichkeiten-in-der-umgebung-von-kitzbuehel-kufstein-und-pinzgau.pdf",
+  "quelle": "kitzbueheler-alpen.com (PDF)",
+  "stand": "2026",
+  "beleg_ort": "Mühlkanal Lofer"
+ }
+]
