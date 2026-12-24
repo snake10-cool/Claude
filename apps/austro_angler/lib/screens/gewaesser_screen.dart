@@ -385,8 +385,11 @@ class _GewaesserKachel extends StatelessWidget {
     return Card(
       child: ListTile(
         leading: CircleAvatar(
-          backgroundColor:
-              g.geprueft ? farben.primaryContainer : farben.surfaceContainerHighest,
+          backgroundColor: g.geprueft
+              ? farben.primaryContainer
+              : g.teilInfo
+                  ? const Color(0xFFFFE082)
+                  : farben.surfaceContainerHighest,
           child: Icon(
             switch (g.typ) {
               GewaesserTyp.fluss ||
@@ -398,10 +401,12 @@ class _GewaesserKachel extends StatelessWidget {
             },
             color: g.geprueft
                 ? farben.onPrimaryContainer
-                : farben.onSurfaceVariant,
+                : g.teilInfo
+                    ? const Color(0xFF5D4200)
+                    : farben.onSurfaceVariant,
           ),
         ),
-        title: Text(tr(g.geprueft ? '✅ ${g.nameAnzeige}' : g.nameAnzeige)),
+        title: Text(tr('${g.marke}${g.nameAnzeige}')),
         subtitle: Text(
           '${g.typ.name}$groesse · ${g.ortAnzeige}'
           '${heimat == null ? '' : ' · ${const Distance().as(LengthUnit.Kilometer, heimat!, g.position).round()} km'}',

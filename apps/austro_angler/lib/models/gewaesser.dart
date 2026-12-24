@@ -64,6 +64,7 @@ class Gewaesser {
     this.groesse,
     this.ausOsm = false,
     this.geprueft = false,
+    this.teilInfo = false,
     this.fischQuelle = FischQuelle.geprueft,
   });
 
@@ -95,6 +96,7 @@ class Gewaesser {
             '"Preis ergänzen" oder melde die Infos.',
         lizenzUrl = null,
         geprueft = false,
+        teilInfo = false,
         ausOsm = true;
 
   static String _osmText(String name, GewaesserTyp typ, String bezirk,
@@ -146,6 +148,7 @@ class Gewaesser {
         groesse: groesse,
         ausOsm: ausOsm,
         geprueft: gruen ?? geprueft,
+        teilInfo: gruen != true && teilInfo,
         fischQuelle: fischQuelle,
       );
 
@@ -180,6 +183,7 @@ class Gewaesser {
         ausOsm: ausOsm,
         // `gruen: false` = nur Teil-Infos, noch kein Häkchen.
         geprueft: p['gruen'] != false,
+        teilInfo: p['gruen'] == false,
         fischQuelle: p['fische'] == null
             ? fischQuelle
             : p['gruen'] != false
@@ -208,6 +212,7 @@ class Gewaesser {
         gemeinden: gemeinden,
         groesse: groesse,
         geprueft: geprueft,
+        teilInfo: teilInfo,
       );
 
   final String id;
@@ -248,6 +253,12 @@ class Gewaesser {
   /// Grünes Häkchen: Lizenzstelle und Fischarten sind belegt **und** die
   /// genaue Lage ist gegen die OpenStreetMap-Karte geprüft.
   final bool geprueft;
+
+  /// Gelb: schon einiges belegt, aber noch nicht genug fürs Häkchen.
+  final bool teilInfo;
+
+  /// Zeichen vor dem Namen.
+  String get marke => geprueft ? '✅ ' : teilInfo ? '🟡 ' : '';
 
   final FischQuelle fischQuelle;
 

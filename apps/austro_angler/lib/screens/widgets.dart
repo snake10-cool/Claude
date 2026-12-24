@@ -433,7 +433,7 @@ class GewaesserFeld extends StatelessWidget {
                 for (final g in optionen)
                   ListTile(
                     dense: true,
-                    title: Text(tr(g.geprueft ? '✅ ${g.name}' : g.name)),
+                    title: Text(tr('${g.marke}${g.name}')),
                     subtitle: Text(
                       '${g.typ.name} · ${g.ort}'
                       '${g.bezirk.isEmpty ? '' : ' · ${g.bezirk}'}',

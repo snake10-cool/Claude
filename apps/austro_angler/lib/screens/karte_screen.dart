@@ -45,7 +45,7 @@ class _KarteScreenState extends State<KarteScreen> {
   int _lauf = 0;
 
   /// Fertige Kreis-Bilder je Zahl und Farbe.
-  static final _kreise = <(String, bool, double), Future<BitmapDescriptor>>{};
+  static final _kreise = <(String, Color, double), Future<BitmapDescriptor>>{};
 
   KartenFilter _filter = const KartenFilter();
 
@@ -54,7 +54,9 @@ class _KarteScreenState extends State<KarteScreen> {
 
   static _Art _art(Gewaesser g) => g.geprueft
       ? _Art.geprueft
-      : g.typ.fliesst
+      : g.teilInfo
+          ? _Art.teil
+          : g.typ.fliesst
           ? _Art.fluss
           : _Art.see;
 
@@ -118,7 +120,7 @@ class _KarteScreenState extends State<KarteScreen> {
         position: LatLng(g.position.latitude, g.position.longitude),
         icon: BitmapDescriptor.defaultMarkerWithHue(_art(g).farbton),
         infoWindow: InfoWindow(
-          title: g.geprueft ? '✅ ${g.anzeigeName}' : g.anzeigeName,
+          title: '${g.marke}${g.anzeigeName}',
           snippet: [
             g.typ.name,
             if (g.bezirk.isNotEmpty) trx('Bezirk {}', [g.bezirk]),
@@ -129,31 +131,34 @@ class _KarteScreenState extends State<KarteScreen> {
         ),
       );
 
-  /// Kreis mit Anzahl; Antippen zoomt hinein. Grün, wenn geprüfte dabei sind.
+  /// Kreis mit Anzahl; Antippen zoomt hinein. Grün, wenn geprüfte dabei
+  /// sind, sonst gelb bei Teil-Infos.
   Future<Marker> _kreis(KartenGruppe<Gewaesser> x, double dichte) async {
     final n = x.punkte.length;
     final text = n < 1000 ? '$n' : '${n ~/ 1000}k+';
-    final geprueft = x.punkte.any((g) => g.geprueft);
+    final farbe = x.punkte.any((g) => g.geprueft)
+        ? const Color(0xFF2E7D32)
+        : x.punkte.any((g) => g.teilInfo)
+            ? const Color(0xFFF9A825)
+            : const Color(0xFF1565C0);
     final ziel = LatLng(x.lat, x.lon);
     return Marker(
-      markerId: MarkerId('${x.id}${geprueft ? 'p' : ''}'),
+      markerId: MarkerId('${x.id}${farbe.toARGB32()}'),
       position: ziel,
       anchor: const Offset(0.5, 0.5),
       consumeTapEvents: true,
-      icon: await _kreise.putIfAbsent((text, geprueft, dichte),
-          () => _kreisBild(text, geprueft, dichte)),
+      icon: await _kreise.putIfAbsent(
+          (text, farbe, dichte), () => _kreisBild(text, farbe, dichte)),
       onTap: () => _karte?.animateCamera(CameraUpdate.newLatLngZoom(
           ziel, (_zoom + 2).clamp(0, zoomOhneGruppen.toDouble()))),
     );
   }
 
   static Future<BitmapDescriptor> _kreisBild(
-      String text, bool geprueft, double dichte) async {
+      String text, Color farbe, double dichte) async {
     const groesse = 44.0;
     const mitte = Offset(groesse / 2, groesse / 2);
     final rekorder = ui.PictureRecorder();
-    final farbe =
-        geprueft ? const Color(0xFF2E7D32) : const Color(0xFF1565C0);
     final maler = Canvas(rekorder)
       ..scale(dichte)
       ..drawCircle(mitte, 21, Paint()..color = farbe.withValues(alpha: 0.35))
@@ -337,6 +342,7 @@ class _KarteScreenState extends State<KarteScreen> {
 /// Farbe der Punkte auf der Karte.
 enum _Art {
   geprueft(BitmapDescriptor.hueGreen),
+  teil(BitmapDescriptor.hueYellow),
   fluss(BitmapDescriptor.hueAzure),
   see(BitmapDescriptor.hueCyan);
 
@@ -489,7 +495,8 @@ class _Suche extends StatelessWidget {
                 for (final g in optionen)
                   ListTile(
                     dense: true,
-                    leading: Text(tr(g.geprueft ? '✅' : '📍')),
+                    leading: Text(tr(
+                        g.geprueft ? '✅' : g.teilInfo ? '🟡' : '📍')),
                     title: T(g.anzeigeName),
                     subtitle: Text(tr([
                       g.typ.name,
