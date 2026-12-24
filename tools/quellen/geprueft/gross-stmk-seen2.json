@@ -1,0 +1,261 @@
+[
+ {
+  "osm_id": "w25038350",
+  "name": "Thalersee",
+  "bezirk": "Graz-Umgebung",
+  "status": "geprueft",
+  "fischarten": [
+   "zander",
+   "hecht",
+   "flussbarsch",
+   "karpfen",
+   "schleie",
+   "graskarpfen"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte (24 Stunden)",
+    "euro": 30
+   },
+   {
+    "art": "Jahreskarte",
+    "euro": 300
+   }
+  ],
+  "kartenverkauf": "House of Fishing, Wiener Straße 287, Graz; Fishermann’s Partner, Liebensdorf 315; Angelcenter Graz, Gradnerstraße 14; online über hejfish",
+  "bewirtschafter": "Pächter der Fischerei am Thalersee (Name nicht genannt)",
+  "abschnitt": "",
+  "hinweis": "Die Seite nennt außerdem Forelle (Art offen) und heimische Weißfische. Jahres- und Jugendkarten nur beim Pächter.",
+  "beschreibung": "Kleiner See in Thal bei Graz mit Zander- und Großkarpfenbestand. Tageskarten gibt es in Grazer Angelgeschäften.",
+  "url": "https://www.thal.gv.at/sites/fischen-am-thalersee",
+  "quelle": "thal.gv.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Gemeinde Thal: Fischerei am Thalersee, 4,4 ha"
+ },
+ {
+  "osm_id": "w5217536",
+  "name": "Packer Stausee",
+  "bezirk": "Voitsberg",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "regenbogenforelle",
+   "flussbarsch",
+   "rotauge",
+   "rotfeder",
+   "aitel",
+   "karpfen",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte (Saison 2026)",
+    "euro": 39
+   }
+  ],
+  "kartenverkauf": "Gasthaus Neumann, Packer Stausee 341, 8583 Edelschrott; Zoohandel Geiger, Am Gewerbepark 4, 9413 St. Gertraud",
+  "bewirtschafter": "Fischereiverein Packer Stausee",
+  "abschnitt": "",
+  "hinweis": "Max. 15 Tageskarten pro Tag, telefonisch voranmelden. Tageskarte: nur Ufer und Staumauer, 5 Salmoniden; Drillinge, Wobbler und Anfüttern verboten. Behördliche Fischerkarte oder Gastkarte nötig. Besatz auch Saiblinge (Art nicht genannt). Fischarten laut https://fv-packerstausee.clubdesk.com/verein, Ordnung: /reviere/seerevier_packer_stausee/fischereiordnung.",
+  "beschreibung": "Rund 56 ha großer Stausee auf 867 m bei Edelschrott. Besetzt werden vor allem Forellen und Saiblinge.",
+  "url": "https://fv-packerstausee.clubdesk.com/reviere/seerevier_packer_stausee/tageskarte",
+  "quelle": "fv-packerstausee.clubdesk.com",
+  "stand": "2026",
+  "beleg_ort": "Verein: Packer Stausee, Verkaufsstelle direkt an der Staumauer in Edelschrott"
+ },
+ {
+  "osm_id": "r6235084",
+  "name": "Langmann Stausee",
+  "bezirk": "Voitsberg",
+  "status": "offen",
+  "fischarten": [
+   "regenbogenforelle"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte (Meldung 07/2025)",
+    "euro": 36
+   }
+  ],
+  "kartenverkauf": "Gasthaus Neumann (Edelschrott); Zoohandel Geiger (St. Gertraud); Fischerhütte Langmannsperre beim Aufseher; Buffet Seeblick zur Ströbernen Brücke, Seestraße 137, Edelschrott",
+  "bewirtschafter": "Fischereiverein Packer Stausee",
+  "abschnitt": "",
+  "hinweis": "Zusatzfund außerhalb der Kandidatenliste. Laut Meldung 5 Salmoniden, jeder gefangene Fisch muss entnommen werden; Zeiten Juli bis Dezember (2025). Saisonstart 2026 am 11.04. gemeldet, neuer Preis nicht genannt. Ob Karten 2026 gleich sind, klären.",
+  "beschreibung": "Vom Fischereiverein Packer Stausee bewirtschafteter Stausee mit Forellenbesatz.",
+  "url": "https://fv-packerstausee.clubdesk.com/aktuelles",
+  "quelle": "fv-packerstausee.clubdesk.com",
+  "stand": "2025",
+  "beleg_ort": "Vereinsmeldung zur Langmannsperre, Ausgabestellen in Edelschrott"
+ },
+ {
+  "osm_id": "w30533072",
+  "name": "Riesachsee",
+  "bezirk": "Liezen",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "regenbogenforelle",
+   "bachsaibling",
+   "seesaibling"
+  ],
+  "preise": [],
+  "kartenverkauf": "Gasthof Tetter, Untertalstraße 24, 8971 Rohrmoos-Untertal",
+  "bewirtschafter": "Gasthof/Hotel Tetter",
+  "abschnitt": "",
+  "hinweis": "Nur für Hausgäste und Fischer der Hütte am See, keine öffentlichen Preise. Im See Blinker und Kunstköder erlaubt, im Zufluss nur Fliege. Zwei kleine Bergseen darüber (Ursaibling) gehören dazu.",
+  "beschreibung": "17 ha großer Bergsee auf 1.330 m im Schladminger Untertal, etwa eine Gehstunde auf der Forststraße. Fischen ist Gästen des Betriebs vorbehalten.",
+  "url": "https://www.tetter.com/fischerei/riesachsee",
+  "quelle": "tetter.com",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "tetter.com: Riesachsee im Untertal, Rohrmoos/Schladming"
+ },
+ {
+  "osm_id": "w27332126",
+  "name": "Aldrian See",
+  "bezirk": "Leibnitz",
+  "status": "offen",
+  "fischarten": [
+   "karpfen",
+   "graskarpfen",
+   "hecht",
+   "zander",
+   "flussbarsch",
+   "rotfeder",
+   "rotauge"
+  ],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "SBS Verwaltung GmbH, Leibnitz (Vermietung und Verpachtung am See)",
+  "abschnitt": "",
+  "hinweis": "Seite nennt Badeparzellen mit Fischerei, auch Koi und Stör, aber keine Tageskarten oder Preise. fzz.at (Freizeit Zentrum Leibnitzerfeld) führt den See laut Suchtreffer als Angelgewässer, sperrt aber automatische Zugriffe (robots.txt) und wurde nicht gelesen: von Hand ansehen.",
+  "beschreibung": "Rund 40 ha großer ehemaliger Baggersee in Tillmitsch mit Karpfen- und Raubfischbestand.",
+  "url": "https://www.sbs-verwaltung.at/",
+  "quelle": "sbs-verwaltung.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Aldrian See, 8434 Tillmitsch"
+ },
+ {
+  "osm_id": "w27950587",
+  "name": "Hubertusteich",
+  "bezirk": "Graz-Umgebung",
+  "status": "offen",
+  "fischarten": [
+   "karpfen",
+   "graskarpfen"
+  ],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Nur Nutzerangaben einer Angel-App („Hubertusteiche (Graz)“, kommerzieller Teich, auch Stör). Zuordnung zum OSM-Teich in Gratwein-Straßengel nicht belegt. Betreiberseite hubertusteiche.at sperrt automatische Zugriffe: von Hand prüfen.",
+  "beschreibung": "",
+  "url": "https://www.alleangeln.de/gewaesser/hubertusteiche",
+  "quelle": "alleangeln.de",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Nur „Graz“ genannt"
+ },
+ {
+  "osm_id": "r1676642",
+  "name": "Unterer Giglachsee",
+  "bezirk": "Liezen",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "Laut Forenbeitrag 2013 Karten bei der Hütte am See",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Nur ein Forenbeitrag von 2013 (Giglachseen, Karten bei der Hütte). Keine Arten, keine aktuellen Preise. Bei der Ignaz-Mattis-Hütte nachfragen.",
+  "beschreibung": "",
+  "url": "https://angelforum.at/viewtopic.php?t=15368",
+  "quelle": "angelforum.at",
+  "stand": "2013",
+  "beleg_ort": "Giglachseen; Lage im Beitrag nicht näher genannt"
+ },
+ {
+  "osm_id": "w30533233",
+  "name": "Sommersbergsee",
+  "bezirk": "Liezen",
+  "status": "offen",
+  "fischarten": [
+   "karpfen"
+  ],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Laut Wikipedia Angelgewässer mit Karpfen und Saiblingen (Art nicht genannt). Verkaufsstelle und Preise nicht gefunden.",
+  "beschreibung": "Kleiner, tiefer Moorsee bei Bad Aussee.",
+  "url": "https://de.wikipedia.org/wiki/Sommersbergsee",
+  "quelle": "wikipedia.org",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Etwa 3 km nordwestlich von Bad Aussee, 2,2 ha"
+ },
+ {
+  "osm_id": "w5217537",
+  "name": "Hirzmann Stausee",
+  "bezirk": "Voitsberg",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Wikipedia: wird zum Baden und Fischen genutzt. Keine Lizenzstelle, Arten oder Preise gefunden.",
+  "beschreibung": "Fjordartig schmaler Speicher der Teigitsch zwischen Edelschrott und St. Martin am Wöllmißberg.",
+  "url": "https://de.wikipedia.org/wiki/Hirzmann-Stausee",
+  "quelle": "wikipedia.org",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Gemeinden Edelschrott und St. Martin am Wöllmißberg"
+ },
+ {
+  "osm_id": "w30533372",
+  "name": "Salzastausee",
+  "bezirk": "Liezen",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "VERBUND Hydro Power AG (Betreiber des Kraftwerks, nicht belegt für die Fischerei)",
+  "abschnitt": "",
+  "hinweis": "Wikipedia: „Fischen ist nicht erlaubt“; nach Entleerung 2007 Neubesatz, bis zur Erholung keine Befischung. Stand unklar. Nicht als Angelgewässer führen, ohne das zu klären.",
+  "beschreibung": "",
+  "url": "https://de.wikipedia.org/wiki/Salzastausee",
+  "quelle": "wikipedia.org",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Stausee bei Bad Mitterndorf"
+ },
+ {
+  "osm_id": "w30533188",
+  "name": "Zwirtner See",
+  "bezirk": "Liezen",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "Privatbesitz, als Bade- und Fischteich verpachtet",
+  "abschnitt": "",
+  "hinweis": "Keine öffentlichen Angelkarten gefunden.",
+  "beschreibung": "Schotterteich im Osten von Liezen, in Privatbesitz.",
+  "url": "https://de.wikipedia.org/wiki/Zwirtner_See",
+  "quelle": "wikipedia.org",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Ortschaft Reithtal, Liezen"
+ },
+ {
+  "osm_id": "w30565566",
+  "name": "Pibersteinersee",
+  "bezirk": "Voitsberg",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Die Tourismusseite trägt in der Adresse „Fischen in Piberstein“, der Text beschreibt aber nur einen Badesee. Angeln bei der Stadtgemeinde Köflach erfragen.",
+  "beschreibung": "",
+  "url": "https://www.steiermark.com/en/Region-Graz/Vacation-planning/Trip-destination/Fischen-in-Piberstein_isd_67036463",
+  "quelle": "steiermark.com",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Pibersteiner See in Köflach, 16 ha"
+ }
+]

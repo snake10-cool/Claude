@@ -1,0 +1,1253 @@
+[
+ {
+  "osm_id": "w24777682",
+  "name": "Baggerloch Nägele",
+  "bezirk": "Feldkirch",
+  "status": "geprueft",
+  "fischarten": [
+   "aal",
+   "bachforelle",
+   "bachsaibling",
+   "hecht",
+   "regenbogenforelle",
+   "schleie",
+   "zander",
+   "karpfen"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte Erwachsene",
+    "euro": 35
+   },
+   {
+    "art": "Tageskarte Jugend bis 16",
+    "euro": 15
+   },
+   {
+    "art": "Jahreskarte Erwachsene",
+    "euro": 170
+   },
+   {
+    "art": "Jahreskarte Jugend",
+    "euro": 70
+   }
+  ],
+  "kartenverkauf": "Keckeis Jagd und Fischerei (Werdenbergerstraße 2, Bludenz), Seeblickstüble am Baggersee Brederis (Rankweil), Büchsenmacher Pfeifer (Schloßgraben 10-12, Feldkirch)",
+  "bewirtschafter": "Fischereiverein Feldkirch",
+  "abschnitt": "",
+  "hinweis": "Saison 1.3.-30.11., Tageskarten ab 1.4.; zur Jahreskarte einmalig 10 Euro. Eine undatierte Gemeindeseite nennt abweichend 30/10 Euro.",
+  "beschreibung": "Baggersee des Fischereivereins Feldkirch, der Nägelesee zwischen dem Wald und der Firma Hirschmann.",
+  "url": "https://www.fischereiverein-feldkirch.at/angel-reviere?view=article&catid=10&id=19:baggerseen-in-brederis-paspels",
+  "quelle": "fischereiverein-feldkirch.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Brederis/Rankweil"
+ },
+ {
+  "osm_id": "w25392825",
+  "name": "Baggerloch Wilhelm & Mayer",
+  "bezirk": "Feldkirch",
+  "status": "geprueft",
+  "fischarten": [
+   "aal",
+   "bachforelle",
+   "bachsaibling",
+   "hecht",
+   "regenbogenforelle",
+   "schleie",
+   "zander",
+   "karpfen"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte Erwachsene",
+    "euro": 35
+   },
+   {
+    "art": "Tageskarte Jugend bis 16",
+    "euro": 15
+   },
+   {
+    "art": "Jahreskarte Erwachsene",
+    "euro": 170
+   },
+   {
+    "art": "Jahreskarte Jugend",
+    "euro": 70
+   }
+  ],
+  "kartenverkauf": "Keckeis Jagd und Fischerei (Werdenbergerstraße 2, Bludenz), Seeblickstüble am Baggersee Brederis (Rankweil), Büchsenmacher Pfeifer (Schloßgraben 10-12, Feldkirch)",
+  "bewirtschafter": "Fischereiverein Feldkirch",
+  "abschnitt": "",
+  "hinweis": "Saison 1.3.-30.11., Tageskarten ab 1.4.; zur Jahreskarte einmalig 10 Euro. Eine undatierte Gemeindeseite nennt abweichend 30/10 Euro.",
+  "beschreibung": "Baggersee des Fischereivereins Feldkirch, der Wilhelm-und-Mayer-See in Rankweil.",
+  "url": "https://www.fischereiverein-feldkirch.at/angel-reviere?view=article&catid=10&id=19:baggerseen-in-brederis-paspels",
+  "quelle": "fischereiverein-feldkirch.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Brederis/Rankweil"
+ },
+ {
+  "osm_id": "w9673934",
+  "name": "Ill",
+  "bezirk": "Feldkirch",
+  "status": "geprueft",
+  "fischarten": [
+   "aesche",
+   "bachforelle",
+   "bachsaibling",
+   "regenbogenforelle",
+   "seeforelle"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte Erwachsene",
+    "euro": 45
+   }
+  ],
+  "kartenverkauf": "Keckeis Jagd und Fischerei (Werdenbergerstraße 2, Bludenz), Seeblickstüble am Baggersee Brederis (Rankweil), Büchsenmacher Pfeifer (Schloßgraben 10-12, Feldkirch)",
+  "bewirtschafter": "Fischereiverein Feldkirch",
+  "abschnitt": "Feldkircher Ill-Reviere: Ill 1 (alte Rheinmündung bis Hochwuhr Feldkirch) bzw. Ill 2 (Hochwuhr bis Mengbachmündung Nenzing)",
+  "hinweis": "Vor dem Angeln die Reviergrenze am Hochwuhr prüfen; Saison bis 30.9. Tageskarte an Fließgewässern ab 18 Jahren mit Fischerprüfung. Im Abschnitt Ill 1 zusätzlich Felchen (Reinanke) genannt.",
+  "beschreibung": "Ill im Raum Feldkirch, bewirtschaftet vom Fischereiverein Feldkirch.",
+  "url": "https://www.fischereiverein-feldkirch.at/angel-reviere?view=article&catid=10&id=16:ill-2",
+  "quelle": "fischereiverein-feldkirch.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Feldkirch bis Nenzing"
+ },
+ {
+  "osm_id": "w312826178",
+  "name": "Lutz",
+  "bezirk": "Bludenz",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte Erwachsene",
+    "euro": 45
+   }
+  ],
+  "kartenverkauf": "Keckeis Jagd und Fischerei (Werdenbergerstraße 2, Bludenz), Seeblickstüble am Baggersee Brederis (Rankweil), Büchsenmacher Pfeifer (Schloßgraben 10-12, Feldkirch)",
+  "bewirtschafter": "Fischereiverein Feldkirch",
+  "abschnitt": "Obere Lutz von der Staumauer Raggal bis zum Ursprung",
+  "hinweis": "Saison 1.6.-30.9.; Tageskarte mit Fischerprüfung.",
+  "beschreibung": "Obere Lutz im Großen Walsertal.",
+  "url": "https://www.fischereiverein-feldkirch.at/angel-reviere?view=article&catid=10&id=13:lutz",
+  "quelle": "fischereiverein-feldkirch.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "oberhalb Raggal (Blons)"
+ },
+ {
+  "osm_id": "w29453885",
+  "name": "Samina",
+  "bezirk": "Feldkirch",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte Erwachsene",
+    "euro": 45
+   }
+  ],
+  "kartenverkauf": "Keckeis Jagd und Fischerei (Werdenbergerstraße 2, Bludenz), Seeblickstüble am Baggersee Brederis (Rankweil), Büchsenmacher Pfeifer (Schloßgraben 10-12, Feldkirch)",
+  "bewirtschafter": "Fischereiverein Feldkirch",
+  "abschnitt": "Staatsgrenze bis Mündung in die Ill",
+  "hinweis": "Saison 1.5.-30.9.; Tageskarte mit Fischerprüfung.",
+  "beschreibung": "Gebirgsbach Samina bis zur Mündung in die Ill.",
+  "url": "https://www.fischereiverein-feldkirch.at/angel-reviere?view=article&catid=10&id=15:samina",
+  "quelle": "fischereiverein-feldkirch.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Feldkirch/Frastanz"
+ },
+ {
+  "osm_id": "w1267412829",
+  "name": "Rhein",
+  "bezirk": "Feldkirch",
+  "status": "geprueft",
+  "fischarten": [
+   "aesche",
+   "bachforelle",
+   "bachsaibling",
+   "reinanke",
+   "regenbogenforelle",
+   "seeforelle"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte Erwachsene",
+    "euro": 30
+   },
+   {
+    "art": "Jahreskarte Rhein und Baggerseen",
+    "euro": 240
+   }
+  ],
+  "kartenverkauf": "Keckeis Jagd und Fischerei (Werdenbergerstraße 2, Bludenz), Seeblickstüble am Baggersee Brederis (Rankweil), Büchsenmacher Pfeifer (Schloßgraben 10-12, Feldkirch)",
+  "bewirtschafter": "Fischereiverein Feldkirch",
+  "abschnitt": "Österreichische Hälfte: Diepoldsauer Durchstich bis Grenze Koblach-Mäder und alte Grenze Koblach-Meiningen bis Liechtenstein",
+  "hinweis": "Ganzjährig befischbar (Schonzeiten beachten). Jahreskarte zuzüglich 140 Euro.",
+  "beschreibung": "Rheinstrecke (Reviere 4, 6 und 7).",
+  "url": "https://www.fischereiverein-feldkirch.at/angel-reviere?view=article&catid=10&id=18:rhein-4-6-7",
+  "quelle": "fischereiverein-feldkirch.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Koblach/Meiningen"
+ },
+ {
+  "osm_id": "w25665455",
+  "name": "Baggerloch Hilti & Jehle",
+  "bezirk": "Feldkirch",
+  "status": "offen",
+  "fischarten": [
+   "regenbogenforelle",
+   "bachforelle",
+   "zander"
+  ],
+  "preise": [],
+  "kartenverkauf": "Gastkarten unter Aufsicht von Vollmitgliedern (Stand ca. 2013)",
+  "bewirtschafter": "vermutlich Fischereiinteressentschaft Paspels / Hilti & Jehle",
+  "abschnitt": "Paspels See in Altenstadt",
+  "hinweis": "Zuordnung zum Paspels See nur über den Betreibernamen; Angaben aus älterem Artikel. Max. 4 Fische pro Tag laut Artikel. Keine aktuellen Preise.",
+  "beschreibung": "Baggersee, vermutlich der Paspels See.",
+  "url": "https://www.vol.at/petri-heil-jahreshauptversammlung/3491869",
+  "quelle": "vol.at, lfvbg.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Feldkirch-Altenstadt"
+ },
+ {
+  "osm_id": "w39473328",
+  "name": "Lünersee",
+  "bezirk": "Bludenz",
+  "status": "geprueft",
+  "fischarten": [
+   "regenbogenforelle",
+   "bachforelle"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 30
+   }
+  ],
+  "kartenverkauf": "Tageskarte online (hejfish)",
+  "bewirtschafter": "Sportfischereiverein Illwerke, Vandans",
+  "abschnitt": "",
+  "hinweis": "Keine Fischerprüfung nötig, Kescher Pflicht. Tagesfischer 2026: 27.6.-26.10.",
+  "beschreibung": "Hochgebirgsstausee (155 ha) unter der Schesaplana.",
+  "url": "http://www.illwerkefischer.at/luenersee.html",
+  "quelle": "illwerkefischer.at",
+  "stand": "2026",
+  "beleg_ort": "Vandans, Lünersee"
+ },
+ {
+  "osm_id": "w26663090",
+  "name": "Vermunt-Stausee",
+  "bezirk": "Bludenz",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "In der Gewässerliste der Illwerke-Fischer (Lünersee, Silvretta, Kops, Roter Stein) nicht angeführt; keine Kartenausgabe gefunden.",
+  "beschreibung": "",
+  "url": "http://www.illwerkefischer.at/oeffnungszeiten.html",
+  "quelle": "illwerkefischer.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": ""
+ },
+ {
+  "osm_id": "r2407892",
+  "name": "Alter Rhein",
+  "bezirk": "Dornbirn",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "regenbogenforelle",
+   "hecht",
+   "zander",
+   "flussbarsch",
+   "karpfen",
+   "schleie",
+   "brachse",
+   "aal",
+   "wels",
+   "aitel"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 25
+   }
+  ],
+  "kartenverkauf": "nur online (hejfish), Karte ausdrucken",
+  "bewirtschafter": "Fischereiverein Hohenems",
+  "abschnitt": "Revier 45, Hohenemser Kurve (Lustenau, Hohenems bis Altach)",
+  "hinweis": "Tageskarten 1.6.-30.9., max. 12 pro Tag, kein Nachtfischen (22-6 Uhr). Auch Saibling (Art nicht genannt) in den Schonzeiten.",
+  "beschreibung": "Altarm des Rheins bei Hohenems.",
+  "url": "https://fv-hohenems.at/tageskarte/",
+  "quelle": "fv-hohenems.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Lustenau bis Altach"
+ },
+ {
+  "osm_id": "r14050428",
+  "name": "Alter Rhein",
+  "bezirk": "Dornbirn",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "regenbogenforelle",
+   "hecht",
+   "zander",
+   "flussbarsch",
+   "karpfen",
+   "schleie",
+   "brachse",
+   "aal",
+   "wels",
+   "aitel"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 25
+   }
+  ],
+  "kartenverkauf": "nur online (hejfish), Karte ausdrucken",
+  "bewirtschafter": "Fischereiverein Hohenems",
+  "abschnitt": "Revier 45, Hohenemser Kurve (Lustenau, Hohenems bis Altach)",
+  "hinweis": "Tageskarten 1.6.-30.9., max. 12 pro Tag, kein Nachtfischen (22-6 Uhr). Auch Saibling (Art nicht genannt) in den Schonzeiten.",
+  "beschreibung": "Altarm des Rheins bei Lustenau.",
+  "url": "https://fv-hohenems.at/tageskarte/",
+  "quelle": "fv-hohenems.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Lustenau bis Altach"
+ },
+ {
+  "osm_id": "w37053849",
+  "name": "Schleienloch",
+  "bezirk": "Bregenz",
+  "status": "geprueft",
+  "fischarten": [
+   "schleie"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 22
+   }
+  ],
+  "kartenverkauf": "Fa. Löschnigg in Hard oder online (hejfish)",
+  "bewirtschafter": "Fischereiverein Hard",
+  "abschnitt": "Schleienloch bis zum See",
+  "hinweis": "Keine neuen Gastkarten; Auswärtige brauchen eine Fischerprüfung. Schleie laut Wikipedia (Namensgeber des Gewässers); weitere Arten nicht belegt.",
+  "beschreibung": "Künstlich entstandene Lagune zwischen Rhein und Dornbirner Ach.",
+  "url": "https://www.fischereiverein.at/de/fischerei/grenzen/",
+  "quelle": "fischereiverein.at, de.wikipedia.org",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Hard"
+ },
+ {
+  "osm_id": "w1549551490",
+  "name": "Rhein",
+  "bezirk": "Bregenz",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 22
+   }
+  ],
+  "kartenverkauf": "Fa. Löschnigg in Hard oder online (hejfish)",
+  "bewirtschafter": "Fischereiverein Hard (Mündungsstrecke); Fischerverein Rheindelta",
+  "abschnitt": "Neuer Rhein: Mündung bis km 89,83 (Hard)",
+  "hinweis": "Keine Fischarten für die Harder Strecke belegt. Rheindelta nennt für seine Strecke Regenbogen- und Seeforelle.",
+  "beschreibung": "Mündungsstrecke des Neuen Rheins.",
+  "url": "https://www.fischereiverein.at/de/fischerei/grenzen/",
+  "quelle": "fischereiverein.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Hard"
+ },
+ {
+  "osm_id": "w123157776",
+  "name": "Alter Rhein",
+  "bezirk": "Bregenz",
+  "status": "geprueft",
+  "fischarten": [
+   "regenbogenforelle",
+   "seeforelle"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 20
+   }
+  ],
+  "kartenverkauf": "Online (hejfish), Angelfachmarkt Rankweil, Grenzkiosk Höchst, Herbert's Imbissstube Gaißau, Löschnigg Hard",
+  "bewirtschafter": "Fischerverein Rheindelta",
+  "abschnitt": "Alter Rhein Teilstück I/II, nur österreichische Seite",
+  "hinweis": "Tageskarten 1.6.-30.9., max. 2 pro Tag und Stelle. Teilstück I Oktober bis Februar gesperrt. Schonzeitentabelle des Vereins nennt u. a. auch Hecht, Zander, Karpfen, Schleie, Barsch.",
+  "beschreibung": "Grenzgewässer Alter Rhein bei Höchst und Gaißau.",
+  "url": "https://www.fischerverein-rheindelta.at/assets/Bestimmungen.pdf",
+  "quelle": "fischerverein-rheindelta.at",
+  "stand": "2026",
+  "beleg_ort": "Höchst"
+ },
+ {
+  "osm_id": "w37932735",
+  "name": "Naturbad Bruggerloch",
+  "bezirk": "Bregenz",
+  "status": "offen",
+  "fischarten": [
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 20
+   }
+  ],
+  "kartenverkauf": "Online (hejfish), Angelfachmarkt Rankweil, Grenzkiosk Höchst, Herbert's Imbissstube Gaißau, Löschnigg Hard",
+  "bewirtschafter": "Fischerverein Rheindelta",
+  "abschnitt": "Bruggerloch (Revier 78)",
+  "hinweis": "Ost- und Westseite gesperrt; Nordseite Mai bis September nur ab Tafel Schwimmen verboten; kein aktives Angeln 1.3.-30.9. Zander nur aus der Schonzeitregel erschlossen.",
+  "beschreibung": "Badesee und Angelgewässer in Höchst.",
+  "url": "https://www.fischerverein-rheindelta.at/assets/Bestimmungen.pdf",
+  "quelle": "fischerverein-rheindelta.at",
+  "stand": "2026",
+  "beleg_ort": "Höchst"
+ },
+ {
+  "osm_id": "w30864800",
+  "name": "Weißach",
+  "bezirk": "Bregenz",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "koppe",
+   "aesche",
+   "regenbogenforelle",
+   "bachsaibling"
+  ],
+  "preise": [],
+  "kartenverkauf": "Fischereiverein Bregenz, Gemeindeamt Doren",
+  "bewirtschafter": "Fischereiverein Bregenz",
+  "abschnitt": "Weißach 1 bis Mündung in die Bregenzerach (zwischen Langenegg und Doren)",
+  "hinweis": "Keine öffentlichen Preise für dieses Revier gelesen. Saison 1.5.-31.8. Äsche, Regenbogenforelle und Bachsaibling im Unterlauf.",
+  "beschreibung": "Zufluss der Bregenzerach.",
+  "url": "https://de.wikipedia.org/wiki/Wei%C3%9Fach_(Bregenzer_Ach)",
+  "quelle": "de.wikipedia.org, bregenzerwald.at, lfvbg.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Doren/Langenegg"
+ },
+ {
+  "osm_id": "w29475342",
+  "name": "Mellenbach",
+  "bezirk": "Bregenz",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "koppe"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 35
+   },
+   {
+    "art": "Tageskarte Einheimische und Nächtigungsgäste",
+    "euro": 30
+   }
+  ],
+  "kartenverkauf": "Spar Mellau, Dorfgasthof Adler, Hotel Engel, Mellau Tourismus, Flyfish Bregenzerwald (Egg)",
+  "bewirtschafter": "Fischereiverein Mellau",
+  "abschnitt": "Mellenbach samt Zuflüssen in Mellau (ohne Leuebach) bis Ausrinn Sünser See",
+  "hinweis": "Reines Fliegenrevier, 1.5.-30.9., Haken ohne Widerhaken, 10 Euro Kaution.",
+  "beschreibung": "Gebirgsbach, Teil des Reviers 14 Mellau.",
+  "url": "https://www.fischen-mellau.com/revier-i-karten/",
+  "quelle": "fischen-mellau.com",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Mellau"
+ },
+ {
+  "osm_id": "w68431750",
+  "name": "Tschalengasee",
+  "bezirk": "Bludenz",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "regenbogenforelle",
+   "seeforelle",
+   "seesaibling",
+   "karpfen",
+   "schleie"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 25
+   }
+  ],
+  "kartenverkauf": "Vorverkauf am Vortag beim Fischereiverein Nüziders; nur für Mitgliedsgäste und Inhaber von Berechtigungs-/Gästekarten",
+  "bewirtschafter": "Fischereiverein Nüziders",
+  "abschnitt": "Revier 98",
+  "hinweis": "1.5.-26.10., nur mit einer Angel vom Ufer, Haken ohne Widerhaken.",
+  "beschreibung": "Vereinssee in Nüziders.",
+  "url": "https://www.fv-nueziders.at/downloads/tageskarten_regelung_neu.pdf",
+  "quelle": "fv-nueziders.at, lfvbg.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Nüziders"
+ },
+ {
+  "osm_id": "w373927870",
+  "name": "Ill",
+  "bezirk": "Bludenz",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 50
+   }
+  ],
+  "kartenverkauf": "Online (hejfish); Hotels Alpenrose, Montafoner Hof, Auhof; Tourismusbüros Schruns-Tschagguns, St. Gallenkirch, Gaschurn; Keckeis; Gemeinde Silbertal",
+  "bewirtschafter": "Fischereiverein Montafon",
+  "abschnitt": "Vermuntdamm bis Alfenzmündung (Ill 1 und 2)",
+  "hinweis": "Fischarten auf den gelesenen Seiten nicht genannt. Ab 18 Jahren, Saison ab 1.4. bis 30.9..",
+  "beschreibung": "Ill im Montafon.",
+  "url": "https://fischereiverein-montafon.at/tageskarten",
+  "quelle": "fischereiverein-montafon.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Montafon"
+ },
+ {
+  "osm_id": "w85524579",
+  "name": "Litz",
+  "bezirk": "Bludenz",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 50
+   }
+  ],
+  "kartenverkauf": "Online (hejfish); Hotels Alpenrose, Montafoner Hof, Auhof; Tourismusbüros Schruns-Tschagguns, St. Gallenkirch, Gaschurn; Keckeis; Gemeinde Silbertal",
+  "bewirtschafter": "Fischereiverein Montafon",
+  "abschnitt": "Gaflunabachmündung bis Ill (Litz 1)",
+  "hinweis": "Fischarten auf den gelesenen Seiten nicht genannt. Ab 18 Jahren, Saison ab 1.4. bis 30.9..",
+  "beschreibung": "Litz im Silbertal.",
+  "url": "https://fischereiverein-montafon.at/tageskarten",
+  "quelle": "fischereiverein-montafon.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Montafon"
+ },
+ {
+  "osm_id": "w37418731",
+  "name": "Schwarzsee",
+  "bezirk": "Bludenz",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 50
+   }
+  ],
+  "kartenverkauf": "Online (hejfish); Hotels Alpenrose, Montafoner Hof, Auhof; Tourismusbüros Schruns-Tschagguns, St. Gallenkirch, Gaschurn; Keckeis; Gemeinde Silbertal",
+  "bewirtschafter": "Fischereiverein Montafon",
+  "abschnitt": "Schwarzsee am Hochjoch",
+  "hinweis": "Fischarten auf den gelesenen Seiten nicht genannt. Ab 18 Jahren, Saison ab 1.4. bis 31.10..",
+  "beschreibung": "Bergsee am Hochjoch bei Schruns.",
+  "url": "https://fischereiverein-montafon.at/tageskarten",
+  "quelle": "fischereiverein-montafon.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Montafon"
+ },
+ {
+  "osm_id": "w128414496",
+  "name": "Tilisunasee",
+  "bezirk": "Bludenz",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "Fischereiverein Montafon",
+  "abschnitt": "",
+  "hinweis": "Nur Mitglieder oder in deren Begleitung.",
+  "beschreibung": "",
+  "url": "https://fischereiverein-montafon.at/gewaesser",
+  "quelle": "fischereiverein-montafon.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Montafon"
+ },
+ {
+  "osm_id": "r1273434",
+  "name": "Langer See",
+  "bezirk": "Bludenz",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "Fischereiverein Montafon",
+  "abschnitt": "",
+  "hinweis": "Laut Verein (Langsee) nur Mitglieder oder in Begleitung; Revier 124.",
+  "beschreibung": "",
+  "url": "https://fischereiverein-montafon.at/gewaesser",
+  "quelle": "fischereiverein-montafon.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Montafon"
+ },
+ {
+  "osm_id": "w128566884",
+  "name": "Unterer Alpguessee",
+  "bezirk": "Bludenz",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "Fischereiverein Montafon",
+  "abschnitt": "",
+  "hinweis": "Vom Verein als Gewässer geführt, keine Tageskarte genannt.",
+  "beschreibung": "",
+  "url": "https://fischereiverein-montafon.at/gewaesser",
+  "quelle": "fischereiverein-montafon.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Montafon"
+ },
+ {
+  "osm_id": "w128566881",
+  "name": "Oberer Alpguessee",
+  "bezirk": "Bludenz",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "Fischereiverein Montafon",
+  "abschnitt": "",
+  "hinweis": "Vom Verein als Gewässer geführt, keine Tageskarte genannt.",
+  "beschreibung": "",
+  "url": "https://fischereiverein-montafon.at/gewaesser",
+  "quelle": "fischereiverein-montafon.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Montafon"
+ },
+ {
+  "osm_id": "w30242730",
+  "name": "Suggadinbach",
+  "bezirk": "Bludenz",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "Fischereiverein Montafon",
+  "abschnitt": "",
+  "hinweis": "Als Vereinsgewässer geführt, keine Tageskarte ausgeschrieben.",
+  "beschreibung": "",
+  "url": "https://fischereiverein-montafon.at/gewaesser",
+  "quelle": "fischereiverein-montafon.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Montafon"
+ },
+ {
+  "osm_id": "w44632137",
+  "name": "Alfenz",
+  "bezirk": "Bludenz",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "OMV-Tankstellen Innerbraz und Klösterle, Lech-Zürs Tourismus",
+  "bewirtschafter": "Fischereiverein Klostertal",
+  "abschnitt": "",
+  "hinweis": "Saison 1.5.-30.9., nur mit Fischereiausweis/Fischerprüfung. Keine Fischarten und Preise genannt.",
+  "beschreibung": "",
+  "url": "https://www.fv-klostertal.at/kartenverkauf",
+  "quelle": "fv-klostertal.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Klostertal"
+ },
+ {
+  "osm_id": "w129251267",
+  "name": "Breitach",
+  "bezirk": "Bregenz",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "Fischereiverein Kleinwalsertal (Walserstraße 312, Mittelberg)",
+  "abschnitt": "Revier 34 Breitach",
+  "hinweis": "Keine Angaben zu Arten, Karten oder Preisen gefunden.",
+  "beschreibung": "",
+  "url": "https://www.lfvbg.at/mitglieder/fischereiverein-kleinwalsertal",
+  "quelle": "lfvbg.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Mittelberg"
+ },
+ {
+  "osm_id": "w157909627",
+  "name": "Subersach",
+  "bezirk": "Bregenz",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Tageskarte je Revier",
+    "euro": 50
+   },
+   {
+    "art": "Tageskarte alle Reviere",
+    "euro": 60
+   }
+  ],
+  "kartenverkauf": "Gemeindeämter Lingenau, Hittisau, Sibratsgfäll, Egg, Andelsbuch, Reuthe, Bizau, Schnepfau; Käsehaus Andelsbuch; Tourismusbüro Bezau; Flyfish Bregenzerwald (Egg)",
+  "bewirtschafter": "Fischereiverein Bregenzerwald",
+  "abschnitt": "Subersach 1 und 2",
+  "hinweis": "1.5.-30.9., Kaution 10 Euro. Verein nennt für seine Gewässer allgemein Bachforelle (Leitfisch), Regenbogenforelle, Äsche, Koppe, Aitel, Barbe; nicht eigens für die Subersach.",
+  "beschreibung": "Wildfluss im Bregenzerwald.",
+  "url": "https://www.fv-bregenzerwald.at/tageskarten/",
+  "quelle": "fv-bregenzerwald.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Lingenau"
+ },
+ {
+  "osm_id": "w31953184",
+  "name": "Ausgleichbecken Ach",
+  "bezirk": "Bregenz",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "Fischereiverein Bregenzerwald",
+  "abschnitt": "",
+  "hinweis": "Nur für Mitglieder, keine Tageskarten.",
+  "beschreibung": "",
+  "url": "https://www.fv-bregenzerwald.at/fischereibestimmungen/",
+  "quelle": "fv-bregenzerwald.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Andelsbuch"
+ },
+ {
+  "osm_id": "w323278856",
+  "name": "Rotach",
+  "bezirk": "Bregenz",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "Gemeindeamt Doren, Spar Kramer Doren",
+  "bewirtschafter": "Gemeinde Doren",
+  "abschnitt": "Revier 19",
+  "hinweis": "Reviergrenze zu Langen prüfen; Arten nur allgemein genannt.",
+  "beschreibung": "",
+  "url": "https://www.bregenzerwald.at/aktivitaet/fischreviere-im-bregenzerwald/",
+  "quelle": "bregenzerwald.at, lfvbg.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Doren"
+ },
+ {
+  "osm_id": "w1250210438",
+  "name": "Rubach",
+  "bezirk": "Bregenz",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "Gemeinde Sibratsgfäll",
+  "bewirtschafter": "Gemeinde Sibratsgfäll",
+  "abschnitt": "",
+  "hinweis": "Saison 1.4.-31.8.; Arten nur allgemein genannt.",
+  "beschreibung": "",
+  "url": "https://www.bregenzerwald.at/aktivitaet/fischreviere-im-bregenzerwald/",
+  "quelle": "bregenzerwald.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Sibratsgfäll"
+ },
+ {
+  "osm_id": "w40385599",
+  "name": "Argenbach",
+  "bezirk": "Bregenz",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "Tourismusbüro Au, Hotel Krone Au, Fischteich Au",
+  "bewirtschafter": "Fischereiverein Au",
+  "abschnitt": "Argenbach in Au (Revier 16)",
+  "hinweis": "Saison 1.5.-13.9., Tages- und Wochenkarten, Vorarlberger Fischerausweis, max. 4 Fische pro Tag. Keine Fischarten genannt.",
+  "beschreibung": "",
+  "url": "https://www.lfvbg.at/fischerei/fischereimoeglichkeiten/bregenzerach-8-revier-16",
+  "quelle": "lfvbg.at, bregenzerwald.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Au"
+ },
+ {
+  "osm_id": "w207073905",
+  "name": "Koblacher Kanal",
+  "bezirk": "Feldkirch",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "Fischereiverein Koblach",
+  "abschnitt": "Koblacher Kanal 2 (Revier 42)",
+  "hinweis": "Nur Jahreskarten, Februar bis Oktober, Vorarlberger Fischerausweis. Keine Arten und Preise.",
+  "beschreibung": "",
+  "url": "https://www.lfvbg.at/fischerei/fischereimoeglichkeiten/koblacher-kanal-2-revier-42",
+  "quelle": "lfvbg.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Koblach"
+ },
+ {
+  "osm_id": "w45013501",
+  "name": "Schwarzach",
+  "bezirk": "Bregenz",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "Tageskarten beim Fischereiverein Schwarzach-Rickenbach",
+  "bewirtschafter": "Fischereiverein Schwarzach-Rickenbach",
+  "abschnitt": "Revier 39, Mündung Dornbirnerach bis Spielplatz oberhalb Eisenbahnbrücke",
+  "hinweis": "1.5.-30.9., Fliege und Spinner, Vorarlberger Fischerausweis. Keine Arten und Preise.",
+  "beschreibung": "",
+  "url": "https://www.lfvbg.at/fischerei/fischereimoeglichkeiten/schwarzach-revier-39",
+  "quelle": "lfvbg.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Wolfurt"
+ },
+ {
+  "osm_id": "w333562665",
+  "name": "Dornbirner Ache",
+  "bezirk": "Dornbirn",
+  "status": "offen",
+  "fischarten": [
+   "bachforelle",
+   "regenbogenforelle",
+   "gruendling",
+   "koppe",
+   "schmerle",
+   "nase"
+  ],
+  "preise": [],
+  "kartenverkauf": "Dornbirner Revier 38 nur Saisonkarten für Dornbirner, keine Tageskarten; Mündungsstrecke bis Eisenbahnbrücke Hard-Lustenau beim Fischereiverein Hard",
+  "bewirtschafter": "Fischereiverein Dornbirn bzw. Fischereiverein Hard",
+  "abschnitt": "",
+  "hinweis": "Fischarten gelten laut Wikipedia für den Fluss insgesamt; welcher Verein diese Strecke bewirtschaftet, ist vor Ort zu klären.",
+  "beschreibung": "Dornbirner Ach.",
+  "url": "https://de.wikipedia.org/wiki/Dornbirner_Ach",
+  "quelle": "de.wikipedia.org, fischereiverein-dornbirn.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Dornbirn"
+ },
+ {
+  "osm_id": "w77758662",
+  "name": "Dornbirner Ache",
+  "bezirk": "Bregenz",
+  "status": "offen",
+  "fischarten": [
+   "bachforelle",
+   "regenbogenforelle",
+   "gruendling",
+   "koppe",
+   "schmerle",
+   "nase"
+  ],
+  "preise": [],
+  "kartenverkauf": "Dornbirner Revier 38 nur Saisonkarten für Dornbirner, keine Tageskarten; Mündungsstrecke bis Eisenbahnbrücke Hard-Lustenau beim Fischereiverein Hard",
+  "bewirtschafter": "Fischereiverein Dornbirn bzw. Fischereiverein Hard",
+  "abschnitt": "",
+  "hinweis": "Fischarten gelten laut Wikipedia für den Fluss insgesamt; welcher Verein diese Strecke bewirtschaftet, ist vor Ort zu klären.",
+  "beschreibung": "Dornbirner Ach.",
+  "url": "https://de.wikipedia.org/wiki/Dornbirner_Ach",
+  "quelle": "de.wikipedia.org, fischereiverein-dornbirn.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Bregenz"
+ },
+ {
+  "osm_id": "w193801839",
+  "name": "Leiblach",
+  "bezirk": "Bregenz",
+  "status": "offen",
+  "fischarten": [
+   "stroemer",
+   "schneider",
+   "nase",
+   "koppe",
+   "bachforelle",
+   "aesche"
+  ],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Keine Kartenausgabe und kein Bewirtschafter gefunden.",
+  "beschreibung": "Grenzfluss bei Hörbranz.",
+  "url": "https://de.wikipedia.org/wiki/Leiblach",
+  "quelle": "de.wikipedia.org",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Hörbranz"
+ },
+ {
+  "osm_id": "w260210504",
+  "name": "Frutz",
+  "bezirk": "Feldkirch",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "Revier 53: Bewirtschafter in Laterns",
+  "abschnitt": "Hochwuhr Batschunserbrücke bis Ursprung",
+  "hinweis": "Nur für Mitglieder, keine Tageskarten belegt.",
+  "beschreibung": "",
+  "url": "https://www.lfvbg.at/fischerei/fischereimoeglichkeiten/frutz-revier-53",
+  "quelle": "lfvbg.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Laterns/Zwischenwasser"
+ },
+ {
+  "osm_id": "w258025786",
+  "name": "Frutz",
+  "bezirk": "Bludenz",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "Revier 53: Bewirtschafter in Laterns",
+  "abschnitt": "Hochwuhr Batschunserbrücke bis Ursprung",
+  "hinweis": "Nur für Mitglieder, keine Tageskarten belegt.",
+  "beschreibung": "",
+  "url": "https://www.lfvbg.at/fischerei/fischereimoeglichkeiten/frutz-revier-53",
+  "quelle": "lfvbg.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Laterns/Zwischenwasser"
+ },
+ {
+  "osm_id": "w305882179",
+  "name": "Frödisch",
+  "bezirk": "Feldkirch",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "Fischereiverein Vorderland",
+  "abschnitt": "Revier 56",
+  "hinweis": "Nur für Mitglieder.",
+  "beschreibung": "",
+  "url": "https://www.lfvbg.at/fischerei/fischereimoeglichkeiten/froedisch-revier-56",
+  "quelle": "lfvbg.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Vorderland"
+ },
+ {
+  "osm_id": "w29475238",
+  "name": "Körbersee",
+  "bezirk": "Bregenz",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Laut Wikipedia Forellen (Art nicht genannt); keine Karten gefunden.",
+  "beschreibung": "",
+  "url": "https://de.wikipedia.org/wiki/K%C3%B6rbersee",
+  "quelle": "de.wikipedia.org",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Schröcken"
+ },
+ {
+  "osm_id": "w29475239",
+  "name": "Kalbelesee",
+  "bezirk": "Bregenz",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Laut Landesfischereiverband privat bewirtschaftet; keine Karten oder Arten veröffentlicht.",
+  "beschreibung": "",
+  "url": "https://www.lfvbg.at/mitglieder/bewirtschafter-kalbelesee",
+  "quelle": "lfvbg.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Warth"
+ },
+ {
+  "osm_id": "w30354377",
+  "name": "Raab",
+  "bezirk": "Jennersdorf",
+  "status": "geprueft",
+  "fischarten": [
+   "aesche",
+   "aitel",
+   "bachforelle",
+   "barbe",
+   "bitterling",
+   "brachse",
+   "flussbarsch",
+   "giebel",
+   "goldsteinbeisser",
+   "gruendling",
+   "hecht",
+   "karausche",
+   "karpfen",
+   "laube",
+   "nase",
+   "rapfen",
+   "regenbogenforelle",
+   "rotauge",
+   "rotfeder",
+   "schleie",
+   "schneider",
+   "steinbeisser",
+   "weissflossengruendling",
+   "wels",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 18
+   },
+   {
+    "art": "Wochenkarte",
+    "euro": 50
+   },
+   {
+    "art": "Monatskarte",
+    "euro": 100
+   },
+   {
+    "art": "Jahreskarte",
+    "euro": 210
+   },
+   {
+    "art": "Gastkarte Land (14 Tage)",
+    "euro": 18
+   }
+  ],
+  "kartenverkauf": "Tankstelle Schwarzer, Hauptstraße 32, Jennersdorf (Mo-Sa 9-10 Uhr nach Anmeldung, sonntags kein Verkauf)",
+  "bewirtschafter": "Fischereigesellschaft Jennersdorf-Raab",
+  "abschnitt": "Raab samt Altarmen und Zuflüssen von der steirischen Landesgrenze (Welten) bis zur ungarischen Grenze (Mogersdorf)",
+  "hinweis": "Ab 14 Jahren mit burgenländischer Fischerkarte oder Gastkarte. Nachtfischen nur mit Jahreskarte. Artenliste laut angel-urlaub.at.",
+  "beschreibung": "Raab-Revier 3, rund 14,5 km im Bezirk Jennersdorf.",
+  "url": "https://raabfischen.at/fischerkarten.html",
+  "quelle": "raabfischen.at, angel-urlaub.at",
+  "stand": "2025",
+  "beleg_ort": "St. Martin an der Raab/Jennersdorf"
+ },
+ {
+  "osm_id": "w458566793",
+  "name": "Raab Altarm",
+  "bezirk": "Jennersdorf",
+  "status": "geprueft",
+  "fischarten": [
+   "aesche",
+   "aitel",
+   "bachforelle",
+   "barbe",
+   "bitterling",
+   "brachse",
+   "flussbarsch",
+   "giebel",
+   "goldsteinbeisser",
+   "gruendling",
+   "hecht",
+   "karausche",
+   "karpfen",
+   "laube",
+   "nase",
+   "rapfen",
+   "regenbogenforelle",
+   "rotauge",
+   "rotfeder",
+   "schleie",
+   "schneider",
+   "steinbeisser",
+   "weissflossengruendling",
+   "wels",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 18
+   },
+   {
+    "art": "Wochenkarte",
+    "euro": 50
+   },
+   {
+    "art": "Monatskarte",
+    "euro": 100
+   },
+   {
+    "art": "Jahreskarte",
+    "euro": 210
+   },
+   {
+    "art": "Gastkarte Land (14 Tage)",
+    "euro": 18
+   }
+  ],
+  "kartenverkauf": "Tankstelle Schwarzer, Hauptstraße 32, Jennersdorf (Mo-Sa 9-10 Uhr nach Anmeldung, sonntags kein Verkauf)",
+  "bewirtschafter": "Fischereigesellschaft Jennersdorf-Raab",
+  "abschnitt": "Raab samt Altarmen und Zuflüssen von der steirischen Landesgrenze (Welten) bis zur ungarischen Grenze (Mogersdorf)",
+  "hinweis": "Ab 14 Jahren mit burgenländischer Fischerkarte oder Gastkarte. Nachtfischen nur mit Jahreskarte. Artenliste laut angel-urlaub.at.",
+  "beschreibung": "Raab-Revier 3, rund 14,5 km im Bezirk Jennersdorf.",
+  "url": "https://raabfischen.at/fischerkarten.html",
+  "quelle": "raabfischen.at, angel-urlaub.at",
+  "stand": "2025",
+  "beleg_ort": "St. Martin an der Raab/Jennersdorf"
+ },
+ {
+  "osm_id": "w452208337",
+  "name": "Raab Altarm",
+  "bezirk": "Jennersdorf",
+  "status": "geprueft",
+  "fischarten": [
+   "aesche",
+   "aitel",
+   "bachforelle",
+   "barbe",
+   "bitterling",
+   "brachse",
+   "flussbarsch",
+   "giebel",
+   "goldsteinbeisser",
+   "gruendling",
+   "hecht",
+   "karausche",
+   "karpfen",
+   "laube",
+   "nase",
+   "rapfen",
+   "regenbogenforelle",
+   "rotauge",
+   "rotfeder",
+   "schleie",
+   "schneider",
+   "steinbeisser",
+   "weissflossengruendling",
+   "wels",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 18
+   },
+   {
+    "art": "Wochenkarte",
+    "euro": 50
+   },
+   {
+    "art": "Monatskarte",
+    "euro": 100
+   },
+   {
+    "art": "Jahreskarte",
+    "euro": 210
+   },
+   {
+    "art": "Gastkarte Land (14 Tage)",
+    "euro": 18
+   }
+  ],
+  "kartenverkauf": "Tankstelle Schwarzer, Hauptstraße 32, Jennersdorf (Mo-Sa 9-10 Uhr nach Anmeldung, sonntags kein Verkauf)",
+  "bewirtschafter": "Fischereigesellschaft Jennersdorf-Raab",
+  "abschnitt": "Raab samt Altarmen und Zuflüssen von der steirischen Landesgrenze (Welten) bis zur ungarischen Grenze (Mogersdorf)",
+  "hinweis": "Ab 14 Jahren mit burgenländischer Fischerkarte oder Gastkarte. Nachtfischen nur mit Jahreskarte. Artenliste laut angel-urlaub.at.",
+  "beschreibung": "Raab-Revier 3, rund 14,5 km im Bezirk Jennersdorf.",
+  "url": "https://raabfischen.at/fischerkarten.html",
+  "quelle": "raabfischen.at, angel-urlaub.at",
+  "stand": "2025",
+  "beleg_ort": "St. Martin an der Raab/Jennersdorf"
+ },
+ {
+  "osm_id": "r5132248",
+  "name": "Fischteich Rotenturm",
+  "bezirk": "Oberwart",
+  "status": "geprueft",
+  "fischarten": [
+   "brachse",
+   "graskarpfen",
+   "guester",
+   "karpfen",
+   "laube",
+   "schleie",
+   "wels",
+   "zander",
+   "hecht"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte mit Entnahme",
+    "euro": 25
+   },
+   {
+    "art": "Tageskarte ohne Entnahme",
+    "euro": 17
+   },
+   {
+    "art": "Nachtkarte",
+    "euro": 25
+   },
+   {
+    "art": "Jahreskarte mit Entnahme",
+    "euro": 400
+   },
+   {
+    "art": "Jahreskarte ohne Entnahme",
+    "euro": 285
+   }
+  ],
+  "kartenverkauf": "Direkt am Teich (Teichaufseher)",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Amtliche burgenländische Fischereikarte nötig (ab 14). 1.3.-30.11. Auch Tolstolob. Bewirtschafter nicht genannt.",
+  "beschreibung": "Rund 11 ha großer Waldteich südlich von Rotenturm an der Pinka.",
+  "url": "https://www.angel-urlaub.at/angeln/fischteich-rotenturm/",
+  "quelle": "angel-urlaub.at, psv-burgenland.at",
+  "stand": "2025",
+  "beleg_ort": "Rotenturm an der Pinka"
+ },
+ {
+  "osm_id": "w30336175",
+  "name": "Güssinger Fischteich",
+  "bezirk": "Güssing",
+  "status": "offen",
+  "fischarten": [
+   "karpfen",
+   "hecht",
+   "zander",
+   "wels"
+  ],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "Teichwirtschaft Hoffmann, Güssing",
+  "abschnitt": "",
+  "hinweis": "Fischzuchtbetrieb (rund 65 ha Wasserfläche in mehreren Teichen); keine Angelkarten gefunden.",
+  "beschreibung": "",
+  "url": "https://www.meinbezirk.at/guessing/c-wirtschaft/frischer-fisch-aus-dem-burgenland-zur-fastenzeit_a5904718",
+  "quelle": "meinbezirk.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Güssing"
+ },
+ {
+  "osm_id": "r2345445",
+  "name": "Neufelder See",
+  "bezirk": "Eisenstadt-Umgebung",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Laut angel-urlaub.at Badesee, der außerhalb der Badezeiten beangelt wird; keine Kartenausgabe, Arten oder Preise gefunden.",
+  "beschreibung": "",
+  "url": "https://www.angel-urlaub.at/fischen/burgenland/eisenstadt-umgebung/",
+  "quelle": "angel-urlaub.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Neufeld/Hornstein"
+ }
+]

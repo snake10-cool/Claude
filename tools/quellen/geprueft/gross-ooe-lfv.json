@@ -1,0 +1,228 @@
+[
+ {
+  "osm_id": "w24445065",
+  "name": "Ramingbach",
+  "bezirk": "Steyr-Land",
+  "status": "geprueft",
+  "fischarten": [
+   "aesche",
+   "bachforelle",
+   "barbe",
+   "huchen",
+   "regenbogenforelle"
+  ],
+  "preise": [],
+  "kartenverkauf": "Gasthaus Zur Linde, Ramingtalstraße 18, St. Ulrich bei Steyr; Waffen-Wieser, Schönauerstraße 9, Steyr",
+  "bewirtschafter": "",
+  "abschnitt": "Abschnitte I bis III (rund 2, 11 und 10 km)",
+  "hinweis": "Preise auf der Verbandsseite stammen von 2021 und sind deshalb weggelassen. Alle drei Abschnittsseiten (I bis III) nennen dieselben Arten und Ausgabestellen.",
+  "beschreibung": "Naturbelassener Bach bei Steyr, der als Fliegenwasser befischt wird.",
+  "url": "https://www.lfvooe.at/reviere-und-gewaesser/enns-steyr/ramingbach-abschnitt-i-zirka-2km/",
+  "quelle": "lfvooe.at",
+  "stand": "2021",
+  "beleg_ort": "Verbandsrevier Enns-Steyr; Ausgabestellen in St. Ulrich bei Steyr (Ramingtalstraße) und in Steyr"
+ },
+ {
+  "osm_id": null,
+  "name": "Moarteich in Prambachkirchen",
+  "bezirk": "Eferding",
+  "status": "offen",
+  "fischarten": [
+   "hecht",
+   "karpfen",
+   "rotauge",
+   "rotfeder",
+   "schleie",
+   "zander"
+  ],
+  "preise": [],
+  "kartenverkauf": "FIB Grieskirchen, Am Neumarkt 4, 4713 Gallspach",
+  "bewirtschafter": "FIB Grieskirchen",
+  "abschnitt": "",
+  "hinweis": "Nicht in der Kandidatenliste, keine Koordinaten. Lizenzen nur für Mitglieder; Preise von 2023 weggelassen.",
+  "beschreibung": "",
+  "url": "https://www.lfvooe.at/reviere-und-gewaesser/aschach/moarteich-in-prambachkirchen/",
+  "quelle": "lfvooe.at",
+  "stand": "2023",
+  "beleg_ort": "Gallham 1, 4731 Prambachkirchen"
+ },
+ {
+  "osm_id": null,
+  "name": "Angelteich bei St. Martin im Innkreis",
+  "bezirk": "Ried",
+  "status": "offen",
+  "fischarten": [
+   "graskarpfen",
+   "karpfen",
+   "rotauge",
+   "rotfeder",
+   "schleie"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte (je Rute)",
+    "euro": 15
+   }
+  ],
+  "kartenverkauf": "Private Ausgabestelle in Sindhöring, St. Martin im Innkreis (Kontakt auf der Verbandsseite)",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Nicht in der Kandidatenliste, kein Gewässername, keine Koordinaten. Kunstköder verboten, höchstens zwei Ruten.",
+  "beschreibung": "",
+  "url": "https://www.lfvooe.at/reviere-und-gewaesser/antiesen-gurtenbach/angelteich-bei-st-martin-i-i/",
+  "quelle": "lfvooe.at",
+  "stand": "2026",
+  "beleg_ort": "St. Martin im Innkreis (Sindhöring)"
+ },
+ {
+  "osm_id": null,
+  "name": "Schlossteich bei Reichenthal",
+  "bezirk": "Urfahr-Umgebung",
+  "status": "offen",
+  "fischarten": [
+   "hecht",
+   "karpfen",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 30
+   }
+  ],
+  "kartenverkauf": "Private Ausgabestelle (Kontakt auf der Verbandsseite)",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Nicht in der Kandidatenliste, keine Koordinaten. Saison 1. Juni bis 31. Oktober, Jahreskarte auf Anfrage.",
+  "beschreibung": "",
+  "url": "https://www.lfvooe.at/reviere-und-gewaesser/freistadt/schlossteich-bei-reichenthal/",
+  "quelle": "lfvooe.at",
+  "stand": "2026",
+  "beleg_ort": "Angelteich in der Nähe von Reichenthal"
+ },
+ {
+  "osm_id": null,
+  "name": "Angelteich Rading",
+  "bezirk": "Urfahr-Umgebung",
+  "status": "offen",
+  "fischarten": [
+   "hecht",
+   "karpfen",
+   "regenbogenforelle",
+   "schleie",
+   "wels",
+   "zander"
+  ],
+  "preise": [],
+  "kartenverkauf": "Private Ausgabestelle in Rading (Kontakt auf der Verbandsseite)",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Nicht in der Kandidatenliste, keine Koordinaten, keine Preise. Saison 1. April bis 11. November.",
+  "beschreibung": "",
+  "url": "https://www.lfvooe.at/reviere-und-gewaesser/freistadt/angelteich-rading/",
+  "quelle": "lfvooe.at",
+  "stand": "2021",
+  "beleg_ort": "Angelteich nahe Bad Leonfelden (Rading 10)"
+ },
+ {
+  "osm_id": "w473589819",
+  "name": "Brandl Lacke",
+  "bezirk": "Perg",
+  "status": "offen",
+  "fischarten": [
+   "aal",
+   "aalrutte",
+   "aitel",
+   "aesche",
+   "bachforelle",
+   "barbe",
+   "brachse",
+   "flussbarsch",
+   "giebel",
+   "hecht",
+   "karpfen",
+   "nase",
+   "nerfling",
+   "rapfen",
+   "regenbogenforelle",
+   "rotauge",
+   "rotfeder",
+   "schleie",
+   "wels",
+   "zander"
+  ],
+  "preise": [],
+  "kartenverkauf": "Trafik Lettner, Bäckerstraße 36, 4332 Au an der Donau",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Als Innengewässer der Lizenz 2 des Koppelrechts Au/Donau genannt. Die Artenliste gilt für das gesamte Revier, nicht eigens für die Lacke. Die neuere Revierseite (Dezember 2026) nennt die Lacke nicht. Preise von 2020 weggelassen.",
+  "beschreibung": "",
+  "url": "https://www.lfvooe.at/reviere-und-gewaesser/donau-perg/koppelrecht-audonau-samt-innengewaesser/",
+  "quelle": "lfvooe.at",
+  "stand": "2021",
+  "beleg_ort": "Koppelrecht Au/Donau, Naarn im Machlande"
+ },
+ {
+  "osm_id": null,
+  "name": "Badesee Au an der Donau",
+  "bezirk": "Perg",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "",
+  "abschnitt": "Badesee Au",
+  "hinweis": "Teil der Lizenz Au/Donau (Campinganlage ausgenommen, Anfüttern verboten). Fischarten nur für das ganze Revier genannt. Kein Eintrag in der Kandidatenliste gefunden.",
+  "beschreibung": "",
+  "url": "https://www.lfvooe.at/reviere-und-gewaesser/donau-perg/koppelrecht-audonau/",
+  "quelle": "lfvooe.at",
+  "stand": "2026",
+  "beleg_ort": "Koppelfischereirecht Au/Donau"
+ },
+ {
+  "osm_id": null,
+  "name": "Aichbauerlacke",
+  "bezirk": "Perg",
+  "status": "offen",
+  "fischarten": [
+   "aalrutte",
+   "barbe",
+   "brachse",
+   "hecht",
+   "karpfen"
+  ],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Teich von ca. 2 ha, gemeinsam mit Donau und Naarn bei Saxen beschrieben; Arten nicht eigens für den Teich, keine Lizenzstelle, keine Preise. Kein Eintrag in der Kandidatenliste gefunden.",
+  "beschreibung": "",
+  "url": "https://www.lfvooe.at/reviere-und-gewaesser/klam-dim-giessenbach/donau-bei-saxen-samt-naarn-und-aichbauernlacke/",
+  "quelle": "lfvooe.at",
+  "stand": "2023",
+  "beleg_ort": "Unterhalb von Schloss Dornach, Saxen"
+ },
+ {
+  "osm_id": null,
+  "name": "Aumüllerbach",
+  "bezirk": "Linz",
+  "status": "offen",
+  "fischarten": [
+   "bachforelle",
+   "barbe",
+   "karpfen",
+   "nase",
+   "regenbogenforelle"
+  ],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Derzeit keine Lizenzausgabe (Brutaufzuchtgewässer). Lage und OSM-Eintrag nicht sicher.",
+  "beschreibung": "",
+  "url": "https://www.lfvooe.at/reviere-und-gewaesser/traun-linz/aumuellerbach/",
+  "quelle": "lfvooe.at",
+  "stand": "2016",
+  "beleg_ort": "Revier Traun-Linz, Strecke unterhalb der Dammschleuse (Panholzerweg)"
+ }
+]

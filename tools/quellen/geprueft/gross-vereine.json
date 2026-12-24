@@ -1,0 +1,121 @@
+[
+ {
+  "osm_id": "w92783215",
+  "name": "Schönbühler Altarm",
+  "bezirk": "Melk",
+  "status": "geprueft",
+  "fischarten": [
+   "zander",
+   "hecht",
+   "wels",
+   "barbe",
+   "nase",
+   "karpfen",
+   "huchen"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte Mitglieder",
+    "euro": 35
+   },
+   {
+    "art": "Tageskarte Nichtmitglieder",
+    "euro": 50
+   },
+   {
+    "art": "Jahreskarte",
+    "euro": 410
+   }
+  ],
+  "kartenverkauf": "ÖFG-Büro, Kienmayergasse 9, 1140 Wien",
+  "bewirtschafter": "Österreichische Fischereigesellschaft gegr. 1880",
+  "abschnitt": "Altarm im Revier Donau Schönbühel",
+  "hinweis": "Arten laut Revierseite für das Revier Schönbühel (Strom mit Altarm). Preise laut ÖFG-Preisliste 2027. Tageskarten nur zeitlich begrenzt; NÖ Fischerkarte oder Gastkarte nötig.",
+  "beschreibung": "Durchströmter Altarm der Donau unterhalb von Schloss Schönbühel, befischt im ÖFG-Revier Schönbühel.",
+  "url": "https://www.oefg1880.at/reviere/raub-und-friedfischreviere/donau-schoenbuehel/",
+  "quelle": "oefg1880.at",
+  "stand": "2027",
+  "beleg_ort": "Revier Schönbühel am Fuß von Schloss Schönbühel, mit großem durchflossenem Altarm"
+ },
+ {
+  "osm_id": "w440685290",
+  "name": "Herzoglacke",
+  "bezirk": "Krems",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Tageskarte Mitglieder",
+    "euro": 35
+   },
+   {
+    "art": "Tageskarte Nichtmitglieder",
+    "euro": 47
+   },
+   {
+    "art": "Jahreskarte",
+    "euro": 535
+   }
+  ],
+  "kartenverkauf": "ÖFG-Büro, Kienmayergasse 9, 1140 Wien",
+  "bewirtschafter": "Österreichische Fischereigesellschaft gegr. 1880",
+  "abschnitt": "Revier Donau Rossatz",
+  "hinweis": "Befischbar auch mit Tages- und Gasttageskarte, aber keine eigene Artenliste für die Lacke (Seite nennt nur alle Donaufische). Preise laut ÖFG-Preisliste 2027 (Revier Rossatz).",
+  "beschreibung": "",
+  "url": "https://www.oefg1880.at/reviere/raub-und-friedfischreviere/donau-rossatz/",
+  "quelle": "oefg1880.at",
+  "stand": "2027",
+  "beleg_ort": "Herzoglacke im Revier Rossatz (Arnsdorf-Rossatz bis Gemeindegrenze Mautern)"
+ },
+ {
+  "osm_id": "w298215111",
+  "name": "Preberbach",
+  "bezirk": "Tamsweg",
+  "status": "offen",
+  "fischarten": [
+   "bachforelle",
+   "bachsaibling",
+   "koppe"
+  ],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "Österreichische Bundesforste",
+  "abschnitt": "",
+  "hinweis": "Fischarten belegt, aber nur als Pachtrevier angeboten (9 Jahre); kein Kartenverkauf.",
+  "beschreibung": "",
+  "url": "https://www.bundesforste.at/leistungen/fischerei/angebote.html",
+  "quelle": "bundesforste.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Kartenpunkt der Angebotsliste (47.1633 N, 13.8441 O) liegt am Preberbach in Tamsweg"
+ },
+ {
+  "osm_id": "w742221027",
+  "name": "Stopfenreuther Arm",
+  "bezirk": "Gänserndorf",
+  "status": "offen",
+  "fischarten": [
+   "rotfeder",
+   "hecht",
+   "schleie",
+   "karpfen",
+   "zander",
+   "wels",
+   "rotauge"
+  ],
+  "preise": [
+   {
+    "art": "ÖBf-Lizenz ab (Kartenart nicht angegeben)",
+    "euro": 550
+   }
+  ],
+  "kartenverkauf": "Online-Verkauf, verlinkt auf der ÖBf-Angebotsseite",
+  "bewirtschafter": "Österreichische Bundesforste",
+  "abschnitt": "Angebot „Stopfenreuth“",
+  "hinweis": "Die Angebotsliste nennt ein Stromrevier Stopfenreuth (Jahres-, Halbjahres- und Sonderlizenz), aber nicht, ob der Stopfenreuther Arm dazugehört.",
+  "beschreibung": "",
+  "url": "https://www.bundesforste.at/leistungen/fischerei/angebote.html",
+  "quelle": "bundesforste.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Kartenpunkt 48.1435 N, 16.8992 O, etwa 700 m vom Stopfenreuther Arm (Engelhartstetten)"
+ }
+]

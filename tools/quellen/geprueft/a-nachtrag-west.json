@@ -1,0 +1,153 @@
+[
+ {
+  "osm_id": "w29948878",
+  "name": "Pressegger See",
+  "bezirk": "Hermagor",
+  "status": "geprueft",
+  "fischarten": [
+   "hecht",
+   "wels",
+   "aitel",
+   "bitterling",
+   "brachse",
+   "karpfen",
+   "laube",
+   "rotauge",
+   "rotfeder",
+   "schleie",
+   "flussbarsch",
+   "zander"
+  ],
+  "preise": [],
+  "kartenverkauf": "Ausgabestelle Presseggersee 1, 9620 Hermagor (täglich 8–12 Uhr, sonst nach Vereinbarung); für den Ausfluss eigene Ausgabestelle in Görtschach",
+  "bewirtschafter": "Private Fischereiberechtigte (laut Wikipedia eine ortsansässige Familie)",
+  "abschnitt": "",
+  "hinweis": "Keine öffentlichen Preise auf den gelesenen Seiten gefunden.",
+  "beschreibung": "Schilfreicher Natursee im Gailtal mit Karpfen, Schleien, Hechten und Welsen.",
+  "url": "https://www.nassfeld.at/de/Summer-World/Outdoor-Relax-World/Fischen; https://de.wikipedia.org/wiki/Pressegger_See",
+  "quelle": "nassfeld.at; de.wikipedia.org",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Kartenausgabe „Pressegger See“ mit Adresse in 9620 Hermagor."
+ },
+ {
+  "osm_id": "w159073370",
+  "name": "Großarler Ache",
+  "bezirk": "St. Johann im Pongau",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "aesche",
+   "bachsaibling",
+   "seesaibling",
+   "seeforelle"
+  ],
+  "preise": [
+   {
+    "art": "1-Tageskarte Bereich A/B",
+    "euro": 75
+   },
+   {
+    "art": "2-Tageskarte",
+    "euro": 140
+   },
+   {
+    "art": "3-Tageskarte",
+    "euro": 195
+   },
+   {
+    "art": "4-Tageskarte",
+    "euro": 245
+   },
+   {
+    "art": "5-Tageskarte",
+    "euro": 295
+   },
+   {
+    "art": "6-Tageskarte",
+    "euro": 325
+   }
+  ],
+  "kartenverkauf": "Hotel Almrösl, Großarltal (Voranmeldung empfohlen, Tel. +43 6417 601); nur für Gäste mit Gästekarte aus dem Großarltal",
+  "bewirtschafter": "",
+  "abschnitt": "Bereich A und B (Großarl bis Talschluss, mit Ötzlsee)",
+  "hinweis": "Nur Fliege, Catch and Release, 1. Mai bis 30. September. Seesaibling und Seeforelle nennt die Quelle für Bereich B. Preise ohne Jahresangabe.",
+  "beschreibung": "Fliegenwasser der Großarler Ache bis zum Talschluss.",
+  "url": "https://www.grossarltal.info/de/sommer/sport-freizeit/fischen-und-angeln.html",
+  "quelle": "grossarltal.info",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Bereich A Großarl bis Hüttschlag, Bereich B Hüttschlag bis Talschluss samt Ötzlsee."
+ },
+ {
+  "osm_id": "w30899369",
+  "name": "Ferlacher Stausee",
+  "bezirk": "Klagenfurt-Land",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "schleie",
+   "aalrutte"
+  ],
+  "preise": [],
+  "kartenverkauf": "Fischereirevier Hollenburg (Forst- und Rentamt Hollenburg), 9161 Maria Rain, Tel. 04227 84013",
+  "bewirtschafter": "Fischereirevier Hollenburg",
+  "abschnitt": "",
+  "hinweis": "Keine öffentlichen Preise gefunden. Laut undatierter Fischereiordnung im Stausee Fangzeit 1. April bis 30. November; zusätzlich behördliche Fischerkarte nötig. Fischarten nur, soweit die Ordnung sie nennt (weitere sind möglich).",
+  "beschreibung": "Draustausee im Rosental, befischt mit Erlaubnisschein der Forstverwaltung Hollenburg.",
+  "url": "https://www.ribiskekarte.si/districts_files/draustau-ferlach/fischereiordnung.pdf; https://www.woerthersee.com/dc-neu/detail/Artikel/angeln-am-woerthersee-und-keutschacher-seental",
+  "quelle": "ribiskekarte.si (Fischereiordnung Forstverwaltung Hollenburg); woerthersee.com",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "„Feistritzer und Ferlacher Stausee“, Rosental, Fischereirevier Hollenburg in Maria Rain."
+ },
+ {
+  "osm_id": "w30266636",
+  "name": "Feistritzer Stausee",
+  "bezirk": "Klagenfurt-Land",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "schleie",
+   "aalrutte"
+  ],
+  "preise": [],
+  "kartenverkauf": "Fischereirevier Hollenburg (Forst- und Rentamt Hollenburg), 9161 Maria Rain, Tel. 04227 84013",
+  "bewirtschafter": "Fischereirevier Hollenburg",
+  "abschnitt": "",
+  "hinweis": "Keine öffentlichen Preise gefunden. Laut undatierter Fischereiordnung im Stausee Fangzeit 1. April bis 30. November; zusätzlich behördliche Fischerkarte nötig. Fischarten nur, soweit die Ordnung sie nennt (weitere sind möglich).",
+  "beschreibung": "Draustausee im Rosental, befischt mit Erlaubnisschein der Forstverwaltung Hollenburg.",
+  "url": "https://www.ribiskekarte.si/districts_files/draustau-ferlach/fischereiordnung.pdf; https://www.woerthersee.com/dc-neu/detail/Artikel/angeln-am-woerthersee-und-keutschacher-seental",
+  "quelle": "ribiskekarte.si (Fischereiordnung Forstverwaltung Hollenburg); woerthersee.com",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "„Feistritzer und Ferlacher Stausee“, Rosental, Fischereirevier Hollenburg in Maria Rain."
+ },
+ {
+  "osm_id": "w30394960",
+  "name": "Längsee",
+  "bezirk": "St. Veit an der Glan",
+  "status": "geprueft",
+  "fischarten": [
+   "hecht",
+   "wels",
+   "aal",
+   "aitel",
+   "bitterling",
+   "brachse",
+   "karpfen",
+   "laube",
+   "rotauge",
+   "rotfeder",
+   "schleie",
+   "flussbarsch",
+   "zander"
+  ],
+  "preise": [],
+  "kartenverkauf": "Auskunft zu Karten beim Bewirtschafter: Bistum Gurk, Schlossallee 6, 9313 St. Georgen am Längsee, Tel. +43 4213 2046",
+  "bewirtschafter": "Bistum Gurk",
+  "abschnitt": "",
+  "hinweis": "Keine öffentlichen Preise gefunden. Eine konkrete Verkaufsstelle nennt die Quelle nicht und es gibt dort keinen Online-Verkauf.",
+  "beschreibung": "Flacher See, für Brachsen und große Hechte bekannt.",
+  "url": "https://fisch-sv.at/gewaesser/; https://www.ribiskekarte.si/de/bistum-gurk",
+  "quelle": "fisch-sv.at; ribiskekarte.si",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Längsee in Mittelkärnten; Bewirtschafter in St. Georgen am Längsee."
+ }
+]

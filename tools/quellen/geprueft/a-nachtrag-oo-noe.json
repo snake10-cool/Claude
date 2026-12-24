@@ -1,0 +1,416 @@
+[
+ {
+  "osm_id": "w3870627",
+  "name": "Herrensee",
+  "bezirk": "Gmünd",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "schleie",
+   "hecht",
+   "zander",
+   "wels",
+   "brachse",
+   "aitel"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 35
+   },
+   {
+    "art": "Halbtageskarte",
+    "euro": 25
+   }
+  ],
+  "kartenverkauf": "Kaufhaus Kössner, Café Restaurant Seeblick, Trafik Mader, Theater- und Feriendorf Königsleitn (alle Litschau); Die Alm-Feriendorf, Loimanns",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Angelsaison 1. April bis 30. November; drei Sperrgebiete. Brachse und Aitel nur laut Wikipedia.",
+  "beschreibung": "Rund 24 ha großer See in Litschau mit Friedfischen und Raubfischen.",
+  "url": "https://www.litschau.at/Kultur_Tourismus/Angeln",
+  "quelle": "litschau.at, de.wikipedia.org",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Stadtgemeinde Litschau: Herrensee in Litschau"
+ },
+ {
+  "osm_id": "r77229",
+  "name": "Ebersdorfer See",
+  "bezirk": "St. Pölten",
+  "status": "geprueft",
+  "fischarten": [
+   "hecht",
+   "wels",
+   "zander",
+   "regenbogenforelle",
+   "bachforelle",
+   "karpfen",
+   "graskarpfen",
+   "schleie",
+   "brachse"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte Friedfisch inkl. Salmoniden (nur Mitglieder)",
+    "euro": 35
+   },
+   {
+    "art": "Tageskarte Raubfisch ab 1. Juni (nur Mitglieder)",
+    "euro": 50
+   },
+   {
+    "art": "Jahreslizenz inkl. Mitgliedsbeitrag",
+    "euro": 400
+   }
+  ],
+  "kartenverkauf": "Fischerhütte am See oder „Zum Postkastl“, Hauptstraße 2/5, Obergrafendorf",
+  "bewirtschafter": "Fischereisportverein Ober-Grafendorf",
+  "abschnitt": "",
+  "hinweis": "Tageskarten nur für Vereinsmitglieder (Beitritt 35 €, Mitgliedsbeitrag 30 €) mit amtlicher NÖ Fischerkarte. Auch Saiblinge (Art nicht genannt).",
+  "beschreibung": "Vereinsgewässer in Ober-Grafendorf.",
+  "url": "https://www.fischereisportverein-obergrafendorf.at/fischereisportverein/allgemeines/",
+  "quelle": "fischereisportverein-obergrafendorf.at",
+  "stand": "2026",
+  "beleg_ort": "Verein: Ebersdorfer See in Ober-Grafendorf"
+ },
+ {
+  "osm_id": "w348346859",
+  "name": "Frauenwieser Teich",
+  "bezirk": "Zwettl",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "hecht",
+   "zander",
+   "wels",
+   "schleie",
+   "graskarpfen"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 25
+   },
+   {
+    "art": "2-Tageskarte",
+    "euro": 45
+   },
+   {
+    "art": "5-Tageskarte",
+    "euro": 100
+   },
+   {
+    "art": "Saisonkarte",
+    "euro": 350
+   }
+  ],
+  "kartenverkauf": "Gemeindeamt Langschlag (Marktplatz 37); Teichbuffet bzw. Ticketautomat am Teich; Biobauernhof Anderl (Siebenhöf 14); Ulli's Tankstelle, Liebenau 129",
+  "bewirtschafter": "Marktgemeinde Langschlag",
+  "abschnitt": "",
+  "hinweis": "Saison 1. März bis 31. Oktober; amtliche Fischerkarte nötig; Jugendliche zahlen die Hälfte; Saisonkarten nur am Gemeindeamt. Amur ganzjährig geschont.",
+  "beschreibung": "Gemeindeteich mit Freizeitanlage in Langschlag.",
+  "url": "https://www.langschlag.gv.at/Freizeit_Tourismus/Freizeitangebote/Fischen_beim_Frauenwieserteich",
+  "quelle": "langschlag.gv.at (Seite und Fischereiordnung 2026)",
+  "stand": "2026",
+  "beleg_ort": "Marktgemeinde Langschlag: Freizeitanlage Frauenwieserteich"
+ },
+ {
+  "osm_id": "w371218610",
+  "name": "Edlesberger Teich",
+  "bezirk": "Zwettl",
+  "status": "geprueft",
+  "fischarten": [
+   "hecht",
+   "zander",
+   "bachforelle",
+   "regenbogenforelle",
+   "seeforelle",
+   "karpfen",
+   "schleie",
+   "wels",
+   "flussbarsch",
+   "huchen",
+   "graskarpfen",
+   "silberkarpfen"
+  ],
+  "preise": [],
+  "kartenverkauf": "Kaufhaus Hobl (Martinsberg 14), Seewolf (Edlesberg 15), Treffpunkt bei Lilly und Eddy (Gutenbrunn 25a), Schloss-Taverne „Zum Goldenen Hirschen“ (Pöggstall)",
+  "bewirtschafter": "BRT Gutenbrunn",
+  "abschnitt": "",
+  "hinweis": "Keine aktuellen Preise gefunden. Die Betreiberseite ist ohne Datum und teils älter, Verkaufsstellen vorher erfragen. Auch Maränen und Störe (Art nicht genannt).",
+  "beschreibung": "Rund 13,7 ha großer Teich im westlichen Waldviertel mit regelmäßigem Besatz.",
+  "url": "http://www.fischen-edlesbergersee.at/page.asp/-/tageskarten",
+  "quelle": "fischen-edlesbergersee.at, martinsberg.at, waldviertel.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Gemeinde Martinsberg verweist für Angelkarten auf diese Seite; Edlesberger See bei Gutenbrunn/Martinsberg"
+ },
+ {
+  "osm_id": "w32346901",
+  "name": "Bergwerksee",
+  "bezirk": "Horn",
+  "status": "geprueft",
+  "fischarten": [
+   "hecht",
+   "flussbarsch",
+   "karpfen"
+  ],
+  "preise": [],
+  "kartenverkauf": "Nur auf Buchung bei den Pächtern (Kontakt auf bergwerksee-langau.at)",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Catch and Release, Saison Mitte März bis Ende Juni und Anfang September bis Mitte November. Keine aktuellen Preise (Preisangaben auf der Seite von 2023). NÖ Fischerkarte bzw. Gastkarte nötig.",
+  "beschreibung": "Ehemaliges Braunkohle-Tagebauloch bei Langau, rund 17 ha.",
+  "url": "http://www.bergwerksee-langau.at/regeln_und_preise.htm",
+  "quelle": "bergwerksee-langau.at, langau.at",
+  "stand": "2023",
+  "beleg_ort": "Marktgemeinde Langau: Bergwerksee Langau"
+ },
+ {
+  "osm_id": "w3868922",
+  "name": "Erlaufsee",
+  "bezirk": "Lilienfeld",
+  "status": "geprueft",
+  "fischarten": [
+   "seesaibling",
+   "aitel",
+   "hecht",
+   "koppe",
+   "flussbarsch",
+   "reinanke",
+   "rotauge",
+   "rotfeder",
+   "schleie",
+   "seeforelle",
+   "zander"
+  ],
+  "preise": [],
+  "kartenverkauf": "Tourismusverein Mitterbach, Lederergasse 9, 3224 Mitterbach am Erlaufsee",
+  "bewirtschafter": "Stift Lilienfeld (NÖ-Seite) und Österreichische Bundesforste (steirische Seite)",
+  "abschnitt": "",
+  "hinweis": "Keine aktuellen öffentlichen Preise gefunden. NÖ oder steirische Fischerkarte nötig. Fischarten und Bewirtschafter laut Angaben von 2015.",
+  "beschreibung": "Grenzsee zwischen Niederösterreich und der Steiermark.",
+  "url": "https://www.steiermark.com/de/Hochsteiermark/Urlaub-planen/Ausflugsziele/Fischen-im-Mariazellerland_isd_289682",
+  "quelle": "steiermark.com, noe-lfv.at (Arten, 2015)",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Erlaufsee, Tourismusverein Mitterbach am Erlaufsee"
+ },
+ {
+  "osm_id": "w29439477",
+  "name": "Hoffentöckteich",
+  "bezirk": "Gmünd",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "zander"
+  ],
+  "preise": [],
+  "kartenverkauf": "Fischereiverein Schrems NÖ (Jahres-, Wochen- und Tageskarten)",
+  "bewirtschafter": "Fischereiverein Schrems NÖ",
+  "abschnitt": "",
+  "hinweis": "Keine Preise und keine konkrete Ausgabestelle genannt; beim Verein nachfragen.",
+  "beschreibung": "Teich zwischen Schrems und Gmünd, bekannt für Karpfen und Zander.",
+  "url": "https://www.gmuend.at/de/Events/Kultur/Freizeit/Freizeit/Sport/Fischen",
+  "quelle": "gmuend.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Stadtgemeinde Gmünd: Höfentöckteich zwischen Schrems und Gmünd"
+ },
+ {
+  "osm_id": "r13974299",
+  "name": "Märchenteich",
+  "bezirk": "Urfahr-Umgebung",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Karte Jugend (Zeitraum nicht angegeben)",
+    "euro": 20
+   },
+   {
+    "art": "Karte Erwachsene (Zeitraum nicht angegeben)",
+    "euro": 31
+   }
+  ],
+  "kartenverkauf": "Steinschildwirt; laut Gewässerliste auch Weitgasser Jagen & Fischen, Leonding",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Saison 1. Juni bis Ende November. Preise aus der Weitgasser-Gewässerliste 2026 (https://www.weitgasser.at/_files/ugd/430e03_d0408c6843d74e879e0aec95badaa339.pdf), Kartenart dort nicht angegeben.",
+  "beschreibung": "Kleiner Angelteich bei Schenkenfelden.",
+  "url": "https://www.lfvooe.at/reviere-und-gewaesser/freistadt/maerchenteich/",
+  "quelle": "lfvooe.at, weitgasser.at",
+  "stand": "2026 (Preise), 2021 (Seite)",
+  "beleg_ort": "LFV: Angelteich bei Schenkenfelden"
+ },
+ {
+  "osm_id": "w30359720",
+  "name": "Weihteich",
+  "bezirk": "Freistadt",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "wels",
+   "zander"
+  ],
+  "preise": [],
+  "kartenverkauf": "Telefonische Lizenzausgabe (Nummer auf der Seite des Landesfischereiverbands)",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Preise nur auf Anfrage. Saison 1. April bis 31. Oktober, ausgenommen Mai.",
+  "beschreibung": "Angelteich in Galgenau bei Freistadt.",
+  "url": "https://www.lfvooe.at/reviere-und-gewaesser/freistadt/weihteich/",
+  "quelle": "lfvooe.at",
+  "stand": "2021",
+  "beleg_ort": "LFV: Angelteich in Galgenau nahe Freistadt"
+ },
+ {
+  "osm_id": "w22795828",
+  "name": "Gemeindeteich",
+  "bezirk": "Freistadt",
+  "status": "geprueft",
+  "fischarten": [
+   "hecht",
+   "karpfen",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 30
+   },
+   {
+    "art": "Tag/Nacht-Karte",
+    "euro": 50
+   },
+   {
+    "art": "Jahreskarte",
+    "euro": 330
+   }
+  ],
+  "kartenverkauf": "Ausschließlich online über Hejfish",
+  "bewirtschafter": "Fischereiverein Hagenberg",
+  "abschnitt": "",
+  "hinweis": "Angeln ganzjährig unter Beachtung der Schonzeiten. Zuordnung: Die Gemeinde nennt ihn Fischteich bzw. Hagenberger Teich (dort 1,2 ha).",
+  "beschreibung": "Angelteich der Marktgemeinde Hagenberg im Mühlkreis.",
+  "url": "https://hagenberg.at/leben-in-hagenberg/orte-des-alltags/sport-und-freizeit/fischteich-hagenberg",
+  "quelle": "hagenberg.at, lfvooe.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Gemeinde Hagenberg im Mühlkreis: Hagenberger Teich; LFV: Hagenbergerteich, Fischereiverein Hagenberg"
+ },
+ {
+  "osm_id": "r21262644",
+  "name": "Pramer Stausee",
+  "bezirk": "Ried",
+  "status": "geprueft",
+  "fischarten": [
+   "aalrutte",
+   "aitel",
+   "graskarpfen",
+   "bachforelle",
+   "brachse",
+   "flussbarsch",
+   "hecht",
+   "karpfen",
+   "regenbogenforelle",
+   "rotauge",
+   "schleie",
+   "wels",
+   "zander"
+  ],
+  "preise": [],
+  "kartenverkauf": "Fischerrunde Pramtal (Dorf an der Pram); Kontakt auf der Seite des Landesfischereiverbands",
+  "bewirtschafter": "Fischerrunde Pramtal",
+  "abschnitt": "Stausee Altmannsdorf",
+  "hinweis": "Tageskarten nur in Begleitung eines Jahreskartenfischers bzw. für Mitglieder. Keine aktuellen Preise (Angaben von 2021). Fischarten gelten für das Revier samt Pram.",
+  "beschreibung": "Rückhaltebecken bei Altmannsdorf, rund 6 ha.",
+  "url": "https://www.lfvooe.at/reviere-und-gewaesser/inn-pram-koesselbach/pram-bei-altmannsdorf/",
+  "quelle": "lfvooe.at, oberoesterreich.at",
+  "stand": "2021",
+  "beleg_ort": "LFV: Stausee Altmannsdorf ca. 6 ha; oberoesterreich.at: Stausee Altmannsdorf, 4753 Taiskirchen im Innkreis (https://www.oberoesterreich.at/oesterreich-poi/detail/170388/stausee-altmannsdorf.html)"
+ },
+ {
+  "osm_id": "w3868928",
+  "name": "Hinterer Langbathsee",
+  "bezirk": "Gmunden",
+  "status": "geprueft",
+  "fischarten": [
+   "elritze",
+   "bachforelle",
+   "seesaibling",
+   "seeforelle"
+  ],
+  "preise": [
+   {
+    "art": "Fischerhütte mit Fischen, pro Erwachsenem und Nacht",
+    "euro": 140
+   },
+   {
+    "art": "Fischerhütte mit Fischen, pro Jugendlichem und Nacht",
+    "euro": 80
+   }
+  ],
+  "kartenverkauf": "Fischereiverein Salzkammergut (schriftliche Terminanfrage, nur mit Hüttenmiete)",
+  "bewirtschafter": "VÖAFV, Fischereiverein Salzkammergut",
+  "abschnitt": "",
+  "hinweis": "Mindestens 2 Personen und 2 Nächte, dazu Reinigungsgebühr 100 € und Abgaben. Saison 16. März bis 30. September. Arten laut Fischereiordnung des Reviers.",
+  "beschreibung": "Bergsee bei Ebensee, Fischen nur für Mieter der Fischerhütte.",
+  "url": "https://www.fischereiverein-salzkammergut.at/lizenzen-und-preise/",
+  "quelle": "fischereiverein-salzkammergut.at (Preise, Fischereiordnung)",
+  "stand": "2026",
+  "beleg_ort": "Hinterer Langbathsee, Verein in Ebensee"
+ },
+ {
+  "osm_id": "w25843636",
+  "name": "Prameter Badesee",
+  "bezirk": "Ried",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "hecht",
+   "schleie",
+   "wels",
+   "sterlet",
+   "reinanke",
+   "zander",
+   "graskarpfen",
+   "flussbarsch",
+   "bachforelle",
+   "regenbogenforelle",
+   "rotauge",
+   "rotfeder",
+   "brachse"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 20
+   },
+   {
+    "art": "Jugend-Tageskarte 12–16 Jahre",
+    "euro": 14
+   },
+   {
+    "art": "Wochenkarte (nur Urlaubsgäste in Pramet)",
+    "euro": 45
+   },
+   {
+    "art": "Jahreslizenz (nur Sportfischerrunde)",
+    "euro": 154
+   },
+   {
+    "art": "Jahreslizenz Jugend (nur Sportfischerrunde)",
+    "euro": 77
+   }
+  ],
+  "kartenverkauf": "Verkaufsstelle in Windischhub 10, Pramet (Tages- und Wochenkarten, ersatzweise Windischhub 1); Jahreskarten am Gemeindeamt Pramet",
+  "bewirtschafter": "Gemeinde Pramet",
+  "abschnitt": "",
+  "hinweis": "Tageskarten 1. Mai bis 30. November; Fischerkarte und ID-Nummer nötig; kein Spinnfischen mit Tages- oder Wochenkarte.",
+  "beschreibung": "Aufgestauter Badesee in Pramet am Hausruckwald.",
+  "url": "https://www.pramet.at/Fischereiordnung_2025",
+  "quelle": "pramet.at (Fischereiordnung und Gebührenordnung), oberoesterreich.at",
+  "stand": "2026",
+  "beleg_ort": "Gemeinde Pramet: Badesee Pramet, Windischhub"
+ }
+]

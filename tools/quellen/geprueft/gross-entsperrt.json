@@ -291,34 +291,6 @@
   "beleg_ort": "Speicher Tassenbach und Drau in Osttirol; Revier 9012 laut osttirol.com bei Strassen/Heinfels"
  },
  {
-  "osm_id": null,
-  "name": "Westlicher Balcketeich",
-  "bezirk": "Hallein",
-  "status": "geprueft",
-  "fischarten": [
-   "regenbogenforelle",
-   "bachforelle",
-   "seeforelle",
-   "karpfen",
-   "schleie"
-  ],
-  "preise": [
-   {
-    "art": "Tageskarte",
-    "euro": 24
-   }
-  ],
-  "kartenverkauf": "Angelcenter Salzburg; Angelshop Kuchl (Sport Wimmer); Fisherman's Partner; GH Pointwirt Unterscheffau; Putz Angelsport",
-  "bewirtschafter": "Tennengauer Fischereiverein",
-  "abschnitt": "",
-  "hinweis": "Seite ohne Datum, Preis vor Ort prüfen. Außerdem Saiblinge ohne Art; Stör geschont.",
-  "beschreibung": "Teich des Tennengauer Fischereivereins im Lammertal.",
-  "url": "https://fischen.fischereiverband.at/node/41",
-  "quelle": "fischen.fischereiverband.at",
-  "stand": "abgerufen 12/2026",
-  "beleg_ort": "Westlicher Balcketeich in Unterscheffau im Lammertal"
- },
- {
   "osm_id": "w105785377",
   "name": "Oberer Landawirsee",
   "bezirk": "Tamsweg",
@@ -426,7 +398,7 @@
   "osm_id": "r4633494",
   "name": "Nussensee",
   "bezirk": "Gmunden",
-  "status": "geprueft",
+  "status": "abgelehnt",
   "fischarten": [
    "regenbogenforelle",
    "bachforelle",
@@ -765,5 +737,63 @@
   "quelle": "hotelplatzer.at",
   "stand": "abgerufen 12/2026",
   "beleg_ort": "Privates Fischwasser Gerlos: Gerlosbach mit Schönach, Krummbach, Wimmerbach, Schwarzachbach"
+ },
+ {
+  "osm_id": null,
+  "name": "Westlicher Balcketeich",
+  "bezirk": "Hallein",
+  "status": "geprueft",
+  "fischarten": [
+   "regenbogenforelle",
+   "bachforelle",
+   "seeforelle",
+   "karpfen",
+   "schleie"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte Gäste",
+    "euro": 35
+   },
+   {
+    "art": "Tageskarte Mitglieder",
+    "euro": 30
+   }
+  ],
+  "kartenverkauf": "Angelshop Kuchl; Gasthof Pointwirt, Scheffau; BW Putz, Hallein",
+  "bewirtschafter": "Tennengauer Fischereiverein",
+  "abschnitt": "",
+  "hinweis": "Saison 8. März bis 31. Oktober. Außerdem Saiblinge ohne Art; Gastfischerkarte 10 Euro zusätzlich.",
+  "beschreibung": "Teich des Tennengauer Fischereivereins im Lammertal.",
+  "url": "https://www.tennengau.com/wp-content/uploads/2026/04/0214-Petri-Heil-2026.pdf",
+  "quelle": "tennengau.com",
+  "stand": "2026",
+  "beleg_ort": "Broschüre Petri Heil 2026: Westlicher Balke-Teich in Scheffau; Verein laut https://fischen.fischereiverband.at/node/41"
+ },
+ {
+  "osm_id": null,
+  "name": "Untere Gamperlacke",
+  "bezirk": "Hallein",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Tageskarte Gäste",
+    "euro": 45
+   },
+   {
+    "art": "Tageskarte Mitglieder",
+    "euro": 40
+   }
+  ],
+  "kartenverkauf": "Angelsport Putz (Hallein); Gasthof Seefeldmühle (Adnet); online (hejfish)",
+  "bewirtschafter": "Fischereiverein Hallein",
+  "abschnitt": "",
+  "hinweis": "Keine Fischarten genannt; Entnahme 4 Fische; kein sicherer OSM-Eintrag.",
+  "beschreibung": "Stadtnaher Vereinsteich des Fischereivereins Hallein.",
+  "url": "https://www.fischereiverein-hallein.at/www.fischereiverein-hallein.at/tageskarten/",
+  "quelle": "fischereiverein-hallein.at",
+  "stand": "2025",
+  "beleg_ort": "Vereinsgewässer Untere Gamperlacke in Gamp bei Hallein"
  }
 ]

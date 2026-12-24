@@ -1,0 +1,445 @@
+[
+ {
+  "osm_id": "w29767094",
+  "name": "Kaiserplatzteich",
+  "bezirk": "Melk",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen"
+  ],
+  "preise": [
+   {
+    "art": "Jahreslizenz 2027 inkl. Mitgliedsbeitrag",
+    "euro": 230
+   },
+   {
+    "art": "Jahreslizenz 2027 für Neumitglieder (plus 20 Euro Mitgliedsbeitrag laut Seite)",
+    "euro": 250
+   },
+   {
+    "art": "Jugendjahreslizenz 2027",
+    "euro": 125
+   }
+  ],
+  "kartenverkauf": "Lizenzausgabe im Vereins-Clubhaus Freizeitzentrum (neben der Feuerwehr), 3371 Neumarkt an der Ybbs, an festen Terminen",
+  "bewirtschafter": "Sportfischereiverein Neumarkt an der Ybbs",
+  "abschnitt": "",
+  "hinweis": "Fangverbot am Kaiserplatzteich von 1. November bis Saisonbeginn am 6. Jänner. Amtliche NÖ Fischerkarte nötig. Keine Tageskarten auf den gelesenen Seiten. Als Art nur der Karpfenbesatz klar belegt; Hecht- und Amur-Regeln gelten laut Verein für das gesamte Revier und sind nicht teichbezogen.",
+  "beschreibung": "Teich im Vereinsrevier des Sportfischereivereins Neumarkt an der Ybbs, jährlich mit Karpfen besetzt.",
+  "url": "https://www.neumarkt-fischen.at/besatz2009.htm",
+  "quelle": "neumarkt-fischen.at",
+  "stand": "2027",
+  "beleg_ort": "Verein in Neumarkt an der Ybbs führt den Kaiserplatzteich als sein Revier (revier.htm); Preise auf lizenzpreise.htm"
+ },
+ {
+  "osm_id": "w25150508",
+  "name": "Pfeilerlacke",
+  "bezirk": "Krems an der Donau",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "hecht",
+   "zander",
+   "wels",
+   "schleie"
+  ],
+  "preise": [
+   {
+    "art": "Jahreslizenz Donau Rothenhof inkl. beider Lacken (ohne Vereinsgebühren)",
+    "euro": 385
+   },
+   {
+    "art": "Tageskarte Nichtmitglieder",
+    "euro": 30
+   },
+   {
+    "art": "Tageskarte Mitglieder",
+    "euro": 19
+   }
+  ],
+  "kartenverkauf": "NEXT FISH (Hafenstraße 51, Krems) und Trafik Schöndorfer (Mauterner Brücke, Krems-Stein)",
+  "bewirtschafter": "Sportfischereiverein Krems",
+  "abschnitt": "Revier linke Donau I/14c (Donau Rothenhof)",
+  "hinweis": "Jahreslizenzen limitiert. Tageskarte gilt 24 Stunden für ein Revier. Preise ohne Jahresangabe auf den Revierseiten.",
+  "beschreibung": "Eine von zwei Lacken im Donaurevier Rothenhof des Sportfischereivereins Krems.",
+  "url": "https://www.sportfischereiverein-krems.at/reviere-lizenzen/donau-rothenhof-linke-donau-i-14c-plus-lacken/",
+  "quelle": "sportfischereiverein-krems.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Verein: Pfeiler Lacke und Offiziers Lacke im Revier Rothenhof, Donau-km 2004,5–2001 in Krems; Fischbesatz laut /reviere-lizenzen/, Tageskarten laut /reviere-lizenzen/tageskarten/"
+ },
+ {
+  "osm_id": "w25150509",
+  "name": "Offizierlacke",
+  "bezirk": "Krems an der Donau",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "hecht",
+   "zander",
+   "wels",
+   "schleie"
+  ],
+  "preise": [
+   {
+    "art": "Jahreslizenz Donau Rothenhof inkl. beider Lacken (ohne Vereinsgebühren)",
+    "euro": 385
+   },
+   {
+    "art": "Tageskarte Nichtmitglieder",
+    "euro": 30
+   },
+   {
+    "art": "Tageskarte Mitglieder",
+    "euro": 19
+   }
+  ],
+  "kartenverkauf": "NEXT FISH (Hafenstraße 51, Krems) und Trafik Schöndorfer (Mauterner Brücke, Krems-Stein)",
+  "bewirtschafter": "Sportfischereiverein Krems",
+  "abschnitt": "Revier linke Donau I/14c (Donau Rothenhof)",
+  "hinweis": "Jahreslizenzen limitiert. Tageskarte gilt 24 Stunden für ein Revier. Preise ohne Jahresangabe auf den Revierseiten.",
+  "beschreibung": "Eine von zwei Lacken im Donaurevier Rothenhof des Sportfischereivereins Krems.",
+  "url": "https://www.sportfischereiverein-krems.at/reviere-lizenzen/donau-rothenhof-linke-donau-i-14c-plus-lacken/",
+  "quelle": "sportfischereiverein-krems.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Verein: Pfeiler Lacke und Offiziers Lacke im Revier Rothenhof, Donau-km 2004,5–2001 in Krems; Fischbesatz laut /reviere-lizenzen/, Tageskarten laut /reviere-lizenzen/tageskarten/"
+ },
+ {
+  "osm_id": "w92783215",
+  "name": "Schönbühler Altarm",
+  "bezirk": "Melk",
+  "status": "geprueft",
+  "fischarten": [
+   "zander",
+   "hecht",
+   "wels",
+   "barbe",
+   "nase",
+   "karpfen",
+   "huchen"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte Mitglieder 2026",
+    "euro": 30
+   },
+   {
+    "art": "Tageskarte Nichtmitglieder 2026",
+    "euro": 45
+   },
+   {
+    "art": "Jahreslizenz 2026",
+    "euro": 400
+   }
+  ],
+  "kartenverkauf": "MONSTER-FISH Fishing Store, St. Pölten (Tageskarten); Jahreskarten im ÖFG-Sekretariat",
+  "bewirtschafter": "Österreichische Fischereigesellschaft, gegr. 1880",
+  "abschnitt": "Revier Donau Schönbühel",
+  "hinweis": "Fischarten gelten laut Seite für das ganze Revier samt Altarm. Preise laut ÖFG-Preisliste 2026. Tageskarten im Regelfall 1. Juni bis 30. September. Amtliche NÖ Fischerkarte nötig.",
+  "beschreibung": "Ganzjährig durchströmter Donau-Altarm im ÖFG-Revier bei Schloss Schönbühel.",
+  "url": "https://www.oefg1880.at/reviere/raub-und-friedfischreviere/donau-schoenbuehel/",
+  "quelle": "oefg1880.at",
+  "stand": "2026",
+  "beleg_ort": "ÖFG: Revier beim Schloss Schönbühel samt mächtigem Altarm (OSM: Schönbühel-Aggsbach)"
+ },
+ {
+  "osm_id": "w92783205",
+  "name": "Donauarm",
+  "bezirk": "Melk",
+  "status": "offen",
+  "fischarten": [
+   "zander",
+   "hecht",
+   "wels",
+   "barbe",
+   "nase",
+   "karpfen",
+   "huchen"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte Mitglieder 2026",
+    "euro": 30
+   },
+   {
+    "art": "Tageskarte Nichtmitglieder 2026",
+    "euro": 45
+   },
+   {
+    "art": "Jahreslizenz 2026",
+    "euro": 400
+   }
+  ],
+  "kartenverkauf": "MONSTER-FISH Fishing Store, St. Pölten (Tageskarten); Jahreskarten im ÖFG-Sekretariat",
+  "bewirtschafter": "Österreichische Fischereigesellschaft, gegr. 1880",
+  "abschnitt": "",
+  "hinweis": "Liegt laut OSM bei Schönbühel; ob dieser Donauarm der im ÖFG-Revier genannte Altarm ist, ist nicht ausdrücklich belegt.",
+  "beschreibung": "",
+  "url": "https://www.oefg1880.at/reviere/raub-und-friedfischreviere/donau-schoenbuehel/",
+  "quelle": "oefg1880.at",
+  "stand": "2026",
+  "beleg_ort": "ÖFG Revier Donau Schönbühel nennt einen Altarm"
+ },
+ {
+  "osm_id": "w72477154",
+  "name": "Stausee Wienerbruck",
+  "bezirk": "Lilienfeld",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Tageskarte Mitglieder 2026",
+    "euro": 75
+   },
+   {
+    "art": "Tageskarte Nichtmitglieder 2026",
+    "euro": 95
+   },
+   {
+    "art": "Jahreslizenz 2026",
+    "euro": 530
+   }
+  ],
+  "kartenverkauf": "Naturparkzentrum Ötscher-Basis, Wienerbruck; Klejch Fly Fishing, Wien",
+  "bewirtschafter": "Österreichische Fischereigesellschaft, gegr. 1880",
+  "abschnitt": "",
+  "hinweis": "Nur Fliegenfischen. Die gelesene Revierseite nennt keine Fischarten, daher offen. Tageskarten 16. März bis 15. September.",
+  "beschreibung": "",
+  "url": "https://www.oefg1880.at/reviere/salmoniden-reviere/stausee-wienerbruck-lassingbach/",
+  "quelle": "oefg1880.at",
+  "stand": "2026",
+  "beleg_ort": "ÖFG: ca. 10 ha großer Stausee Wienerbruck am Lassingbach, an der Mariazellerbahn"
+ },
+ {
+  "osm_id": null,
+  "name": "Mühlteich Reingers (ÖFG)",
+  "bezirk": "Gmünd",
+  "status": "offen",
+  "fischarten": [
+   "karpfen",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Gasttageskarte 2026",
+    "euro": 60
+   },
+   {
+    "art": "Jahreslizenz 2026",
+    "euro": 1000
+   }
+  ],
+  "kartenverkauf": "",
+  "bewirtschafter": "Österreichische Fischereigesellschaft, gegr. 1880",
+  "abschnitt": "",
+  "hinweis": "10 ha laut ÖFG. In OSM nicht eindeutig zuordenbar (Müllerteich 8,7 ha in Reingers ist nicht namensgleich).",
+  "beschreibung": "",
+  "url": "https://www.oefg1880.at/reviere/raub-und-friedfischreviere/teiche-waldviertel/",
+  "quelle": "oefg1880.at",
+  "stand": "2026",
+  "beleg_ort": "ÖFG-Revierseite"
+ },
+ {
+  "osm_id": null,
+  "name": "Stadlteich Reingers (ÖFG)",
+  "bezirk": "Gmünd",
+  "status": "offen",
+  "fischarten": [
+   "karpfen",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte Mitglieder 2026",
+    "euro": 35
+   },
+   {
+    "art": "Tageskarte Nichtmitglieder 2026",
+    "euro": 40
+   },
+   {
+    "art": "Jahreslizenz 2026",
+    "euro": 400
+   }
+  ],
+  "kartenverkauf": "",
+  "bewirtschafter": "Österreichische Fischereigesellschaft, gegr. 1880",
+  "abschnitt": "",
+  "hinweis": "1,8 ha laut ÖFG; kein namensgleicher OSM-Eintrag (Sagteich 1,6 ha nicht belegt). Tageskarten im Gasthof Uitz, Reingers.",
+  "beschreibung": "",
+  "url": "https://www.oefg1880.at/reviere/raub-und-friedfischreviere/teiche-waldviertel/",
+  "quelle": "oefg1880.at",
+  "stand": "2026",
+  "beleg_ort": "ÖFG-Revierseite"
+ },
+ {
+  "osm_id": null,
+  "name": "Teich Neustift (ÖFG)",
+  "bezirk": "Tulln",
+  "status": "offen",
+  "fischarten": [
+   "hecht",
+   "karpfen"
+  ],
+  "preise": [
+   {
+    "art": "Gasttageskarte 2026",
+    "euro": 57
+   },
+   {
+    "art": "Jahreslizenz 2026",
+    "euro": 860
+   }
+  ],
+  "kartenverkauf": "",
+  "bewirtschafter": "Österreichische Fischereigesellschaft, gegr. 1880",
+  "abschnitt": "",
+  "hinweis": "5 ha Schotterteich bei Kirchberg am Wagram; kein eindeutiger OSM-Eintrag.",
+  "beschreibung": "",
+  "url": "https://www.oefg1880.at/reviere/raub-und-friedfischreviere/teich-neustift/",
+  "quelle": "oefg1880.at",
+  "stand": "2026",
+  "beleg_ort": "ÖFG-Revierseite"
+ },
+ {
+  "osm_id": null,
+  "name": "Traisen-See (ÖFG)",
+  "bezirk": "Tulln",
+  "status": "offen",
+  "fischarten": [
+   "karpfen",
+   "hecht",
+   "zander",
+   "wels"
+  ],
+  "preise": [
+   {
+    "art": "Gasttageskarte 2026",
+    "euro": 55
+   },
+   {
+    "art": "Jahreslizenz 2026",
+    "euro": 450
+   }
+  ],
+  "kartenverkauf": "",
+  "bewirtschafter": "Österreichische Fischereigesellschaft, gegr. 1880",
+  "abschnitt": "",
+  "hinweis": "Ehemalige Traisenmündung beim Kraftwerk Altenwörth; kein namensgleicher OSM-Eintrag.",
+  "beschreibung": "",
+  "url": "https://www.oefg1880.at/reviere/raub-und-friedfischreviere/traisen-see/",
+  "quelle": "oefg1880.at",
+  "stand": "2026",
+  "beleg_ort": "ÖFG-Revierseite"
+ },
+ {
+  "osm_id": "r75852",
+  "name": "Moorbad",
+  "bezirk": "Gmünd",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte",
+    "euro": 310
+   }
+  ],
+  "kartenverkauf": "Fischereiverein Schrems (Jahreskarte)",
+  "bewirtschafter": "Fischereiverein Schrems NÖ",
+  "abschnitt": "Revier 9",
+  "hinweis": "Keine Tageskarten. Eingeschränkte Fischerei bei Badebetrieb. Mischbesatz Karpfen und Raubfisch; Raubfischarten nicht einzeln genannt.",
+  "beschreibung": "Badeteich in Schrems und Revier des örtlichen Fischereivereins.",
+  "url": "https://fischereiverein-schrems.jimdofree.com/reviere/",
+  "quelle": "fischereiverein-schrems.jimdofree.com",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Verein Revier 9: Moorbad, Badeteich in Schrems; Preise auf /preise/"
+ },
+ {
+  "osm_id": "w230156893",
+  "name": "Braunaubach",
+  "bezirk": "Gmünd",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte",
+    "euro": 310
+   },
+   {
+    "art": "Tageskarte (April–Oktober)",
+    "euro": 40
+   },
+   {
+    "art": "Wochenkarte (April–Oktober)",
+    "euro": 150
+   }
+  ],
+  "kartenverkauf": "Online und laut Verein u. a. Gasthof Schönauer in Schrems, Gemeindeamt Hoheneich, hejfish",
+  "bewirtschafter": "Fischereiverein Schrems NÖ",
+  "abschnitt": "Vereinsreviere 1–8 ab Zusammenfluss Romaubach/Braunaubach bei Schrems bis zur Lainsitz",
+  "hinweis": "Mehrere Wehrreviere mit unterschiedlichem Besatz (Mischbesatz Karpfen/Raubfisch oder Forellen); Forellen- und Raubfischarten nicht genauer genannt. Tageskartenpreis auf der Gemeindeseite Gmünd abweichend (30 Euro).",
+  "beschreibung": "Flussabschnitte am Braunaubach rund um Schrems, durch Wehre gestaut.",
+  "url": "https://fischereiverein-schrems.jimdofree.com/reviere/",
+  "quelle": "fischereiverein-schrems.jimdofree.com",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Verein Schrems, Reviereinteilung; Gemeinde Gmünd nennt Braunaubach als Vereinsrevier"
+ },
+ {
+  "osm_id": null,
+  "name": "Höfentöckteich",
+  "bezirk": "Gmünd",
+  "status": "offen",
+  "fischarten": [
+   "karpfen",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte",
+    "euro": 310
+   },
+   {
+    "art": "Tageskarte (April–Oktober)",
+    "euro": 40
+   },
+   {
+    "art": "Wochenkarte (April–Oktober)",
+    "euro": 150
+   }
+  ],
+  "kartenverkauf": "Online und laut Verein u. a. Gasthof Schönauer in Schrems, Gemeindeamt Hoheneich, hejfish",
+  "bewirtschafter": "Fischereiverein Schrems NÖ",
+  "abschnitt": "",
+  "hinweis": "Teich zwischen Schrems und Gmünd; kein namensgleicher OSM-Eintrag.",
+  "beschreibung": "",
+  "url": "https://www.gmuend.at/de/Events/Kultur/Freizeit/Freizeit/Sport/Fischen",
+  "quelle": "gmuend.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Stadtgemeinde Gmünd: Höfentöckteich idyllisch zwischen Schrems und Gmünd"
+ },
+ {
+  "osm_id": "w87097402",
+  "name": "Mörter Teich",
+  "bezirk": "Gmünd",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 25
+   }
+  ],
+  "kartenverkauf": "Bruno´s Bierinsel oder Kaufhaus Kössner in Litschau",
+  "bewirtschafter": "Stadtgemeinde Litschau (Angabe der Gemeindeseite)",
+  "abschnitt": "",
+  "hinweis": "Angeln ab Eisfreiheit. Fischarten nicht genannt, daher offen.",
+  "beschreibung": "",
+  "url": "https://www.litschau.at/Kultur_Tourismus/Angeln",
+  "quelle": "litschau.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Gemeinde Litschau, Seite Angeln: Mörterteich"
+ }
+]

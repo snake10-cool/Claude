@@ -1,0 +1,137 @@
+[
+ {
+  "osm_id": "w144918496",
+  "name": "Kartäuserteich",
+  "bezirk": "Scheibbs",
+  "status": "offen",
+  "fischarten": [
+   "karpfen",
+   "schleie",
+   "hecht",
+   "zander",
+   "wels",
+   "regenbogenforelle",
+   "flussbarsch"
+  ],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "Fischereiverein Wieselburg",
+  "abschnitt": "",
+  "hinweis": "",
+  "beschreibung": "",
+  "url": "https://www.mostviertel.at/ausflug-freizeit/fischen-im-teich-gaming-karthaeuserteich",
+  "quelle": "mostviertel.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Teich in Gaming – Liste führt das Gewässer als „Kartäuserteich“ in Gaming."
+ },
+ {
+  "osm_id": "w123082298",
+  "name": "Landschaftsteich Steirisch Laßnitz",
+  "bezirk": "Murau",
+  "status": "offen",
+  "fischarten": [
+   "karpfen"
+  ],
+  "preise": [
+   {
+    "art": "Karpfen je kg",
+    "euro": 10
+   },
+   {
+    "art": "Forelle/Saibling je kg",
+    "euro": 20
+   },
+   {
+    "art": "Leihangel",
+    "euro": 5
+   }
+  ],
+  "kartenverkauf": "Freizeitwirt Laßnitz",
+  "bewirtschafter": "Freizeitwirt Laßnitz",
+  "abschnitt": "",
+  "hinweis": "Auch Forellen und Saiblinge (Art nicht genannt). Offen, weil nur eine Fischart mit Namen belegt ist.",
+  "beschreibung": "Gasthausteich, an dem ohne Fischereiberechtigung geangelt werden kann.",
+  "url": "https://www.steiermark.com/de/Murau/Urlaub-planen/Ausflugsziele/Freizeitteich-Lassnitz_isd_19984956",
+  "quelle": "steiermark.com",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Steirisch Laßnitz, Murau (Koordinaten von der Quellseite) – OSM: Landschaftsteich Steirisch Laßnitz, 27 m neben den Koordinaten der Quellseite."
+ },
+ {
+  "osm_id": "r16007878",
+  "name": "Stauweiher Andelsbuch",
+  "bezirk": "Bregenz",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "Gemeindeamt Andelsbuch",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Saison laut Liste 1.6.–31.10.. Keine Fischarten für genau dieses Gewässer belegt (Quelle nennt nur allgemein für alle Reviere: Bachforelle, vereinzelt Regenbogenforelle und Äsche). Tageskarten ca. 15–60 € (keine Einzelpreise). Nur mit Fischerprüfung.",
+  "beschreibung": "",
+  "url": "https://www.bregenzerwald.at/aktivitaet/fischreviere-im-bregenzerwald/",
+  "quelle": "bregenzerwald.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Revierliste Bregenzerwald Tourismus – OSM: Stauweiher Andelsbuch, direkt an der Straße Bezegg (Nominatim)."
+ },
+ {
+  "osm_id": "w117586832",
+  "name": "Speicher Durlaßboden",
+  "bezirk": "Zell am See",
+  "status": "offen",
+  "fischarten": [
+   "seeforelle",
+   "seesaibling",
+   "regenbogenforelle"
+  ],
+  "preise": [],
+  "kartenverkauf": "Hotel Platzer, Gerlos",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Keine Preise auf der gelesenen Seite.",
+  "beschreibung": "Stausee bei Gerlos mit überwiegend Salmonidenbestand.",
+  "url": "https://www.tiroler-fischereiverband.at/fischerei/fischen-in-tageslizenzgewaesser/",
+  "quelle": "tiroler-fischereiverband.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Revier 8032 Stausee Durlassboden/Gerlos – Stausee an der Grenze Tirol/Salzburg; die Liste führt ihn unter Zell am See."
+ },
+ {
+  "osm_id": "w104819740",
+  "name": "Seebach",
+  "bezirk": "Bregenz",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "Tourismusbüro Warth",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Saison laut Liste 1.6.–30.9.. Keine Fischarten für genau dieses Gewässer belegt (Quelle nennt nur allgemein für alle Reviere: Bachforelle, vereinzelt Regenbogenforelle und Äsche). Tageskarten ca. 15–60 € (keine Einzelpreise).",
+  "beschreibung": "",
+  "url": "https://www.bregenzerwald.at/aktivitaet/fischreviere-im-bregenzerwald/",
+  "quelle": "bregenzerwald.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Revierliste Bregenzerwald Tourismus – OSM-Name laut Nominatim „Seebachsee“, in Warth."
+ },
+ {
+  "osm_id": "w468168506",
+  "name": "Decherlacke",
+  "bezirk": "Liezen",
+  "status": "offen",
+  "fischarten": [
+   "karpfen",
+   "schleie",
+   "hecht",
+   "zander",
+   "flussbarsch"
+  ],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "Stiftung Theresianische Akademie",
+  "abschnitt": "",
+  "hinweis": "Keine Kartenstelle gefunden.",
+  "beschreibung": "",
+  "url": "https://www.lfvooe.at/wp-content/uploads/Fischereireviere-Stiftung-Theresianische-Akademie.pdf",
+  "quelle": "lfvooe.at",
+  "stand": "2022",
+  "beleg_ort": "Ehemaliger Schotterteich zwischen Selzthal und Liezen – OSM-Schreibweise „Decherlacke“, zwischen Selzthal und Liezen."
+ }
+]

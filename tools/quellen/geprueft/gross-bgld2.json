@@ -1,0 +1,416 @@
+[
+ {
+  "osm_id": "r2345445",
+  "name": "Neufelder See",
+  "bezirk": "Eisenstadt-Umgebung",
+  "status": "geprueft",
+  "fischarten": [
+   "hecht",
+   "zander",
+   "wels",
+   "karpfen",
+   "aitel",
+   "brachse",
+   "flussbarsch",
+   "regenbogenforelle",
+   "seeforelle",
+   "rotauge",
+   "rotfeder",
+   "schleie",
+   "sonnenbarsch"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte Ufer",
+    "euro": 30
+   },
+   {
+    "art": "Tageskarte Boot",
+    "euro": 35
+   },
+   {
+    "art": "3 Tage Ufer",
+    "euro": 80
+   },
+   {
+    "art": "3 Tage Boot",
+    "euro": 90
+   },
+   {
+    "art": "Jahreskarte Ufer",
+    "euro": 320
+   },
+   {
+    "art": "Jahreskarte Boot",
+    "euro": 450
+   }
+  ],
+  "kartenverkauf": "Neufelder Seebetriebe GmbH (Eisenstädter Straße) und Bäckerei Huber (Linke Bahngasse 7) in Neufeld; Harrys Angelsport in Wiener Neustadt",
+  "bewirtschafter": "Fischereigemeinschaft Neufeldersee",
+  "abschnitt": "",
+  "hinweis": "Laut Betreiber sind alle Jahreskarten vergeben. Angeln 15.2.–15.12.; 15.6.–15.9. nur bis 8 und ab 19 Uhr. Amtliche Fischereikarte nötig. Beim 3-Tage-Boot laut Seite zusätzlich 30 € Boot. Weitere Arten laut angel-urlaub.at (Stand 04/2026).",
+  "beschreibung": "Rund 66 ha großer, bis etwa 23 m tiefer ehemaliger Braunkohletagbau, befischbar von Ufer und Boot.",
+  "url": "https://www.fischen-neufeldersee.at/info/",
+  "quelle": "fischen-neufeldersee.at, angel-urlaub.at",
+  "stand": "2026",
+  "beleg_ort": "Neufelder See in Neufeld an der Leitha, Bezirk Eisenstadt-Umgebung"
+ },
+ {
+  "osm_id": "r1604212",
+  "name": "Fischteich Rotenturm",
+  "bezirk": "Oberwart",
+  "status": "geprueft",
+  "fischarten": [
+   "brachse",
+   "graskarpfen",
+   "guester",
+   "karpfen",
+   "laube",
+   "schleie",
+   "wels",
+   "zander",
+   "hecht"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte mit Entnahme",
+    "euro": 25
+   },
+   {
+    "art": "Tageskarte ohne Entnahme",
+    "euro": 17
+   },
+   {
+    "art": "Nachtkarte",
+    "euro": 25
+   },
+   {
+    "art": "Jahreskarte mit Entnahme",
+    "euro": 400
+   },
+   {
+    "art": "Jahreskarte ohne Entnahme",
+    "euro": 285
+   }
+  ],
+  "kartenverkauf": "Direkt am Teich (Teichaufseher)",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Zweiter OSM-Eintrag zum selben Teich (siehe r5132248). Amtliche burgenländische Fischereikarte nötig. 1.3.–30.11. Auch Tolstolob.",
+  "beschreibung": "Waldteich südlich von Rotenturm an der Pinka.",
+  "url": "https://www.angel-urlaub.at/angeln/fischteich-rotenturm/",
+  "quelle": "angel-urlaub.at",
+  "stand": "2025",
+  "beleg_ort": "Rotenturm an der Pinka, südlich des Ortes im Wald"
+ },
+ {
+  "osm_id": "w56137789",
+  "name": "Leitha",
+  "bezirk": "Neusiedl am See",
+  "status": "offen",
+  "fischarten": [
+   "aalrutte",
+   "aitel",
+   "bachforelle",
+   "barbe",
+   "flussbarsch",
+   "brachse",
+   "hecht",
+   "karpfen",
+   "laube",
+   "nase",
+   "regenbogenforelle",
+   "rotauge",
+   "rapfen",
+   "schleie",
+   "wels",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte Leitha I und II Erwachsene",
+    "euro": 300
+   },
+   {
+    "art": "Jahreskarte Leitha I oder II Erwachsene",
+    "euro": 265
+   },
+   {
+    "art": "Jahreskarte Leitha I und II Jugendliche",
+    "euro": 150
+   },
+   {
+    "art": "Jahreskarte Leitha I oder II Jugendliche",
+    "euro": 132
+   }
+  ],
+  "kartenverkauf": "VÖAFV (Verbandssekretariat Wien)",
+  "bewirtschafter": "VÖAFV",
+  "abschnitt": "Leitha AI/7 (Leitha I und II)",
+  "hinweis": "Offen: Das Revier berührt den burgenländischen Lauf nur an der Grenze (Bruckneudorf/Potzneusiedl); für die Strecke bis Nickelsdorf nichts gefunden.",
+  "beschreibung": "",
+  "url": "https://www.fischundwasser.at/reviere/leitha-i-und-ii/",
+  "quelle": "fischundwasser.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Revier von Wilfleinsdorf/Bruck über Rohrau bis Gemeindegrenze Potzneusiedl (rechts) bzw. Gattendorf (links); liegt überwiegend in Niederösterreich"
+ },
+ {
+  "osm_id": "w30143735",
+  "name": "Leithakanal",
+  "bezirk": "Neusiedl am See",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Jahreskarte Leitha I Erwachsene",
+    "euro": 265
+   },
+   {
+    "art": "Jahreskarte Leitha I Jugendliche",
+    "euro": 132
+   }
+  ],
+  "kartenverkauf": "VÖAFV (Verbandssekretariat Wien)",
+  "bewirtschafter": "VÖAFV",
+  "abschnitt": "Teil des Reviers Leitha I",
+  "hinweis": "Lage zum OSM-Abschnitt in Bruckneudorf prüfen; Arten nur für das ganze Leitha-Revier angegeben.",
+  "beschreibung": "",
+  "url": "https://www.fischundwasser.at/reviere/leitha-i-und-ii/",
+  "quelle": "fischundwasser.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Leithakanal ('Alte Leitha') linksufrig ab Gemeindegrenze Wilfleinsdorf/Bruck, dann beidufrig bis E-Werk Bruck; Bruckneudorf selbst nicht genannt"
+ },
+ {
+  "osm_id": "w676498594",
+  "name": "Rodlingbach",
+  "bezirk": "Güssing",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Jahreskarte Erwachsene (Revier Pinka)",
+    "euro": 290
+   },
+   {
+    "art": "Jahreskarte Jugendliche (Revier Pinka)",
+    "euro": 145
+   }
+  ],
+  "kartenverkauf": "VÖAFV (Verbandssekretariat Wien)",
+  "bewirtschafter": "VÖAFV (Verein Deutsch Schützen)",
+  "abschnitt": "Mitbefischt im Revier Pinka",
+  "hinweis": "Keine Fischarten angegeben. Zuordnung zum gleichnamigen OSM-Abschnitt in Eberau prüfen.",
+  "beschreibung": "",
+  "url": "https://www.fischundwasser.at/reviere/pinka/",
+  "quelle": "fischundwasser.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Zubringer Rodlingbach (rechtes Ufer) im Pinka-Revier, KG Gaas, Moschendorf, Luising"
+ },
+ {
+  "osm_id": "w30336183",
+  "name": "Badesee",
+  "bezirk": "Güssing",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "Tageskarten im Gasthaus Lang in Rauchwart-Bergen; Jahreskarten beim Vereinsvorstand",
+  "bewirtschafter": "Fischereiverein Rauchwart",
+  "abschnitt": "",
+  "hinweis": "Keine Fischarten und Preise genannt.",
+  "beschreibung": "",
+  "url": "http://www.fischereiverein-rauchwart.at/",
+  "quelle": "fischereiverein-rauchwart.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Badesee Rauchwart (ca. 10 ha), Revier des Fischereivereins Rauchwart"
+ },
+ {
+  "osm_id": "w38080699",
+  "name": "Strem",
+  "bezirk": "Güssing",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "Fischereiverein Rauchwart",
+  "abschnitt": "Kläranlage Bocksdorf bis Brücke Schallendorf",
+  "hinweis": "Keine Arten, Preise oder Verkaufsstelle für die Strecke genannt. Deckt nur einen Teil des OSM-Laufs; Abgrenzung prüfen.",
+  "beschreibung": "",
+  "url": "http://www.fischereiverein-rauchwart.at/",
+  "quelle": "fischereiverein-rauchwart.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Strembach von der Kläranlage Bocksdorf bis zur Brücke Schallendorf"
+ },
+ {
+  "osm_id": "w30344751",
+  "name": "Wulka",
+  "bezirk": "Eisenstadt-Umgebung",
+  "status": "offen",
+  "fischarten": [
+   "bachforelle",
+   "aitel",
+   "gruendling",
+   "hasel",
+   "rotauge",
+   "schneider",
+   "schmerle",
+   "steinbeisser",
+   "marmorgrundel",
+   "hecht",
+   "brachse",
+   "giebel",
+   "guester",
+   "karausche",
+   "karpfen",
+   "laube",
+   "rotfeder",
+   "schleie",
+   "sichling",
+   "flussbarsch",
+   "kaulbarsch",
+   "nase",
+   "zander",
+   "aal"
+  ],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "",
+  "abschnitt": "Wulkaprodersdorf bis Mündung",
+  "hinweis": "Ökologische Beschreibung ohne Datum; kein Bewirtschafter und keine Angelkarten gefunden.",
+  "beschreibung": "",
+  "url": "https://www.wulka.at/gewaesseroekologie/fischoekologie/",
+  "quelle": "wulka.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Wulka ab Wulkaprodersdorf bis zur Mündung in den Neusiedler See"
+ },
+ {
+  "osm_id": "w106518538",
+  "name": "Wulka",
+  "bezirk": "Mattersburg",
+  "status": "offen",
+  "fischarten": [
+   "bachforelle",
+   "schmerle",
+   "gruendling"
+  ],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "",
+  "abschnitt": "Ober- und Mittellauf",
+  "hinweis": "Ökologische Beschreibung ohne Datum; kein Bewirtschafter und keine Angelkarten gefunden.",
+  "beschreibung": "",
+  "url": "https://www.wulka.at/gewaesseroekologie/fischoekologie/",
+  "quelle": "wulka.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Wulka Ober- und Mittellauf bis Wulkaprodersdorf"
+ },
+ {
+  "osm_id": "r545932",
+  "name": "Zicksee",
+  "bezirk": "Neusiedl am See",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Früher jahrzehntelang Fischzucht; 2022 wurden bei Niedrigwasser Fische abgefischt. Keine Angelkarten, Arten oder Bewirtschafter gefunden.",
+  "beschreibung": "",
+  "url": "https://de.wikipedia.org/wiki/Zicksee",
+  "quelle": "de.wikipedia.org",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Zicksee bei St. Andrä am Zicksee"
+ },
+ {
+  "osm_id": null,
+  "name": "Grundlacke Podersdorf",
+  "bezirk": "Neusiedl am See",
+  "status": "offen",
+  "fischarten": [
+   "karpfen",
+   "hecht"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte Nichtmitglieder",
+    "euro": 25
+   },
+   {
+    "art": "Tageskarte Mitglieder",
+    "euro": 12
+   }
+  ],
+  "kartenverkauf": "Bäckerei Josis Zuckergoscherl, Hauptstraße 9, Podersdorf",
+  "bewirtschafter": "Sportfischerverein Podersdorf am See - Grundlacke",
+  "abschnitt": "",
+  "hinweis": "Kein eindeutiger OSM-Eintrag (evtl. w93118730 'Kiesgrube', ungeprüft). Behördliche Fischereierlaubnis nötig; außerdem Stör laut Verein. Arten laut /verein.html für den Jahreskartenteich.",
+  "beschreibung": "",
+  "url": "https://www.grundlacke-podersdorf.at/tageskarten.html",
+  "quelle": "grundlacke-podersdorf.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Teichanlage Grundlacke in Podersdorf am See"
+ },
+ {
+  "osm_id": null,
+  "name": "Angelparadies Oslip",
+  "bezirk": "Eisenstadt-Umgebung",
+  "status": "offen",
+  "fischarten": [
+   "karpfen",
+   "graskarpfen",
+   "silberkarpfen",
+   "wels",
+   "zander",
+   "hecht"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 26
+   }
+  ],
+  "kartenverkauf": "Im Angelparadies Oslip oder in Umreich's Anglerfachmarkt",
+  "bewirtschafter": "Umreich (Pächter)",
+  "abschnitt": "",
+  "hinweis": "Kein OSM-Eintrag und keine Koordinaten. Tageskarten ab März Mittwoch bis Sonntag; burgenländische Fischereikarte nötig. Außerdem Koi und Weißfische.",
+  "beschreibung": "Teichanlage mit rund 5,5 ha großem Hauptteich.",
+  "url": "https://www.angelshop24.at/umreichs-angelparadies-oslip",
+  "quelle": "angelshop24.at",
+  "stand": "2026",
+  "beleg_ort": "Fischteichanlage in Oslip bei Eisenstadt"
+ },
+ {
+  "osm_id": null,
+  "name": "Schotterteiche Königsdorf und Lafnitz",
+  "bezirk": "Jennersdorf",
+  "status": "offen",
+  "fischarten": [
+   "karpfen",
+   "zander",
+   "hecht",
+   "wels"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 30
+   },
+   {
+    "art": "Wochenkarte",
+    "euro": 100
+   },
+   {
+    "art": "Jahreskarte",
+    "euro": 360
+   }
+  ],
+  "kartenverkauf": "Kartenausgabe des Vereins in der Dorfstraße 23, 7563 Königsdorf",
+  "bewirtschafter": "Sportfischereiverein Unteres Lafnitztal",
+  "abschnitt": "Lafnitz Revier II",
+  "hinweis": "Kein OSM-Kandidat im Burgenland. Keine Tages-/Wochenkarten 1.11.–31.12.2026. Arten laut Besatz in den Teichen; in der Lafnitz Besatz mit Hecht und Forellen.",
+  "beschreibung": "",
+  "url": "https://www.fischerparadieslafnitz.at/kartenverkauf/",
+  "quelle": "fischerparadieslafnitz.at",
+  "stand": "2027",
+  "beleg_ort": "Schotterteiche zwischen Gillersdorf und Königsdorf; Lafnitz von der Feistritzmündung bis Rustenbach (Poppendorf)"
+ }
+]

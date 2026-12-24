@@ -1,0 +1,139 @@
+[
+ {
+  "osm_id": "w308865067",
+  "name": "Alvier",
+  "bezirk": "Bludenz",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "regenbogenforelle"
+  ],
+  "preise": [],
+  "kartenverkauf": "Brandnertal Shop & Guest Information, Mühledörfle 2, 6700 Brand",
+  "bewirtschafter": "",
+  "abschnitt": "Kesslfall durch den Ort Brand bis zu den Löchern",
+  "hinweis": "Auf der gelesenen Seite keine Preise genannt; Bewirtschafter nicht genannt. Saison Anfang Mai bis Mitte Oktober.",
+  "beschreibung": "Der Alvierbach in Brand kann auf Bach- und Regenbogenforellen befischt werden. Karten gibt es bei der Gästeinformation im Ort.",
+  "url": "https://www.vorarlberg-alpenregion.at/en/brand/info/fishing-at-the-alvierbach.html",
+  "quelle": "vorarlberg-alpenregion.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Seite nennt Alvierbach im Dorf Brand (Bezirk Bludenz)."
+ },
+ {
+  "osm_id": "w84429306",
+  "name": "Wildschönauer Ache",
+  "bezirk": "Kufstein",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "Tageslizenz beim Bewirtschafter des Reviers",
+  "bewirtschafter": "",
+  "abschnitt": "Schönanger bis Kundler Klamm",
+  "hinweis": "Fischarten nur allgemein als Forelle und Saibling genannt; keine Preise, keine konkrete Verkaufsstelle. Saison 1. Mai bis 1. Oktober; Gastfischerkarte nötig.",
+  "beschreibung": "Sommergewässer in der Wildschönau, befischbar mit Tageslizenz.",
+  "url": "https://www.tyrol.com/infrastructure/fishing-in-the-wildschoenau",
+  "quelle": "tyrol.com",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Seite zur Wildschönau nennt die Wildschönauer Ache von Schönanger bis Kundler Klamm."
+ },
+ {
+  "osm_id": "w627236901",
+  "name": "Schöttlbach",
+  "bezirk": "Murau",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 21.8
+   }
+  ],
+  "kartenverkauf": "Stadtamt Oberwölz, Hauptplatz 4, 8832 Oberwölz",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Keine Fischarten für die Bäche genannt. Tageskarte nur für Einheimische oder Gäste von Oberwölz-Lachtal ab 3 Nächten; Fanglimit 5 Fische.",
+  "beschreibung": "Einer der drei kleinen Bäche von Oberwölz (als Schöttelbach geführt).",
+  "url": "https://www.steiermark.com/de/Murau/Urlaub-planen/Ausflugsziele/Die-Baeche-von-Oberwoelz_isd_28055785",
+  "quelle": "steiermark.com",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Bäche von Oberwölz; OSM-Eintrag liegt in Oberwölz."
+ },
+ {
+  "osm_id": "w148004671",
+  "name": "Hintereggerbach",
+  "bezirk": "Murau",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 21.8
+   }
+  ],
+  "kartenverkauf": "Stadtamt Oberwölz, Hauptplatz 4, 8832 Oberwölz",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Keine Fischarten für die Bäche genannt. Tageskarte nur für Einheimische oder Gäste von Oberwölz-Lachtal ab 3 Nächten; Fanglimit 5 Fische.",
+  "beschreibung": "Einer der drei kleinen Bäche von Oberwölz.",
+  "url": "https://www.steiermark.com/de/Murau/Urlaub-planen/Ausflugsziele/Die-Baeche-von-Oberwoelz_isd_28055785",
+  "quelle": "steiermark.com",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Bäche von Oberwölz; OSM-Eintrag liegt in Oberwölz."
+ },
+ {
+  "osm_id": "w134670081",
+  "name": "Märzenbach",
+  "bezirk": "Schwaz",
+  "status": "offen",
+  "fischarten": [
+   "bachforelle",
+   "regenbogenforelle"
+  ],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "",
+  "abschnitt": "Märzengrund",
+  "hinweis": "Artikel nennt Zugang nur mit Guide ab 2015 (Catch & Release); Aktualität nicht belegt, keine Preise. Fischereirecht privat.",
+  "beschreibung": "Wildbach im Märzengrund bei Stumm mit Bach- und Regenbogenforellen.",
+  "url": "https://www.bergwelten.com/a/fliegenfischen-im-zillertal",
+  "quelle": "bergwelten.com",
+  "stand": "2015",
+  "beleg_ort": "Artikel: Märzenbach im Märzengrund, Zillertal, Treffpunkt Stumm; OSM-Eintrag in Stummerberg."
+ },
+ {
+  "osm_id": "w140261531",
+  "name": "Lessach",
+  "bezirk": "Tamsweg",
+  "status": "offen",
+  "fischarten": [
+   "bachforelle"
+  ],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "",
+  "abschnitt": "ca. 9 km im Lessachtal",
+  "hinweis": "Quelle ist ein Zeitschriftenartikel um 2000; heutige Lizenzvergabe nicht belegt, alte Preise weggelassen.",
+  "beschreibung": "Der Lessachbach im Lungau wurde als Bachforellengewässer für Gastangler beschrieben.",
+  "url": "https://www.zobodat.at/pdf/Oesterreichs-Fischerei_53_0032-0038.pdf",
+  "quelle": "zobodat.at (Österreichs Fischerei)",
+  "stand": "2000",
+  "beleg_ort": "Artikel nennt Lessachbach und Lessachtal im Lungau, Gemeinde Lessach."
+ },
+ {
+  "osm_id": "w321092423",
+  "name": "Dürre Aschach",
+  "bezirk": "Grieskirchen",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "Fischereirevier Aschach",
+  "abschnitt": "",
+  "hinweis": "Seite beschreibt nur das Revier (Gewässerzustand); keine Fischarten, Karten oder Preise speziell für die Dürre Aschach.",
+  "beschreibung": "Quellarm der Aschach, ab Neumarkt stark reguliert.",
+  "url": "https://www.lfvooe.at/reviere-und-gewaesser/aschach/",
+  "quelle": "lfvooe.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Revier Aschach in den Bezirken Grieskirchen und Eferding; Dürre Aschach ab Neumarkt."
+ }
+]

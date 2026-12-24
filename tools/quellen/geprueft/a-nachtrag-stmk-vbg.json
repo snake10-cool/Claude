@@ -1,0 +1,77 @@
+[
+ {
+  "osm_id": "w60774463",
+  "name": "Furtnerteich",
+  "bezirk": "Murau",
+  "status": "geprueft",
+  "fischarten": [
+   "brachse",
+   "zander",
+   "karpfen",
+   "hecht",
+   "rotfeder",
+   "rotauge",
+   "schleie",
+   "wels"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 45
+   }
+  ],
+  "kartenverkauf": "Gasthof zur Linde, Vockenberg 237, 8812 Mariahof",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Fanglimit 2 Fische, Saison laut Seite 1. Juni bis 31. Oktober. Eine zweite Seite desselben Portals (Furtner-Teich) nennt 40 Euro für die Tageskarte.",
+  "beschreibung": "Rund 12,5 ha großer Teich bei Mariahof in einem Vogelschutzgebiet, mit Raub- und Friedfischen.",
+  "url": "https://www.steiermark.com/de/Murau/Urlaub-planen/Ausflugsziele/Fischen-am-Grossen-Furtner-Teich_isd_52501497",
+  "quelle": "steiermark.com",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Großer Furtner Teich in Mariahof, Neumarkt in der Steiermark; Kartenstelle wie beim Furtner Teich"
+ },
+ {
+  "osm_id": "w106394833",
+  "name": "Weiße Sulm",
+  "bezirk": "Deutschlandsberg",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "regenbogenforelle"
+  ],
+  "preise": [],
+  "kartenverkauf": "Tages- und Jahreskarten beim Obmann; Kontakt laut Seite: Alpengasthof Strutz & Strutz Mühle, Unterfresen 26a, 8551 Wies",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Keine öffentlichen Preise gefunden. Zusätzlich sind Saiblinge ohne Artangabe genannt. Verein und Reviergrenzen nennt die Seite nicht. Alle Köder erlaubt, Schonhaken empfohlen.",
+  "beschreibung": "Gebirgsbach von rund 22 km Länge bei Wies mit Forellen und Saiblingen.",
+  "url": "https://www.steiermark.com/de/Suedsteiermark/Urlaub-planen/Ausflugsziele/Fischen-in-der-Weissen-Sulm_isd_310288",
+  "quelle": "steiermark.com",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Fischen in der Weißen Sulm, Wies (Bezirk Deutschlandsberg)"
+ },
+ {
+  "osm_id": "r6235084",
+  "name": "Langmann Stausee",
+  "bezirk": "Voitsberg",
+  "status": "geprueft",
+  "fischarten": [
+   "regenbogenforelle"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte (Stand 07/2025)",
+    "euro": 36
+   }
+  ],
+  "kartenverkauf": "Gasthaus Neumann (Edelschrott); Zoohandel Geiger (St. Gertraud); Fischerhütte Langmannsperre beim Aufseher; Buffet Seeblick zur Ströbernen Brücke, Seestraße 137, Edelschrott",
+  "bewirtschafter": "Fischereiverein Packer Stausee",
+  "abschnitt": "",
+  "hinweis": "Preis aus der Vereinsmeldung von 07/2025; der Saisonstart 2026 (11.04.) ist ohne neuen Preis gemeldet. 2025: 5 Salmoniden, jeder gefangene Fisch ist zu entnehmen.",
+  "beschreibung": "Vom Fischereiverein Packer Stausee bewirtschafteter Stausee mit Forellenbesatz.",
+  "url": "https://fv-packerstausee.clubdesk.com/aktuelles",
+  "quelle": "fv-packerstausee.clubdesk.com",
+  "stand": "2025",
+  "beleg_ort": "Vereinsmeldung zur Langmannsperre mit Ausgabestellen in Edelschrott"
+ }
+]

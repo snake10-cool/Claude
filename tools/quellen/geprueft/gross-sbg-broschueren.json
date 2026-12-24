@@ -1,0 +1,202 @@
+[
+ {
+  "osm_id": "w291715897",
+  "name": "Große Mühl",
+  "bezirk": "Rohrbach",
+  "status": "geprueft",
+  "fischarten": [
+   "aal",
+   "aalrutte",
+   "bachforelle",
+   "bachsaibling",
+   "flussbarsch",
+   "hecht",
+   "karpfen",
+   "regenbogenforelle",
+   "rotauge",
+   "schleie",
+   "wels",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 25
+   },
+   {
+    "art": "Jahreskarte",
+    "euro": 430
+   }
+  ],
+  "kartenverkauf": "Gemeindeamt Neufelden; Hotel Mühltalhof, Neufelden; Angelsport Eigner, Hartkirchen; Fisherman's Partner, Linz; Jagd- und Fischereigeräte Weitgasser, Leonding",
+  "bewirtschafter": "",
+  "abschnitt": "Staumauer Langhalsen rund 2,7 km flussabwärts bis zur linksseitigen Umkehrschleife",
+  "hinweis": "Angeln ganzjährig, Anfüttern verboten. Höchstens 3 Fische aus Karpfen, Schleie, Hecht und Zander und zusätzlich 3 Salmoniden pro Tag. Gültig nur für diese Strecke.",
+  "beschreibung": "Strecke unterhalb des Stausees Neufelden, erst mehrere ruhige Becken, dann Fließwasser der Forellenregion.",
+  "url": "https://www.lfvooe.at/reviere-und-gewaesser/rohrbach/grosse-muehl-bei-neufelden_fliessgewaesser/",
+  "quelle": "lfvooe.at",
+  "stand": "2025",
+  "beleg_ort": "Verbandsseite: Große Mühl ab der Staumauer Langhalsen (Neufelden); https://www.fr-rohrbach.at/gewaesser führt die Strecke unterhalb des Stausees mit Kartenstelle Neufelden"
+ },
+ {
+  "osm_id": "w291715897",
+  "name": "Große Mühl",
+  "bezirk": "Rohrbach",
+  "status": "geprueft",
+  "fischarten": [
+   "aal",
+   "aalrutte",
+   "bachforelle",
+   "bachsaibling",
+   "flussbarsch",
+   "hecht",
+   "karpfen",
+   "regenbogenforelle",
+   "rotauge",
+   "schleie",
+   "wels",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte",
+    "euro": 40
+   }
+  ],
+  "kartenverkauf": "Angelsport Eigner, Hartkirchen; Fisherman's Partner, Linz; Jagd- und Fischereigeräte Weitgasser, Leonding; Fischereiverein Ran & Ägir, Altenfelden",
+  "bewirtschafter": "Fischereiverein Ran & Ägir",
+  "abschnitt": "Mündungsbereich in Untermühl, rechtes Ufer, oberhalb der Straßenbrücke bis zur Steintreppe gegenüber Gasthof Ernst",
+  "hinweis": "Anfüttern verboten, Bootsanlagen nicht betreten. Höchstens 3 Fische aus Karpfen, Schleie, Hecht und Zander und zusätzlich 3 Salmoniden pro Tag.",
+  "beschreibung": "Kurze Uferstrecke an der Mündung der Großen Mühl in die Donau.",
+  "url": "https://www.lfvooe.at/reviere-und-gewaesser/rohrbach/grosse-muehl-bei-neufelden-fliessgewaesser/",
+  "quelle": "lfvooe.at",
+  "stand": "2025",
+  "beleg_ort": "Verbandsseite: Große Mühl in Untermühl; https://www.fr-rohrbach.at/gewaesser nennt dort Fischereiverein Ran & Ägir für das Mündungsgebiet"
+ },
+ {
+  "osm_id": "w291715897",
+  "name": "Große Mühl",
+  "bezirk": "Rohrbach",
+  "status": "geprueft",
+  "fischarten": [
+   "aitel",
+   "aesche",
+   "bachforelle",
+   "bachsaibling",
+   "regenbogenforelle"
+  ],
+  "preise": [],
+  "kartenverkauf": "Fischerhütte am Urlteich (Sonn- und Feiertage); Flossenreich, Ulrichsberg; Tabakfabrik Löffler, Ulrichsberg",
+  "bewirtschafter": "Fischereiverein Anglerzentrum Böhmerwald",
+  "abschnitt": "Klaffer: Toninbrücke bis Einmündung des Seitelschlägerbaches",
+  "hinweis": "Nur Fliege ohne Widerhaken, höchstens 2 Fische pro Tag. Der Preis der Verbandsseite stammt von 2021 und ist weggelassen; Kartenstellen laut Revierliste 2026.",
+  "beschreibung": "Naturbelassene, teils rasche Strecke bei Klaffer am Hochficht.",
+  "url": "https://www.lfvooe.at/reviere-und-gewaesser/rohrbach/grosse-muehl-bei-klaffer-am-hochficht/",
+  "quelle": "lfvooe.at",
+  "stand": "2021",
+  "beleg_ort": "Verbandsseite: Große Mühl bei Klaffer am Hochficht; Kartenstellen laut https://www.fr-rohrbach.at/gewaesser"
+ },
+ {
+  "osm_id": "w291715897",
+  "name": "Große Mühl",
+  "bezirk": "Rohrbach",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "Kartenstelle in Rohrbach-Berg (Privatperson, hier nicht genannt); online",
+  "bewirtschafter": "",
+  "abschnitt": "Pürnstein: Maria Pötsch flussabwärts bis Haus Unterfeuchtenbach 13",
+  "hinweis": "Fischarten und Preise für diese Strecke nicht gefunden.",
+  "beschreibung": "",
+  "url": "https://www.fr-rohrbach.at/gewaesser",
+  "quelle": "fr-rohrbach.at",
+  "stand": "2026",
+  "beleg_ort": "Revierliste Fischereirevier Rohrbach: Große Mühl – Pürnstein"
+ },
+ {
+  "osm_id": "w29504627",
+  "name": "Pöschlteich",
+  "bezirk": "Rohrbach",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "Karten laut Revierliste nur online über hejfish",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Fischarten, Preise und Bewirtschafter nicht belegt.",
+  "beschreibung": "",
+  "url": "https://www.fr-rohrbach.at/gewaesser",
+  "quelle": "fr-rohrbach.at",
+  "stand": "2026",
+  "beleg_ort": "Revierliste Fischereirevier Rohrbach: Poeschlteich Rohrbach"
+ },
+ {
+  "osm_id": null,
+  "name": "Schottergrube Klaffer",
+  "bezirk": "Rohrbach",
+  "status": "offen",
+  "fischarten": [
+   "karpfen",
+   "hecht"
+  ],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "Fischereiverein Anglerzentrum Böhmerwald",
+  "abschnitt": "",
+  "hinweis": "Tageskarten werden erwähnt, aktuelle Preise und Verkaufsstelle für dieses Gewässer fehlen. In den Kartendaten kein passender Eintrag, keine Koordinaten.",
+  "beschreibung": "Rund 1 ha große, tiefe Schottergrube.",
+  "url": "https://www.anglerzentrumboehmerwald.com/gew%C3%A4sser/",
+  "quelle": "anglerzentrumboehmerwald.com",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Vereinsseite Anglerzentrum Böhmerwald, Klaffer am Hochficht"
+ },
+ {
+  "osm_id": null,
+  "name": "Radingsee",
+  "bezirk": "Rohrbach",
+  "status": "offen",
+  "fischarten": [
+   "karpfen",
+   "schleie",
+   "rotauge",
+   "karausche",
+   "rotfeder",
+   "zander",
+   "regenbogenforelle",
+   "bachforelle"
+  ],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "Fischereiverein Anglerzentrum Böhmerwald",
+  "abschnitt": "",
+  "hinweis": "Nur für Vereinsmitglieder und Gästegruppen ab 8 Personen mit Hüttenmiete, keine freien Gastkarten. Außerdem Störe. Kein Eintrag in den Kartendaten.",
+  "beschreibung": "Rund 1 ha großer Vereinssee.",
+  "url": "https://www.anglerzentrumboehmerwald.com/gew%C3%A4sser/",
+  "quelle": "anglerzentrumboehmerwald.com",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Vereinsseite Anglerzentrum Böhmerwald, Klaffer am Hochficht"
+ },
+ {
+  "osm_id": "w26250548",
+  "name": "Salzach",
+  "bezirk": "St. Johann im Pongau",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Tageskarte (zuzüglich Salzburger Fischerkarte)",
+    "euro": 35
+   }
+  ],
+  "kartenverkauf": "Online über hejfish",
+  "bewirtschafter": "Salzburg AG",
+  "abschnitt": "Bischofshofen, rund 2,4 km: 50 m unterhalb des Fischtreppen-Einstiegs beim Kraftwerk Bischofshofen bis zwischen die beiden Eisenbahnbrücken",
+  "hinweis": "Fischarten nicht aufgezählt: Die Seite nennt nur höchstens 3 Salmoniden, Äsche ganzjährig geschont, und tote Köderfische aus der Salzach. Alle Angeltechniken erlaubt.",
+  "beschreibung": "Stadtrevier der Salzburg AG, vom Bahnhof Bischofshofen aus gut erreichbar.",
+  "url": "https://www.salzburg-ag.at/ueber-die-salzburg-ag/unternehmen/erleben-lernen/fischerei.html",
+  "quelle": "salzburg-ag.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Seite: „Salzach bei Bischofshofen“",
+  "offen_weil": "Fischarten nicht angegeben"
+ }
+]
