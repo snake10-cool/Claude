@@ -1,0 +1,60 @@
+[
+ {
+  "osm_id": "w59179682",
+  "name": "Patscher Bach",
+  "bezirk": "Lienz",
+  "status": "offen",
+  "fischarten": [
+   "bachforelle",
+   "regenbogenforelle"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 47
+   },
+   {
+    "art": "6 Tageskarten",
+    "euro": 225
+   }
+  ],
+  "kartenverkauf": "Hotel Jesacherhof, St. Jakob in Defereggen",
+  "bewirtschafter": "Hotel Jesacherhof",
+  "abschnitt": "",
+  "hinweis": "Hotelrevier, nur Fliege; ob Gäste von außen Karten bekommen, ist unklar. Arten laut Hotelfolder (2013), Abschnitt Patscherbach; Preise laut Eintrag aus gross-hotels.json.",
+  "beschreibung": "Naturbelassener Hochgebirgsbach im Defereggental, Teil des Fliegenreviers des Jesacherhofs.",
+  "url": "https://www.jesacherhof.at/fileadmin/files/PDF/Jesacher_FischFolder_DE.pdf",
+  "quelle": "jesacherhof.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Folder des Hotels in St. Jakob in Defereggen, eigener Abschnitt Patscherbach.",
+  "offen_weil": "Fischarten nur aus einem Folder von 2013"
+ },
+ {
+  "osm_id": null,
+  "name": "Teich Gänseweide",
+  "bezirk": "Gänserndorf",
+  "status": "offen",
+  "fischarten": [
+   "karpfen"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte (Nichtmitglieder)",
+    "euro": 25
+   },
+   {
+    "art": "Tageskarte (Mitglieder)",
+    "euro": 18
+   }
+  ],
+  "kartenverkauf": "Vereinslokal Fischereiverein Marchegg, Bahnstraße 51a, 2294 Marchegg",
+  "bewirtschafter": "Fischereiverein Marchegg",
+  "abschnitt": "",
+  "hinweis": "Verein nennt den Teich Karpfenteich. Kein OSM-Eintrag und keine Koordinaten, daher offen.",
+  "beschreibung": "Kleiner künstlicher Vereinsteich, nur mit Tageskarte befischbar.",
+  "url": "https://fvmarchegg.eu/index.php/lizenzen/tageskarten-2027",
+  "quelle": "fvmarchegg.eu",
+  "stand": "2027",
+  "beleg_ort": "Vereinsteich des FV Marchegg"
+ }
+]

@@ -1,0 +1,18 @@
+[
+ {"osm_id": "w72477154", "name": "Stausee Wienerbruck", "bezirk": "Lilienfeld", "status": "geprueft",
+  "fischarten": ["bachforelle", "regenbogenforelle", "seesaibling", "seeforelle", "hecht", "karpfen", "rotauge"],
+  "preise": [],
+  "kartenverkauf": "Österreichische Fischereigesellschaft gegr. 1880, Kienmayergasse 9, 1140 Wien (oefg1880.at)",
+  "bewirtschafter": "Österreichische Fischereigesellschaft gegr. 1880",
+  "abschnitt": "", "hinweis": "Nur Fliegenrute mit künstlicher Fliege, widerhakenlos; Saison endet am 31.10. In der Fischereiordnung stehen keine Preise; vor dem Kauf nach Jahres- und Tageslizenzen fragen.",
+  "beschreibung": "Stausee bei Wienerbruck, den die Österreichische Fischereigesellschaft als Fliegenrevier führt. Belly Boats sind erlaubt.",
+  "url": "https://www.oefg1880.at/fileadmin/user_upload/pdf/Fischereiordnung_aktuelle_Auflage.pdf", "quelle": "oefg1880.at", "stand": "2026",
+  "beleg_ort": "Fischereiordnung 2026, Revier S156 Lassingbach-Stausee Wienerbruck (Wienerbruck, Gemeinde Annaberg)"},
+ {"osm_id": "w5217537", "name": "Hirzmann Stausee", "bezirk": "Voitsberg", "status": "offen",
+  "fischarten": [], "preise": [],
+  "kartenverkauf": "Buffet Seeblick zur Ströhbernen Brücke, Seestraße 137, 8583 Edelschrott",
+  "bewirtschafter": "", "abschnitt": "", "hinweis": "Fischarten und Preise nicht gefunden.",
+  "beschreibung": "",
+  "url": "https://www.steiermark.com/de/Region-Graz/Urlaub-planen/Ausflugsziele/Hirzmann-Stausee_isd_291837", "quelle": "steiermark.com", "stand": "abgerufen 12/2026",
+  "beleg_ort": "Hirzmann Stausee in Edelschrott"}
+]
