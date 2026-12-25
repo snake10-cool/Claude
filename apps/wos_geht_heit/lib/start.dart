@@ -138,7 +138,7 @@ class _StartState extends State<Start> {
         expandedHeight: 170,
         backgroundColor: see,
         foregroundColor: Colors.white,
-        title: const Text('Raus in Österreich', style: TextStyle(fontWeight: FontWeight.w700)),
+        title: const Text('Wos geht heit', style: TextStyle(fontWeight: FontWeight.w700)),
         actions: [
           IconButton(
             tooltip: 'Quellen und Einstellungen',

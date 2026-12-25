@@ -7,15 +7,15 @@ import 'start.dart';
 void main() {
   WidgetsFlutterBinding.ensureInitialized();
   final speicher = Speicher()..starten();
-  runApp(RausApp(speicher: speicher));
+  runApp(WosGehtHeitApp(speicher: speicher));
 }
 
 const see = Color(0xFF0D5C63);
 const rot = Color(0xFFC8193A);
 const sonne = Color(0xFFFFD35C);
 
-class RausApp extends StatelessWidget {
-  const RausApp({super.key, required this.speicher});
+class WosGehtHeitApp extends StatelessWidget {
+  const WosGehtHeitApp({super.key, required this.speicher});
   final Speicher speicher;
 
   ThemeData _thema(Brightness b) {
@@ -34,7 +34,7 @@ class RausApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) => MaterialApp(
-        title: 'Raus in Österreich',
+        title: 'Wos geht heit',
         debugShowCheckedModeBanner: false,
         theme: _thema(Brightness.light),
         darkTheme: _thema(Brightness.dark),

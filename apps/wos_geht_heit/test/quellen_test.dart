@@ -2,9 +2,9 @@ import 'dart:convert';
 import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:raus_in_oesterreich/filter.dart';
-import 'package:raus_in_oesterreich/modelle.dart';
-import 'package:raus_in_oesterreich/quellen.dart';
+import 'package:wos_geht_heit/filter.dart';
+import 'package:wos_geht_heit/modelle.dart';
+import 'package:wos_geht_heit/quellen.dart';
 
 Eintrag termin(String name, List<Termin> t, {String quelle = quelleGrund, String? id}) => Eintrag(
     id: id ?? name, name: name, ort: 'Linz', land: 'O', kat: 'musik', quelle: quelle, termine: t);

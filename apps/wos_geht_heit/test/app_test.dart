@@ -5,8 +5,8 @@ import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:http/http.dart' as http;
 import 'package:http/testing.dart';
-import 'package:raus_in_oesterreich/main.dart';
-import 'package:raus_in_oesterreich/speicher.dart';
+import 'package:wos_geht_heit/main.dart';
+import 'package:wos_geht_heit/speicher.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 void main() {
@@ -28,7 +28,7 @@ void main() {
     t.view.devicePixelRatio = 3;
     addTearDown(t.view.reset);
     await t.runAsync(s.starten);
-    await t.pumpWidget(RausApp(speicher: s));
+    await t.pumpWidget(WosGehtHeitApp(speicher: s));
     await t.pumpAndSettle();
   }
 

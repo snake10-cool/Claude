@@ -6,7 +6,7 @@ Android-Apps, gebaut mit Flutter, für Google Play.
 |---|---|---|
 | 🎣 **Austro Angler** | `apps/austro_angler` | Angel-App für ganz Österreich (über 22.000 Gewässer, Filter nach Bezirk und Ort), Schwerpunkt Braunau, mit Community |
 | 🔼 **TwelveUp** | `apps/twelveup` | Tester-Tausch für Googles 12-Tester-Regel: Schnelltest-Liste, 16-Tage-Liste, Gruppen à 16 Leute, Punkte, Chats (Demo-Modus bis Firebase eingerichtet ist) |
-| 🏔️ **Raus in Österreich** | `apps/raus_in_oesterreich` | Veranstaltungen und Ausflüge mit Filtern. Holt Termine selbst von Linztermine (offene Daten) und mit Schlüssel von Ticketmaster. `index.html` ist die alte Web-Version 1 |
+| 🏔️ **Wos geht heit** | `apps/wos_geht_heit` | Veranstaltungen und Ausflüge mit Filtern. Holt Termine selbst von Linztermine (offene Daten) und mit Schlüssel von Ticketmaster. `index.html` ist die alte Web-Version 1 |
 | 🦊 **Lernfuchs** (Arbeitsname, pausiert) | `apps/lernapp` | Lern-App für Volksschule 1–4 und Mittelschule 1–4 |
 
 ## Testversion holen
@@ -16,7 +16,7 @@ Nach jeder Änderung baut GitHub automatisch die **Handy-Version (APK)** (Tab **
 | Datei | Für |
 |---|---|
 | `AustroAngler.apk` | Android-Handy |
-| `RausInOesterreich.apk` | Android-Handy |
+| `WosGehtHeit.apk` | Android-Handy |
 | `AustroAngler-Setup.exe` | Windows-PC (Installation mit Startmenü- und Desktop-Symbol) |
 | `AustroAngler-Windows.zip` | Windows-PC ohne Installation: entpacken und `AustroAngler.exe` starten |
 
