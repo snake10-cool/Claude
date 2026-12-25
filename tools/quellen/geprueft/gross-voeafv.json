@@ -1,0 +1,446 @@
+[
+ {
+  "osm_id": "w230340855",
+  "name": "Gablitzbach",
+  "bezirk": "St. Pölten",
+  "status": "offen",
+  "fischarten": [
+   "aitel",
+   "bachforelle",
+   "barbe",
+   "flussbarsch",
+   "brachse",
+   "hecht",
+   "karpfen",
+   "regenbogenforelle",
+   "schleie",
+   "wels",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte Kombirevier Erwachsene",
+    "euro": 651
+   },
+   {
+    "art": "Jahreskarte Kombirevier Jugendliche",
+    "euro": 190
+   }
+  ],
+  "kartenverkauf": "VÖAFV (Verbandssekretariat Wien)",
+  "bewirtschafter": "VÖAFV, betreut vom Verein Wienerwald",
+  "abschnitt": "Nebenbach des Wienflusses in Niederösterreich",
+  "hinweis": "Die Revierseite nennt den Bach als Nebenbach im Kombirevier Wienerwaldsee/Wienfluss, Fischarten aber nur für das ganze Revier (samt Stausee); deshalb offen. Laut Fischereiordnung 2027 sind die Nebenbäche von 1.1. bis 15.3. und von 16.9. bis 31.12. gesperrt.",
+  "beschreibung": "Zubringer des Wienflusses im Wienerwald, Teil eines VÖAFV-Kombireviers.",
+  "url": "https://www.fischundwasser.at/reviere/wienfluss-noe/",
+  "quelle": "fischundwasser.at",
+  "stand": "2027",
+  "beleg_ort": "Revierseite: Nebenbäche des Wienflusses zwischen Ursprung und Landesgrenze NÖ/Wien"
+ },
+ {
+  "osm_id": "w462121199",
+  "name": "Höbersbach",
+  "bezirk": "St. Pölten",
+  "status": "offen",
+  "fischarten": [
+   "aitel",
+   "bachforelle",
+   "barbe",
+   "flussbarsch",
+   "brachse",
+   "hecht",
+   "karpfen",
+   "regenbogenforelle",
+   "schleie",
+   "wels",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte Kombirevier Erwachsene",
+    "euro": 651
+   },
+   {
+    "art": "Jahreskarte Kombirevier Jugendliche",
+    "euro": 190
+   }
+  ],
+  "kartenverkauf": "VÖAFV (Verbandssekretariat Wien)",
+  "bewirtschafter": "VÖAFV, betreut vom Verein Wienerwald",
+  "abschnitt": "Nebenbach des Wienflusses in Niederösterreich",
+  "hinweis": "Die Revierseite nennt den Bach als Nebenbach im Kombirevier Wienerwaldsee/Wienfluss, Fischarten aber nur für das ganze Revier (samt Stausee); deshalb offen. Laut Fischereiordnung 2027 sind die Nebenbäche von 1.1. bis 15.3. und von 16.9. bis 31.12. gesperrt.",
+  "beschreibung": "Zubringer des Wienflusses im Wienerwald, Teil eines VÖAFV-Kombireviers.",
+  "url": "https://www.fischundwasser.at/reviere/wienfluss-noe/",
+  "quelle": "fischundwasser.at",
+  "stand": "2027",
+  "beleg_ort": "Revierseite: Nebenbäche des Wienflusses zwischen Ursprung und Landesgrenze NÖ/Wien"
+ },
+ {
+  "osm_id": "w30532669",
+  "name": "Deutschwaldbach",
+  "bezirk": "St. Pölten",
+  "status": "offen",
+  "fischarten": [
+   "aitel",
+   "bachforelle",
+   "barbe",
+   "flussbarsch",
+   "brachse",
+   "hecht",
+   "karpfen",
+   "regenbogenforelle",
+   "schleie",
+   "wels",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte Kombirevier Erwachsene",
+    "euro": 651
+   },
+   {
+    "art": "Jahreskarte Kombirevier Jugendliche",
+    "euro": 190
+   }
+  ],
+  "kartenverkauf": "VÖAFV (Verbandssekretariat Wien)",
+  "bewirtschafter": "VÖAFV, betreut vom Verein Wienerwald",
+  "abschnitt": "Nebenbach des Wienflusses in Niederösterreich",
+  "hinweis": "Die Revierseite nennt den Bach als Nebenbach im Kombirevier Wienerwaldsee/Wienfluss, Fischarten aber nur für das ganze Revier (samt Stausee); deshalb offen. Laut Fischereiordnung 2027 sind die Nebenbäche von 1.1. bis 15.3. und von 16.9. bis 31.12. gesperrt.",
+  "beschreibung": "Zubringer des Wienflusses im Wienerwald, Teil eines VÖAFV-Kombireviers.",
+  "url": "https://www.fischundwasser.at/reviere/wienfluss-noe/",
+  "quelle": "fischundwasser.at",
+  "stand": "2027",
+  "beleg_ort": "Revierseite: Nebenbäche des Wienflusses zwischen Ursprung und Landesgrenze NÖ/Wien"
+ },
+ {
+  "osm_id": "w715172265",
+  "name": "Großer Steinbach",
+  "bezirk": "St. Pölten",
+  "status": "offen",
+  "fischarten": [
+   "aitel",
+   "bachforelle",
+   "barbe",
+   "flussbarsch",
+   "brachse",
+   "hecht",
+   "karpfen",
+   "regenbogenforelle",
+   "schleie",
+   "wels",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte Kombirevier Erwachsene",
+    "euro": 651
+   },
+   {
+    "art": "Jahreskarte Kombirevier Jugendliche",
+    "euro": 190
+   }
+  ],
+  "kartenverkauf": "VÖAFV (Verbandssekretariat Wien)",
+  "bewirtschafter": "VÖAFV, betreut vom Verein Wienerwald",
+  "abschnitt": "Nebenbach des Wienflusses in Niederösterreich",
+  "hinweis": "Die Revierseite nennt den Bach als Nebenbach im Kombirevier Wienerwaldsee/Wienfluss, Fischarten aber nur für das ganze Revier (samt Stausee); deshalb offen. Laut Fischereiordnung 2027 sind die Nebenbäche von 1.1. bis 15.3. und von 16.9. bis 31.12. gesperrt.",
+  "beschreibung": "Zubringer des Wienflusses im Wienerwald, Teil eines VÖAFV-Kombireviers.",
+  "url": "https://www.fischundwasser.at/reviere/wienfluss-noe/",
+  "quelle": "fischundwasser.at",
+  "stand": "2027",
+  "beleg_ort": "Revierseite: Nebenbäche des Wienflusses zwischen Ursprung und Landesgrenze NÖ/Wien"
+ },
+ {
+  "osm_id": "w277349275",
+  "name": "Dambach",
+  "bezirk": "St. Pölten",
+  "status": "offen",
+  "fischarten": [
+   "aitel",
+   "bachforelle",
+   "barbe",
+   "flussbarsch",
+   "brachse",
+   "hecht",
+   "karpfen",
+   "regenbogenforelle",
+   "schleie",
+   "wels",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte Kombirevier Erwachsene",
+    "euro": 651
+   },
+   {
+    "art": "Jahreskarte Kombirevier Jugendliche",
+    "euro": 190
+   }
+  ],
+  "kartenverkauf": "VÖAFV (Verbandssekretariat Wien)",
+  "bewirtschafter": "VÖAFV, betreut vom Verein Wienerwald",
+  "abschnitt": "Nebenbach des Wienflusses in Niederösterreich",
+  "hinweis": "Die Revierseite nennt den Bach als Nebenbach im Kombirevier Wienerwaldsee/Wienfluss, Fischarten aber nur für das ganze Revier (samt Stausee); deshalb offen. Laut Fischereiordnung 2027 sind die Nebenbäche von 1.1. bis 15.3. und von 16.9. bis 31.12. gesperrt.",
+  "beschreibung": "Zubringer des Wienflusses im Wienerwald, Teil eines VÖAFV-Kombireviers.",
+  "url": "https://www.fischundwasser.at/reviere/wienfluss-noe/",
+  "quelle": "fischundwasser.at",
+  "stand": "2027",
+  "beleg_ort": "Revierseite: Nebenbäche des Wienflusses zwischen Ursprung und Landesgrenze NÖ/Wien"
+ },
+ {
+  "osm_id": "w157496685",
+  "name": "Tullnerbach",
+  "bezirk": "St. Pölten",
+  "status": "offen",
+  "fischarten": [
+   "aitel",
+   "bachforelle",
+   "barbe",
+   "flussbarsch",
+   "brachse",
+   "hecht",
+   "karpfen",
+   "regenbogenforelle",
+   "schleie",
+   "wels",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte Kombirevier Erwachsene",
+    "euro": 651
+   },
+   {
+    "art": "Jahreskarte Kombirevier Jugendliche",
+    "euro": 190
+   }
+  ],
+  "kartenverkauf": "VÖAFV (Verbandssekretariat Wien)",
+  "bewirtschafter": "VÖAFV, betreut vom Verein Wienerwald",
+  "abschnitt": "Nebenbach des Wienflusses in Niederösterreich",
+  "hinweis": "Die Revierseite nennt den Bach als Nebenbach im Kombirevier Wienerwaldsee/Wienfluss, Fischarten aber nur für das ganze Revier (samt Stausee); deshalb offen. Laut Fischereiordnung 2027 sind die Nebenbäche von 1.1. bis 15.3. und von 16.9. bis 31.12. gesperrt.",
+  "beschreibung": "Zubringer des Wienflusses im Wienerwald, Teil eines VÖAFV-Kombireviers.",
+  "url": "https://www.fischundwasser.at/reviere/wienfluss-noe/",
+  "quelle": "fischundwasser.at",
+  "stand": "2027",
+  "beleg_ort": "Revierseite: Nebenbäche des Wienflusses zwischen Ursprung und Landesgrenze NÖ/Wien"
+ },
+ {
+  "osm_id": "w172893005",
+  "name": "Wolfsgrabenbach",
+  "bezirk": "St. Pölten",
+  "status": "offen",
+  "fischarten": [
+   "aitel",
+   "bachforelle",
+   "barbe",
+   "flussbarsch",
+   "brachse",
+   "hecht",
+   "karpfen",
+   "regenbogenforelle",
+   "schleie",
+   "wels",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte Kombirevier Erwachsene",
+    "euro": 651
+   },
+   {
+    "art": "Jahreskarte Kombirevier Jugendliche",
+    "euro": 190
+   }
+  ],
+  "kartenverkauf": "VÖAFV (Verbandssekretariat Wien)",
+  "bewirtschafter": "VÖAFV, betreut vom Verein Wienerwald",
+  "abschnitt": "Nebenbach des Wienflusses in Niederösterreich",
+  "hinweis": "Die Revierseite nennt den Bach als Nebenbach im Kombirevier Wienerwaldsee/Wienfluss, Fischarten aber nur für das ganze Revier (samt Stausee); deshalb offen. Laut Fischereiordnung 2027 sind die Nebenbäche von 1.1. bis 15.3. und von 16.9. bis 31.12. gesperrt.",
+  "beschreibung": "Zubringer des Wienflusses im Wienerwald, Teil eines VÖAFV-Kombireviers.",
+  "url": "https://www.fischundwasser.at/reviere/wienfluss-noe/",
+  "quelle": "fischundwasser.at",
+  "stand": "2027",
+  "beleg_ort": "Revierseite: Nebenbäche des Wienflusses zwischen Ursprung und Landesgrenze NÖ/Wien"
+ },
+ {
+  "osm_id": "w310977845",
+  "name": "Brentenmaisbach",
+  "bezirk": "St. Pölten",
+  "status": "offen",
+  "fischarten": [
+   "aitel",
+   "bachforelle",
+   "barbe",
+   "flussbarsch",
+   "brachse",
+   "hecht",
+   "karpfen",
+   "regenbogenforelle",
+   "schleie",
+   "wels",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte Kombirevier Erwachsene",
+    "euro": 651
+   },
+   {
+    "art": "Jahreskarte Kombirevier Jugendliche",
+    "euro": 190
+   }
+  ],
+  "kartenverkauf": "VÖAFV (Verbandssekretariat Wien)",
+  "bewirtschafter": "VÖAFV, betreut vom Verein Wienerwald",
+  "abschnitt": "Nebenbach des Wienflusses in Niederösterreich",
+  "hinweis": "Die Revierseite nennt den Bach als Nebenbach im Kombirevier Wienerwaldsee/Wienfluss, Fischarten aber nur für das ganze Revier (samt Stausee); deshalb offen. Laut Fischereiordnung 2027 sind die Nebenbäche von 1.1. bis 15.3. und von 16.9. bis 31.12. gesperrt.",
+  "beschreibung": "Zubringer des Wienflusses im Wienerwald, Teil eines VÖAFV-Kombireviers.",
+  "url": "https://www.fischundwasser.at/reviere/wienfluss-noe/",
+  "quelle": "fischundwasser.at",
+  "stand": "2027",
+  "beleg_ort": "Revierseite: Nebenbäche des Wienflusses zwischen Ursprung und Landesgrenze NÖ/Wien"
+ },
+ {
+  "osm_id": "w556407283",
+  "name": "Weidlingbach",
+  "bezirk": "St. Pölten",
+  "status": "offen",
+  "fischarten": [
+   "aitel",
+   "bachforelle",
+   "barbe",
+   "flussbarsch",
+   "brachse",
+   "hecht",
+   "karpfen",
+   "regenbogenforelle",
+   "schleie",
+   "wels",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte Kombirevier Erwachsene",
+    "euro": 651
+   },
+   {
+    "art": "Jahreskarte Kombirevier Jugendliche",
+    "euro": 190
+   }
+  ],
+  "kartenverkauf": "VÖAFV (Verbandssekretariat Wien)",
+  "bewirtschafter": "VÖAFV, betreut vom Verein Wienerwald",
+  "abschnitt": "Nebenbach des Wienflusses in Niederösterreich",
+  "hinweis": "Die Revierseite nennt den Bach als Nebenbach im Kombirevier Wienerwaldsee/Wienfluss, Fischarten aber nur für das ganze Revier (samt Stausee); deshalb offen. Laut Fischereiordnung 2027 sind die Nebenbäche von 1.1. bis 15.3. und von 16.9. bis 31.12. gesperrt.",
+  "beschreibung": "Zubringer des Wienflusses im Wienerwald, Teil eines VÖAFV-Kombireviers.",
+  "url": "https://www.fischundwasser.at/reviere/wienfluss-noe/",
+  "quelle": "fischundwasser.at",
+  "stand": "2027",
+  "beleg_ort": "Revierseite: Nebenbäche des Wienflusses zwischen Ursprung und Landesgrenze NÖ/Wien"
+ },
+ {
+  "osm_id": "w704545321",
+  "name": "Pfalzauer Bach",
+  "bezirk": "St. Pölten",
+  "status": "offen",
+  "fischarten": [
+   "aitel",
+   "bachforelle",
+   "barbe",
+   "flussbarsch",
+   "brachse",
+   "hecht",
+   "karpfen",
+   "regenbogenforelle",
+   "schleie",
+   "wels",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte Kombirevier Erwachsene",
+    "euro": 651
+   },
+   {
+    "art": "Jahreskarte Kombirevier Jugendliche",
+    "euro": 190
+   }
+  ],
+  "kartenverkauf": "VÖAFV (Verbandssekretariat Wien)",
+  "bewirtschafter": "VÖAFV, betreut vom Verein Wienerwald",
+  "abschnitt": "Nebenbach des Wienflusses in Niederösterreich",
+  "hinweis": "Die Revierseite nennt den Bach als Nebenbach im Kombirevier Wienerwaldsee/Wienfluss, Fischarten aber nur für das ganze Revier (samt Stausee); deshalb offen. Laut Fischereiordnung 2027 sind die Nebenbäche von 1.1. bis 15.3. und von 16.9. bis 31.12. gesperrt. Die Quelle schreibt 'Pfalzaubach', der Kartenname weicht ab.",
+  "beschreibung": "Zubringer des Wienflusses im Wienerwald, Teil eines VÖAFV-Kombireviers.",
+  "url": "https://www.fischundwasser.at/reviere/wienfluss-noe/",
+  "quelle": "fischundwasser.at",
+  "stand": "2027",
+  "beleg_ort": "Revierseite: Nebenbäche des Wienflusses zwischen Ursprung und Landesgrenze NÖ/Wien"
+ },
+ {
+  "osm_id": "w159706584",
+  "name": "Offenseebach",
+  "bezirk": "Gmunden",
+  "status": "offen",
+  "fischarten": [
+   "bachforelle",
+   "flussbarsch",
+   "hecht",
+   "karpfen",
+   "schleie",
+   "seeforelle",
+   "seesaibling"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte Offensee samt Bachteil Erwachsene",
+    "euro": 1060
+   },
+   {
+    "art": "Jahreskarte Offensee samt Bachteil Jugendliche",
+    "euro": 360
+   }
+  ],
+  "kartenverkauf": "Fischereiverein Salzkammergut",
+  "bewirtschafter": "VÖAFV, betreut vom Verein Salzkammergut",
+  "abschnitt": "Abfluss des Offensees bis zur Energie-AG-Schleuse",
+  "hinweis": "Fischarten nur gemeinsam für See und Abfluss angegeben, deshalb offen. Im Bach nur Fliegenfischen (Fischereiordnung 2027).",
+  "beschreibung": "Kurzer Abschnitt des Seeabflusses, der zum Revier Offensee gehört.",
+  "url": "https://www.fischundwasser.at/reviere/offensee/",
+  "quelle": "fischundwasser.at",
+  "stand": "2027",
+  "beleg_ort": "Offensee bei Ebensee"
+ },
+ {
+  "osm_id": null,
+  "name": "Teiche Seebarn",
+  "bezirk": "Tulln",
+  "status": "offen",
+  "fischarten": [
+   "karpfen",
+   "hecht",
+   "wels",
+   "regenbogenforelle",
+   "zander",
+   "schleie",
+   "aal",
+   "flussbarsch",
+   "rotauge",
+   "rotfeder",
+   "brachse",
+   "karausche"
+  ],
+  "preise": [],
+  "kartenverkauf": "VÖAFV / Fischereiverein Krems und Umgebung",
+  "bewirtschafter": "VÖAFV, Fischereiverein Krems und Umgebung",
+  "abschnitt": "",
+  "hinweis": "Vereinsseite nennt die Arten, aber keine Koordinaten; die 13,5 ha große Anlage ließ sich keinem OSM-Gewässer sicher zuordnen. Fischereiordnung 2026.",
+  "beschreibung": "Eingezäunte Teichanlage nördlich von Seebarn.",
+  "url": "http://www.fischen-krems.at/Reviere/Teiche-Seebarn/",
+  "quelle": "fischen-krems.at",
+  "stand": "2026",
+  "beleg_ort": "Vereinsseite und VÖAFV: nördlich von Seebarn, Abfahrt Grafenwörth"
+ }
+]
