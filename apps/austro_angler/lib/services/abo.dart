@@ -31,6 +31,12 @@ bool hatGratisTest(ProductDetails p) =>
 String aboPreis(ProductDetails p) =>
     _stufen(p).lastOrNull?.formattedPrice ?? p.price;
 
+/// Vergünstigter erster Zeitraum (nach dem Gratis-Test), sonst null.
+String? aboStartpreis(ProductDetails p) {
+  final bezahlt = _stufen(p).where((s) => s.priceAmountMicros > 0).toList();
+  return bezahlt.length > 1 ? bezahlt.first.formattedPrice : null;
+}
+
 double aboPreisRoh(ProductDetails p) {
   final s = _stufen(p).lastOrNull;
   return s == null ? p.rawPrice : s.priceAmountMicros / 1000000;

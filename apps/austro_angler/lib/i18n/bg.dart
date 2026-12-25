@@ -365,6 +365,7 @@ const bgTexte = <String, String>{
   'Konto und alle Daten löschen': 'Изтрий профила и всички данни',
   'Koppe (Groppe)': 'Главоч',
   '7 Tage gratis, dann {}': '7 дни безплатно, после {}',
+  '{}, danach {}': '{}, после {}',
   'Käufe wiederherstellen': 'Възстанови покупките',
   'Köder': 'Стръв',
   'Köder zum Start': 'Стръв за начало',

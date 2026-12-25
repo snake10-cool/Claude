@@ -364,6 +364,7 @@ const trTexte = <String, String>{
   'Konto und alle Daten löschen': 'Hesabı ve tüm verileri sil',
   'Koppe (Groppe)': 'Kafalı balık',
   '7 Tage gratis, dann {}': '7 gün ücretsiz, sonra {}',
+  '{}, danach {}': '{}, sonra {}',
   'Käufe wiederherstellen': 'Satın almaları geri yükle',
   'Köder': 'Yem',
   'Köder zum Start': 'Başlangıç yemleri',

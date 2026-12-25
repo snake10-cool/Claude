@@ -363,6 +363,7 @@ const slTexte = <String, String>{
   'Konto und alle Daten löschen': 'Izbriši račun in vse podatke',
   'Koppe (Groppe)': 'Kapelj',
   '7 Tage gratis, dann {}': '7 dni brezplačno, nato {}',
+  '{}, danach {}': '{}, nato {}',
   'Käufe wiederherstellen': 'Obnovi nakupe',
   'Köder': 'Vaba',
   'Köder zum Start': 'Vabe za začetek',

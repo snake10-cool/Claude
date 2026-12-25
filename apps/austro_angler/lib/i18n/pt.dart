@@ -361,6 +361,7 @@ const ptTexte = <String, String>{
   'Konto und alle Daten löschen': 'Apagar conta e todos os dados',
   'Koppe (Groppe)': 'Caboz-de-rio europeu',
   '7 Tage gratis, dann {}': '7 dias grátis, depois {}',
+  '{}, danach {}': '{}, depois {}',
   'Käufe wiederherstellen': 'Restaurar compras',
   'Köder': 'Isco',
   'Köder zum Start': 'Isco para começar',

@@ -357,6 +357,7 @@ const en = <String, String>{
   'Konto und alle Daten löschen': 'Delete account and all data',
   'Koppe (Groppe)': 'Bullhead (sculpin)',
   '7 Tage gratis, dann {}': '7 days free, then {}',
+  '{}, danach {}': '{}, then {}',
   'Käufe wiederherstellen': 'Restore purchases',
   'Köder': 'Bait',
   'Köder zum Start': 'Starter baits',

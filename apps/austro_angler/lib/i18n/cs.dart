@@ -361,6 +361,7 @@ const csTexte = <String, String>{
   'Konto und alle Daten löschen': 'Smazat účet a všechna data',
   'Koppe (Groppe)': 'Vranka obecná',
   '7 Tage gratis, dann {}': '7 dní zdarma, poté {}',
+  '{}, danach {}': '{}, poté {}',
   'Käufe wiederherstellen': 'Obnovit nákupy',
   'Köder': 'Nástraha',
   'Köder zum Start': 'Nástrahy pro začátek',

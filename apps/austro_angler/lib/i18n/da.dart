@@ -357,6 +357,7 @@ const daTexte = <String, String>{
   'Konto und alle Daten löschen': 'Slet konto og alle data',
   'Koppe (Groppe)': 'Ferskvandsulk',
   '7 Tage gratis, dann {}': '7 dage gratis, derefter {}',
+  '{}, danach {}': '{}, derefter {}',
   'Käufe wiederherstellen': 'Gendan køb',
   'Köder': 'Agn',
   'Köder zum Start': 'Agn til start',

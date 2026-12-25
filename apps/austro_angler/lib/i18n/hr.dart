@@ -361,6 +361,7 @@ const hrTexte = <String, String>{
   'Konto und alle Daten löschen': 'Izbriši račun i sve podatke',
   'Koppe (Groppe)': 'Peš',
   '7 Tage gratis, dann {}': '7 dana besplatno, zatim {}',
+  '{}, danach {}': '{}, zatim {}',
   'Käufe wiederherstellen': 'Vrati kupnje',
   'Köder': 'Mamac',
   'Köder zum Start': 'Mamci za početak',

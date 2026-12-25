@@ -362,6 +362,7 @@ const frTexte = <String, String>{
   'Konto und alle Daten löschen': 'Supprimer le compte et toutes les données',
   'Koppe (Groppe)': 'Chabot',
   '7 Tage gratis, dann {}': '7 jours gratuits, puis {}',
+  '{}, danach {}': '{}, puis {}',
   'Käufe wiederherstellen': 'Restaurer les achats',
   'Köder': 'Leurre',
   'Köder zum Start': 'Leurres pour débuter',

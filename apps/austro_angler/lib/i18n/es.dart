@@ -362,6 +362,7 @@ const esTexte = <String, String>{
   'Konto und alle Daten löschen': 'Eliminar cuenta y todos los datos',
   'Koppe (Groppe)': 'Cavilata',
   '7 Tage gratis, dann {}': '7 días gratis, luego {}',
+  '{}, danach {}': '{}, luego {}',
   'Käufe wiederherstellen': 'Restaurar compras',
   'Köder': 'Cebo',
   'Köder zum Start': 'Cebos para empezar',

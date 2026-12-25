@@ -1,3 +1,4 @@
+import 'package:in_app_purchase/in_app_purchase.dart';
 import 'package:flutter/material.dart';
 
 import '../main.dart';
@@ -175,9 +176,7 @@ class _PremiumScreenState extends State<PremiumScreen> {
                       padding: const EdgeInsets.symmetric(vertical: 10),
                       child: Text(
                         '${p.id == aboJahr ? 'Jahres-Abo' : 'Monats-Abo'}: '
-                        '${hatGratisTest(p) ? trx('7 Tage gratis, dann {}', [
-                                aboPreis(p)
-                              ]) : aboPreis(p)}',
+                        '${_preisZeile(p)}',
                       ),
                     ),
                   ),
@@ -211,4 +210,13 @@ class _PremiumScreenState extends State<PremiumScreen> {
       ),
     );
   }
+}
+
+/// „7 Tage gratis, dann 3,14 €, danach 3,49 €“ – der volle Preis steht immer da.
+String _preisZeile(ProductDetails p) {
+  final start = aboStartpreis(p);
+  final preis = start == null
+      ? aboPreis(p)
+      : trx('{}, danach {}', [start, aboPreis(p)]);
+  return hatGratisTest(p) ? trx('7 Tage gratis, dann {}', [preis]) : preis;
 }
