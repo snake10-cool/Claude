@@ -174,8 +174,11 @@ def main():
              'stand': str(e['stand']), 'url': e['url']}
         if e.get('beschreibung'):
             a['text'] = e['beschreibung']
-        if e.get('schonzeiten'):
-            a['regeln'] = e['schonzeiten']
+        extra = ORDNER.parent / 'regeln.json'
+        regeln = json.loads(extra.read_text()).get(i, {}).get('schonzeiten') \
+            if extra.exists() else None
+        if regeln or e.get('schonzeiten'):
+            a['regeln'] = regeln or e['schonzeiten']
         if hinweis:
             a['hinweis'] = hinweis
         aus[i] = a
