@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Raus in Österreich</title>
+<meta name="claude:search" content="Freizeit-App für Österreich: Veranstaltungen und Ausflugsziele suchen und nach Datum, Bundesland, Kategorie, Dauer, Gratis, Kindern und Regenwetter filtern, Ziele merken. Bergsee-Illustration oben, darunter Terminliste und Ausflugskarten. Auch: Veranstaltungskalender, Eventfinder, Ausflugsplaner.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gabarito:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0b2629);--ink:light-dark(#12292c,#eef6f4);--dim:light-dark(#4b6265,#a9c1c1);--line:light-dark(#d5dfde,#285054);--lake:light-dark(#0d5c63,#12474d);--soft:light-dark(#fff0c9,#17393d);--red:light-dark(#c8193a,#ff8094);--on:light-dark(#fff,#2a060d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Gabarito,system-ui,sans-serif;overflow-x:clip}
+.in{max-width:1240px;margin:auto;padding-inline:max(16px,4vw)}
+header{position:relative;background:#9fd8e6;color:#0a3238;overflow:hidden;height:clamp(210px,30vw,330px)}
+header svg{position:absolute;inset:0;width:100%;height:100%}
+header .in{position:relative;padding-top:clamp(18px,3vw,36px)}
+h1{font-size:clamp(34px,6vw,52px);line-height:1.05;margin:0}header p{margin:6px 0 0;font-size:17px}
+#f{background:var(--lake);color:#fff;padding-block:18px 20px}
+#f .in{display:grid;gap:14px}
+.row{display:flex;flex-wrap:wrap;gap:8px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:12px}
+label{display:grid;gap:4px;font-size:14px}
+input,select{font:16px Gabarito,system-ui,sans-serif;height:46px;width:100%;padding:0 12px;border:0;border-radius:8px;background:#fff;color:#12292c;color-scheme:light}
+button{font:500 15px Gabarito,system-ui,sans-serif;min-height:44px;padding:0 15px;border-radius:22px;border:1.5px solid #ffffff80;background:none;color:#fff;cursor:pointer}
+button[aria-pressed=true]{background:#ffd35c;border-color:#ffd35c;color:#12292c}
+:focus-visible{outline:3px solid #ffb300;outline-offset:2px}
+#sum{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;padding-top:20px;color:var(--dim)}
+main button{border-color:var(--line);color:var(--ink)}
+h2{font-size:30px;line-height:1.1;margin:18px 0 10px}
+h3{font-size:20px;line-height:1.2;margin:0}
+article p{margin:4px 0}.m{color:var(--dim);font-size:15px}
+a{color:var(--red);font-weight:500;display:inline-block;padding:9px 0;margin-right:16px}
+.ev{display:grid;grid-template-columns:84px minmax(0,1fr) auto;gap:16px;padding:16px 0;border-top:1px solid var(--line)}
+.d{background:var(--red);color:var(--on);border-radius:8px;text-align:center;padding:8px 2px;align-self:start;line-height:1.15;font-size:14px}.d b{display:block;font-size:32px;line-height:1}
+.tag{display:inline-block;background:var(--soft);border-radius:5px;padding:2px 8px;font-size:14px;margin:4px 5px 0 0}
+.tr{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:26px 22px;padding-bottom:40px}
+.tr article{display:flex;flex-direction:column}.pic{height:112px;border-radius:10px;overflow:hidden;margin-bottom:10px}.pic svg{width:100%;height:100%;display:block}
+.top{display:flex;justify-content:space-between;gap:8px}.end{margin-top:auto}
+main .s{padding:0;width:44px;height:44px;align-self:start;flex:none;font-size:21px;line-height:1}main .s[aria-pressed=true]{background:var(--red);border-color:var(--red);color:var(--on)}
+.no{padding:30px 0}footer{background:var(--soft);padding-block:22px;font-size:15px}footer p{max-width:70ch;margin:0}
+[hidden]{display:none!important}
+@media(max-width:560px){#f .row{flex-wrap:nowrap;overflow-x:auto;margin-inline:-16px;padding:3px 16px;scrollbar-width:none}#f button{flex:none}.grid{grid-template-columns:1fr 1fr}.grid label:first-child{grid-column:1/-1}.ev{grid-template-columns:66px minmax(0,1fr) 44px;gap:12px}.d b{font-size:26px}}
+</style></head><body>
+<header><svg viewBox="0 0 1200 330" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+<defs><linearGradient id="a" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#8fd0e4"/><stop offset="1" stop-color="#fdeec4"/></linearGradient><linearGradient id="b" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#5cbcc0"/><stop offset="1" stop-color="#0d5c63"/></linearGradient></defs>
+<path fill="url(#a)" d="M0 0h1200v330H0z"/><circle cx="1010" cy="70" r="34" fill="#ffd35c"/>
+<path fill="#a5cbd3" d="M0 215Q120 130 210 170T420 130T640 175T860 100T1200 175V260H0z"/>
+<path fill="#6c9fac" d="M330 250L520 150L580 172L690 74L742 116L790 92L920 190L1010 160L1200 250z"/>
+<path fill="#4d8291" d="M690 74L742 116L790 92L920 190L1010 160L1200 250H800Q720 190 735 150z"/>
+<path fill="#fff" d="M690 74L742 116L790 92L842 131L806 128L782 143L752 134L722 152L694 126L650 136L640 119z"/>
+<path fill="#2d7560" d="M0 200Q130 170 270 225T560 252H0zM1200 185Q1040 190 930 230T700 252H1200z"/>
+<path fill="url(#b)" d="M0 250H1200V330H0z"/><path stroke="#fff" stroke-opacity=".45" stroke-width="3" stroke-linecap="round" d="M630 272h130M690 290h170M420 283h90M900 268h70"/>
+<path fill="#1f5a4a" d="M770 252Q850 226 960 232T1200 222V262H770z"/>
+<g><path fill="#fff" d="M866 180h26v64h-26zM892 208h62v36h-62z"/><path fill="#d3dfdf" d="M884 180h8v64h-8z"/><path fill="#c8193a" d="M862 182L879 122L896 182zM888 210L904 190H948L960 210z"/><path fill="#12474d" d="M874 192h9v13h-9zM906 218h8v14h-8zM928 218h8v14h-8z"/></g>
+<g><path fill="#fff6df" d="M985 214h44v30h-44zM1048 208h40v34h-40z"/><path fill="#8a4a2f" d="M979 216L1007 194L1035 216zM1042 210L1068 188L1094 210z"/></g>
+<g fill="#174a3d"><path d="M1130 246L1150 170L1170 246zM1160 250L1183 156L1206 250zM1106 248L1120 200L1134 248z"/></g>
+<path fill="#c8193a" d="M560 296h74l-12 15h-50z"/><path fill="#fff" d="M595 292V238L628 288z"/>
+</svg><div class="in"><h1>Raus in Österreich</h1><p>Veranstaltungen und Ausflüge finden</p></div></header>
+<section id="f" aria-label="Filter"><div class="in">
+<div class="row" id="type"></div>
+<div class="grid"><label>Suche<input id="q" type="search" placeholder="Name, Ort, Stichwort"></label><label>Bundesland<select id="bl"></select></label><label>Dauer<select id="dur"><option value="">Egal</option><option value="1">Bis 2 Stunden</option><option value="2">Halber Tag</option><option value="3">Ganzer Tag</option></select></label><label>Von<input id="from" type="date"></label><label>Bis<input id="to" type="date"></label></div>
+<div class="row" id="pre"></div><div class="row" id="cat"></div><div class="row" id="opt"></div></div></section>
+<main class="in"><div id="sum"><span id="n" role="status"></span><button id="rs">Filter zurücksetzen</button></div>
+<section id="E"><h2>Veranstaltungen</h2><div id="ev"></div></section><section id="T"><h2>Ausflüge</h2><div class="tr" id="tr"></div></section>
+<div class="no" id="no" hidden><h2>Nichts gefunden</h2><p>Nimm einen Filter weg oder wähle einen längeren Zeitraum.</p></div></main>
+<footer><div class="in"><p>Termine: Webrecherche vom 25. Dezember 2026, keine Live-Daten. „Vorläufig“ heißt, das Datum ist noch nicht sicher. Saisonen und Dauer der Ausflüge sind Richtwerte. Prüf vor der Abfahrt Öffnungszeiten, Preise und Wetter beim Veranstalter.</p></div></footer>
+<script>{
+const BL={W:'Wien',N:'Niederösterreich',B:'Burgenland',O:'Oberösterreich',S:'Salzburg',St:'Steiermark',K:'Kärnten',T:'Tirol',V:'Vorarlberg'};
+const CAT={musik:'Musik & Festival',kultur:'Kultur & Bühne',sport:'Sport',messe:'Messe',natur:'Natur & Wandern',berg:'Berg & Aussicht',burg:'Burg & Schloss',museum:'Museum & Wissen',familie:'Tiere & Freizeitpark'};
+// Veranstaltung: Name, Ort, Land, Kategorie, Beginn, Ende, Dauer(1-3), Merkmale (g gratis, k Kinder, r Regen, v vorläufig), Text, Link
+const EV=[
+['TRAU DICH Hochzeitsmesse','Messe Wien','W','messe','2027-01-09','2027-01-10',2,'r','Hochzeitsmesse mit Mode, Locations und Ausstellern.','https://www.tradefairdates.com/Fairs-Austria-Z13-S14.html'],
+['Pond-Hockey-Turnier','Weissensee','K','sport','2027-01-15','2027-01-17',2,'k','Internationales Eishockeyturnier auf dem zugefrorenen See.','https://www.kaernten.at/aktivitaeten/winter/events/'],
+['Hahnenkamm-Rennen','Kitzbühel','T','sport','2027-01-18','2027-01-24',3,'','Super-G am Freitag, Streif-Abfahrt am Samstag, Slalom am Sonntag.','https://hahnenkamm.com/'],
+['Häuslbauermesse','Messe Graz','St','messe','2027-01-21','2027-01-24',2,'r','Große Messe zu Bauen, Sanieren und Wohnen.','https://www.tradefairdates.com/Fairs-Austria-Z13-S8.html'],
+['Wiener Eistraum','Rathausplatz, Wien','W','sport','2027-01-22','2027-03-07',1,'k','Eislaufen vor dem Rathaus, mit Schuhverleih.','https://www.wien.info/de/lifestyle-szene/eistraum'],
+['The Nightrace','Planai, Schladming','St','sport','2027-01-26','2027-01-27',2,'','Weltcup-Skirennen der Herren unter Flutlicht.','https://www.schladming-dachstein.at/en/event/top-events/nightrace'],
+['Wiener Opernball','Wiener Staatsoper','W','kultur','2027-02-04','2027-02-04',2,'r','Höhepunkt der Wiener Ballsaison. Eröffnung um 22 Uhr.','https://www.wien.info/de/kunst-kultur/musik-buehne/tanz/opernball-354680'],
+['Bauen + Wohnen','Messe Salzburg','S','messe','2027-02-04','2027-02-07',2,'r','Messe rund um Hausbau, Wohnen und Energie.','https://www.tradefairdates.com/Fairs-Austria-Z13-S8.html'],
+['Moto-Austria','Messe Wels','O','messe','2027-02-05','2027-02-07',2,'r','Motorrad- und Rollermesse.','https://www.messen.de/de/662/in/oesterreich/oberoesterreich/wels/uebersicht'],
+['Urlaub & Ausflug','Messe Wels','O','messe','2027-04-02','2027-04-04',2,'rkv','Freizeitmesse mit Ideen für Reisen und Ausflüge.','https://www.messen.de/de/662/in/oesterreich/oberoesterreich/wels/uebersicht'],
+['Vienna City Marathon','UNO-City bis Burgtheater, Wien','W','sport','2027-04-17','2027-04-18',2,'gk','Marathon am Sonntag, Zuschauen kostet nichts.','https://www.vienna-marathon.com/'],
+['Wiener Festwochen','Wien','W','kultur','2027-05-14','2027-06-20',2,'r','Theater, Tanz, Konzerte und Ausstellungen in der ganzen Stadt.','https://www.festwochen.at/'],
+['Nova Rock','Pannonia Fields, Nickelsdorf','B','musik','2027-06-10','2027-06-12',3,'','Rock- und Metal-Festival mit Camping.','https://www.novarock.at/'],
+['Bon Jovi: Forever Tour','Ernst-Happel-Stadion, Wien','W','musik','2027-06-11','2027-06-11',2,'','Stadionkonzert der Rockband.','https://www.1000thingsmagazine.com/de/a/1905405/events-in-wien-highlights/'],
+['Donauinselfest','Donauinsel, Wien','W','musik','2027-06-25','2027-06-27',3,'gk','Open Air mit Konzerten, Essen und Kinderprogramm.','https://donauinselfest.at/'],
+['Lovely Days','Schlosspark Esterházy, Eisenstadt','B','musik','2027-07-03','2027-07-03',3,'','Eintägiges Rockfestival im Schlosspark.','https://www.festivalhopper.de/festivals/in/oesterreich'],
+['Electric Love','Salzburgring','S','musik','2027-07-08','2027-07-10',3,'v','Festival für elektronische Musik mit Camping.','https://www.electriclove.at/'],
+['ImPulsTanz','Wien','W','kultur','2027-07-08','2027-08-08',2,'r','Festival für zeitgenössischen Tanz, auch mit Workshops.','https://www.impulstanz.com/'],
+['Rigoletto: Oper im Steinbruch','St. Margarethen','B','kultur','2027-07-14','2027-08-22',2,'','Verdi-Oper unter freiem Himmel. Spielt nicht jeden Tag.','https://issuu.com/esterhazy/docs/opera_in_the_quarry_rigoletto_2027'],
+['Mamma Mia!: Seefestspiele','Seebühne, Mörbisch','B','kultur','2027-07-15','2027-08-21',2,'k','ABBA-Musical am Neusiedler See. Spielt nicht jeden Tag.','https://www.seefestspiele.at/'],
+['Salzburger Festspiele','Salzburg','S','kultur','2027-07-16','2027-08-29',2,'r','Oper, Schauspiel und Konzerte, 2027 mit viel Beethoven.','https://www.salzburgerfestspiele.at/'],
+['Bregenzer Festspiele','Seebühne, Bregenz','V','kultur','2027-07-21','2027-08-22',2,'','„La traviata“ auf dem Bodensee. Spielt nicht jeden Tag.','https://bregenzerfestspiele.com/'],
+['Popfest Wien','Karlsplatz, Wien','W','musik','2027-07-22','2027-07-25',2,'gv','Österreichische Bands und Newcomer bei freiem Eintritt.','https://www.1000thingsmagazine.com/de/a/1905405/events-in-wien-highlights/']];
+// Ausflug: Name, Ort, Land, Kategorie, erster Monat, letzter Monat, Dauer, Merkmale, Text
+const TR=[
+['Tiergarten Schönbrunn','Wien','W','familie',1,12,2,'k','Ältester noch bestehender Zoo der Welt, gleich beim Schloss.'],
+['Naturhistorisches Museum','Wien','W','museum',1,12,2,'kr','Dinosaurier, Meteoriten und die Venus von Willendorf.'],
+['Technisches Museum','Wien','W','museum',1,12,2,'kr','Technik zum Anfassen, mit eigenem Bereich für Kleine.'],
+['Kahlenberg','Wien','W','natur',1,12,2,'gk','Stadtwanderweg durch die Weinberge mit Blick über Wien.'],
+['Wiener Prater','Wien','W','familie',3,10,2,'k','Fahrgeschäfte, Riesenrad und viel Grün. Das Gelände kostet nichts.'],
+['Ruine Dürnstein','Wachau','N','burg',1,12,1,'gk','Kurzer, steiler Weg zur Burgruine hoch über der Donau.'],
+['Stift Melk','Melk','N','burg',1,12,2,'r','Barockes Kloster mit Bibliothek und Marmorsaal.'],
+['Ötschergräben','Mitterbach / Wienerbruck','N','natur',5,10,3,'','Schluchtwanderung mit Wasserfällen im Naturpark.'],
+['Schneeberg mit Zahnradbahn','Puchberg','N','berg',5,10,3,'k','Mit der Bahn auf den höchsten Berg Niederösterreichs.'],
+['Myrafälle','Muggendorf','N','natur',4,10,2,'k','Stege und Brücken direkt am Wasserfall entlang.'],
+['Burg Forchtenstein','Forchtenstein','B','burg',4,10,2,'kr','Mächtige Burg mit der Schatzkammer der Esterházy.'],
+['Familypark','St. Margarethen','B','familie',4,10,3,'k','Großer Freizeitpark mit Themenwelten für jüngere Kinder.'],
+['Lange Lacke','Apetlon, Seewinkel','B','natur',1,12,2,'gk','Flache Runde im Nationalpark, gut zum Vögel beobachten.'],
+['Salzwelten Hallstatt','Hallstatt','O','museum',4,10,2,'kr','Altes Salzbergwerk mit Bergmannsrutschen und Skywalk.'],
+['5fingers am Krippenstein','Obertraun','O','berg',5,10,2,'k','Aussichtsplattform hoch über dem Hallstätter See.'],
+['Schafbergbahn','St. Wolfgang','O','berg',5,10,2,'k','Zahnradbahn auf den Schafberg mit Blick auf viele Seen.'],
+['Ars Electronica Center','Linz','O','museum',1,12,2,'kr','Roboter, KI und der Deep Space zum Ausprobieren.'],
+['Baumkronenweg Kopfing','Kopfing im Innkreis','O','familie',4,10,2,'k','Spaziergang zwischen den Wipfeln mit Aussichtsturm.'],
+['Ibmer Moor','Eggelsberg, Bezirk Braunau','O','natur',3,11,2,'gk','Moorlehrpfad durch das größte Moor Österreichs.'],
+['Zoo Schmiding','Krenglbach bei Wels','O','familie',3,10,2,'k','Tierpark mit begehbarer Greifvogelanlage und Aquazoo.'],
+['Festung Hohensalzburg','Salzburg','S','burg',1,12,2,'k','Große Burganlage über der Altstadt.'],
+['Haus der Natur','Salzburg','S','museum',1,12,2,'kr','Aquarium, Dinosaurier und Science Center.'],
+['Wasserspiele Hellbrunn','Salzburg','S','burg',4,10,2,'k','Schlosspark, in dem du ziemlich sicher nass wirst.'],
+['Eisriesenwelt','Werfen','S','natur',5,10,2,'','Riesige Eishöhle. Auch im Sommer warm anziehen.'],
+['Krimmler Wasserfälle','Krimml','S','natur',4,10,2,'k','Höchste Wasserfälle Österreichs, rund 380 Meter.'],
+['Großglockner Hochalpenstraße','Fusch / Heiligenblut','S','berg',5,10,3,'k','Panoramastraße mit Blick auf den höchsten Berg des Landes.'],
+['Schlossberg','Graz','St','berg',1,12,1,'gk','Zu Fuß, mit Lift oder Bahn hinauf zum Uhrturm.'],
+['Grüner See','Tragöß','St','natur',4,10,2,'gk','Smaragdgrüner Bergsee, im Frühsommer am vollsten.'],
+['Abenteuer Erzberg','Eisenerz','St','museum',5,10,2,'k','Schaubergwerk und Fahrt mit dem riesigen Hauly.'],
+['Riegersburg','Riegersburg','St','burg',4,10,2,'k','Burg auf einem Vulkanfelsen mit Greifvogelschau.'],
+['Zotter Schokoladenwelt','Bergl bei Riegersburg','St','familie',1,12,2,'kr','Schokolade kosten und einen Tierpark besuchen.'],
+['Dachstein Skywalk','Ramsau am Dachstein','St','berg',1,12,2,'k','Mit der Gondel zu Gletscher und Hängebrücke.'],
+['Pyramidenkogel','Keutschach','K','berg',1,12,1,'k','Hölzerner Aussichtsturm mit Rutsche über dem Wörthersee.'],
+['Minimundus','Klagenfurt','K','familie',4,10,2,'k','Berühmte Bauwerke der Welt im Kleinformat.'],
+['Burg Hochosterwitz','Launsdorf','K','burg',4,10,2,'k','Burg mit 14 Toren auf einem steilen Felsen.'],
+['Affenberg Landskron','Villach','K','familie',4,10,1,'k','Führung durch ein Freigelände mit Japanmakaken.'],
+['Malta Hochalmstraße','Maltatal','K','berg',5,10,3,'k','Bergstraße zur höchsten Staumauer Österreichs.'],
+['Swarovski Kristallwelten','Wattens','T','familie',1,12,2,'kr','Wunderkammern unter der Erde und ein großer Garten.'],
+['Alpenzoo','Innsbruck','T','familie',1,12,2,'k','Tiere der Alpen hoch über der Stadt.'],
+['Nordkette','Innsbruck','T','berg',1,12,2,'k','Von der Innenstadt per Bahn auf über 2.200 Meter.'],
+['highline179','Reutte','T','berg',1,12,1,'k','Lange Fußgänger-Hängebrücke bei der Burg Ehrenberg.'],
+['Area 47','Ötztal','T','familie',5,9,3,'k','Outdoorpark mit Wasserbereich, Klettern und Rafting.'],
+['Pfänder','Bregenz','V','berg',1,12,2,'k','Seilbahn, Bodenseeblick und Alpenwildpark.'],
+['inatura','Dornbirn','V','museum',1,12,2,'kr','Naturmuseum zum Anfassen und Ausprobieren.'],
+['Silvretta-Hochalpenstraße','Partenen','V','berg',6,10,3,'k','Kehrenreiche Passstraße zum Silvretta-Stausee.']];
+const P={musik:['#ffcf5a','<path fill="#c8193a" d="M0 0h70L30 112H0zM300 0h-70l40 112h30z"/><path fill="#12474d" d="M95 40h110v72H95z"/><circle cx="150" cy="82" r="22" fill="#fff"/><circle cx="150" cy="82" r="9" fill="#c8193a"/>'],
+natur:['#bfe3d0','<circle cx="235" cy="30" r="15" fill="#ffd35c"/><path fill="#5fa58a" d="M0 70Q80 30 160 66T300 56V112H0z"/><path fill="#2d7560" d="M50 100L74 24L98 100zM84 104L104 46L124 104zM226 104L246 40L266 104z"/><path fill="#4db4bd" d="M0 96Q80 82 160 97T300 92V112H0z"/>'],
+berg:['#a9dbe8','<path fill="#4d8291" d="M10 112L120 20L180 72L215 44L300 112z"/><path fill="#fff" d="M120 20L150 46L128 42L112 54L94 42z"/><path stroke="#12474d" stroke-width="2" d="M0 72L300 4"/><path stroke="#12474d" stroke-width="2" d="M218 23v12"/><rect x="203" y="34" width="30" height="21" rx="5" fill="#c8193a"/><path fill="#fff" d="M208 39h20v7h-20z"/>'],
+burg:['#ffdca3','<path fill="#7c9a83" d="M0 112Q150 40 300 112z"/><path fill="#fff6e6" d="M90 48h120v40H90zM76 32h28v56H76zM196 32h28v56h-28z"/><path fill="#c8193a" d="M70 33L90 6L110 33zM190 33L210 6L230 33z"/><path fill="#5b3b32" d="M138 88V70a12 12 0 0124 0v18zM87 44h7v11h-7zM207 44h7v11h-7z"/>'],
+museum:['#d8d3f0','<path fill="#fff" d="M70 40h160v64H70z"/><path fill="#57508c" d="M60 40L150 8L240 40zM60 102h180v10H60z"/><path stroke="#a59fd0" stroke-width="13" d="M90 46v56M130 46v56M170 46v56M210 46v56"/>'],
+familie:['#ffc9b8','<path stroke="#12474d" stroke-width="5" d="M150 54L118 112M150 54L182 112"/><circle cx="150" cy="54" r="42" fill="none" stroke="#c8193a" stroke-width="5"/><path stroke="#c8193a" stroke-width="2" d="M108 54h84M150 12v84M120 24l60 60M180 24l-60 60"/><g fill="#0d7c86"><circle cx="108" cy="54" r="8"/><circle cx="192" cy="54" r="8"/><circle cx="150" cy="12" r="8"/><circle cx="150" cy="96" r="8"/><circle cx="120" cy="24" r="8"/><circle cx="180" cy="24" r="8"/><circle cx="120" cy="84" r="8"/><circle cx="180" cy="84" r="8"/></g>']};
+const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const iso=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0'),day=s=>{const[a,b,c]=s.split('-');return new Date(a,b-1,c)};
+const add=(n,b=new Date())=>{const d=new Date(b);d.setDate(d.getDate()+n);return iso(d)};
+const items=[...EV.map(([n,o,b,c,s,e,d,m,t,l])=>({y:'e',n,o,b,c,s,e,d,m,t,l})),...TR.map(([n,o,b,c,s,e,d,m,t])=>({y:'t',n,o,b,c,s,e,d,m,t}))];
+const base={type:'',q:'',bl:'',dur:'',from:'',to:'',cat:[],opt:[]};let S={...base,fav:[]};
+const OPT={g:'Gratis',k:'Mit Kindern',r:'Bei Regen'},DUR=['','Bis 2 Stunden','Halber Tag','Ganzer Tag'],MON=['Jänner','Februar','März','April','Mai','Juni','Juli','August','September','Oktober','November','Dezember'];
+const PRE={'Jederzeit':()=>['',''],'Heute':()=>[add(0),add(0)],'Wochenende':()=>{const w=new Date().getDay();return w==0?[add(0),add(0)]:[add(6-w),add(7-w)]},'Nächste 30 Tage':()=>[add(0),add(30)],'Sommer 2027':()=>['2027-06-01','2027-08-31']};
+$('bl').innerHTML='<option value="">Ganz Österreich</option>'+Object.entries(BL).map(([k,v])=>`<option value="${k}">${v}</option>`).join('');
+const btn=(g,o)=>$(g).innerHTML=Object.entries(o).map(([k,v])=>`<button data-g="${g}" data-v="${k}">${v}</button>`).join('');
+btn('type',{'':'Alles',e:'Veranstaltungen',t:'Ausflüge',f:'Gemerkt'});btn('pre',Object.fromEntries(Object.keys(PRE).map(k=>[k,k])));btn('cat',CAT);btn('opt',OPT);
+const season=(i,a,b)=>{if(i.s==1&&i.e==12)return true;const x=day(a),z=day(b);for(let y=x.getFullYear(),m=x.getMonth(),k=0;k<12&&(y<z.getFullYear()||y==z.getFullYear()&&m<=z.getMonth());k++){if(m+1>=i.s&&m+1<=i.e)return true;if(++m>11){m=0;y++}}return false};
+const hit=i=>{const a=S.from||add(0),b=S.to||(S.from?'9999-12-31':'');
+ if(S.type=='f'?!S.fav.includes(i.n):S.type&&S.type!=i.y)return false;
+ if(S.bl&&S.bl!=i.b||S.dur&&S.dur!=i.d||S.cat.length&&!S.cat.includes(i.c)||S.opt.some(o=>!i.m.includes(o)))return false;
+ const h=[i.n,i.o,i.t,BL[i.b],CAT[i.c]].join(' ').toLowerCase();if(!S.q.toLowerCase().split(/\s+/).every(w=>h.includes(w)))return false;
+ if(i.y=='e')return i.e>=add(0)&&i.e>=a&&(!b||i.s<=b);
+ return !(S.from||S.to)||season(i,a,b)};
+const df=new Intl.DateTimeFormat('de-AT',{weekday:'short',day:'numeric',month:'long',year:'numeric'});
+const tags=i=>[CAT[i.c],DUR[i.d],...Object.keys(OPT).filter(o=>i.m.includes(o)).map(o=>OPT[o]),...(i.m.includes('v')?['Vorläufig']:[])].map(t=>`<span class="tag">${t}</span>`).join('');
+const star=i=>{const f=S.fav.includes(i.n);return `<button class="s" data-f="${esc(i.n)}" aria-pressed="${f}" aria-label="${esc(i.n)} merken">${f?'★':'☆'}</button>`};
+const link=i=>{const q=encodeURIComponent(i.n+' '+i.o),o='target="_blank" rel="noopener"';return `<a ${o} href="${i.l||'https://www.google.com/search?q='+q}">${i.l?'Mehr Infos':'Infos suchen'}</a><a ${o} href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(i.y=='e'?i.o:i.n+' '+i.o)}">Auf der Karte</a>`};
+const ort=i=>esc(i.o.includes(BL[i.b])?i.o:i.o+', '+BL[i.b]);
+const draw=()=>{const r=items.filter(hit),e=r.filter(i=>i.y=='e').sort((a,b)=>a.s<b.s?-1:a.s>b.s?1:0),t=r.filter(i=>i.y=='t');
+ $('ev').innerHTML=e.map(i=>{const s=day(i.s);return `<article class="ev"><div class="d"><b>${s.getDate()}.</b>${MON[s.getMonth()]}</div><div><h3>${esc(i.n)}</h3><p class="m">${df.format(s)}${i.e!=i.s?' bis '+df.format(day(i.e)):''}<br>${ort(i)}</p><p>${esc(i.t)}</p>${tags(i)}<div>${link(i)}</div></div>${star(i)}</article>`}).join('');
+ $('tr').innerHTML=t.map(i=>`<article><div class="pic" style="background:${P[i.c][0]}"><svg viewBox="0 0 300 112" preserveAspectRatio="xMidYMax slice" aria-hidden="true">${P[i.c][1]}</svg></div><div class="top"><h3>${esc(i.n)}</h3>${star(i)}</div><p class="m">${ort(i)}<br>${i.s==1&&i.e==12?'Ganzjährig':'Etwa '+MON[i.s-1]+' bis '+MON[i.e-1]}</p><p>${esc(i.t)}</p><div>${tags(i)}</div><div class="end">${link(i)}</div></article>`).join('');
+ $('E').hidden=!e.length;$('T').hidden=!t.length;$('no').hidden=!!r.length;
+ $('n').textContent=`${e.length} ${e.length==1?'Veranstaltung':'Veranstaltungen'}, ${t.length} ${t.length==1?'Ausflug':'Ausflüge'}`;
+ for(const k of['q','bl','dur','from','to'])if($(k).value!==S[k])$(k).value=S[k];
+ document.querySelectorAll('[data-g]').forEach(x=>{const g=x.dataset.g,v=x.dataset.v;x.setAttribute('aria-pressed',g=='type'?S.type==v:g=='pre'?PRE[v]().join()==[S.from,S.to].join():S[g].includes(v))});
+ try{localStorage.setItem('raus',JSON.stringify(S))}catch{}};
+const flip=(a,v)=>a.includes(v)?a.filter(x=>x!=v):[...a,v];
+document.addEventListener('click',ev=>{const x=ev.target.closest('button');if(!x)return;const{g,v,f}=x.dataset;
+ if(x.id=='rs')S={...S,...base};else if(f){S.fav=flip(S.fav,f)}else if(g=='type')S.type=v;else if(g=='pre')[S.from,S.to]=PRE[v]();else if(g)S[g]=flip(S[g],v);
+ draw();if(f)[...document.querySelectorAll('[data-f]')].find(b=>b.dataset.f==f)?.focus()});
+for(const k of['q','bl','dur','from','to'])$(k).addEventListener('input',()=>{S[k]=$(k).value;if(S.from&&S.to&&S.to<S.from){if(k=='from')S.to=S.from;else if(k=='to')S.from=S.to}draw()});
+try{S={...S,...JSON.parse(localStorage.getItem('raus')||'{}')}}catch{}
+draw();const h=window.claude?.hot;h?.snapshot?.(()=>S);h?.ready?.(d=>{if(d?.fav){S={...S,...d};draw()}});
+}</script></body></html>
