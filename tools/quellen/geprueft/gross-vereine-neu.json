@@ -1,0 +1,39 @@
+[
+ {
+  "osm_id": "w360067883",
+  "name": "Seewaldsee",
+  "bezirk": "Bludenz",
+  "status": "offen",
+  "fischarten": [
+   "hecht",
+   "karpfen"
+  ],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Laut Quelle Fischen mit Tageskarte; Verkaufsstelle und Preis nicht gefunden. Forellen werden ohne Art genannt.",
+  "beschreibung": "Bergsee bei Fontanella im Großen Walsertal.",
+  "url": "https://www.bergwelten.com/a/der-seewaldsee-im-portrait",
+  "quelle": "bergwelten.com",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Seewaldsee in Fontanella, Großes Walsertal"
+ },
+ {
+  "osm_id": "w146497352",
+  "name": "Roter Stein",
+  "bezirk": "Bludenz",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "Teilweise online; Ausgabestellen laut Montafon Tourismus bzw. Fischereivereinen",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Tageskarten laut Quelle vorhanden, teils online; Fischarten, Preis und genaue Verkaufsstelle nicht belegt.",
+  "beschreibung": "Baggersee im Montafon, auch Hosasee genannt.",
+  "url": "https://www.montafon.at/de/weitere-erlebnisse/angeln-fischen",
+  "quelle": "montafon.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Baggersee Roter Stein im Montafon"
+ }
+]
