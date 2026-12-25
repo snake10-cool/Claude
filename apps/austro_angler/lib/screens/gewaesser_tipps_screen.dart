@@ -5,6 +5,7 @@ import '../main.dart';
 import '../models/fang.dart';
 import '../models/gewaesser.dart';
 import '../services/fang_dienst.dart';
+import '../services/fern_konfig.dart';
 import '../services/gewaesser_tipps.dart';
 import 'profil_screen.dart';
 import 'widgets.dart';
@@ -157,6 +158,9 @@ class _TippDialog extends StatefulWidget {
 
 class _TippDialogState extends State<_TippDialog> {
   final _text = TextEditingController();
+
+  /// Ab 1.7: Art des Eintrags, steht vorne im Text.
+  String _art = '';
   String? _fehler;
 
   @override
@@ -179,9 +183,25 @@ class _TippDialogState extends State<_TippDialog> {
               icon: Icons.privacy_tip_outlined,
             ),
             const SizedBox(height: 8),
+            if (funktionAn('gewaesser_seite'))
+              Wrap(
+                spacing: 6,
+                children: [
+                  for (final (wert, titel) in const [
+                    ('', '💬 Tipp'),
+                    ('🅿️ Parkplatz: ', '🅿️ Parkplatz'),
+                    ('🚶 Zustieg: ', '🚶 Zustieg'),
+                  ])
+                    ChoiceChip(
+                      label: T(titel),
+                      selected: _art == wert,
+                      onSelected: (_) => setState(() => _art = wert),
+                    ),
+                ],
+              ),
             TextField(
               controller: _text,
-              maxLength: tippMaxLaenge,
+              maxLength: tippMaxLaenge - _art.length,
               minLines: 3,
               maxLines: 6,
               decoration: InputDecoration(

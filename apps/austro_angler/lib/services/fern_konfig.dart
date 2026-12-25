@@ -83,6 +83,9 @@ const fernFunktionen = <String, String>{
   'umwelt': 'Umwelt-Meldungen',
   'pruefungstrainer': 'Prüfungstrainer alle Bundesländer',
   'kinder': 'Kinder-Modus',
+  'revier_regeln': 'Schonzeiten je Gewässer/Revier',
+  'foto_erkennen': 'Fisch per Foto erkennen (am Gewässer)',
+  'gewaesser_seite': 'Gewässerseite: Fänge, Parkplatz, Zustieg',
 };
 
 /// Ab welcher Version eine Funktion für alle sichtbar ist (aus dem
@@ -153,6 +156,9 @@ const fernFunktionVersion = <String, String>{
   'umwelt': '1.5',
   'pruefungstrainer': '1.6',
   'kinder': '1.6',
+  'revier_regeln': '1.7',
+  'foto_erkennen': '1.7',
+  'gewaesser_seite': '1.7',
 };
 
 /// Version dieses App-Builds. Bei jedem Release mit pubspec.yaml erhöhen –
@@ -167,6 +173,7 @@ const versionNamen = <String, String>{
   '1.4': 'Petri-Update',
   '1.5': 'Gemeinschafts-Update',
   '1.6': 'Nachwuchs-Update',
+  '1.7': 'Revier-Update',
 };
 
 
@@ -459,6 +466,14 @@ class FernDaten {
     }
     return ergebnis;
   }
+
+  /// Regeln je Fisch, z. B. `{'hecht': {von: '1.2.', bis: '31.5.', mass: 60}}`.
+  static Map<String, Regel> regelnJeFisch(Object? j) => {
+        if (j is Map)
+          for (final e in j.entries)
+            if (e.key is String && e.value is Map)
+              e.key as String: ?_regel(e.value as Map),
+      };
 
   static Regel? _regel(Map r) {
     final mass = r['mass'] is num ? (r['mass'] as num).toInt() : null;

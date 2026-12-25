@@ -140,6 +140,16 @@ class AlleGewaesser extends ChangeNotifier {
   /// Amtliche Fischereireviere je OSM-ID: [Land, Nummer, Name].
   Map<String, dynamic> _reviere = const {};
 
+  /// Eigene Regeln je Gewässer (Schlüssel wie in geprueft.json), roh.
+  final Map<String, Object> _regeln = {};
+
+  /// Schonzeiten und Maße, die an diesem Gewässer abweichen; Änderungen aus
+  /// der Ferne gehen vor.
+  Object? regelnRoh(Gewaesser g) =>
+      _korrekturen['${g.id}|${g.bezirk}']?.regeln ??
+      _korrekturen[g.id]?.regeln ??
+      _regeln[g.ausOsm ? '${g.id}|${g.bezirk}' : g.id];
+
   /// Von Hand gepflegte Gewässer, deren genaue Lage noch fehlt.
   static const _ohneOrt = {'enknach-teiche', 'baggersee-pfaffstaett'};
 
@@ -191,6 +201,12 @@ class AlleGewaesser extends ChangeNotifier {
   void _uebernehmen(
       Map<String, dynamic> roh, Map<String, dynamic> pruefung) {
     stand = roh['stand'] as String? ?? '';
+    _regeln
+      ..clear()
+      ..addAll({
+        for (final e in pruefung.entries)
+          if ((e.value as Map)['regeln'] case final Object r) e.key: r,
+      });
     final laender = [
       for (final n in roh['laender'] as List) Bundesland.ausName(n as String),
     ];

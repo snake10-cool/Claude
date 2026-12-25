@@ -1,0 +1,36 @@
+[
+ {
+  "osm_id": "w29274073",
+  "name": "Pitze",
+  "bezirk": "Imst",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Keine aktuelle gelesene Quelle. Sommerguide 2026 liegt auf tourism.pitztal.com (403 schon bei robots.txt, nicht abgerufen); ältere Ausgabe nicht mehr erreichbar.",
+  "beschreibung": "",
+  "url": "",
+  "quelle": "",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": ""
+ },
+ {
+  "osm_id": "w5217537",
+  "name": "Hirzmann Stausee",
+  "bezirk": "Voitsberg",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "Buffet Seeblick an der Ströhberne Brücke",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Verkaufsstelle laut Suchtreffer bekannt, Fischarten und Preise weiterhin nirgends gefunden.",
+  "beschreibung": "",
+  "url": "https://www.steiermark.com/de/Region-Graz/Urlaub-planen/Ausflugsziele/Hirzmann-Stausee_isd_291837",
+  "quelle": "steiermark.com",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Seite beschreibt den Hirzmann Stausee"
+ }
+]

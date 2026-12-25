@@ -16,6 +16,7 @@ class GewaesserKorrektur {
     this.url,
     this.stand,
     this.gruen,
+    this.regeln,
   });
 
   final LatLng? position;
@@ -25,6 +26,9 @@ class GewaesserKorrektur {
 
   /// Grünes Häkchen setzen (true) oder wegnehmen (false).
   final bool? gruen;
+
+  /// Abweichende Schonzeiten/Maße je Fisch-ID.
+  final Map<dynamic, dynamic>? regeln;
 
   /// Unbrauchbare Felder werden übersprungen; nichts Brauchbares = `null`.
   static GewaesserKorrektur? aus(Map<dynamic, dynamic> v) {
@@ -53,10 +57,11 @@ class GewaesserKorrektur {
             ]
           : null,
       gruen: v['gruen'] is bool ? v['gruen'] as bool : null,
+      regeln: v['regeln'] is Map ? v['regeln'] as Map : null,
     );
     final leer = [
       k.position, k.hinweis, k.text, k.kauf, k.url, k.stand, k.fische,
-      k.preise, k.gruen,
+      k.preise, k.gruen, k.regeln,
     ].every((x) => x == null);
     return leer ? null : k;
   }

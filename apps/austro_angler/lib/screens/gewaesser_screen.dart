@@ -31,6 +31,7 @@ import 'karte_screen.dart';
 import 'beissindex_karte.dart';
 import '../i18n/sprache.dart';
 import 'ort_vorschlagen.dart';
+import 'revier_karten.dart';
 
 class GewaesserScreen extends StatefulWidget {
   const GewaesserScreen({super.key});
@@ -617,6 +618,14 @@ class GewaesserDetail extends StatelessWidget {
               label: const T('Austro AI zu diesem Gewässer fragen'),
             ),
           ],
+          Fern('revier_regeln', child: RevierRegelnKarte(g)),
+          if (funktionAn('ki') && funktionAn('foto_erkennen'))
+            Padding(
+              padding: const EdgeInsets.only(top: 8),
+              child: FotoErkennenKnopf(g),
+            ),
+          if (KontoScope.of(context) != null && funktionAn('gewaesser_seite'))
+            FaengeHierKarte(g),
           Fern('umwelt', child: Padding(
             padding: const EdgeInsets.only(top: 8),
             child: OutlinedButton.icon(

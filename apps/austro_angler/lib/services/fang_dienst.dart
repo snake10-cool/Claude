@@ -402,6 +402,16 @@ class FangDienst {
           .map((d) => Fang.fromFirestore(d, oeffentlich: true))
           .toList());
 
+  /// Öffentliche Fänge an einem Gewässer (Gewässerseite).
+  Stream<List<Fang>> faengeAmGewaesser(String name, {int anzahl = 20}) => _oeff
+      .where('gewaesser', isEqualTo: name)
+      .limit(anzahl)
+      .snapshots()
+      .map((s) => s.docs
+          .map((d) => Fang.fromFirestore(d, oeffentlich: true))
+          .toList()
+        ..sort((a, b) => b.datum.compareTo(a.datum)));
+
   /// Die längsten öffentlichen Fänge (für Rekorde pro Fischart).
   /// Wird 15 Minuten zwischengespeichert, um Lesezugriffe zu sparen.
   Future<List<Fang>> laengsteFaenge({int anzahl = 150, bool neu = false}) {

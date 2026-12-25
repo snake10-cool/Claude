@@ -174,6 +174,8 @@ def main():
              'stand': str(e['stand']), 'url': e['url']}
         if e.get('beschreibung'):
             a['text'] = e['beschreibung']
+        if e.get('schonzeiten'):
+            a['regeln'] = e['schonzeiten']
         if hinweis:
             a['hinweis'] = hinweis
         aus[i] = a
