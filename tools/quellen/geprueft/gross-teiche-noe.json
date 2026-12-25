@@ -496,5 +496,25 @@
   "quelle": "anglerinfo.at",
   "stand": "abgerufen 12/2026",
   "beleg_ort": "Teich ca. 1 km westlich von Schönfeld an der Wild (Gemeinde Göpfritz)"
+ },
+ {
+  "osm_id": "w181339496",
+  "name": "Brühlteich",
+  "bezirk": "Zwettl",
+  "status": "offen",
+  "fischarten": [
+   "karpfen",
+   "hecht"
+  ],
+  "preise": [],
+  "kartenverkauf": "Gemeindeamt Schwarzenau, Waidhofener Straße 2, 3900 Schwarzenau",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Alte Quelle (ohne aktuelles Datum), Angaben und Preise nicht aktuell belegt. Außerdem diverse Weißfische.",
+  "beschreibung": "Kleiner Teich in Schwarzenau mit Karten über das Gemeindeamt.",
+  "url": "http://niederoesterreich.anglerinfo.at/Noe_Alle_Gewaesser/ZT_UEbersicht/ZT_Gewaesseruebersicht/ZT_Bruehlteich/body_zt_bruehlteich.html",
+  "quelle": "anglerinfo.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Brühlteich Schwarzenau, Lizenzausgabe Gemeindeamt Schwarzenau"
  }
 ]

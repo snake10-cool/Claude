@@ -1,0 +1,35 @@
+[
+ {
+  "osm_id": "w230216360",
+  "name": "Lahnbach",
+  "bezirk": "Deutschlandsberg",
+  "status": "geprueft",
+  "fischarten": [
+   "schleie",
+   "karpfen",
+   "karausche",
+   "hecht",
+   "rotauge",
+   "rotfeder"
+  ],
+  "preise": [
+   {
+    "art": "Lannacher Weiher (gilt auch für den Lahnbach) (Jahreslizenz 2027 inkl. Mitgliedschaft)",
+    "euro": 383
+   },
+   {
+    "art": "Generallizenz alle Reviere (Jahreslizenz 2027 inkl. Mitgliedschaft)",
+    "euro": 678
+   }
+  ],
+  "kartenverkauf": "AFV Graz: Vereinslokal GH Buchmesser, Vinzenz-Muchitsch-Straße 24, 8020 Graz (Termin oder Dienstag ab 18 Uhr), oder online im Mitgliederbereich (iFisherie)",
+  "bewirtschafter": "Arbeiter-Fischerei-Verein (AFV) Graz",
+  "abschnitt": "Ab dem Beginn an der B76/Radlpaßstraße in Lannach abwärts Richtung Mündung in die Kainach",
+  "hinweis": "Bis Jänner 2029 nur Catch and Release; 1.5. bis 31.12., Sonnenaufgang bis -untergang. Lizenzen nur für Vereinsmitglieder (Preise 2027 inkl. Mitgliedsbeitrag); neue Mitglieder zahlen 107 € Einschreibgebühr und machen eine vereinsinterne Prüfung; steirische Fischerkarte nötig. Gäste nur mit Patenkarte in Begleitung eines Mitglieds, dafür kein Preis gefunden.",
+  "beschreibung": "Altarmsystem im Einzugsgebiet der Kainach, das zum Erlaubnisschein des Lannacher Weihers gehört.",
+  "url": "https://www.afv-graz.at/revier/lahnbach/",
+  "quelle": "afv-graz.at",
+  "stand": "2026",
+  "beleg_ort": "Revierseite: Lahnbach im Raum Lieboch, Beginn an der B76 Radlpaßstraße (Zufahrt über Lannach) bis zur Kainach; das OSM-Teilstück liegt in Lannach."
+ }
+]

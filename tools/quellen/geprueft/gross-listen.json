@@ -1,0 +1,36 @@
+[
+ {
+  "status": "offen",
+  "preise": [],
+  "stand": "abgerufen 12/2026",
+  "osm_id": "w144589950",
+  "name": "Stadtweiher",
+  "bezirk": "Melk",
+  "fischarten": [],
+  "kartenverkauf": "Stadtgemeinde Pöchlarn, Bürgerservice",
+  "bewirtschafter": "",
+  "abschnitt": "Teil des Reviers Rechte Donau I/7a",
+  "hinweis": "Die Seite nennt Fischarten nur für das ganze Revier (Donau, Erlauf und Stadtweiher), nicht für den Weiher selbst. Keine öffentlichen Preise gefunden.",
+  "beschreibung": "Weiher in Pöchlarn.",
+  "url": "https://www.noe-lfv.at/angelplaetze.php",
+  "quelle": "noe-lfv.at",
+  "beleg_ort": "Revierbeschreibung nennt den Stadtweiher, nahe Pöchlarn und Wörth"
+ },
+ {
+  "status": "offen",
+  "preise": [],
+  "stand": "abgerufen 12/2026",
+  "osm_id": "w169100269",
+  "name": "Rosenbach",
+  "bezirk": "Villach-Land",
+  "fischarten": [],
+  "kartenverkauf": "Kartenverkaufsstellen des Sport- und Zuchtfischereivereins Villach",
+  "bewirtschafter": "Sport- und Zuchtfischereiverein Villach",
+  "abschnitt": "Dosiersperre bis Einmündung in die Drau, ohne Kraftwerksbereich",
+  "hinweis": "Die Revierseite enthält Regeln, aber keine Liste der Fischarten für den Rosenbach.",
+  "beschreibung": "",
+  "url": "https://www.sportfischerei-villach.at/rosenbach/",
+  "quelle": "sportfischerei-villach.at",
+  "beleg_ort": "Revierplan mit Einmündung in die Drau und Kraftwerk Hatschach"
+ }
+]

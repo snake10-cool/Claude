@@ -1,0 +1,28 @@
+[
+ {
+  "osm_id": "w178248280",
+  "name": "Pesenbach",
+  "bezirk": "Urfahr-Umgebung",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Jahreskarte",
+    "euro": 40
+   },
+   {
+    "art": "Tageskarte",
+    "euro": 8
+   }
+  ],
+  "kartenverkauf": "Angelsport Plöckinger, Hartkirchen",
+  "bewirtschafter": "",
+  "abschnitt": "Pesenbachvorfluter in der Gemeinde Feldkirchen an der Donau",
+  "hinweis": "Offen: Fischarten für diese Strecke nicht genannt; Zuordnung zum OSM-Abschnitt (Goldwörth) nicht belegt.",
+  "beschreibung": "Vorfluter des Pesenbachs an der Donau.",
+  "url": "https://www.ploeckinger.at/lizenzen/",
+  "quelle": "ploeckinger.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Gemeinde Feldkirchen an der Donau"
+ }
+]

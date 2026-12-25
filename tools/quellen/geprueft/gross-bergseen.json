@@ -1,0 +1,34 @@
+[
+ {
+  "osm_id": "w123082298",
+  "name": "Landschaftsteich Steirisch Laßnitz",
+  "bezirk": "Murau",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen"
+  ],
+  "preise": [
+   {
+    "art": "Karpfen je kg",
+    "euro": 10
+   },
+   {
+    "art": "Forelle/Saibling je kg",
+    "euro": 20
+   },
+   {
+    "art": "Leihangel",
+    "euro": 5
+   }
+  ],
+  "kartenverkauf": "Freizeitwirt Laßnitz, Steirisch Laßnitz 90a, 8850 Laßnitz bei Murau",
+  "bewirtschafter": "Freizeitwirt Laßnitz",
+  "abschnitt": "",
+  "hinweis": "Keine Fischerkarte nötig, bezahlt wird der Fang nach Gewicht, Zurücksetzen nicht erlaubt. Auch Forellen und Saibling (20 €/kg), Art nicht genannt. Leihangel 5 €.",
+  "beschreibung": "Freizeitteich beim Freizeitwirt in Steirisch Laßnitz, an dem ohne Fischerkarte geangelt werden kann.",
+  "url": "https://www.steiermark.com/de/Murau/Urlaub-planen/Ausflugsziele/Freizeitteich-Lassnitz_isd_19984956",
+  "quelle": "steiermark.com",
+  "stand": "2026",
+  "beleg_ort": "Seite nennt Steirisch Laßnitz 90a, Laßnitz bei Murau; OSM: Landschaftsteich Steirisch Laßnitz, Gemeinde Murau"
+ }
+]

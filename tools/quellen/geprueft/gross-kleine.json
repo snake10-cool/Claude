@@ -1,0 +1,59 @@
+[
+ {
+  "osm_id": "w146854076",
+  "name": "Sonnegger See",
+  "bezirk": "Völkermarkt",
+  "status": "geprueft",
+  "fischarten": [
+   "aitel",
+   "flussbarsch",
+   "hecht",
+   "karpfen",
+   "rotauge",
+   "rotfeder",
+   "wels"
+  ],
+  "preise": [],
+  "kartenverkauf": "Gemeindeamt Sittersdorf, Sittersdorf 100a, 9133 Sittersdorf",
+  "bewirtschafter": "Lizenzstelle: Gemeinde Sittersdorf",
+  "abschnitt": "",
+  "hinweis": "Preise auf der Seite nur mit Stand 2024, daher nicht übernommen. Saison 1. April bis 15. November; während der Badesaison nur von 19 bis 8 Uhr und bei Schlechtwetter.",
+  "beschreibung": "Rund 2 ha großer künstlich angelegter Badesee in Sittersdorf, Karten gibt es beim Gemeindeamt.",
+  "url": "https://www.angel-urlaub.at/angeln/sonnegger-see/",
+  "quelle": "angel-urlaub.at",
+  "stand": "2024",
+  "beleg_ort": "Sonnegger See in der Gemeinde Sittersdorf, Bezirk Völkermarkt"
+ },
+ {
+  "osm_id": "w18053956",
+  "name": "Gösselsdorfer See",
+  "bezirk": "Völkermarkt",
+  "status": "geprueft",
+  "fischarten": [
+   "aitel",
+   "bitterling",
+   "brachse",
+   "flussbarsch",
+   "graskarpfen",
+   "hecht",
+   "karpfen",
+   "laube",
+   "rotauge",
+   "rotfeder",
+   "schleie",
+   "sonnenbarsch",
+   "wels",
+   "zander"
+  ],
+  "preise": [],
+  "kartenverkauf": "Wallerwirt, Kirchenstraße 5, 9141 Gösselsdorf",
+  "bewirtschafter": "Lizenzstelle: Wallerwirt Gösselsdorf",
+  "abschnitt": "",
+  "hinweis": "Preisangaben der Seite tragen den Stand 2021, daher nicht übernommen. Saison 1. Mai bis 31. Oktober, Nachtfischen erlaubt.",
+  "beschreibung": "Flacher, stark verlandeter See im Landschaftsschutzgebiet, befischbar vom Ufer und vom Boot.",
+  "url": "https://www.angel-urlaub.at/angeln/goesselsdorfer-see/",
+  "quelle": "angel-urlaub.at",
+  "stand": "2026",
+  "beleg_ort": "Gösselsdorfer See, Gemeinde Eberndorf, Bezirk Völkermarkt"
+ }
+]

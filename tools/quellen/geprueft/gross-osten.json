@@ -1,0 +1,49 @@
+[
+ {
+  "osm_id": "w30336181",
+  "name": "Stausee",
+  "bezirk": "Güssing",
+  "status": "geprueft",
+  "fischarten": [
+   "zander",
+   "brachse",
+   "karpfen",
+   "wels"
+  ],
+  "preise": [],
+  "kartenverkauf": "Tageskarten im Gasthaus Lang in Rauchwart-Bergen; Jahreskarten beim Vereinsvorstand des Fischereivereins Rauchwart",
+  "bewirtschafter": "Fischereiverein Rauchwart",
+  "abschnitt": "",
+  "hinweis": "Keine öffentlichen Preise gefunden. Burgenländische Fischereikarte oder Fischergastkarte nötig. Im September 2025 Fischsterben durch Sauerstoffmangel; vor Ort nach dem Stand fragen.",
+  "beschreibung": "Rückhaltebecken mit Inseln und Halbinseln in Rauchwart, vom örtlichen Fischereiverein bewirtschaftet.",
+  "url": "http://www.fischereiverein-rauchwart.at/",
+  "quelle": "fischereiverein-rauchwart.at, meinbezirk.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Verein nennt als Revier das Wasserrückhaltebecken Rauchwart (ca. 22 ha). Fischarten laut Bericht 2025 zum Stausee Rauchwart: https://www.meinbezirk.at/guessing/c-lokales/massives-fischsterben-im-rauchwarter-teich_a7576810"
+ },
+ {
+  "osm_id": "w26450516",
+  "name": "Meiseldorfer Teich",
+  "bezirk": "Horn",
+  "status": "geprueft",
+  "fischarten": [
+   "aal",
+   "graskarpfen",
+   "hecht",
+   "karpfen",
+   "schleie",
+   "wels",
+   "zander"
+  ],
+  "preise": [],
+  "kartenverkauf": "Fischereilizenz über den Fischereiverein Klein-Meiseldorf (Gemeinde Meiseldorf)",
+  "bewirtschafter": "Fischereiverein Klein-Meiseldorf",
+  "abschnitt": "",
+  "hinweis": "Keine öffentlichen Preise und keine Angaben zu Gastkarten gefunden. Amtliche NÖ Fischerkarte oder Fischergastkarte nötig. Der im Verein geschonte Stör ist nicht aufgeführt.",
+  "beschreibung": "Anglerteich bei Klein-Meiseldorf mit Stegen und Angelplätzen; auch vom Boot aus befischbar.",
+  "url": "http://www.fischereivereinkleinmeiseldorf.at/html/bestimmungen_neu.html",
+  "quelle": "fischereivereinkleinmeiseldorf.at",
+  "stand": "2026",
+  "beleg_ort": "Fischereibestimmungen des Vereins für seinen Teich (Besatzberichte 2025/2026); https://de.wikipedia.org/wiki/Meiseldorfer_Teich nennt den Meiseldorfer Teich in Meiseldorf als Anglerteich dieses Vereins"
+ }
+]
