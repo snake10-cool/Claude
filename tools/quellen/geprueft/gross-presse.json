@@ -1,0 +1,58 @@
+[
+ {
+  "osm_id": "w29439484",
+  "name": "Eliasteich",
+  "bezirk": "Gmünd",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "graskarpfen"
+  ],
+  "preise": [],
+  "kartenverkauf": "Schrems: Gasthaus Thiele (Eugenia 21), Gasthaus Zum Waldviertler Sepp, Gasthaus Schönauer, Buchhandlung Spazierer",
+  "bewirtschafter": "Hobbyfischereiverein Schrems",
+  "abschnitt": "",
+  "hinweis": "Tageskarten mit amtlicher NÖ Fischerkarte oder Gästekarte, nur Naturköder. Die Gemeinde nennt keine Preise. Fischarten aus Fangberichten (meinbezirk.at, teils 2015).",
+  "beschreibung": "Teich in Schrems mit Tageskartenverkauf im Ort.",
+  "url": "https://www.schrems.at/-/angeln",
+  "quelle": "schrems.at, meinbezirk.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Stadtgemeinde Schrems führt den Eliasteich; meinbezirk.at/gmuend/c-lokales/riesiger-graskarpfen-aus-dem-eliasteich-gefischt_a1463922 (Amur im Eliasteich in Schrems), meinbezirk.at/tag/eliasteich (Schuppenkarpfen)"
+ },
+ {
+  "osm_id": null,
+  "lat": 48.62320658,
+  "lon": 15.48197798,
+  "name": "Fischteich Altpölla",
+  "bezirk": "Zwettl",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "zander",
+   "schleie"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 21
+   },
+   {
+    "art": "3-Tageskarte",
+    "euro": 55
+   },
+   {
+    "art": "Saisonkarte",
+    "euro": 210
+   }
+  ],
+  "kartenverkauf": "Gemeindeamt der Marktgemeinde Pölla (Neupölla 4)",
+  "bewirtschafter": "Marktgemeinde Pölla",
+  "abschnitt": "",
+  "hinweis": "NÖ Fischerkarte oder Gastkarte nötig; 2 Edelfische pro Tag und Karte. Preise ohne Jahresangabe. Teich fehlt in der Gewässerliste.",
+  "beschreibung": "Gemeindeteich in Altpölla mit Tages-, 3-Tages- und Saisonkarten.",
+  "url": "https://www.poella.at/Fischteich_Altpoella",
+  "quelle": "poella.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "poella.at: 3593 Altpölla; Koordinaten aus dem StreetView-Link derselben Seite"
+ }
+]

@@ -1,0 +1,49 @@
+[
+ {
+  "osm_id": "r2036500",
+  "name": "Gemeindeteich Parbasdorf",
+  "bezirk": "Gänserndorf",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "schleie",
+   "hecht",
+   "zander",
+   "wels"
+  ],
+  "preise": [
+   {
+    "art": "Jahreslizenz",
+    "euro": 440
+   }
+  ],
+  "kartenverkauf": "SPOFI Sportfischerverein, Lizenzanmeldung über spofi.at",
+  "bewirtschafter": "SPOFI",
+  "abschnitt": "",
+  "hinweis": "Laut Verein nur Jahreslizenzen (ermäßigt für Jugendliche und Studierende), keine Tageskarten. Fangzeit ganzjährig, Nachtfischen erlaubt.",
+  "beschreibung": "Rund 3,5 ha großer Teich in Parbasdorf, vom Verein SPOFI mit Jahreslizenzen befischt.",
+  "url": "https://www.spofi.at/gemeindeteich-parbasdorf.html",
+  "quelle": "spofi.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Teichrevier im Gemeindegebiet von Parbasdorf bei Raasdorf"
+ },
+ {
+  "osm_id": "w129357592",
+  "name": "Elexenbach",
+  "bezirk": "Gmünd",
+  "status": "geprueft",
+  "fischarten": [
+   "regenbogenforelle"
+  ],
+  "preise": [],
+  "kartenverkauf": "Marktgemeindeamt Hoheneich, Marktplatz 91, während der Amtsstunden",
+  "bewirtschafter": "Marktgemeinde Hoheneich",
+  "abschnitt": "Gemeindebereich Hoheneich (Nondorf)",
+  "hinweis": "Angaben aus einer Gemeindemeldung von 2022, seither nicht bestätigt; keine aktuellen Preise belegt. Vor dem Besuch beim Gemeindeamt nachfragen.",
+  "beschreibung": "Bach bei Nondorf, den die Marktgemeinde Hoheneich mit Forellen besetzt; Tageskarten gibt es beim Gemeindeamt.",
+  "url": "http://www.hoheneich.at/Elexenbach_wieder_frisch_mit_Forellen_besetzt",
+  "quelle": "hoheneich.at",
+  "stand": "2022",
+  "beleg_ort": "Marktgemeinde Hoheneich: Besatz im Elexenbach im Bereich Nondorf"
+ }
+]

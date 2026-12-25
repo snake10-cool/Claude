@@ -1,0 +1,35 @@
+[
+ {
+  "osm_id": "w27711728",
+  "name": "Leonharder See",
+  "bezirk": "Villach",
+  "status": "geprueft",
+  "fischarten": [
+   "hecht",
+   "karpfen"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte Gast",
+    "euro": 28
+   },
+   {
+    "art": "Wochenkarte Gast",
+    "euro": 130
+   },
+   {
+    "art": "Jahreskarte",
+    "euro": 270
+   }
+  ],
+  "kartenverkauf": "Vereinsbüro Äsche, Reitschulgasse 7, Villach; Falle Fischertreff Villach; Angelsport Freithofer, Feldkirchen; Camping Seehof, Treffnerstraße 100, Villach",
+  "bewirtschafter": "Villacher Fischereiverein Äsche",
+  "abschnitt": "",
+  "hinweis": "Preise 2026, gemeinsam für St. Leonharder See und Vassacher See; dazu Landesfischereischein (8 € je Woche). Jahreslizenz nur mit Kärntner Fischereischein. Die italienische Vereinsseite nennt zusätzlich 'pesce gatto' (Art nicht eindeutig, daher nicht eingetragen).",
+  "beschreibung": "Kleiner See im Stadtgebiet von Villach, vom Fischereiverein Äsche mit Gastkarten bewirtschaftet.",
+  "url": "https://aesche.at/wp/wissenswertes/",
+  "quelle": "aesche.at",
+  "stand": "2026",
+  "beleg_ort": "Verein führt St. Leonharder See als Gewässer im Stadtgebiet Villach (https://aesche.at/wp/wissenswertes/stadtgewasser/); Fischarten: https://aesche.at/wp/it/licenze-e-prezzi/la-storia-dell-associazione/"
+ }
+]
