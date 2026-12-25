@@ -1,0 +1,23 @@
+[
+ {
+  "osm_id": "w88604654",
+  "name": "Ökoteich",
+  "bezirk": "Zell am See",
+  "status": "geprueft",
+  "fischarten": [
+   "hecht",
+   "flussbarsch",
+   "karpfen"
+  ],
+  "preise": [],
+  "kartenverkauf": "Fischershop im Hotel Bräurup, Mittersill",
+  "bewirtschafter": "Hotel Bräurup, Mittersill",
+  "abschnitt": "",
+  "hinweis": "Gehört als Einheit zum Hollersbacher Badesee. Die Seite nennt keine Preise. Zusätzlich Salzburger Fischerkarte bzw. Gastfischerkarte nötig; Barsche sind ganzjährig geschont.",
+  "beschreibung": "Flaches, gut zugängliches Gewässer beim Badesee in Hollersbach, befischbar mit Fliege, Spinnrute oder beim Ansitzen.",
+  "url": "https://www.fischwasser.com/hollersbacher-badesee-gewaesserinfo-fuer-angler/",
+  "quelle": "fischwasser.com",
+  "stand": "2026",
+  "beleg_ort": "Seite: Hollersbacher Badesee mit Ökoteich in Hollersbach im Pinzgau, Karten im Hotel Bräurup in Mittersill"
+ }
+]

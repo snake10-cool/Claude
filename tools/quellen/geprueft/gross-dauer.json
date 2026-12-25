@@ -1,0 +1,241 @@
+[
+ {
+  "osm_id": "w145617987",
+  "name": "Horlachbach",
+  "bezirk": "Imst",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "regenbogenforelle"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 45
+   },
+   {
+    "art": "Landes-Fischereiabgabe (zusätzlich)",
+    "euro": 25
+   }
+  ],
+  "kartenverkauf": "Naturhotel Falknerhof, Ennebach 76, 6441 Niederthai",
+  "bewirtschafter": "Fischereirevier des Naturhotels Falknerhof, Niederthai",
+  "abschnitt": "Gebirgsbach bei Niederthai (15 km laut Hotel)",
+  "hinweis": "Besatz laut Hotel: Bachforelle, Saiblinge (Art für den Bach nicht genannt), im Unterlauf auch Regenbogenforelle. Fliegenfischen mit Schonhaken, catch & release, ein Fisch pro Aufenthalt darf zubereitet werden. Ob Karten auch ohne Nächtigung erhältlich sind, ist nicht angegeben.",
+  "beschreibung": "Klarer Gebirgsbach, der durch Niederthai im Ötztal fließt und vom Fliegenfischer befischt wird.",
+  "url": "https://www.falknerhof.com/natur-bergerlebnis/fliegenfischen/",
+  "quelle": "falknerhof.com",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Seite: Der Horlachbach fließt durch Niederthai im Ötztal (Gemeinde Umhausen)."
+ },
+ {
+  "osm_id": "w66289991",
+  "name": "Tauernkarsee",
+  "bezirk": "St. Johann im Pongau",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "bachsaibling",
+   "aesche",
+   "seeforelle"
+  ],
+  "preise": [],
+  "kartenverkauf": "Hotel zur Post (Familie Kohlmayr), Untertauern, nur für Hausgäste",
+  "bewirtschafter": "Hotel zur Post Kohlmayr, Untertauern",
+  "abschnitt": "",
+  "hinweis": "Fischerkarten ausschließlich für Hausgäste, Teil der Fischerpauschalen; kein öffentlicher Einzelpreis für diesen See gefunden. Nur Fliegenfischen mit Schonhaken.",
+  "beschreibung": "Rund 3 ha großer Bergsee auf 1.685 m auf der privaten Alm des Hotels, mit Ruderbooten für Gäste.",
+  "url": "https://www.kohlmayr.com/de/fliegenfischen/besatz.php",
+  "quelle": "kohlmayr.com",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Hotelseite gewaesser.php: Tauernkarsee, 1.685 m, rund 8,5 km vom Hotel in Untertauern; Fischarten laut besatz.php."
+ },
+ {
+  "osm_id": "r21189697",
+  "name": "Soboth Stausee",
+  "bezirk": "Wolfsberg",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "seeforelle",
+   "regenbogenforelle",
+   "bachsaibling"
+  ],
+  "preise": [],
+  "kartenverkauf": "Stift St. Paul (Forstverwaltung), Hauptstraße 1, 9470 St. Paul im Lavanttal",
+  "bewirtschafter": "Stift St. Paul im Lavanttal gemeinsam mit weiteren Eigentümern",
+  "abschnitt": "",
+  "hinweis": "Fischarten laut einer undatierten Anglerseite; die Stift-Seite (stift-stpaul.at/site/wirtschaft/wasser) führt den Koralpenstausee Soboth als Fischereigebiet. Laut Anglerseite nur begrenzt Saisonkarten und Fischerkarten für Kärnten und Steiermark nötig. Kein aktueller Preis gefunden.",
+  "beschreibung": "Hoch gelegener Stausee auf der Koralpe an der Grenze zwischen Kärnten und der Steiermark.",
+  "url": "http://www.kaernten.anglerinfo.at/html/body_wo_soboth_stausee_stift_st._pa.html",
+  "quelle": "anglerinfo.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Seite: Stausee Koralpe (Soboth Stausee), Bezirk Wolfsberg, Grenze Kärnten/Steiermark."
+ },
+ {
+  "osm_id": "w30253677",
+  "name": "Sankt Urbaner See",
+  "bezirk": "Feldkirchen",
+  "status": "offen",
+  "fischarten": [
+   "karpfen",
+   "schleie",
+   "rotfeder",
+   "karausche",
+   "flussbarsch",
+   "hecht",
+   "wels",
+   "zander"
+  ],
+  "preise": [],
+  "kartenverkauf": "Laut undatierter Anglerseite Gemeindeamt St. Urban bzw. Spar-Markt",
+  "bewirtschafter": "Fischereiverein St. Urban",
+  "abschnitt": "",
+  "hinweis": "Nur alte bzw. undatierte Quellen für Arten und Kartenausgabe; aktuelle Bestätigung fehlt.",
+  "beschreibung": "Kleiner aufgestauter Badesee am Ortsrand von St. Urban.",
+  "url": "http://www.kaernten.anglerinfo.at/html/body_fe_urbansee.html",
+  "quelle": "anglerinfo.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Seite: St. Urban, Bezirk Feldkirchen."
+ },
+ {
+  "osm_id": "w30653937",
+  "name": "Untersulzbach",
+  "bezirk": "Zell am See",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "bachsaibling"
+  ],
+  "preise": [
+   {
+    "art": "Hotelgast-Tageskarte Revier (ohne Umlage)",
+    "euro": 45
+   }
+  ],
+  "kartenverkauf": "Fischereigeschäft im Hotel Bräurup, Kirchgasse 9, 5730 Mittersill",
+  "bewirtschafter": "Hotel Bräurup",
+  "abschnitt": "Untersulzbachtal",
+  "hinweis": "Nur Fliegenfischen, begrenzte Entnahme, Mai bis September. Der Preis ist die Hotelgast-Revierkarte ohne Umlage (Quelle braurup.at). Zusätzlich Salzburger Fischerkarte bzw. Gastfischerkarte nötig.",
+  "beschreibung": "Schnell fließender Gebirgsbach mit wenig Wurfraum, Teil des Bräurup-Reviers.",
+  "url": "https://www.fischwasser.com/untersulzbach-gewaesserinfo-fuer-angler/",
+  "quelle": "fischwasser.com",
+  "stand": "2026",
+  "beleg_ort": "Fischwasser-Seite: Untersulzbachtal bei Neukirchen am Großvenediger."
+ },
+ {
+  "osm_id": "w1015892227",
+  "name": "Amerbach",
+  "bezirk": "Zell am See",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle"
+  ],
+  "preise": [
+   {
+    "art": "Hotelgast-Tageskarte Revier (ohne Umlage)",
+    "euro": 45
+   }
+  ],
+  "kartenverkauf": "Fischereigeschäft im Hotel Bräurup, Kirchgasse 9, 5730 Mittersill",
+  "bewirtschafter": "Hotel Bräurup",
+  "abschnitt": "Ammertal bei Mittersill",
+  "hinweis": "Nur Fliegenfischen ohne Entnahme, Mai bis September. Der Preis ist die Hotelgast-Revierkarte ohne Umlage (Quelle braurup.at). Zusätzlich Salzburger Fischerkarte bzw. Gastfischerkarte nötig.",
+  "beschreibung": "Klarer Gebirgsbach im Ammertal bei Mittersill mit kleinen bis mittleren Gumpen.",
+  "url": "https://www.fischwasser.com/amerbach-gewaesserinfo-fuer-angler/",
+  "quelle": "fischwasser.com",
+  "stand": "2026",
+  "beleg_ort": "Fischwasser-Seite: Ammertal bei Mittersill."
+ },
+ {
+  "osm_id": "w319174692",
+  "name": "Blausee",
+  "bezirk": "Zell am See",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 29
+   },
+   {
+    "art": "Jugendtageskarte bis 15 Jahre",
+    "euro": 26
+   }
+  ],
+  "kartenverkauf": "Fischereigeschäft im Hotel Bräurup, Kirchgasse 9, 5730 Mittersill",
+  "bewirtschafter": "Hotel Bräurup",
+  "abschnitt": "",
+  "hinweis": "Nur Fliegenfischen, ein Fisch Entnahme, Watverbot Oktober bis Mai. Preise aus der Bräurup-Liste (braurup.at). Zusätzlich Salzburger Fischerkarte bzw. Gastfischerkarte nötig.",
+  "beschreibung": "Kleiner, sehr klarer Bergsee am Eingang des Obersulzbachtals.",
+  "url": "https://www.fischwasser.com/blausee-gewaesserinfo-fuer-angler/",
+  "quelle": "fischwasser.com",
+  "stand": "2026",
+  "beleg_ort": "Fischwasser-Seite: Neukirchen am Großvenediger, Obersulzbachtal."
+ },
+ {
+  "osm_id": "w39244959",
+  "name": "Habach",
+  "bezirk": "Zell am See",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "bachsaibling"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 28
+   },
+   {
+    "art": "Jugendtageskarte bis 15 Jahre",
+    "euro": 24
+   }
+  ],
+  "kartenverkauf": "Fischereigeschäft Hotel Bräurup, Kirchgasse 9, Mittersill",
+  "bewirtschafter": "Hotel Bräurup",
+  "abschnitt": "Habachtal",
+  "hinweis": "Fliegen- und Spinnfischen, höchstens drei Fische pro Tag. Preise aus der Bräurup-Preisliste 2026 (zillertalarena.com). Zusätzlich Salzburger Fischerkarte bzw. Gastfischerkarte nötig.",
+  "beschreibung": "Stark strömender Gebirgsbach im Habachtal mit mittleren bis großen Gumpen.",
+  "url": "https://www.fischwasser.com/habach-gewaesserinfo-fuer-angler/",
+  "quelle": "fischwasser.com",
+  "stand": "2026",
+  "beleg_ort": "Fischwasser-Seite: Habachtal bei Bramberg am Wildkogel."
+ },
+ {
+  "osm_id": "w189506171",
+  "name": "Gerlosbach",
+  "bezirk": "Schwaz",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "regenbogenforelle",
+   "bachsaibling"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 45
+   },
+   {
+    "art": "6-Tage-Karte",
+    "euro": 210
+   },
+   {
+    "art": "Tiroler Gastkarte",
+    "euro": 25
+   }
+  ],
+  "kartenverkauf": "Rezeption Wohlfühlhotel Platzer, Gerlos 198",
+  "bewirtschafter": "Wohlfühlhotel Platzer",
+  "abschnitt": "Gerlosbach in Gerlos",
+  "hinweis": "Nur für Hotelgäste des Wohlfühlhotels Platzer, Fliegenfischen ohne Entnahme, Juni bis Ende September. Preise ohne Jahresangabe laut hotelplatzer.at.",
+  "beschreibung": "Klarer Gebirgsbach bei Gerlos, der mit seinen Seitenbächen befischt wird.",
+  "url": "https://www.fischwasser.com/gerlos-gewaesserinfo-fuer-angler/",
+  "quelle": "fischwasser.com",
+  "stand": "2026",
+  "beleg_ort": "Fischwasser-Seite: Zillertal, Gerlos."
+ }
+]

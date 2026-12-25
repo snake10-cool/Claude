@@ -1,0 +1,22 @@
+[
+ {"osm_id":"w30154281","name":"Sipbach","bezirk":"Linz-Land","status":"geprueft",
+  "fischarten":["bachforelle","regenbogenforelle"],
+  "preise":[{"art":"Tageskarte","euro":25}],
+  "kartenverkauf":"Kartenausgabe des FC Petrijünger Alkoven (Vereinsbüro Teichstraße 4, 4072 Alkoven) und Partnerstellen laut petrijuenger.at",
+  "bewirtschafter":"FC Petrijünger Alkoven",
+  "abschnitt":"Allhaming: von der Tankstelle Fazeni bis zur Zweirädermühlenbrücke, rund 1 km",
+  "hinweis":"Saison 16. März bis 31. Oktober. Eine Spinnrute, höchstens 4 Fische; höchstens zwei Karten pro Tag. Preis für 2027.",
+  "beschreibung":"Naturbelassener kleiner Bachabschnitt bei Allhaming mit Forellen. Watstiefel sind sinnvoll.",
+  "url":"https://www.petrijuenger.at/gewaesser/sipbach/","quelle":"petrijuenger.at","stand":"2027",
+  "beleg_ort":"Seite und Tageskarten-PDF nennen den Abschnitt in Allhaming (KG Allhaming), Bezirk Linz-Land"},
+ {"osm_id":"w216984792","name":"Unterwasserkanal","bezirk":"Amstetten","status":"geprueft",
+  "fischarten":["aesche","bachforelle","regenbogenforelle","huchen"],
+  "preise":[],
+  "kartenverkauf":"Wertgarner 1820 (Enns), Ennser Tierecke (Enns), Angelsport Loibl (Ernsthofen)",
+  "bewirtschafter":"Fischereiverein Enns",
+  "abschnitt":"Unterwasserkanal des Kraftwerks St. Pantaleon bei Pyburg: von 100 m oberhalb der ersten Brücke bis zur Donaumündung",
+  "hinweis":"Es gibt Tageskarten in begrenzter Zahl. Kein aktueller Preis übernommen: die Preisliste des Vereins gilt laut Überschrift ab 2024.",
+  "beschreibung":"Ennskanal unterhalb des Kraftwerks St. Pantaleon, vom Verein als landschaftlich reizvolles Fischwasser beschrieben.",
+  "url":"https://www.fvenns.at/gewaesser/ennskanal/","quelle":"fvenns.at","stand":"abgerufen 12/2026",
+  "beleg_ort":"Grenzbeschreibung nennt den Unterwasserkanal des KW St. Pantaleon in Ennsdorf/Pyburg, Bezirk Amstetten, NÖ"}
+]

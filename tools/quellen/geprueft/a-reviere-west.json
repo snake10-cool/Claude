@@ -38,9 +38,9 @@
   "bezirk": "Zell am See",
   "status": "geprueft",
   "fischarten": [
+   "hecht",
    "flussbarsch",
-   "rapfen",
-   "hausen"
+   "karpfen"
   ],
   "preise": [
    {
@@ -59,9 +59,9 @@
   "kartenverkauf": "Fischereigeschäft im Hotel Restaurant Bräurup, Kirchgasse 9, 5730 Mittersill",
   "bewirtschafter": "Hotel Bräurup, Mittersill",
   "abschnitt": "",
-  "hinweis": "Mit 1 Rute, 2 Stück Entnahme pro Tag, Saison 1. April bis ca. 5. November; zuzüglich Gast- oder Jahresfischerkarte. Die Liste nennt nur die ganzjährig geschonten Arten (auch Schwarzbarsch und Krebse); Artenangabe daher unvollständig.",
+  "hinweis": "Arten laut fischwasser.com.",
   "beschreibung": "Badesee in Hollersbach, an dem auch mit Tageskarte gefischt werden darf.",
-  "url": "https://www.zillertalarena.com/fileadmin/userdaten/docs/04-wald-koenigsleiten/Preisliste-Fischen.pdf",
+  "url": "https://www.fischwasser.com/hollersbacher-badesee-gewaesserinfo-fuer-angler/",
   "quelle": "Preisliste Bräurup 2026",
   "stand": "2026",
   "beleg_ort": "Preisliste nennt Badesee Hollersbach"
