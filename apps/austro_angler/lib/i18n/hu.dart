@@ -363,6 +363,7 @@ const huTexte = <String, String>{
   'Konto löschen?': 'Törlöd a fiókot?',
   'Konto und alle Daten löschen': 'Fiók és minden adat törlése',
   'Koppe (Groppe)': 'Botos kölönte',
+  '7 Tage gratis, dann {}': '7 nap ingyen, utána {}',
   'Käufe wiederherstellen': 'Vásárlások visszaállítása',
   'Köder': 'Csali',
   'Köder zum Start': 'Csalik kezdéshez',

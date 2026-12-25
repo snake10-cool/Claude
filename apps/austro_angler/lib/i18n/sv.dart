@@ -356,6 +356,7 @@ const svTexte = <String, String>{
   'Konto löschen?': 'Radera konto?',
   'Konto und alle Daten löschen': 'Radera konto och alla data',
   'Koppe (Groppe)': 'Stensimpa',
+  '7 Tage gratis, dann {}': '7 dagar gratis, sedan {}',
   'Käufe wiederherstellen': 'Återställ köp',
   'Köder': 'Bete',
   'Köder zum Start': 'Bete till start',

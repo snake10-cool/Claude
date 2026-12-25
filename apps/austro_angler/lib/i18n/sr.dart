@@ -362,6 +362,7 @@ const srTexte = <String, String>{
   'Konto löschen?': 'Obrisati nalog?',
   'Konto und alle Daten löschen': 'Obriši nalog i sve podatke',
   'Koppe (Groppe)': 'Peš (glavoč)',
+  '7 Tage gratis, dann {}': '7 dana besplatno, zatim {}',
   'Käufe wiederherstellen': 'Vrati kupovine',
   'Köder': 'Mamac',
   'Köder zum Start': 'Mamac za početak',

@@ -364,6 +364,7 @@ const ukTexte = <String, String>{
   'Konto löschen?': 'Видалити акаунт?',
   'Konto und alle Daten löschen': 'Видалити акаунт і всі дані',
   'Koppe (Groppe)': 'Підкам’яник',
+  '7 Tage gratis, dann {}': '7 днів безкоштовно, далі {}',
   'Käufe wiederherstellen': 'Відновити покупки',
   'Köder': 'Наживка',
   'Köder zum Start': 'Наживка для старту',

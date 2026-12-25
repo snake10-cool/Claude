@@ -175,7 +175,9 @@ class _PremiumScreenState extends State<PremiumScreen> {
                       padding: const EdgeInsets.symmetric(vertical: 10),
                       child: Text(
                         '${p.id == aboJahr ? 'Jahres-Abo' : 'Monats-Abo'}: '
-                        '${p.price}',
+                        '${hatGratisTest(p) ? trx('7 Tage gratis, dann {}', [
+                                aboPreis(p)
+                              ]) : aboPreis(p)}',
                       ),
                     ),
                   ),

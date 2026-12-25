@@ -359,6 +359,7 @@ const roTexte = <String, String>{
   'Konto löschen?': 'Ștergi contul?',
   'Konto und alle Daten löschen': 'Șterge contul și toate datele',
   'Koppe (Groppe)': 'Zglăvoacă',
+  '7 Tage gratis, dann {}': '7 zile gratuit, apoi {}',
   'Käufe wiederherstellen': 'Restaurează achizițiile',
   'Köder': 'Momeală',
   'Köder zum Start': 'Momeli pentru început',

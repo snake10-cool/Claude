@@ -359,6 +359,7 @@ const itTexte = <String, String>{
   'Konto löschen?': 'Eliminare l\'account?',
   'Konto und alle Daten löschen': 'Elimina account e tutti i dati',
   'Koppe (Groppe)': 'Scazzone',
+  '7 Tage gratis, dann {}': '7 giorni gratis, poi {}',
   'Käufe wiederherstellen': 'Ripristina acquisti',
   'Köder': 'Esche',
   'Köder zum Start': 'Esche per iniziare',

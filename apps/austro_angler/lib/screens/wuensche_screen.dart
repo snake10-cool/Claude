@@ -643,7 +643,7 @@ class _SteuerungState extends State<_Steuerung> {
                 final z = premiumAbzeichen.zahlen();
                 double? preis(String id) {
                   for (final p in aboDienst.produkte) {
-                    if (p.id == id) return p.rawPrice;
+                    if (p.id == id) return aboPreisRoh(p);
                   }
                   return null;
                 }

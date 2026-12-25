@@ -4,6 +4,8 @@ import 'dart:async';
 
 import 'package:flutter/foundation.dart';
 import 'package:in_app_purchase/in_app_purchase.dart';
+import 'package:in_app_purchase_android/billing_client_wrappers.dart';
+import 'package:in_app_purchase_android/in_app_purchase_android.dart';
 
 /// Ab Version 1.0 braucht man für ⭐-Funktionen Premium (Abo oder Gewinn).
 /// `false` würde alles für alle frei machen.
@@ -13,6 +15,37 @@ const premiumPflicht = true;
 const aboMonat = 'premium_monat';
 const aboJahr = 'premium_jahr';
 const _produktIds = {aboMonat, aboJahr};
+
+/// Preisstufen eines Angebots (nur Google Play), z. B. erst gratis, dann voll.
+List<PricingPhaseWrapper> _stufen(ProductDetails p) {
+  if (p is! GooglePlayProductDetails) return const [];
+  final i = p.subscriptionIndex;
+  if (i == null) return const [];
+  return p.productDetails.subscriptionOfferDetails![i].pricingPhases;
+}
+
+bool hatGratisTest(ProductDetails p) =>
+    _stufen(p).any((s) => s.priceAmountMicros == 0);
+
+/// Der laufende Preis (letzte Stufe), nicht der Gratis-Zeitraum.
+String aboPreis(ProductDetails p) =>
+    _stufen(p).lastOrNull?.formattedPrice ?? p.price;
+
+double aboPreisRoh(ProductDetails p) {
+  final s = _stufen(p).lastOrNull;
+  return s == null ? p.rawPrice : s.priceAmountMicros / 1000000;
+}
+
+/// Google liefert je Angebot einen Eintrag. Hier bleibt je Abo einer: mit
+/// Gratis-Test, wenn man ihn noch bekommt. Günstigstes zuerst.
+List<ProductDetails> jeAboEines(List<ProductDetails> alle) {
+  final je = <String, ProductDetails>{};
+  for (final p in alle) {
+    if (je[p.id] == null || hatGratisTest(p)) je[p.id] = p;
+  }
+  return je.values.toList()
+    ..sort((a, b) => aboPreisRoh(a).compareTo(aboPreisRoh(b)));
+}
 
 /// Google-Play-Abo. Der Kauf wird lokal gemerkt; beim Start stellt Google
 /// Play aktive Abos wieder her.
@@ -43,8 +76,7 @@ class AboDienst extends ChangeNotifier {
         notifyListeners();
       });
       final antwort = await _iap.queryProductDetails(_produktIds);
-      produkte = antwort.productDetails
-        ..sort((a, b) => a.rawPrice.compareTo(b.rawPrice));
+      produkte = jeAboEines(antwort.productDetails);
       await _iap.restorePurchases();
     } catch (e) {
       fehler = '$e';

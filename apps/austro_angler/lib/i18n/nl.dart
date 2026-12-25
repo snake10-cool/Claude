@@ -354,6 +354,7 @@ const nlTexte = <String, String>{
   'Konto löschen?': 'Account verwijderen?',
   'Konto und alle Daten löschen': 'Account en alle gegevens verwijderen',
   'Koppe (Groppe)': 'Rivierdonderpad',
+  '7 Tage gratis, dann {}': '7 dagen gratis, daarna {}',
   'Käufe wiederherstellen': 'Aankopen herstellen',
   'Köder': 'Aas',
   'Köder zum Start': 'Aas om te beginnen',

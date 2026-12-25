@@ -360,6 +360,7 @@ const plTexte = <String, String>{
   'Konto löschen?': 'Usunąć konto?',
   'Konto und alle Daten löschen': 'Usuń konto i wszystkie dane',
   'Koppe (Groppe)': 'Głowacz białopłetwy',
+  '7 Tage gratis, dann {}': '7 dni za darmo, potem {}',
   'Käufe wiederherstellen': 'Przywróć zakupy',
   'Köder': 'Przynęta',
   'Köder zum Start': 'Przynęty na początek',

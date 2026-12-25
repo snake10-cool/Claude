@@ -362,6 +362,7 @@ const skTexte = <String, String>{
   'Konto löschen?': 'Vymazať účet?',
   'Konto und alle Daten löschen': 'Vymazať účet a všetky údaje',
   'Koppe (Groppe)': 'Hlaváč bieloplutvý',
+  '7 Tage gratis, dann {}': '7 dní zadarmo, potom {}',
   'Käufe wiederherstellen': 'Obnoviť nákupy',
   'Köder': 'Nástraha',
   'Köder zum Start': 'Nástrahy na začiatok',
