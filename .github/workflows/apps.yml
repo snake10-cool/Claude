@@ -96,12 +96,25 @@ jobs:
           flutter test
           flutter build apk --release
 
+      # Der Ticketmaster-Schlüssel ist freiwillig. Ohne das Secret kann man
+      # ihn in der App eintragen.
+      - name: Raus in Österreich prüfen und bauen
+        working-directory: apps/raus_in_oesterreich
+        env:
+          TICKETMASTER_KEY: ${{ secrets.TICKETMASTER_KEY }}
+        run: |
+          flutter pub get
+          flutter analyze
+          flutter test
+          flutter build apk --release --dart-define=TICKETMASTER_KEY="$TICKETMASTER_KEY"
+
       - name: APKs einsammeln
         run: |
           mkdir -p ausgabe
           cp apps/twelveup/build/app/outputs/flutter-apk/app-release.apk ausgabe/TwelveUp.apk
           cp apps/austro_angler/build/app/outputs/flutter-apk/app-release.apk ausgabe/AustroAngler.apk
           cp apps/lernapp/build/app/outputs/flutter-apk/app-release.apk ausgabe/Lernfuchs.apk
+          cp apps/raus_in_oesterreich/build/app/outputs/flutter-apk/app-release.apk ausgabe/RausInOesterreich.apk
 
       - uses: actions/upload-artifact@v4
         with:
