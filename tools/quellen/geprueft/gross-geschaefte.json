@@ -114,5 +114,37 @@
   "quelle": "hurch.eu",
   "stand": "abgerufen 12/2026",
   "beleg_ort": "Der Bach mündet laut Seite unterhalb von Bad Ischl in die Traun."
+ },
+ {
+  "osm_id": "w12151467",
+  "name": "Rinketeich",
+  "bezirk": "Mödling",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "schleie",
+   "hecht",
+   "zander",
+   "wels"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte Gäste",
+    "euro": 30
+   },
+   {
+    "art": "Tageskarte Mitglieder",
+    "euro": 15
+   }
+  ],
+  "kartenverkauf": "Cafe Alex, Dr.-Karl-Renner-Straße 1, Guntramsdorf; Umreich's Angelerfachmarkt (nur Tageskarten); Kuvert-Einwurf beim Vereinscontainer am Rinketeich",
+  "bewirtschafter": "Sportfischerverein Ocean",
+  "abschnitt": "",
+  "hinweis": "NÖ-Fischerkarte erforderlich. Laut Verein gibt es auch Forellen (Art nicht näher genannt).",
+  "beschreibung": "Vereinsteich in Guntramsdorf südlich von Wien neben dem Ozean-Teich.",
+  "url": "https://www.sfv-ocean.at/leere-seite",
+  "quelle": "sfv-ocean.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Seite nennt das Fischwasser Rinke in 2354 Guntramsdorf an der B 17; Preise unter /kopie-tageskarten."
  }
 ]
