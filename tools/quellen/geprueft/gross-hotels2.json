@@ -1,0 +1,102 @@
+[
+ {
+  "osm_id": "w738170825",
+  "name": "Schwarzbach",
+  "bezirk": "Deutschlandsberg",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "bachsaibling",
+   "regenbogenforelle"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 25
+   }
+  ],
+  "kartenverkauf": "Alpengasthof Strutz, 8551 Wies (vormittags, bar)",
+  "bewirtschafter": "Alpengasthof Strutz",
+  "abschnitt": "Teil des rund 22 km langen Bachsystems am Fuß der Koralpe",
+  "hinweis": "Fischarten laut Quelle für das gesamte Bachsystem. Saison 15. März bis 15. September, Fischerkarte mitbringen, bis zu 3 Forellen.",
+  "beschreibung": "Bach am Fuß der Koralpe, der zum Fischwasser des Alpengasthofs Strutz gehört; eine Tageskarte gilt für alle zugehörigen Bäche.",
+  "url": "https://alpengasthof-strutz.at/content/62/42/fischen",
+  "quelle": "alpengasthof-strutz.at",
+  "stand": "2026",
+  "beleg_ort": "Sulmtal, Koralpe, Wies."
+ },
+ {
+  "osm_id": "w556532168",
+  "name": "Meßnitzbach",
+  "bezirk": "Deutschlandsberg",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "bachsaibling",
+   "regenbogenforelle"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 25
+   }
+  ],
+  "kartenverkauf": "Alpengasthof Strutz, 8551 Wies (vormittags, bar)",
+  "bewirtschafter": "Alpengasthof Strutz",
+  "abschnitt": "Teil des rund 22 km langen Bachsystems am Fuß der Koralpe",
+  "hinweis": "Fischarten laut Quelle für das gesamte Bachsystem. Saison 15. März bis 15. September, Fischerkarte mitbringen, bis zu 3 Forellen.",
+  "beschreibung": "Bach am Fuß der Koralpe, der zum Fischwasser des Alpengasthofs Strutz gehört; eine Tageskarte gilt für alle zugehörigen Bäche.",
+  "url": "https://alpengasthof-strutz.at/content/62/42/fischen",
+  "quelle": "alpengasthof-strutz.at",
+  "stand": "2026",
+  "beleg_ort": "Sulmtal, Koralpe, Wies."
+ },
+ {
+  "osm_id": "w856884199",
+  "name": "Fürpaßbach",
+  "bezirk": "Deutschlandsberg",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "bachsaibling",
+   "regenbogenforelle"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 25
+   }
+  ],
+  "kartenverkauf": "Alpengasthof Strutz, 8551 Wies (vormittags, bar)",
+  "bewirtschafter": "Alpengasthof Strutz",
+  "abschnitt": "Teil des rund 22 km langen Bachsystems am Fuß der Koralpe",
+  "hinweis": "Fischarten laut Quelle für das gesamte Bachsystem. Saison 15. März bis 15. September, Fischerkarte mitbringen, bis zu 3 Forellen. Die Quelle schreibt „Fürbassbach“.",
+  "beschreibung": "Bach am Fuß der Koralpe, der zum Fischwasser des Alpengasthofs Strutz gehört; eine Tageskarte gilt für alle zugehörigen Bäche.",
+  "url": "https://alpengasthof-strutz.at/content/62/42/fischen",
+  "quelle": "alpengasthof-strutz.at",
+  "stand": "2026",
+  "beleg_ort": "Sulmtal, Koralpe, Wies."
+ },
+ {
+  "osm_id": "w189063189",
+  "name": "Stiegerteich",
+  "bezirk": "Liezen",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 30
+   }
+  ],
+  "kartenverkauf": "Jausenstation Stieger, Bad Mitterndorf",
+  "bewirtschafter": "Jausenstation Stieger",
+  "abschnitt": "",
+  "hinweis": "Die Quelle nennt nur „heimische Saiblinge“; ob Bach- oder Seesaibling, ist nicht belegt. Tageskarte laut Suchtreffer inklusive 3 Fische.",
+  "beschreibung": "Quellwasserteich bei der Jausenstation Stieger.",
+  "url": "https://www.steiermark.com/de/Ausseerland-Salzkammergut/Urlaub-planen/Ausflugsziele/Fischen-am-Stiegerteich_isd_4165948",
+  "quelle": "steiermark.com",
+  "stand": "2026",
+  "beleg_ort": "Mühlreith, 8984 Bad Mitterndorf."
+ }
+]
