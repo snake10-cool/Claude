@@ -1,0 +1,73 @@
+[
+ {
+  "osm_id": "w154958467",
+  "name": "Weidachsee",
+  "bezirk": "Innsbruck-Land",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "regenbogenforelle",
+   "bachsaibling"
+  ],
+  "preise": [
+   {
+    "art": "Eintritt inkl. 2 kg Fang",
+    "euro": 27
+   },
+   {
+    "art": "Eintritt ab 15 Uhr inkl. 1 kg Fang (nicht Sa, So, Feiertag)",
+    "euro": 13.5
+   }
+  ],
+  "kartenverkauf": "Leutascher Fischerei am Weidachsee, Leutasch",
+  "bewirtschafter": "Leutascher Fischerei",
+  "abschnitt": "",
+  "hinweis": "Saison laut Betreiber 1. April bis 1. November, Di bis So. Mehrfang wird pro kg verrechnet. Fischarten laut seefeld.com.",
+  "beschreibung": "Angelsee der Leutascher Fischerei mit Forellen und Bachsaiblingen.",
+  "url": "https://www.gebirgsforelle.at/oeffnungszeiten.html",
+  "quelle": "gebirgsforelle.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Betreiber am Weidachsee in Leutasch; Arten: https://www.seefeld.com/en/blog/20-times-cool-water-around-seefeld.html (Weidachsee)"
+ },
+ {
+  "osm_id": "w65648303",
+  "name": "Rauriser Ache",
+  "bezirk": "Zell am See",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "regenbogenforelle"
+  ],
+  "preise": [],
+  "kartenverkauf": "Intersport Pirchner, Marktstraße 51, Rauris",
+  "bewirtschafter": "Ritter von Arlt'sche Fischerei",
+  "abschnitt": "",
+  "hinweis": "Die Artenangabe (nationalpark.at) gilt für Rauriser, Hüttwinkl- und Seidlwinklache gemeinsam, dort auch Saiblinge ohne genaue Art. Keine öffentlichen Preise gefunden.",
+  "beschreibung": "Gebirgsfluss durch das Raurisertal mit Bach- und Regenbogenforellen.",
+  "url": "https://rauriserache.at/",
+  "quelle": "rauriserache.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "rauriserache.at: Gastkarten für Rauris nur bei Intersport Pirchner; Arten: https://www.nationalpark.at/en/holiday/summer/sport-action/fishing (Raurisertal)"
+ },
+ {
+  "osm_id": "w3868927",
+  "name": "Grabensee",
+  "bezirk": "Salzburg-Umgebung",
+  "status": "offen",
+  "fischarten": [
+   "karpfen",
+   "schleie"
+  ],
+  "preise": [],
+  "kartenverkauf": "Bartlbauer-Hof, Edt 8, Perwang am Grabensee (Saison-, Monats- und Zweiwochenkarten, ab Ende April)",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Uferfischen 1. Mai bis 31. Oktober. Fischarten laut einem Reiseportal (alpenjoy.de), vermutlich nicht vollständig. Keine öffentlichen Preise gefunden.",
+  "beschreibung": "Ruhiger, naturbelassener See im Salzburger Seenland, bekannt für Karpfen und Schleien.",
+  "url": "https://fischen.fischereiverband.at/node/161",
+  "quelle": "fischen.fischereiverband.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Grabensee, Flachgau, Ausgabe in Perwang; Arten: https://www.alpenjoy.de/urlaubsziel/oesterreich/salzburgerland/salzburger-seenland/",
+  "offen_weil": "Fischarten nur von einem Reiseportal"
+ }
+]
