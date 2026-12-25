@@ -68,7 +68,7 @@ mindestens 200 €/Monat bringen).
 
 - **Keine Sachpreise** vorerst: keine Adress-Eingabe, Sponsorpreise nur
   digital (z. B. Rabattcode).
-- **Premium** 2,99 €/Monat oder 19,99 €/Jahr (Preise kommen aus Google
+- **Premium** 3,49 €/Monat oder 23,99 €/Jahr (Preise kommen aus Google
   Play). Premium schaltet frei: Darf-ich-Check, Statistik/PDF, unbegrenzt
   Fotos. Gratis: 10 Fänge mit Foto pro Kalendermonat, danach Hinweis mit
   Premium-Angebot (nur wenn der Schalter `premium` an ist; aus = kein Limit).

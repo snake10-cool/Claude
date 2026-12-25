@@ -81,7 +81,7 @@ Austro Angler is the fishing app for all of Austria – with a focus on the Brau
 • English, German, Italian, Slovenian, Croatian, Hungarian, Czech, Slovak, Polish, Romanian, French, Spanish, Dutch and Turkish
 
 ⭐ PREMIUM
-The basic features are free. With Premium (€2.99 per month or €19.99 per year, 7-day free trial) you get extras such as the bite time for the coming days, statistics with weather analysis, river flow history, PDF export and the exam mode.
+The basic features are free. With Premium (€3.49 per month or €23.99 per year, 7-day free trial) you get extras such as the bite time for the coming days, statistics with weather analysis, river flow history, PDF export and the exam mode.
 
 All information without guarantee – the state fishing law and the licence conditions of the fishing water always apply.
 ```
@@ -134,7 +134,7 @@ Austro Angler è l'app di pesca per tutta l'Austria – con particolare attenzio
 • Italiano, tedesco, inglese, sloveno, croato, ungherese, ceco, slovacco, polacco, rumeno, francese, spagnolo, olandese e turco
 
 ⭐ PREMIUM
-Le funzioni di base sono gratuite. Con Premium (2,99 € al mese o 19,99 € all'anno, 7 giorni di prova gratuita) ottieni extra come l'abboccata dei prossimi giorni, statistiche con analisi meteo, andamento della portata, esportazione PDF e la modalità esame.
+Le funzioni di base sono gratuite. Con Premium (3,49 € al mese o 23,99 € all'anno, 7 giorni di prova gratuita) ottieni extra come l'abboccata dei prossimi giorni, statistiche con analisi meteo, andamento della portata, esportazione PDF e la modalità esame.
 
 Tutte le informazioni senza garanzia – valgono sempre la legge sulla pesca del Land e le condizioni di licenza della riserva.
 ```
@@ -187,7 +187,7 @@ Austro Angler je ribiška aplikacija za vso Avstrijo – s poudarkom na okraju B
 • Slovenščina, nemščina, angleščina, italijanščina, hrvaščina, madžarščina, češčina, slovaščina, poljščina, romunščina, francoščina, španščina, nizozemščina in turščina
 
 ⭐ PREMIUM
-Osnovne funkcije so brezplačne. S Premium (2,99 € na mesec ali 19,99 € na leto, 7 dni brezplačnega preizkusa) dobiš dodatke, kot so čas prijemanja za naslednje dni, statistika z vremensko analizo, potek pretoka, izvoz PDF in izpitni način.
+Osnovne funkcije so brezplačne. S Premium (3,49 € na mesec ali 23,99 € na leto, 7 dni brezplačnega preizkusa) dobiš dodatke, kot so čas prijemanja za naslednje dni, statistika z vremensko analizo, potek pretoka, izvoz PDF in izpitni način.
 
 Vsi podatki brez jamstva – vedno veljajo deželni zakon o ribištvu in pogoji dovolilnice revirja.
 ```
@@ -240,7 +240,7 @@ Austro Angler je ribolovna aplikacija za cijelu Austriju – s naglaskom na okru
 • Hrvatski, njemački, engleski, talijanski, slovenski, mađarski, češki, slovački, poljski, rumunjski, francuski, španjolski, nizozemski i turski
 
 ⭐ PREMIUM
-Osnovne funkcije su besplatne. S Premiumom (2,99 € mjesečno ili 19,99 € godišnje, 7 dana besplatno) dobivaš dodatke poput aktivnosti riba za sljedeće dane, statistike s vremenskom analizom, povijesti protoka, izvoza u PDF i ispitnog načina.
+Osnovne funkcije su besplatne. S Premiumom (3,49 € mjesečno ili 23,99 € godišnje, 7 dana besplatno) dobivaš dodatke poput aktivnosti riba za sljedeće dane, statistike s vremenskom analizom, povijesti protoka, izvoza u PDF i ispitnog načina.
 
 Svi podaci bez jamstva – uvijek vrijede zemaljski zakon o ribarstvu i uvjeti dozvole revira.
 ```
@@ -293,7 +293,7 @@ Az Austro Angler horgászalkalmazás egész Ausztriához – különös tekintet
 • Magyar, német, angol, olasz, szlovén, horvát, cseh, szlovák, lengyel, román, francia, spanyol, holland és török
 
 ⭐ PRÉMIUM
-Az alapfunkciók ingyenesek. Prémiummal (havi 2,99 € vagy évi 19,99 €, 7 nap ingyenes próba) extrákat kapsz, például a következő napok kapási idejét, statisztikát időjárás-elemzéssel, vízhozam-előzményeket, PDF-exportot és a vizsgamódot.
+Az alapfunkciók ingyenesek. Prémiummal (havi 3,49 € vagy évi 23,99 €, 7 nap ingyenes próba) extrákat kapsz, például a következő napok kapási idejét, statisztikát időjárás-elemzéssel, vízhozam-előzményeket, PDF-exportot és a vizsgamódot.
 
 Minden adat garancia nélkül – mindig a tartományi halászati törvény és a revír engedélyfeltételei az irányadók.
 ```
@@ -346,7 +346,7 @@ Austro Angler je rybářská aplikace pro celé Rakousko – se zaměřením na 
 • Čeština, němčina, angličtina, italština, slovinština, chorvatština, maďarština, slovenština, polština, rumunština, francouzština, španělština, nizozemština a turečtina
 
 ⭐ PREMIUM
-Základní funkce jsou zdarma. S Premium (2,99 € měsíčně nebo 19,99 € ročně, 7 dní zdarma na vyzkoušení) získáš doplňky jako dobu záběru na další dny, statistiky s analýzou počasí, vývoj průtoku, export do PDF a zkouškový režim.
+Základní funkce jsou zdarma. S Premium (3,49 € měsíčně nebo 23,99 € ročně, 7 dní zdarma na vyzkoušení) získáš doplňky jako dobu záběru na další dny, statistiky s analýzou počasí, vývoj průtoku, export do PDF a zkouškový režim.
 
 Všechny údaje bez záruky – vždy platí zemský rybářský zákon a podmínky povolenky revíru.
 ```
