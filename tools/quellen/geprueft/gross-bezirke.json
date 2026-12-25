@@ -1,0 +1,331 @@
+[
+ {
+  "osm_id": "r5810850",
+  "name": "Doblhoffteich",
+  "bezirk": "Baden",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "zander",
+   "schleie",
+   "brachse"
+  ],
+  "preise": [],
+  "kartenverkauf": "Lizenzantrag beim Sportfischereiverein Baden (Website des Vereins)",
+  "bewirtschafter": "Sportfischereiverein Baden",
+  "abschnitt": "",
+  "hinweis": "Keine Tageskarten; Angeln nur für volljährige Lizenznehmer des Vereins, amtliche NÖ Fischerkarte nötig. Kein öffentlicher Preis für diesen Teich gefunden. Köderfische ganzjährig verboten.",
+  "beschreibung": "Kleiner Vereinsteich von rund 0,65 ha im Doblhoffpark in Baden.",
+  "url": "https://sportfischereiverein-baden.com/reviere/teichreviere/",
+  "quelle": "sportfischereiverein-baden.com",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Verein: Doblhoffteich im Stadtgebiet von Baden (Doblhoffpark), 0,65 ha"
+ },
+ {
+  "osm_id": "w51406222",
+  "name": "Zauchensee",
+  "bezirk": "St. Johann im Pongau",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "regenbogenforelle"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte Zauchensee und Zauchbach (ab)",
+    "euro": 35
+   }
+  ],
+  "kartenverkauf": "Hotel Markterwirt, Altenmarkt (www.markterwirt.at)",
+  "bewirtschafter": "Privatbesitz; Auskunft und Anmeldung über Hotel Markterwirt",
+  "abschnitt": "",
+  "hinweis": "Der Tourismusverband nennt auf der deutschen Seite ab 35 €, auf der englischen ab 42 €: Preis vorab erfragen. Fangzeit Anfang Mai bis Ende Oktober, Schonmaß 22 cm. Laut englischer Seite auch Saiblinge (Art nicht angegeben).",
+  "beschreibung": "Bergsee auf rund 1350 m im Almdorf Zauchensee, vor allem für Fliegenfischer.",
+  "url": "https://www.altenmarkt-zauchensee.at/de/aktivitaeten/angeln.html",
+  "quelle": "altenmarkt-zauchensee.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Tourismusverband: Zauchensee im Almdorf Zauchensee, 10 km von Altenmarkt"
+ },
+ {
+  "osm_id": "w130676392",
+  "name": "Mitterteich",
+  "bezirk": "Graz-Umgebung",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "graskarpfen"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte Mitter-Teich (bis 31.12.2026)",
+    "euro": 20
+   },
+   {
+    "art": "1 Nacht (bis 31.12.2026)",
+    "euro": 110
+   },
+   {
+    "art": "Saisonkarte Tag",
+    "euro": 250
+   },
+   {
+    "art": "Saisonkarte Tag und Nacht",
+    "euro": 500
+   }
+  ],
+  "kartenverkauf": "Buchung beim Fishing Resort Wundschuher See, Kalvarienbergstraße 38A, 8142 Wundschuh (www.wundschuhersee.at)",
+  "bewirtschafter": "Fishing Resort Wundschuher See",
+  "abschnitt": "",
+  "hinweis": "Ab 1.1.2027 laut Betreiber: Tageskarte 25 Euro, Saisonkarte Tag 300 Euro, Tag und Nacht 550 Euro. Fischmitnahme 5 Euro pro Kilo. Tageskarte nur Samstag, Sonntag, Feiertag, 07.00 Uhr bis Sonnenuntergang (max. 19 Uhr). Saison Ende Februar bis Anfang November. 2 Ruten, ohne Widerhaken.",
+  "beschreibung": "Teich der Angelanlage in Wundschuh, vom Betreiber für Familien empfohlen, mit Karpfen und Amur.",
+  "url": "https://www.wundschuhersee.at/unsere-seen/",
+  "quelle": "Betreiberseite: Fishing Resort Wundschuher See in 8142 Wundschuh, Gewässer Mitter-Teich",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "2026"
+ },
+ {
+  "osm_id": "w16057639",
+  "name": "Hirschengartenteich",
+  "bezirk": "St. Pölten",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "schleie",
+   "hecht",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Jahres-Teichlizenz (Hirschengartenteich und Gemeindeteich Parbasdorf)",
+    "euro": 570
+   }
+  ],
+  "kartenverkauf": "Lizenzen über den Sportfischerverein für Wien und Niederösterreich (SPOFI), www.spofi.at",
+  "bewirtschafter": "SPOFI, Sportfischerverein für Wien und Niederösterreich",
+  "abschnitt": "",
+  "hinweis": "Laut SPOFI derzeit keine Einzellizenz für diesen Teich; nur in Kombilizenzen. Keine Tageskarte genannt. Schleie ganzjährig geschont. Zusätzlich Mitgliedsbeitrag und Einschreibgebühr laut Preisliste (45 und 50 Euro). Niederösterreichische Fischerkarte nötig. Preisliste ohne Jahresangabe.",
+  "beschreibung": "Vereinsteich bei Mauerbach im Wienerwald mit Karpfen, Schleien, Hechten, Zandern und Salmoniden.",
+  "url": "https://www.spofi.at/hirschengartenteich.html",
+  "quelle": "spofi.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "SPOFI-Steckbrief: Hirschengartenteich, Teich bei Mauerbach"
+ },
+ {
+  "osm_id": "w7999112",
+  "name": "Hüttenboden",
+  "bezirk": "Korneuburg",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "zander",
+   "hecht"
+  ],
+  "preise": [
+   {
+    "art": "Hauptmitgliedschaft 2027 (Jahr, alle Vereinsreviere)",
+    "euro": 750
+   },
+   {
+    "art": "Einschreib- und Besatzkostenbeitrag (einmalig)",
+    "euro": 150
+   }
+  ],
+  "kartenverkauf": "Lizenzausgabe beim Sportfischerverein Korneuburg im Vereinsheim (www.sfvkorneuburg.at)",
+  "bewirtschafter": "Sportfischerverein Korneuburg",
+  "abschnitt": "",
+  "hinweis": "Nur mit Hauptlizenz (Vereinsmitgliedschaft, begrenzt, laut Verein längere Wartezeit). Die Tages- und Wochenkarten des Vereins gelten laut Website nicht für diesen Teich. Nachtfischen nicht erlaubt. Zusätzlich Arbeitseinsatz-Kaution 50 Euro.",
+  "beschreibung": "Schotterteich (1,9 ha) in den Korneuburger Donauauen, vom Verein mit Karpfen, Zander und Hecht beschrieben.",
+  "url": "https://www.sfvkorneuburg.at/revier/teich-h%C3%BCttenboden/",
+  "quelle": "sfvkorneuburg.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Sportfischerverein Korneuburg: Teich in den Korneuburger Donauauen"
+ },
+ {
+  "osm_id": "w7999111",
+  "name": "Sauhaufen",
+  "bezirk": "Korneuburg",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "graskarpfen",
+   "hecht",
+   "zander",
+   "wels"
+  ],
+  "preise": [
+   {
+    "art": "Hauptmitgliedschaft 2027 (Jahr, alle Vereinsreviere)",
+    "euro": 750
+   },
+   {
+    "art": "Einschreib- und Besatzkostenbeitrag (einmalig)",
+    "euro": 150
+   }
+  ],
+  "kartenverkauf": "Lizenzausgabe beim Sportfischerverein Korneuburg im Vereinsheim (www.sfvkorneuburg.at)",
+  "bewirtschafter": "Sportfischerverein Korneuburg",
+  "abschnitt": "",
+  "hinweis": "Nur mit Hauptlizenz (Vereinsmitgliedschaft, begrenzt, laut Verein längere Wartezeit). Die Tages- und Wochenkarten des Vereins gelten laut Website nicht für diesen Teich. Nachtfischen nicht erlaubt. Zusätzlich Arbeitseinsatz-Kaution 50 Euro.",
+  "beschreibung": "Schotterteich (2,3 ha) in der Aulandschaft bei Korneuburg mit Karpfen, Amur, Hecht, Zander und Wels.",
+  "url": "https://www.sfvkorneuburg.at/revier/teich-sauhaufen/",
+  "quelle": "sfvkorneuburg.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Sportfischerverein Korneuburg: Teich in den Korneuburger Donauauen"
+ },
+ {
+  "osm_id": "w25566074",
+  "name": "Eisvogelteich",
+  "bezirk": "Korneuburg",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "zander",
+   "hecht",
+   "wels",
+   "seesaibling"
+  ],
+  "preise": [
+   {
+    "art": "Lizenz Eisvogelteich 2025 (Jahr, 1 Rute, ohne Entnahme)",
+    "euro": 667
+   },
+   {
+    "art": "Gastkarte 2025 (nur mit Lizenznehmer)",
+    "euro": 30
+   }
+  ],
+  "kartenverkauf": "Österreichischer Sport- und Fischereiverband (ÖS-FV), Wirtschaftsstraße 7, 2201 Hagenbrunn (www.oes-fv.at); Lizenzausgabe 2025 für diesen Teich bei nordland88, Hagenbrunn",
+  "bewirtschafter": "Österreichischer Sport- und Fischereiverband",
+  "abschnitt": "",
+  "hinweis": "Nur mit ÖS-FV-Mitgliedschaft (2025: Beitrag 37 Euro, einmalige Einschreibgebühr 45 Euro). Preise aus der Preisliste 2025; neuere nicht gefunden. Gastkarten nur im Beisein eines Lizenznehmers, Kauf spätestens am Vortag beim Gewässerverantwortlichen.",
+  "beschreibung": "Schotterteich in der Stockerauer Au nahe der Abfahrt Stockerau-Ost, laut Verband ein ruhiges Karpfengewässer.",
+  "url": "http://oes-fv.at/eisvogelteich/",
+  "quelle": "oes-fv.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "ÖS-FV: Eisvogelteich in Stockerau"
+ },
+ {
+  "osm_id": "w49364586",
+  "name": "Landlteich",
+  "bezirk": "Korneuburg",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "schleie",
+   "silberkarpfen",
+   "hecht",
+   "zander",
+   "wels",
+   "flussbarsch"
+  ],
+  "preise": [
+   {
+    "art": "Jahreslizenz Landlteich 2025 (2 Ruten)",
+    "euro": 477
+   }
+  ],
+  "kartenverkauf": "Österreichischer Sport- und Fischereiverband (ÖS-FV), Wirtschaftsstraße 7, 2201 Hagenbrunn (www.oes-fv.at); Lizenzausgabe 2025 für diesen Teich im Restaurant Rhodos, Langenzersdorf",
+  "bewirtschafter": "Österreichischer Sport- und Fischereiverband",
+  "abschnitt": "",
+  "hinweis": "Nur mit ÖS-FV-Mitgliedschaft (2025: Beitrag 37 Euro, einmalige Einschreibgebühr 45 Euro). Preise aus der Preisliste 2025; neuere nicht gefunden. Nachtfischen laut Website Freitag bis Sonntag (Angabe ohne aktuelles Jahr).",
+  "beschreibung": "Baggerteich in Langenzersdorf an der Wiener Stadtgrenze mit Karpfen, Schleie, Tolstolob, Hecht, Zander, Wels und Barsch.",
+  "url": "http://oes-fv.at/landlteich/",
+  "quelle": "oes-fv.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "ÖS-FV: Landlteich, Baggerteich in Langenzersdorf"
+ },
+ {
+  "osm_id": "w12292438",
+  "name": "Dichtlwasser",
+  "bezirk": "Korneuburg",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "graskarpfen",
+   "silberkarpfen",
+   "hecht",
+   "wels"
+  ],
+  "preise": [
+   {
+    "art": "Jahreslizenz Dichtwasser Spillern 2025 (2 Ruten, ohne Ausfang)",
+    "euro": 1487
+   }
+  ],
+  "kartenverkauf": "Österreichischer Sport- und Fischereiverband (ÖS-FV), Wirtschaftsstraße 7, 2201 Hagenbrunn (www.oes-fv.at); Lizenzausgabe 2025 für diesen Teich bei nordland88, Hagenbrunn",
+  "bewirtschafter": "Österreichischer Sport- und Fischereiverband",
+  "abschnitt": "",
+  "hinweis": "Nur mit ÖS-FV-Mitgliedschaft (2025: Beitrag 37 Euro, einmalige Einschreibgebühr 45 Euro). Preise aus der Preisliste 2025; neuere nicht gefunden. Einzellizenzen nur auf Anfrage. In OpenStreetMap heißt das Gewässer Dichtlwasser.",
+  "beschreibung": "Schotterteich in der Au bei Spillern (laut Verband Dichtwasser), auf Karpfen ausgerichtet; auch Amur, Tolstolob, Hecht und Wels.",
+  "url": "http://oes-fv.at/dichtwasser/",
+  "quelle": "oes-fv.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "ÖS-FV: Dichtwasser, Schotterteich in Spillern"
+ },
+ {
+  "osm_id": "w13853512",
+  "name": "Kahrteich",
+  "bezirk": "Mödling",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "hecht",
+   "wels",
+   "zander",
+   "aal",
+   "graskarpfen",
+   "flussbarsch",
+   "rotfeder",
+   "rotauge"
+  ],
+  "preise": [],
+  "kartenverkauf": "Fischereiverein Wiener Neudorf (Kontakt über die Vereinswebsite)",
+  "bewirtschafter": "Fischereiverein Wiener Neudorf",
+  "abschnitt": "",
+  "hinweis": "Preise nennt die Vereinsseite nicht. Außerdem laut Verein Forelle (Art nicht genannt) und Tolstolob. Badeteich: Im Sommer nur abends und nachts befischbar, Zeiten laut Fischereibestimmungen. Amtliche Fischerkarte für NÖ nötig.",
+  "beschreibung": "Grundwassergespeister Vereinsteich (rund 3,4 ha) im Industriegebiet von Wiener Neudorf, auch Badeteich.",
+  "url": "https://www.fischereiverein-wienerneudorf.at/fische",
+  "quelle": "Fischereiverein Wiener Neudorf",
+  "stand": "2027",
+  "beleg_ort": "\"unser Revier: der Kahrteich in Wiener Neudorf\"; Fischarten: Forelle, Karpfen, Zander, Hecht, Wels, Aal, Amur, Barsch, Rotfeder, Rotauge, Tolstolob; Fischereibestimmungen 2027 (PDF der Seite /bestimmungen)"
+ },
+ {
+  "osm_id": "r11595750",
+  "name": "Schießstattteich",
+  "bezirk": "Mödling",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "wels"
+  ],
+  "preise": [],
+  "kartenverkauf": "Sportfischerverein Vösendorf-Wienerberger, Vereinshütte am 1-6er Teich, Werkstraße 22, 2332 Hennersdorf",
+  "bewirtschafter": "Sportfischerverein Vösendorf-Wienerberger",
+  "abschnitt": "",
+  "hinweis": "Nur für Vereinsmitglieder, keine Tageskarten genannt. Mitgliedsbeitrag laut Bestimmungen 2027: Erwachsene 420 Euro, Jugendliche 160 Euro, für neue Mitglieder im ersten Jahr mehr. Die Vereinsregeln nennen für alle Teiche auch Forellen und Raubfische (Hecht, Zander, Wels). Amtliche Fischerkarte für NÖ nötig. Im Schießstattteich gelten eigene Rückzusetzregeln für große Welse.",
+  "beschreibung": "Vom Sportfischerverein Vösendorf-Wienerberger gepachteter Teich in Biedermannsdorf.",
+  "url": "http://www.sportfischerverein-voesendorf-wienerberger.com/wasser.php",
+  "quelle": "Sportfischerverein Vösendorf-Wienerberger",
+  "stand": "2027",
+  "beleg_ort": "wasser.php: Teich liegt im Gebiet Biedermannsdorf, seit 30 Jahren in Pacht des Vereins; Bestimmung2027.pdf: auf allen Teichen Karpfen (und Raubfisch, Forellen); Schießstattteich: Welse ab 120 cm zurücksetzen"
+ },
+ {
+  "osm_id": "w264147542",
+  "name": "Certovkateich",
+  "bezirk": "Mödling",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen"
+  ],
+  "preise": [],
+  "kartenverkauf": "Sportfischerverein Vösendorf-Wienerberger, Vereinshütte am 1-6er Teich, Werkstraße 22, 2332 Hennersdorf",
+  "bewirtschafter": "Sportfischerverein Vösendorf-Wienerberger",
+  "abschnitt": "",
+  "hinweis": "Nur für Vereinsmitglieder, keine Tageskarten genannt. Mitgliedsbeitrag laut Bestimmungen 2027: Erwachsene 420 Euro, Jugendliche 160 Euro, für neue Mitglieder im ersten Jahr mehr. Die Vereinsregeln nennen für alle Teiche auch Forellen und Raubfische (Hecht, Zander, Wels). Amtliche Fischerkarte für NÖ nötig. ",
+  "beschreibung": "Vom Sportfischerverein Vösendorf-Wienerberger gepachteter Teich in Biedermannsdorf.",
+  "url": "http://www.sportfischerverein-voesendorf-wienerberger.com/wasser.php",
+  "quelle": "Sportfischerverein Vösendorf-Wienerberger",
+  "stand": "2027",
+  "beleg_ort": "wasser.php: Teich liegt im Gebiet Biedermannsdorf, seit 30 Jahren in Pacht des Vereins; Bestimmung2027.pdf: auf allen Teichen Karpfen (und Raubfisch, Forellen); Schießstattteich: Welse ab 120 cm zurücksetzen"
+ }
+]
