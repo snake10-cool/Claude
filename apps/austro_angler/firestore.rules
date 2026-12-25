@@ -85,7 +85,7 @@ service cloud.firestore {
 
       // Fangorte: immer privat.
       match /fangorte/{fangId} {
-        allow read, delete: if ich(uid);
+        allow read, delete: if ich(uid) || istAdmin();
         allow create, update: if ich(uid)
             && request.resource.data.keys().hasOnly(['lat', 'lng'])
             && request.resource.data.lat is number
@@ -164,7 +164,10 @@ service cloud.firestore {
 
       // Private Fänge: nur für den Besitzer.
       match /privat/{fangId} {
-        allow read, delete: if ich(uid);
+        allow read, delete: if ich(uid) || istAdmin();
+        allow update: if istAdmin()
+            && request.resource.data.diff(resource.data).affectedKeys()
+                 .hasOnly(['fischId', 'laengeCm', 'gewichtG', 'gewaesser', 'koeder', 'notiz']);
         allow create, update: if ich(uid) && gueltigerFang(request.resource.data);
       }
     }
@@ -203,7 +206,7 @@ service cloud.firestore {
       // Admin korrigiert einen Fang (nur diese Angaben).
       allow update: if istAdmin()
           && request.resource.data.diff(resource.data).affectedKeys()
-               .hasOnly(['fischId', 'laengeCm', 'gewichtG', 'gewaesser', 'notiz'])
+               .hasOnly(['fischId', 'laengeCm', 'gewichtG', 'gewaesser', 'koeder', 'notiz'])
           && request.resource.data.fischId is string
           && request.resource.data.gewaesser is string
           && request.resource.data.gewaesser.size() <= 100
@@ -710,6 +713,10 @@ service cloud.firestore {
     }
     match /{pfad=**}/messungen/{id} {
       allow read: if angemeldet();
+    }
+    // Admin-Liste „Alle Fänge“: private Fänge aller Konten.
+    match /{pfad=**}/privat/{id} {
+      allow read: if istAdmin();
     }
     match /{pfad=**}/bewertungen/{id} {
       allow read: if true;

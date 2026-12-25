@@ -423,7 +423,7 @@ class _AnmeldenState extends State<AnmeldeFormular> {
         const HinweisKarte(
           'Deine Fänge sind standardmäßig öffentlich – mit Nutzername, '
           'Fischart, Größe und Gewässer. Fangorte sind immer privat – nur '
-          'du siehst sie.',
+          'du siehst sie. Auch der Betreiber kann darauf zugreifen.',
         ),
       ],
     );

@@ -4,6 +4,7 @@ import '../data/fische.dart';
 import '../models/fang.dart';
 import '../services/fang_dienst.dart';
 import '../services/konto_admin.dart';
+import 'alle_faenge_admin_screen.dart';
 
 /// Admin: alle Konten suchen, sperren, Premium, Fänge, Name, löschen.
 class KontenAdminScreen extends StatefulWidget {
@@ -205,76 +206,40 @@ class _KontoDetailState extends State<_KontoDetail> {
     }
   }
 
-  Future<void> _fangBearbeiten(Fang f) async {
-    final laenge = TextEditingController(
-        text: f.laengeCm == null ? '' : f.laengeCm!.toStringAsFixed(0));
-    final gewicht =
-        TextEditingController(text: f.gewichtG?.toString() ?? '');
-    final gewaesser = TextEditingController(text: f.gewaesser);
-    final notiz = TextEditingController(text: f.notiz);
-    var fisch = f.fischId;
+  Future<void> _nameAendern() async {
+    final feld = TextEditingController(text: _name);
     final ok = await showDialog<bool>(
       context: context,
-      builder: (c) => StatefulBuilder(
-        builder: (c, setD) => AlertDialog(
-          title: const Text('Fang bearbeiten'),
-          content: SingleChildScrollView(
-            child: Column(
-              mainAxisSize: MainAxisSize.min,
-              children: [
-                DropdownButtonFormField<String>(
-                  initialValue:
-                      fische.any((x) => x.id == fisch) ? fisch : null,
-                  isExpanded: true,
-                  decoration: const InputDecoration(labelText: 'Fischart'),
-                  items: [
-                    for (final x in fische)
-                      DropdownMenuItem(value: x.id, child: Text(x.name)),
-                  ],
-                  onChanged: (v) => setD(() => fisch = v ?? fisch),
-                ),
-                TextField(
-                    controller: laenge,
-                    keyboardType: TextInputType.number,
-                    decoration: const InputDecoration(labelText: 'Länge cm')),
-                TextField(
-                    controller: gewicht,
-                    keyboardType: TextInputType.number,
-                    decoration: const InputDecoration(labelText: 'Gewicht g')),
-                TextField(
-                    controller: gewaesser,
-                    maxLength: 100,
-                    decoration: const InputDecoration(labelText: 'Gewässer')),
-                TextField(
-                    controller: notiz,
-                    maxLength: 500,
-                    decoration: const InputDecoration(labelText: 'Notiz')),
-              ],
-            ),
-          ),
-          actions: [
-            TextButton(
-                onPressed: () => Navigator.pop(c, false),
-                child: const Text('Abbrechen')),
-            FilledButton(
-                onPressed: () => Navigator.pop(c, true),
-                child: const Text('Speichern')),
-          ],
+      builder: (c) => AlertDialog(
+        title: const Text('Name ändern'),
+        content: TextField(
+          controller: feld,
+          maxLength: 20,
+          decoration:
+              const InputDecoration(labelText: 'a–z, 0–9, _ und . (3–20)'),
         ),
+        actions: [
+          TextButton(
+              onPressed: () => Navigator.pop(c, false),
+              child: const Text('Abbrechen')),
+          FilledButton(
+              onPressed: () => Navigator.pop(c, true),
+              child: const Text('Speichern')),
+        ],
       ),
     );
-    if (ok != true) return;
-    final l = double.tryParse(laenge.text.replaceAll(',', '.'));
-    final g = int.tryParse(gewicht.text);
-    await _tun(
-        () => kontoAdmin.fangAendern(f.id, {
-              'fischId': fisch,
-              'laengeCm': l,
-              'gewichtG': g,
-              'gewaesser': gewaesser.text.trim(),
-              'notiz': notiz.text.trim(),
-            }),
-        'Fang geändert');
+    final neu = feld.text.trim().toLowerCase();
+    if (ok != true || neu == _name) return;
+    await _tun(() async {
+      await kontoAdmin.nameAendern(k.uid, _name, neu);
+      setState(() => _name = neu);
+    }, 'Name geändert');
+  }
+
+  Future<void> _fangBearbeiten(Fang f) async {
+    final felder = await fangBearbeitenDialog(context, f);
+    if (felder == null) return;
+    await _tun(() => kontoAdmin.fangAendern(f.id, felder), 'Fang geändert');
     setState(() => _faenge = fangDienst.faengeVon(k.uid, max: 100));
   }
 
@@ -337,6 +302,11 @@ class _KontoDetailState extends State<_KontoDetail> {
                           subtitle: const Text(
                               'Gesperrt: kein Posten, keine Kommentare'),
                           onTap: () => _sperren(istGesperrt),
+                        ),
+                        ListTile(
+                          leading: const Icon(Icons.drive_file_rename_outline),
+                          title: const Text('Name ändern'),
+                          onTap: _nameAendern,
                         ),
                         ListTile(
                           leading: const Icon(Icons.badge_outlined),

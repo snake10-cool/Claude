@@ -1101,7 +1101,7 @@ class _FangFormularState extends State<FangFormular> {
               title: Text(tr(_ort == null
                   ? 'Fangort auf der Karte wählen (optional)'
                   : 'Fangort gewählt ✓')),
-              subtitle: const T('Bleibt privat – nur du siehst ihn'),
+              subtitle: const T('Bleibt privat – nur du siehst ihn. Auch der Betreiber kann darauf zugreifen.'),
               trailing: _ort == null
                   ? const Icon(Icons.chevron_right)
                   : IconButton(

@@ -1,3 +1,4 @@
+import 'alle_faenge_admin_screen.dart';
 import 'package:flutter/material.dart';
 
 import '../main.dart';
@@ -672,6 +673,16 @@ class _SteuerungState extends State<_Steuerung> {
                 trailing: const Icon(Icons.chevron_right),
                 onTap: () => Navigator.of(context).push(MaterialPageRoute<void>(
                     builder: (_) => const KontenAdminScreen())),
+              ),
+            ),
+            Card(
+              child: ListTile(
+                leading: const Icon(Icons.set_meal_outlined),
+                title: const Text('Alle Fänge'),
+                subtitle: const Text('Öffentlich und privat: ändern, löschen'),
+                trailing: const Icon(Icons.chevron_right),
+                onTap: () => Navigator.of(context).push(MaterialPageRoute<void>(
+                    builder: (_) => const AlleFaengeAdminScreen())),
               ),
             ),
             Card(

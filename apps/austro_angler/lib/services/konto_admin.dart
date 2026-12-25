@@ -4,6 +4,8 @@ import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:http/http.dart' as http;
 
+import '../models/fang.dart';
+
 /// Ein Konto, wie der Admin es sieht. [email] und [letzteAnmeldung] gibt es
 /// nur, wenn die Cloud Function `kontoAdmin` hochgeladen ist.
 class KontoInfo {
@@ -138,6 +140,45 @@ class KontoAdmin {
     final s =
         await _db.collection('faenge').where('uid', isEqualTo: uid).count().get();
     return s.count ?? 0;
+  }
+
+  /// Ändert den Nutzernamen; vergebene Namen werden abgelehnt.
+  Future<void> nameAendern(String uid, String alt, String neu) async {
+    if (!RegExp(r'^[a-z0-9_.]{3,20}$').hasMatch(neu)) {
+      throw KontoAdminFehler('Ungültiger Name.');
+    }
+    if ((await _db.doc('namen/$neu').get()).exists) {
+      throw KontoAdminFehler('Name ist schon vergeben.');
+    }
+    final b = _db.batch()
+      ..update(_db.doc('nutzer/$uid'), {'name': neu})
+      ..set(_db.doc('namen/$neu'), {'uid': uid});
+    if (alt.isNotEmpty) b.delete(_db.doc('namen/$alt'));
+    await b.commit();
+  }
+
+  /// Alle Fänge aller Konten (öffentlich oder privat), neueste zuerst.
+  Future<List<Fang>> alleFaenge({required bool privat}) async {
+    final Query<Map<String, dynamic>> q = privat
+        ? _db.collectionGroup('privat').limit(1000)
+        : _db.collection('faenge').orderBy('datum', descending: true).limit(1000);
+    final s = await q.get();
+    return [
+      for (final d in s.docs) Fang.fromFirestore(d, oeffentlich: !privat)
+    ]..sort((a, b) => b.datum.compareTo(a.datum));
+  }
+
+  /// Ändert die Angaben eines Fangs, egal ob öffentlich oder privat.
+  Future<void> einenFangAendern(Fang f, Map<String, Object?> felder) => _db
+      .doc(f.oeffentlich
+          ? 'faenge/${f.id}'
+          : 'nutzer/${f.uid}/privat/${f.id}')
+      .update(felder);
+
+  /// Der gewählte Fangort eines Fangs, falls vorhanden.
+  Future<String?> fangort(Fang f) async {
+    final d = (await _db.doc('nutzer/${f.uid}/fangorte/${f.id}').get()).data();
+    return d == null ? null : '${d['lat']}, ${d['lng']}';
   }
 
   /// Setzt einen anstößigen Namen auf „angler_xxxxxx“ zurück.

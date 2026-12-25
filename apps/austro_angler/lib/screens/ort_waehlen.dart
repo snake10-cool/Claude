@@ -81,7 +81,7 @@ class _OrtWaehlenState extends State<OrtWaehlen> {
                 padding: EdgeInsets.all(10),
                 child: T(
                   'Tippe auf die Stelle, wo du gefangen hast. Der '
-                  'Ort bleibt privat – nur du siehst ihn.',
+                  'Ort bleibt privat – nur du siehst ihn. Auch der Betreiber kann darauf zugreifen.',
                 ),
               ),
             ),

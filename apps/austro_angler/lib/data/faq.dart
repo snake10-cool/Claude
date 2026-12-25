@@ -49,11 +49,11 @@ const faqStandard = <String, List<FaqEintrag>>{
     FaqEintrag('Wer sieht meine Fänge?',
         'Fänge sind standardmäßig öffentlich: @Name, Fischart, Größe, Gewässer, '
             'Datum und Foto. Pro Fang kannst du "Öffentlich teilen" '
-            'ausschalten – dann siehst nur du ihn.'),
+            'ausschalten – dann siehst nur du ihn. Auch der Betreiber kann darauf zugreifen.'),
     FaqEintrag('Wer sieht meine Fangorte?',
         'Niemand außer dir. Fangorte werden privat in deinem Konto '
             'gespeichert. '
-            'Die App verfolgt deinen Standort nie – du wählst Orte selbst aus.'),
+            'Die App verfolgt deinen Standort nie – du wählst Orte selbst aus. Auch der Betreiber kann darauf zugreifen.'),
     FaqEintrag('Wie lösche ich mein Konto?',
         'Unter "Mehr" → Konto → "Konto und alle Daten löschen". Dann werden '
             'alle Fänge, Fotos, Kommentare-Benachrichtigungen, Fangorte und '
