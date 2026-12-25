@@ -535,7 +535,7 @@
  {
   "osm_id": "r1020789",
   "name": "Pionierteich",
-  "bezirk": "Wiener Neustadt",
+  "bezirk": "Wiener Neustadt (Stadt)",
   "status": "geprueft",
   "fischarten": [
    "hecht",
@@ -544,10 +544,10 @@
    "graskarpfen"
   ],
   "preise": [],
-  "kartenverkauf": "",
+  "kartenverkauf": "HSV Angeln & Casting, Wiener Neustadt: Saison- und Tageskarten nur für Vereinsmitglieder",
   "bewirtschafter": "HSV Angeln & Casting (hsv-angeln.at)",
   "abschnitt": "",
-  "hinweis": "Keine öffentlichen Preise oder Gastkarten gefunden. Fischen ab April bis zur geschlossenen Eisdecke, ohne lebenden Köderfisch.",
+  "hinweis": "Keine Gastkarten: Saison- und Tageskarten gibt es nur für Vereinsmitglieder (hsv-angeln.at/uber-uns). Keine öffentlichen Preise gefunden. Fischen ab April bis zur geschlossenen Eisdecke, ohne lebenden Köderfisch.",
   "beschreibung": "Über 150 Jahre alter Teich mit Insel im Akademiepark.",
   "url": "https://hsv-angeln.at/gewasser/pionierteich/",
   "quelle": "hsv-angeln.at",
