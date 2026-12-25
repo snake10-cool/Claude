@@ -391,7 +391,7 @@
   "osm_id": null,
   "name": "Angelparadies Mongo-Teich",
   "bezirk": "Braunau",
-  "status": "offen",
+  "status": "geprueft",
   "fischarten": [
    "karpfen",
    "aal",
@@ -439,12 +439,14 @@
   "kartenverkauf": "Am Teich (Automat) bzw. Buchung über mongo-teich.at",
   "bewirtschafter": "Angelparadies Mongo-Teich",
   "abschnitt": "",
-  "hinweis": "Kein passender Eintrag im Datensatz, keine Koordinaten in der Quelle. Preise Saison 2027; zusätzlich JFK-Abgabe oder Gastfischerkarte nötig. Arten laut /schonzeiten (auch Stör, Saibling).",
+  "hinweis": "Preise Saison 2027; zusätzlich JFK-Abgabe oder Gastfischerkarte nötig. Arten laut /schonzeiten (auch Stör, Saibling).",
   "beschreibung": "Gepachteter Angelteich mit 1,6 ha in Gundholling mit Fried- und Raubfischen.",
   "url": "https://www.mongo-teich.at/kartenpreise",
   "quelle": "mongo-teich.at",
   "stand": "abgerufen 12/2026",
-  "beleg_ort": "Gundholling, Gemeinde Mining"
+  "beleg_ort": "Gundholling, Gemeinde Mining; Koordinaten aus den Ortsangaben auf mongo-teich.at",
+  "lat": 48.27122,
+  "lon": 13.19435
  },
  {
   "osm_id": null,
@@ -485,7 +487,7 @@
   "osm_id": null,
   "name": "Enser's Karpfenparadies",
   "bezirk": "Grieskirchen",
-  "status": "offen",
+  "status": "geprueft",
   "fischarten": [
    "karpfen",
    "brachse",
@@ -512,18 +514,20 @@
   "kartenverkauf": "Telefonische Anmeldung beim Betrieb, Paschallern 3",
   "bewirtschafter": "Enser’s Karpfenparadies",
   "abschnitt": "",
-  "hinweis": "Kein passender Eintrag im Datensatz, keine Koordinaten in der Quelle. ",
+  "hinweis": "Fischen nach telefonischer Anmeldung.",
   "beschreibung": "Karpfenteich etwas außerhalb von Grieskirchen.",
   "url": "https://www.enser-karpfenparadies.at/",
   "quelle": "enser-karpfenparadies.at",
   "stand": "abgerufen 12/2026",
-  "beleg_ort": "Bezirk Grieskirchen; Paschallern 3 laut oberoesterreich.at"
+  "beleg_ort": "Paschallern 3, Grieskirchen; Koordinaten laut https://www.oberoesterreich.at/oesterreich-poi/detail/430028213/enser-s-karpfenparadies.html",
+  "lat": 48.219512,
+  "lon": 13.7980365
  },
  {
   "osm_id": null,
   "name": "Angelteiche Rupp/Hofmann",
   "bezirk": "Vöcklabruck",
-  "status": "offen",
+  "status": "geprueft",
   "fischarten": [
    "karpfen",
    "schleie",
@@ -548,12 +552,14 @@
   "kartenverkauf": "Am Betrieb, Ottokönigen 19, Frankenburg",
   "bewirtschafter": "Angelteiche Rupp/Hofmann",
   "abschnitt": "",
-  "hinweis": "Kein passender Eintrag im Datensatz, keine Koordinaten in der Quelle. Außerdem Forellen und Störe.",
+  "hinweis": "Außerdem Forellen und Störe.",
   "beschreibung": "Anlage mit zwei großen Teichen, zwei Forellenteichen und Kinderteich.",
   "url": "https://www.oberoesterreich.at/oesterreich-poi/detail/430037752/angelteiche-rupp-hofmann.html",
   "quelle": "oberoesterreich.at",
   "stand": "abgerufen 12/2026",
-  "beleg_ort": "Ottokönigen, 4873 Frankenburg am Hausruck"
+  "beleg_ort": "Ottokönigen 19, Frankenburg am Hausruck; Koordinaten laut oberoesterreich.at-Eintrag",
+  "lat": 48.077535,
+  "lon": 13.449803
  },
  {
   "osm_id": null,
@@ -615,7 +621,7 @@
   "osm_id": null,
   "name": "Fischzucht & Angelteich Eckerstorfer",
   "bezirk": "Urfahr-Umgebung",
-  "status": "offen",
+  "status": "geprueft",
   "fischarten": [
    "karpfen",
    "hecht"
@@ -624,12 +630,14 @@
   "kartenverkauf": "Rading 10, Bad Leonfelden",
   "bewirtschafter": "Fischzucht Eckerstorfer",
   "abschnitt": "",
-  "hinweis": "Kein passender Eintrag im Datensatz, keine Koordinaten in der Quelle. Keine öffentlichen Preise gefunden.",
+  "hinweis": "Keine öffentlichen Preise gefunden. Außerdem Forellen und Saiblinge ohne Artangabe.",
   "beschreibung": "Fischzucht mit Angelteich und Catch-and-Release-Teich.",
   "url": "https://www.oberoesterreich.at/oesterreich-poi/detail/430028004/fischzucht-angelteich-eckerstorfer.html",
   "quelle": "oberoesterreich.at",
   "stand": "abgerufen 12/2026",
-  "beleg_ort": "4190 Bad Leonfelden"
+  "beleg_ort": "Rading 10, 4190 Bad Leonfelden; Koordinaten laut oberoesterreich.at-Eintrag",
+  "lat": 48.54870065,
+  "lon": 14.3253994155
  },
  {
   "osm_id": null,

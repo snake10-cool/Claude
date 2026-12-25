@@ -197,10 +197,10 @@
   "beleg_ort": "Fischteichweg, 8162 Passail"
  },
  {
-  "osm_id": null,
+  "osm_id": "n803745222",
   "name": "Großharter Naturteich",
   "bezirk": "Hartberg-Fürstenfeld",
-  "status": "offen",
+  "status": "geprueft",
   "fischarten": [
    "karpfen",
    "schleie",
@@ -213,7 +213,7 @@
   "kartenverkauf": "Am Teich in Großhart",
   "bewirtschafter": "",
   "abschnitt": "",
-  "hinweis": "Kein passender OSM-Eintrag gefunden. Preise auf der gelesenen Seite nicht genannt.",
+  "hinweis": "Keine öffentlichen Preise auf der gelesenen Seite gefunden (Tages-, Dreitages- und Wochenkarten). Fischen nur mit Landesfischerkarte, 1. März bis 30. November.",
   "beschreibung": "Historischer Naturteich mit Tages-, Dreitages- und Wochenkarten.",
   "url": "https://www.steiermark.com/de/Oststeiermark/Urlaub-planen/Ausflugsziele/Fischen-im-Grossharter-Naturteich_isd_318875",
   "quelle": "steiermark.com",

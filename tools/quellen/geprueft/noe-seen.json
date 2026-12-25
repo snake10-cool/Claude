@@ -712,10 +712,10 @@
   "lon": 16.70823
  },
  {
-  "osm_id": null,
+  "osm_id": "w894986979",
   "name": "Oeynhausener Teiche",
   "bezirk": "Baden",
-  "status": "offen",
+  "status": "geprueft",
   "fischarten": [
    "aal",
    "graskarpfen",
@@ -741,8 +741,8 @@
   "kartenverkauf": "VÖAFV-Verbandssekretariat, Lenaugasse 14, 1080 Wien, und Verein Oeynhausen",
   "bewirtschafter": "VÖAFV, Verein Oeynhausen",
   "abschnitt": "",
-  "hinweis": "Gewässer fehlt in der Kandidatenliste und die Quelle nennt keine Koordinaten.",
-  "beschreibung": "",
+  "hinweis": "Limitierte Lizenzzahl. OSM-Fläche \"Oeynhausner Teiche\" nennt das VÖAFV-Revier Oeynhausen als Betreiber.",
+  "beschreibung": "Rund 21 Hektar große Teichanlage mit großem Teich und Autobahnteich südlich von Wien.",
   "url": "https://www.fischundwasser.at/reviere/oeynhausener-teiche/",
   "quelle": "fischundwasser.at",
   "stand": "2027",

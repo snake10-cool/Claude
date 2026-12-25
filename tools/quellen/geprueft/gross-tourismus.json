@@ -64,7 +64,7 @@
   "osm_id": null,
   "name": "Goiserer Mühlbach",
   "bezirk": "Gmunden",
-  "status": "offen",
+  "status": "geprueft",
   "fischarten": [
    "regenbogenforelle",
    "bachforelle",
@@ -83,12 +83,14 @@
   "kartenverkauf": "Büchsenmacher Struger (Ortszentrum), Wohlfühlhotel Goiserer Mühle, Hotel Goisererhof, Autohaus Alex Putz (alle Bad Goisern)",
   "bewirtschafter": "Fliegenfischerverein Mühlbach - Bad Goisern",
   "abschnitt": "",
-  "hinweis": "Kein eindeutiger OSM-Eintrag gefunden. Nur Fliegenfischen ohne Widerhaken. Saiblinge ohne Artangabe.",
+  "hinweis": "Nur Fliegenfischen ohne Widerhaken. Saiblinge ohne Artangabe.",
   "beschreibung": "",
   "url": "https://www.oberoesterreich.at/oesterreich-poi/detail/200179/fliegenfischen-im-muehlbach-in-bad-goisern.html",
   "quelle": "oberoesterreich.at",
   "stand": "abgerufen 12/2026",
-  "beleg_ort": "Mühlbach im Zentrum von Bad Goisern am Hallstättersee"
+  "beleg_ort": "Mühlbach in Bad Goisern, Nebenarm der Goiserer Traun; Koordinaten laut oberoesterreich.at-Eintrag",
+  "lat": 47.65650392,
+  "lon": 13.60984403
  },
  {
   "osm_id": null,

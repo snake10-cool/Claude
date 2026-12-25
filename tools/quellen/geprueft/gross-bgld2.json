@@ -353,7 +353,7 @@
   "osm_id": null,
   "name": "Angelparadies Oslip",
   "bezirk": "Eisenstadt-Umgebung",
-  "status": "offen",
+  "status": "geprueft",
   "fischarten": [
    "karpfen",
    "graskarpfen",
@@ -371,12 +371,14 @@
   "kartenverkauf": "Im Angelparadies Oslip oder in Umreich's Anglerfachmarkt",
   "bewirtschafter": "Umreich (Pächter)",
   "abschnitt": "",
-  "hinweis": "Kein OSM-Eintrag und keine Koordinaten. Tageskarten ab März Mittwoch bis Sonntag; burgenländische Fischereikarte nötig. Außerdem Koi und Weißfische.",
+  "hinweis": "Tageskarten ab März Mittwoch bis Sonntag; burgenländische Fischereikarte nötig. Außerdem Koi und Weißfische.",
   "beschreibung": "Teichanlage mit rund 5,5 ha großem Hauptteich.",
   "url": "https://www.angelshop24.at/umreichs-angelparadies-oslip",
   "quelle": "angelshop24.at",
   "stand": "2026",
-  "beleg_ort": "Fischteichanlage in Oslip bei Eisenstadt"
+  "beleg_ort": "Fischteichanlage in Oslip bei Eisenstadt; Koordinaten aus dem Anreise-Link des Betreibers",
+  "lat": 47.8289377,
+  "lon": 16.6095988
  },
  {
   "osm_id": null,
