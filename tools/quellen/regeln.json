@@ -1,0 +1,3818 @@
+{
+ "w26450516|Horn": {
+  "name": "Meiseldorfer Teich",
+  "url": "http://www.fischereivereinkleinmeiseldorf.at/html/bestimmungen_neu.html",
+  "stand": "2026",
+  "schonzeiten": {
+   "aal": {
+    "mass": 40,
+    "ganzjaehrig": false
+   },
+   "graskarpfen": {
+    "mass": 40,
+    "ganzjaehrig": false
+   },
+   "hecht": {
+    "mass": 70,
+    "ganzjaehrig": false
+   },
+   "karpfen": {
+    "mass": 40,
+    "ganzjaehrig": false
+   },
+   "schleie": {
+    "mass": 30,
+    "ganzjaehrig": false
+   },
+   "zander": {
+    "mass": 45,
+    "ganzjaehrig": false
+   }
+  }
+ },
+ "w30321468|Gänserndorf": {
+  "name": "Rußbach",
+  "url": "https://1-mfv.at/2026-revierbest-russbach/",
+  "stand": "2026",
+  "schonzeiten": {
+   "hecht": {
+    "mass": 60,
+    "ganzjaehrig": false
+   },
+   "zander": {
+    "mass": 45,
+    "ganzjaehrig": false
+   },
+   "wels": {
+    "mass": 70,
+    "ganzjaehrig": false
+   }
+  }
+ },
+ "w179041406|Wien": {
+  "name": "Marchfeldkanal",
+  "url": "https://fischereimuseum.at/fischereiordnung-3/",
+  "stand": "2026",
+  "schonzeiten": {
+   "flussbarsch": {
+    "von": "1.2.",
+    "bis": "31.5.",
+    "mass": 30,
+    "ganzjaehrig": false
+   },
+   "hecht": {
+    "von": "1.2.",
+    "bis": "31.5.",
+    "mass": 60,
+    "ganzjaehrig": false
+   },
+   "rapfen": {
+    "von": "1.2.",
+    "bis": "31.5.",
+    "ganzjaehrig": false
+   },
+   "zander": {
+    "von": "1.2.",
+    "bis": "31.5.",
+    "mass": 50,
+    "ganzjaehrig": false
+   },
+   "bachforelle": {
+    "mass": 30,
+    "ganzjaehrig": false
+   },
+   "regenbogenforelle": {
+    "mass": 30,
+    "ganzjaehrig": false
+   }
+  }
+ },
+ "w6060122|Bludenz": {
+  "name": "Nachbauersee",
+  "url": "https://fischereiverein-blumenegg.at/bestimmungen/",
+  "stand": "2026",
+  "schonzeiten": {
+   "regenbogenforelle": {
+    "von": "1.11.",
+    "bis": "29.2.",
+    "mass": 25,
+    "ganzjaehrig": false
+   },
+   "bachforelle": {
+    "von": "1.11.",
+    "bis": "29.2.",
+    "mass": 25,
+    "ganzjaehrig": false
+   },
+   "bachsaibling": {
+    "von": "1.11.",
+    "bis": "29.2.",
+    "mass": 25,
+    "ganzjaehrig": false
+   },
+   "seesaibling": {
+    "von": "1.11.",
+    "bis": "29.2.",
+    "mass": 25,
+    "ganzjaehrig": false
+   },
+   "zander": {
+    "von": "1.4.",
+    "bis": "31.5.",
+    "mass": 40,
+    "ganzjaehrig": false
+   },
+   "hecht": {
+    "von": "1.4.",
+    "bis": "31.5.",
+    "mass": 40,
+    "ganzjaehrig": false
+   },
+   "karpfen": {
+    "von": "1.5.",
+    "bis": "31.5.",
+    "mass": 35,
+    "ganzjaehrig": false
+   },
+   "brachse": {
+    "von": "1.5.",
+    "bis": "31.5.",
+    "mass": 25,
+    "ganzjaehrig": false
+   }
+  }
+ },
+ "w78757164|Südoststeiermark": {
+  "name": "Raab",
+  "url": "https://fischereiverein-feldbach.at/fischereiordnung/",
+  "stand": "2026",
+  "schonzeiten": {
+   "hecht": {
+    "von": "1.1.",
+    "bis": "31.5.",
+    "mass": 60,
+    "ganzjaehrig": false
+   },
+   "zander": {
+    "von": "1.3.",
+    "bis": "31.5.",
+    "mass": 50,
+    "ganzjaehrig": false
+   },
+   "rapfen": {
+    "von": "1.3.",
+    "bis": "30.6.",
+    "mass": 50,
+    "ganzjaehrig": false
+   },
+   "barbe": {
+    "von": "1.4.",
+    "bis": "30.6.",
+    "mass": 40,
+    "ganzjaehrig": false
+   },
+   "wels": {
+    "von": "15.4.",
+    "bis": "30.6.",
+    "mass": 80,
+    "ganzjaehrig": false
+   },
+   "schleie": {
+    "von": "1.5.",
+    "bis": "30.6.",
+    "mass": 30,
+    "ganzjaehrig": false
+   },
+   "karpfen": {
+    "von": "15.5.",
+    "bis": "30.6.",
+    "mass": 35,
+    "ganzjaehrig": false
+   },
+   "graskarpfen": {
+    "von": "15.5.",
+    "bis": "30.6.",
+    "mass": 60,
+    "ganzjaehrig": false
+   }
+  }
+ },
+ "w1304657149|Leibnitz": {
+  "name": "Mur",
+  "url": "https://fvl.at/schonzeiten-und-mindestmass/",
+  "stand": "2026",
+  "schonzeiten": {
+   "aalrutte": {
+    "von": "16.12.",
+    "bis": "15.3.",
+    "mass": 45,
+    "ganzjaehrig": false
+   },
+   "aesche": {
+    "von": "15.2.",
+    "bis": "15.6.",
+    "mass": 35,
+    "ganzjaehrig": false
+   },
+   "bachforelle": {
+    "von": "16.9.",
+    "bis": "15.3.",
+    "mass": 28,
+    "ganzjaehrig": false
+   },
+   "bachsaibling": {
+    "von": "16.9.",
+    "bis": "15.3.",
+    "mass": 28,
+    "ganzjaehrig": false
+   },
+   "seesaibling": {
+    "von": "16.9.",
+    "bis": "15.3.",
+    "mass": 28,
+    "ganzjaehrig": false
+   },
+   "barbe": {
+    "von": "1.4.",
+    "bis": "30.6.",
+    "mass": 40,
+    "ganzjaehrig": false
+   },
+   "brachse": {
+    "von": "1.4.",
+    "bis": "15.6.",
+    "mass": 30,
+    "ganzjaehrig": false
+   },
+   "hecht": {
+    "von": "1.1.",
+    "bis": "15.5.",
+    "mass": 65,
+    "ganzjaehrig": false
+   },
+   "karpfen": {
+    "von": "1.5.",
+    "bis": "30.6.",
+    "mass": 40,
+    "ganzjaehrig": false
+   },
+   "nase": {
+    "von": "15.3.",
+    "bis": "31.5.",
+    "mass": 40,
+    "ganzjaehrig": false
+   },
+   "rapfen": {
+    "von": "1.3.",
+    "bis": "30.6.",
+    "mass": 55,
+    "ganzjaehrig": false
+   },
+   "regenbogenforelle": {
+    "von": "1.12.",
+    "bis": "15.3.",
+    "mass": 28,
+    "ganzjaehrig": false
+   },
+   "zander": {
+    "von": "1.3.",
+    "bis": "31.5.",
+    "mass": 50,
+    "ganzjaehrig": false
+   },
+   "hasel": {
+    "ganzjaehrig": true
+   },
+   "nerfling": {
+    "ganzjaehrig": true
+   },
+   "russnase": {
+    "ganzjaehrig": true
+   },
+   "koppe": {
+    "ganzjaehrig": true
+   },
+   "sterlet": {
+    "von": "1.4.",
+    "bis": "30.6.",
+    "mass": 55,
+    "ganzjaehrig": false
+   },
+   "aal": {
+    "mass": 60,
+    "ganzjaehrig": false
+   }
+  }
+ },
+ "w62371656|Leibnitz": {
+  "name": "Sulm",
+  "url": "https://fvl.at/schonzeiten-und-mindestmass/",
+  "stand": "2026",
+  "schonzeiten": {
+   "aalrutte": {
+    "von": "16.12.",
+    "bis": "15.3.",
+    "mass": 45,
+    "ganzjaehrig": false
+   },
+   "aesche": {
+    "von": "15.2.",
+    "bis": "15.6.",
+    "mass": 35,
+    "ganzjaehrig": false
+   },
+   "bachforelle": {
+    "von": "16.9.",
+    "bis": "15.3.",
+    "mass": 28,
+    "ganzjaehrig": false
+   },
+   "bachsaibling": {
+    "von": "16.9.",
+    "bis": "15.3.",
+    "mass": 28,
+    "ganzjaehrig": false
+   },
+   "seesaibling": {
+    "von": "16.9.",
+    "bis": "15.3.",
+    "mass": 28,
+    "ganzjaehrig": false
+   },
+   "barbe": {
+    "von": "1.4.",
+    "bis": "30.6.",
+    "mass": 40,
+    "ganzjaehrig": false
+   },
+   "brachse": {
+    "von": "1.4.",
+    "bis": "15.6.",
+    "mass": 30,
+    "ganzjaehrig": false
+   },
+   "hecht": {
+    "von": "1.1.",
+    "bis": "15.5.",
+    "mass": 65,
+    "ganzjaehrig": false
+   },
+   "karpfen": {
+    "von": "1.5.",
+    "bis": "30.6.",
+    "mass": 40,
+    "ganzjaehrig": false
+   },
+   "nase": {
+    "von": "15.3.",
+    "bis": "31.5.",
+    "mass": 40,
+    "ganzjaehrig": false
+   },
+   "rapfen": {
+    "von": "1.3.",
+    "bis": "30.6.",
+    "mass": 55,
+    "ganzjaehrig": false
+   },
+   "regenbogenforelle": {
+    "von": "1.12.",
+    "bis": "15.3.",
+    "mass": 28,
+    "ganzjaehrig": false
+   },
+   "zander": {
+    "von": "1.3.",
+    "bis": "31.5.",
+    "mass": 50,
+    "ganzjaehrig": false
+   },
+   "hasel": {
+    "ganzjaehrig": true
+   },
+   "nerfling": {
+    "ganzjaehrig": true
+   },
+   "russnase": {
+    "ganzjaehrig": true
+   },
+   "koppe": {
+    "ganzjaehrig": true
+   },
+   "sterlet": {
+    "von": "1.4.",
+    "bis": "30.6.",
+    "mass": 55,
+    "ganzjaehrig": false
+   },
+   "aal": {
+    "mass": 60,
+    "ganzjaehrig": false
+   }
+  }
+ },
+ "w67887325|Leibnitz": {
+  "name": "Laßnitz",
+  "url": "https://fvl.at/schonzeiten-und-mindestmass/",
+  "stand": "2026",
+  "schonzeiten": {
+   "aalrutte": {
+    "von": "16.12.",
+    "bis": "15.3.",
+    "mass": 45,
+    "ganzjaehrig": false
+   },
+   "aesche": {
+    "von": "15.2.",
+    "bis": "15.6.",
+    "mass": 35,
+    "ganzjaehrig": false
+   },
+   "bachforelle": {
+    "von": "16.9.",
+    "bis": "15.3.",
+    "mass": 28,
+    "ganzjaehrig": false
+   },
+   "bachsaibling": {
+    "von": "16.9.",
+    "bis": "15.3.",
+    "mass": 28,
+    "ganzjaehrig": false
+   },
+   "seesaibling": {
+    "von": "16.9.",
+    "bis": "15.3.",
+    "mass": 28,
+    "ganzjaehrig": false
+   },
+   "barbe": {
+    "von": "1.4.",
+    "bis": "30.6.",
+    "mass": 40,
+    "ganzjaehrig": false
+   },
+   "brachse": {
+    "von": "1.4.",
+    "bis": "15.6.",
+    "mass": 30,
+    "ganzjaehrig": false
+   },
+   "hecht": {
+    "von": "1.1.",
+    "bis": "15.5.",
+    "mass": 65,
+    "ganzjaehrig": false
+   },
+   "karpfen": {
+    "von": "1.5.",
+    "bis": "30.6.",
+    "mass": 40,
+    "ganzjaehrig": false
+   },
+   "nase": {
+    "von": "15.3.",
+    "bis": "31.5.",
+    "mass": 40,
+    "ganzjaehrig": false
+   },
+   "rapfen": {
+    "von": "1.3.",
+    "bis": "30.6.",
+    "mass": 55,
+    "ganzjaehrig": false
+   },
+   "regenbogenforelle": {
+    "von": "1.12.",
+    "bis": "15.3.",
+    "mass": 28,
+    "ganzjaehrig": false
+   },
+   "zander": {
+    "von": "1.3.",
+    "bis": "31.5.",
+    "mass": 50,
+    "ganzjaehrig": false
+   },
+   "hasel": {
+    "ganzjaehrig": true
+   },
+   "nerfling": {
+    "ganzjaehrig": true
+   },
+   "russnase": {
+    "ganzjaehrig": true
+   },
+   "koppe": {
+    "ganzjaehrig": true
+   },
+   "sterlet": {
+    "von": "1.4.",
+    "bis": "30.6.",
+    "mass": 55,
+    "ganzjaehrig": false
+   },
+   "aal": {
+    "mass": 60,
+    "ganzjaehrig": false
+   }
+  }
+ },
+ "w30354377|Jennersdorf": {
+  "name": "Raab",
+  "url": "https://raabfischen.at/Fischereiordnung2024.pdf",
+  "stand": "2026",
+  "schonzeiten": {
+   "karpfen": {
+    "von": "15.5.",
+    "bis": "30.6.",
+    "mass": 35,
+    "ganzjaehrig": false
+   },
+   "barbe": {
+    "von": "1.5.",
+    "bis": "15.6.",
+    "mass": 40,
+    "ganzjaehrig": false
+   },
+   "wels": {
+    "von": "15.5.",
+    "bis": "15.6.",
+    "mass": 80,
+    "ganzjaehrig": false
+   },
+   "hecht": {
+    "von": "1.2.",
+    "bis": "30.4.",
+    "mass": 60,
+    "ganzjaehrig": false
+   },
+   "zander": {
+    "von": "1.4.",
+    "bis": "31.5.",
+    "mass": 50,
+    "ganzjaehrig": false
+   }
+  }
+ },
+ "w458566793|Jennersdorf": {
+  "name": "Raab Altarm",
+  "url": "https://raabfischen.at/Fischereiordnung2024.pdf",
+  "stand": "2026",
+  "schonzeiten": {
+   "karpfen": {
+    "von": "15.5.",
+    "bis": "30.6.",
+    "mass": 35,
+    "ganzjaehrig": false
+   },
+   "barbe": {
+    "von": "1.5.",
+    "bis": "15.6.",
+    "mass": 40,
+    "ganzjaehrig": false
+   },
+   "wels": {
+    "von": "15.5.",
+    "bis": "15.6.",
+    "mass": 80,
+    "ganzjaehrig": false
+   },
+   "hecht": {
+    "von": "1.2.",
+    "bis": "30.4.",
+    "mass": 60,
+    "ganzjaehrig": false
+   },
+   "zander": {
+    "von": "1.4.",
+    "bis": "31.5.",
+    "mass": 50,
+    "ganzjaehrig": false
+   }
+  }
+ },
+ "w452208337|Jennersdorf": {
+  "name": "Raab Altarm",
+  "url": "https://raabfischen.at/Fischereiordnung2024.pdf",
+  "stand": "2026",
+  "schonzeiten": {
+   "karpfen": {
+    "von": "15.5.",
+    "bis": "30.6.",
+    "mass": 35,
+    "ganzjaehrig": false
+   },
+   "barbe": {
+    "von": "1.5.",
+    "bis": "15.6.",
+    "mass": 40,
+    "ganzjaehrig": false
+   },
+   "wels": {
+    "von": "15.5.",
+    "bis": "15.6.",
+    "mass": 80,
+    "ganzjaehrig": false
+   },
+   "hecht": {
+    "von": "1.2.",
+    "bis": "30.4.",
+    "mass": 60,
+    "ganzjaehrig": false
+   },
+   "zander": {
+    "von": "1.4.",
+    "bis": "31.5.",
+    "mass": 50,
+    "ganzjaehrig": false
+   }
+  }
+ },
+ "r1751615|Vöcklabruck": {
+  "name": "Attersee",
+  "url": "https://sab.at/attersee-betriebsordnung-fuer-lizenznehmer/",
+  "stand": "2026",
+  "schonzeiten": {
+   "seeforelle": {
+    "mass": 60,
+    "ganzjaehrig": false
+   },
+   "bachforelle": {
+    "mass": 60,
+    "ganzjaehrig": false
+   },
+   "regenbogenforelle": {
+    "mass": 60,
+    "ganzjaehrig": false
+   },
+   "hecht": {
+    "von": "1.2.",
+    "bis": "15.5.",
+    "mass": 60,
+    "ganzjaehrig": false
+   },
+   "zander": {
+    "mass": 50,
+    "ganzjaehrig": false
+   },
+   "reinanke": {
+    "von": "1.11.",
+    "bis": "31.12.",
+    "mass": 37,
+    "ganzjaehrig": false
+   }
+  }
+ },
+ "w3868873|Vöcklabruck": {
+  "name": "Irrsee",
+  "url": "https://sab.at/zeller-irrsee-betriebsordnung/",
+  "stand": "2026",
+  "schonzeiten": {
+   "hecht": {
+    "von": "1.2.",
+    "bis": "30.4.",
+    "mass": 60,
+    "ganzjaehrig": false
+   },
+   "reinanke": {
+    "von": "1.11.",
+    "bis": "31.1.",
+    "mass": 36,
+    "ganzjaehrig": false
+   },
+   "zander": {
+    "von": "1.2.",
+    "bis": "31.5.",
+    "mass": 50,
+    "ganzjaehrig": false
+   },
+   "seeforelle": {
+    "von": "16.9.",
+    "bis": "15.3.",
+    "mass": 50,
+    "ganzjaehrig": false
+   },
+   "karpfen": {
+    "von": "1.5.",
+    "bis": "31.5.",
+    "mass": 40,
+    "ganzjaehrig": false
+   },
+   "schleie": {
+    "von": "1.5.",
+    "bis": "30.6.",
+    "mass": 32,
+    "ganzjaehrig": false
+   }
+  }
+ },
+ "w329270874|Vöcklabruck": {
+  "name": "Baggersee",
+  "url": "https://sab.at/baggersee-regau/",
+  "stand": "2026",
+  "schonzeiten": {
+   "hecht": {
+    "mass": 60,
+    "ganzjaehrig": false
+   },
+   "karpfen": {
+    "mass": 40,
+    "ganzjaehrig": false
+   },
+   "zander": {
+    "mass": 50,
+    "ganzjaehrig": false
+   }
+  }
+ },
+ "w9557557|St. Pölten (Stadt)": {
+  "name": "Großer Viehofner See",
+  "url": "https://visb.at/reviere/grosser-viehofner-see",
+  "stand": "2026",
+  "schonzeiten": {
+   "zander": {
+    "von": "1.4.",
+    "bis": "31.5.",
+    "mass": 55,
+    "ganzjaehrig": false
+   },
+   "hecht": {
+    "von": "1.2.",
+    "bis": "30.4.",
+    "mass": 60,
+    "ganzjaehrig": false
+   },
+   "wels": {
+    "von": "1.6.",
+    "bis": "30.6.",
+    "mass": 80,
+    "ganzjaehrig": false
+   },
+   "flussbarsch": {
+    "von": "1.3.",
+    "bis": "31.5.",
+    "mass": 20,
+    "ganzjaehrig": false
+   },
+   "karpfen": {
+    "mass": 30,
+    "ganzjaehrig": false
+   }
+  }
+ },
+ "w369345747|Melk": {
+  "name": "Pielach",
+  "url": "https://visb.at/reviere/pielach",
+  "stand": "2026",
+  "schonzeiten": {
+   "huchen": {
+    "von": "1.3.",
+    "bis": "30.9.",
+    "mass": 100,
+    "ganzjaehrig": false
+   },
+   "bachforelle": {
+    "von": "16.9.",
+    "bis": "30.4.",
+    "mass": 30,
+    "ganzjaehrig": false
+   },
+   "regenbogenforelle": {
+    "von": "1.1.",
+    "bis": "30.4.",
+    "mass": 30,
+    "ganzjaehrig": false
+   },
+   "aesche": {
+    "ganzjaehrig": true
+   }
+  }
+ },
+ "w158777071|Salzburg-Umgebung": {
+  "name": "Pladenbach",
+  "url": "https://ssfv.at/service/bestimmungen",
+  "stand": "2026",
+  "schonzeiten": {
+   "aesche": {
+    "von": "1.1.",
+    "bis": "31.5.",
+    "mass": 38,
+    "ganzjaehrig": false
+   },
+   "bachforelle": {
+    "von": "1.10.",
+    "bis": "29.2.",
+    "mass": 30,
+    "ganzjaehrig": false
+   },
+   "regenbogenforelle": {
+    "mass": 28,
+    "ganzjaehrig": false
+   },
+   "hecht": {
+    "von": "1.2.",
+    "bis": "30.4.",
+    "mass": 60,
+    "ganzjaehrig": false
+   },
+   "zander": {
+    "von": "16.3.",
+    "bis": "31.5.",
+    "mass": 50,
+    "ganzjaehrig": false
+   },
+   "karpfen": {
+    "mass": 35,
+    "ganzjaehrig": false
+   },
+   "barbe": {
+    "von": "1.5.",
+    "bis": "15.6.",
+    "mass": 40,
+    "ganzjaehrig": false
+   }
+  }
+ },
+ "w30510845|Salzburg-Umgebung": {
+  "name": "Reitbach",
+  "url": "https://ssfv.at/service/bestimmungen",
+  "stand": "2026",
+  "schonzeiten": {
+   "aesche": {
+    "von": "1.1.",
+    "bis": "31.5.",
+    "mass": 38,
+    "ganzjaehrig": false
+   },
+   "bachforelle": {
+    "von": "1.10.",
+    "bis": "29.2.",
+    "mass": 30,
+    "ganzjaehrig": false
+   },
+   "regenbogenforelle": {
+    "mass": 28,
+    "ganzjaehrig": false
+   },
+   "hecht": {
+    "von": "1.2.",
+    "bis": "30.4.",
+    "mass": 60,
+    "ganzjaehrig": false
+   },
+   "zander": {
+    "von": "16.3.",
+    "bis": "31.5.",
+    "mass": 50,
+    "ganzjaehrig": false
+   },
+   "karpfen": {
+    "mass": 35,
+    "ganzjaehrig": false
+   },
+   "barbe": {
+    "von": "1.5.",
+    "bis": "15.6.",
+    "mass": 40,
+    "ganzjaehrig": false
+   }
+  }
+ },
+ "w531681711|Salzburg-Umgebung": {
+  "name": "Söllheimer Bach",
+  "url": "https://ssfv.at/service/bestimmungen",
+  "stand": "2026",
+  "schonzeiten": {
+   "aesche": {
+    "ganzjaehrig": true
+   },
+   "bachforelle": {
+    "von": "1.10.",
+    "bis": "29.2.",
+    "mass": 30,
+    "ganzjaehrig": false
+   },
+   "regenbogenforelle": {
+    "mass": 28,
+    "ganzjaehrig": false
+   },
+   "hecht": {
+    "von": "1.2.",
+    "bis": "30.4.",
+    "mass": 60,
+    "ganzjaehrig": false
+   },
+   "zander": {
+    "von": "16.3.",
+    "bis": "31.5.",
+    "mass": 50,
+    "ganzjaehrig": false
+   },
+   "karpfen": {
+    "mass": 35,
+    "ganzjaehrig": false
+   },
+   "barbe": {
+    "von": "1.5.",
+    "bis": "15.6.",
+    "mass": 40,
+    "ganzjaehrig": false
+   }
+  }
+ },
+ "w22945283|Salzburg": {
+  "name": "Alterbach",
+  "url": "https://ssfv.at/service/bestimmungen",
+  "stand": "2026",
+  "schonzeiten": {
+   "aesche": {
+    "ganzjaehrig": true
+   },
+   "bachforelle": {
+    "von": "1.10.",
+    "bis": "29.2.",
+    "mass": 30,
+    "ganzjaehrig": false
+   },
+   "regenbogenforelle": {
+    "mass": 28,
+    "ganzjaehrig": false
+   },
+   "hecht": {
+    "von": "1.2.",
+    "bis": "30.4.",
+    "mass": 60,
+    "ganzjaehrig": false
+   },
+   "zander": {
+    "von": "16.3.",
+    "bis": "31.5.",
+    "mass": 50,
+    "ganzjaehrig": false
+   },
+   "karpfen": {
+    "mass": 35,
+    "ganzjaehrig": false
+   },
+   "barbe": {
+    "von": "1.5.",
+    "bis": "15.6.",
+    "mass": 40,
+    "ganzjaehrig": false
+   }
+  }
+ },
+ "w24890258|Hallein": {
+  "name": "Mörtlbach",
+  "url": "https://ssfv.at/service/bestimmungen",
+  "stand": "2026",
+  "schonzeiten": {
+   "aesche": {
+    "von": "1.1.",
+    "bis": "31.5.",
+    "mass": 38,
+    "ganzjaehrig": false
+   },
+   "bachforelle": {
+    "von": "1.10.",
+    "bis": "29.2.",
+    "mass": 30,
+    "ganzjaehrig": false
+   },
+   "regenbogenforelle": {
+    "mass": 28,
+    "ganzjaehrig": false
+   },
+   "hecht": {
+    "von": "1.2.",
+    "bis": "30.4.",
+    "mass": 60,
+    "ganzjaehrig": false
+   },
+   "zander": {
+    "von": "16.3.",
+    "bis": "31.5.",
+    "mass": 50,
+    "ganzjaehrig": false
+   },
+   "karpfen": {
+    "mass": 35,
+    "ganzjaehrig": false
+   },
+   "barbe": {
+    "von": "1.5.",
+    "bis": "15.6.",
+    "mass": 40,
+    "ganzjaehrig": false
+   }
+  }
+ },
+ "w67817793|Salzburg-Umgebung": {
+  "name": "Fischach",
+  "url": "https://ssfv.at/service/bestimmungen",
+  "stand": "2026",
+  "schonzeiten": {
+   "aesche": {
+    "von": "1.1.",
+    "bis": "31.5.",
+    "mass": 38,
+    "ganzjaehrig": false
+   },
+   "bachforelle": {
+    "von": "1.10.",
+    "bis": "29.2.",
+    "mass": 30,
+    "ganzjaehrig": false
+   },
+   "regenbogenforelle": {
+    "mass": 28,
+    "ganzjaehrig": false
+   },
+   "hecht": {
+    "von": "1.2.",
+    "bis": "30.4.",
+    "mass": 60,
+    "ganzjaehrig": false
+   },
+   "zander": {
+    "von": "16.3.",
+    "bis": "31.5.",
+    "mass": 50,
+    "ganzjaehrig": false
+   },
+   "karpfen": {
+    "mass": 35,
+    "ganzjaehrig": false
+   },
+   "barbe": {
+    "von": "1.5.",
+    "bis": "15.6.",
+    "mass": 40,
+    "ganzjaehrig": false
+   }
+  }
+ },
+ "w168717888|Salzburg-Umgebung": {
+  "name": "Salzach",
+  "url": "https://ssfv.at/service/bestimmungen",
+  "stand": "2026",
+  "schonzeiten": {
+   "aesche": {
+    "von": "1.1.",
+    "bis": "31.5.",
+    "mass": 38,
+    "ganzjaehrig": false
+   },
+   "bachforelle": {
+    "von": "1.10.",
+    "bis": "29.2.",
+    "mass": 30,
+    "ganzjaehrig": false
+   },
+   "regenbogenforelle": {
+    "mass": 28,
+    "ganzjaehrig": false
+   },
+   "hecht": {
+    "von": "1.2.",
+    "bis": "30.4.",
+    "mass": 60,
+    "ganzjaehrig": false
+   },
+   "zander": {
+    "von": "16.3.",
+    "bis": "31.5.",
+    "mass": 50,
+    "ganzjaehrig": false
+   },
+   "karpfen": {
+    "mass": 35,
+    "ganzjaehrig": false
+   },
+   "barbe": {
+    "von": "1.5.",
+    "bis": "15.6.",
+    "mass": 40,
+    "ganzjaehrig": false
+   }
+  }
+ },
+ "r8399937|Salzburg": {
+  "name": "Salzachsee",
+  "url": "https://ssfv.at/service/bestimmungen",
+  "stand": "2026",
+  "schonzeiten": {
+   "aesche": {
+    "von": "1.1.",
+    "bis": "31.5.",
+    "mass": 38,
+    "ganzjaehrig": false
+   },
+   "bachforelle": {
+    "von": "1.10.",
+    "bis": "29.2.",
+    "mass": 30,
+    "ganzjaehrig": false
+   },
+   "regenbogenforelle": {
+    "mass": 28,
+    "ganzjaehrig": false
+   },
+   "hecht": {
+    "von": "1.2.",
+    "bis": "30.4.",
+    "mass": 60,
+    "ganzjaehrig": false
+   },
+   "zander": {
+    "von": "16.3.",
+    "bis": "31.5.",
+    "mass": 50,
+    "ganzjaehrig": false
+   },
+   "karpfen": {
+    "mass": 35,
+    "ganzjaehrig": false
+   },
+   "barbe": {
+    "von": "1.5.",
+    "bis": "15.6.",
+    "mass": 40,
+    "ganzjaehrig": false
+   }
+  }
+ },
+ "w42315794|Salzburg-Umgebung": {
+  "name": "Hürdenteich",
+  "url": "https://ssfv.at/service/bestimmungen",
+  "stand": "2026",
+  "schonzeiten": {
+   "aesche": {
+    "von": "1.1.",
+    "bis": "31.5.",
+    "mass": 38,
+    "ganzjaehrig": false
+   },
+   "bachforelle": {
+    "von": "1.10.",
+    "bis": "29.2.",
+    "mass": 30,
+    "ganzjaehrig": false
+   },
+   "regenbogenforelle": {
+    "mass": 28,
+    "ganzjaehrig": false
+   },
+   "hecht": {
+    "von": "1.2.",
+    "bis": "30.4.",
+    "mass": 60,
+    "ganzjaehrig": false
+   },
+   "zander": {
+    "von": "16.3.",
+    "bis": "31.5.",
+    "mass": 50,
+    "ganzjaehrig": false
+   },
+   "karpfen": {
+    "mass": 35,
+    "ganzjaehrig": false
+   },
+   "barbe": {
+    "von": "1.5.",
+    "bis": "15.6.",
+    "mass": 40,
+    "ganzjaehrig": false
+   }
+  }
+ },
+ "w26554440|Salzburg-Umgebung": {
+  "name": "Lebererteich",
+  "url": "https://ssfv.at/service/bestimmungen",
+  "stand": "2026",
+  "schonzeiten": {
+   "aesche": {
+    "von": "1.1.",
+    "bis": "31.5.",
+    "mass": 38,
+    "ganzjaehrig": false
+   },
+   "bachforelle": {
+    "von": "1.10.",
+    "bis": "29.2.",
+    "mass": 30,
+    "ganzjaehrig": false
+   },
+   "regenbogenforelle": {
+    "mass": 28,
+    "ganzjaehrig": false
+   },
+   "hecht": {
+    "von": "1.2.",
+    "bis": "30.4.",
+    "mass": 60,
+    "ganzjaehrig": false
+   },
+   "zander": {
+    "von": "16.3.",
+    "bis": "31.5.",
+    "mass": 50,
+    "ganzjaehrig": false
+   },
+   "karpfen": {
+    "mass": 35,
+    "ganzjaehrig": false
+   },
+   "barbe": {
+    "von": "1.5.",
+    "bis": "15.6.",
+    "mass": 40,
+    "ganzjaehrig": false
+   }
+  }
+ },
+ "w69025582|Salzburg-Umgebung": {
+  "name": "Brunnbach",
+  "url": "https://ssfv.at/service/bestimmungen",
+  "stand": "2026",
+  "schonzeiten": {
+   "aesche": {
+    "ganzjaehrig": true
+   },
+   "bachforelle": {
+    "von": "1.10.",
+    "bis": "29.2.",
+    "mass": 30,
+    "ganzjaehrig": false
+   },
+   "regenbogenforelle": {
+    "mass": 28,
+    "ganzjaehrig": false
+   },
+   "hecht": {
+    "von": "1.2.",
+    "bis": "30.4.",
+    "mass": 60,
+    "ganzjaehrig": false
+   },
+   "zander": {
+    "von": "16.3.",
+    "bis": "31.5.",
+    "mass": 50,
+    "ganzjaehrig": false
+   },
+   "karpfen": {
+    "mass": 35,
+    "ganzjaehrig": false
+   },
+   "barbe": {
+    "von": "1.5.",
+    "bis": "15.6.",
+    "mass": 40,
+    "ganzjaehrig": false
+   }
+  }
+ },
+ "w155901191|Salzburg-Umgebung": {
+  "name": "Moosach",
+  "url": "https://ssfv.at/service/bestimmungen",
+  "stand": "2026",
+  "schonzeiten": {
+   "aesche": {
+    "von": "1.1.",
+    "bis": "31.5.",
+    "mass": 38,
+    "ganzjaehrig": false
+   },
+   "bachforelle": {
+    "von": "1.10.",
+    "bis": "29.2.",
+    "mass": 30,
+    "ganzjaehrig": false
+   },
+   "regenbogenforelle": {
+    "mass": 28,
+    "ganzjaehrig": false
+   },
+   "hecht": {
+    "von": "1.2.",
+    "bis": "30.4.",
+    "mass": 60,
+    "ganzjaehrig": false
+   },
+   "zander": {
+    "von": "16.3.",
+    "bis": "31.5.",
+    "mass": 50,
+    "ganzjaehrig": false
+   },
+   "karpfen": {
+    "mass": 35,
+    "ganzjaehrig": false
+   },
+   "barbe": {
+    "von": "1.5.",
+    "bis": "15.6.",
+    "mass": 40,
+    "ganzjaehrig": false
+   }
+  }
+ },
+ "w86499114|Freistadt": {
+  "name": "Große Naarn",
+  "url": "https://naarn-donau.at/wp-content/uploads/2025/11/Jahreskarte-Grosse-Naarn.pdf",
+  "stand": "2026",
+  "schonzeiten": {
+   "bachforelle": {
+    "mass": 25,
+    "ganzjaehrig": false
+   },
+   "regenbogenforelle": {
+    "mass": 25,
+    "ganzjaehrig": false
+   },
+   "bachsaibling": {
+    "mass": 25,
+    "ganzjaehrig": false
+   },
+   "seesaibling": {
+    "mass": 25,
+    "ganzjaehrig": false
+   }
+  }
+ },
+ "w145943138|Freistadt": {
+  "name": "Naarn",
+  "url": "https://naarn-donau.at/wp-content/uploads/2025/11/Jahreskarte-Grosse-Naarn.pdf",
+  "stand": "2026",
+  "schonzeiten": {
+   "bachforelle": {
+    "mass": 25,
+    "ganzjaehrig": false
+   },
+   "regenbogenforelle": {
+    "mass": 25,
+    "ganzjaehrig": false
+   },
+   "bachsaibling": {
+    "mass": 25,
+    "ganzjaehrig": false
+   },
+   "seesaibling": {
+    "mass": 25,
+    "ganzjaehrig": false
+   }
+  }
+ },
+ "w29507867|Hartberg-Fürstenfeld": {
+  "name": "Ziegelteich",
+  "url": "https://www.angel-urlaub.at/angeln/burgau-ziegelteich/",
+  "stand": "2026",
+  "schonzeiten": {
+   "zander": {
+    "von": "1.3.",
+    "bis": "31.5.",
+    "mass": 50,
+    "ganzjaehrig": false
+   },
+   "hecht": {
+    "von": "1.1.",
+    "bis": "31.5.",
+    "mass": 60,
+    "ganzjaehrig": false
+   },
+   "karpfen": {
+    "mass": 35,
+    "ganzjaehrig": false
+   }
+  }
+ },
+ "w27752814|Lilienfeld": {
+  "name": "Erlaufstausee",
+  "url": "https://www.angel-urlaub.at/angeln/erlaufstausee/",
+  "stand": "2026",
+  "schonzeiten": {
+   "regenbogenforelle": {
+    "von": "1.1.",
+    "bis": "1.4.",
+    "mass": 25,
+    "ganzjaehrig": false
+   },
+   "bachsaibling": {
+    "von": "1.9.",
+    "bis": "1.4.",
+    "mass": 28,
+    "ganzjaehrig": false
+   },
+   "seesaibling": {
+    "von": "1.9.",
+    "bis": "1.4.",
+    "mass": 28,
+    "ganzjaehrig": false
+   },
+   "seeforelle": {
+    "von": "1.9.",
+    "bis": "1.4.",
+    "mass": 50,
+    "ganzjaehrig": false
+   },
+   "zander": {
+    "von": "1.4.",
+    "bis": "31.5.",
+    "mass": 40,
+    "ganzjaehrig": false
+   },
+   "hecht": {
+    "von": "1.1.",
+    "bis": "1.5.",
+    "mass": 50,
+    "ganzjaehrig": false
+   },
+   "karpfen": {
+    "von": "1.5.",
+    "bis": "31.5.",
+    "mass": 40,
+    "ganzjaehrig": false
+   },
+   "bachforelle": {
+    "ganzjaehrig": true
+   },
+   "aesche": {
+    "ganzjaehrig": true
+   }
+  }
+ },
+ "r1604212|Oberwart": {
+  "name": "Fischteich Rotenturm",
+  "url": "https://www.angel-urlaub.at/angeln/fischteich-rotenturm/",
+  "stand": "2026",
+  "schonzeiten": {
+   "wels": {
+    "mass": 70,
+    "ganzjaehrig": false
+   }
+  }
+ },
+ "r5132248|Oberwart": {
+  "name": "Fischteich Rotenturm",
+  "url": "https://www.angel-urlaub.at/angeln/fischteich-rotenturm/",
+  "stand": "2026",
+  "schonzeiten": {
+   "wels": {
+    "mass": 70,
+    "ganzjaehrig": false
+   }
+  }
+ },
+ "r2345445|Eisenstadt-Umgebung": {
+  "name": "Neufelder See",
+  "url": "https://www.fischen-neufeldersee.at/info/",
+  "stand": "2026",
+  "schonzeiten": {
+   "hecht": {
+    "von": "1.1.",
+    "bis": "1.5.",
+    "mass": 65,
+    "ganzjaehrig": false
+   },
+   "zander": {
+    "von": "1.1.",
+    "bis": "1.5.",
+    "mass": 45,
+    "ganzjaehrig": false
+   },
+   "karpfen": {
+    "von": "1.5.",
+    "bis": "31.5.",
+    "mass": 35,
+    "ganzjaehrig": false
+   },
+   "schleie": {
+    "von": "16.5.",
+    "bis": "30.6.",
+    "mass": 30,
+    "ganzjaehrig": false
+   },
+   "seeforelle": {
+    "ganzjaehrig": true
+   }
+  }
+ },
+ "w28586906|Grieskirchen": {
+  "name": "Badesee Leithen",
+  "url": "https://www.fischerbund.at/gewaesser/schonzeiten-mindestmasse-badesee/",
+  "stand": "2026",
+  "schonzeiten": {
+   "bachforelle": {
+    "von": "16.9.",
+    "bis": "15.3.",
+    "mass": 26,
+    "ganzjaehrig": false
+   },
+   "brachse": {
+    "von": "1.5.",
+    "bis": "31.5.",
+    "mass": 25,
+    "ganzjaehrig": false
+   },
+   "flussbarsch": {
+    "von": "1.2.",
+    "bis": "31.5.",
+    "mass": 10,
+    "ganzjaehrig": false
+   },
+   "karpfen": {
+    "von": "1.5.",
+    "bis": "31.5.",
+    "mass": 35,
+    "ganzjaehrig": false
+   },
+   "hecht": {
+    "von": "1.2.",
+    "bis": "31.5.",
+    "mass": 60,
+    "ganzjaehrig": false
+   },
+   "regenbogenforelle": {
+    "von": "16.9.",
+    "bis": "15.3.",
+    "mass": 26,
+    "ganzjaehrig": false
+   },
+   "reinanke": {
+    "von": "16.10.",
+    "bis": "31.12.",
+    "mass": 30,
+    "ganzjaehrig": false
+   },
+   "rotauge": {
+    "von": "1.4.",
+    "bis": "31.5.",
+    "mass": 15,
+    "ganzjaehrig": false
+   },
+   "schleie": {
+    "von": "16.5.",
+    "bis": "30.6.",
+    "mass": 26,
+    "ganzjaehrig": false
+   },
+   "zander": {
+    "von": "1.2.",
+    "bis": "31.5.",
+    "mass": 50,
+    "ganzjaehrig": false
+   }
+  }
+ },
+ "r77229|St. Pölten": {
+  "name": "Ebersdorfer See",
+  "url": "https://www.fischereisportverein-obergrafendorf.at/fischereisportverein/allgemeines/",
+  "stand": "2026",
+  "schonzeiten": {
+   "hecht": {
+    "von": "1.2.",
+    "bis": "31.5.",
+    "mass": 50,
+    "ganzjaehrig": false
+   },
+   "wels": {
+    "von": "1.6.",
+    "bis": "30.6.",
+    "mass": 80,
+    "ganzjaehrig": false
+   },
+   "zander": {
+    "von": "1.4.",
+    "bis": "31.5.",
+    "mass": 40,
+    "ganzjaehrig": false
+   }
+  }
+ },
+ "r1576093|Bludenz": {
+  "name": "Galinasee",
+  "url": "https://www.fischereiverein-nenzing.at/galinasee",
+  "stand": "2026",
+  "schonzeiten": {
+   "bachforelle": {
+    "von": "1.11.",
+    "bis": "28.2.",
+    "mass": 25,
+    "ganzjaehrig": false
+   },
+   "regenbogenforelle": {
+    "mass": 25,
+    "ganzjaehrig": false
+   },
+   "seesaibling": {
+    "von": "1.10.",
+    "bis": "31.1.",
+    "mass": 25,
+    "ganzjaehrig": false
+   },
+   "karpfen": {
+    "von": "1.5.",
+    "bis": "31.5.",
+    "mass": 35,
+    "ganzjaehrig": false
+   },
+   "zander": {
+    "von": "1.4.",
+    "bis": "31.5.",
+    "mass": 40,
+    "ganzjaehrig": false
+   }
+  }
+ },
+ "w30242908|Bludenz": {
+  "name": "Meng",
+  "url": "https://www.fischereiverein-nenzing.at/mengbach",
+  "stand": "2026",
+  "schonzeiten": {
+   "bachforelle": {
+    "von": "1.10.",
+    "bis": "31.5.",
+    "mass": 22,
+    "ganzjaehrig": false
+   }
+  }
+ },
+ "w169802913|Salzburg-Umgebung": {
+  "name": "Obertrumer See",
+  "url": "https://www.fischerinnung-mattsee.at/",
+  "stand": "2026",
+  "schonzeiten": {
+   "hecht": {
+    "von": "1.2.",
+    "bis": "30.4.",
+    "mass": 55,
+    "ganzjaehrig": false
+   },
+   "zander": {
+    "von": "16.3.",
+    "bis": "31.5.",
+    "mass": 45,
+    "ganzjaehrig": false
+   }
+  }
+ },
+ "w337928374|Salzburg-Umgebung": {
+  "name": "Mattsee",
+  "url": "https://www.fischerinnung-mattsee.at/",
+  "stand": "2026",
+  "schonzeiten": {
+   "hecht": {
+    "von": "1.2.",
+    "bis": "30.4.",
+    "mass": 55,
+    "ganzjaehrig": false
+   },
+   "zander": {
+    "von": "16.3.",
+    "bis": "31.5.",
+    "mass": 45,
+    "ganzjaehrig": false
+   }
+  }
+ },
+ "w87322523|Gänserndorf": {
+  "name": "Huberteich",
+  "url": "https://www.fischertraum.at/fischen/tageskartenteiche/",
+  "stand": "2026",
+  "schonzeiten": {
+   "graskarpfen": {
+    "mass": 60,
+    "ganzjaehrig": false
+   },
+   "silberkarpfen": {
+    "mass": 60,
+    "ganzjaehrig": false
+   },
+   "hecht": {
+    "von": "1.2.",
+    "bis": "30.5.",
+    "mass": 60,
+    "ganzjaehrig": false
+   },
+   "wels": {
+    "von": "1.2.",
+    "bis": "30.5.",
+    "mass": 80,
+    "ganzjaehrig": false
+   },
+   "zander": {
+    "von": "1.2.",
+    "bis": "30.5.",
+    "mass": 50,
+    "ganzjaehrig": false
+   }
+  }
+ },
+ "w30201833|Gänserndorf": {
+  "name": "Winterteich",
+  "url": "https://www.fischertraum.at/fischen/tageskartenteiche/",
+  "stand": "2026",
+  "schonzeiten": {
+   "graskarpfen": {
+    "mass": 60,
+    "ganzjaehrig": false
+   },
+   "silberkarpfen": {
+    "mass": 60,
+    "ganzjaehrig": false
+   },
+   "hecht": {
+    "von": "1.2.",
+    "bis": "30.5.",
+    "mass": 60,
+    "ganzjaehrig": false
+   },
+   "wels": {
+    "von": "1.2.",
+    "bis": "30.5.",
+    "mass": 80,
+    "ganzjaehrig": false
+   },
+   "zander": {
+    "von": "1.2.",
+    "bis": "30.5.",
+    "mass": 50,
+    "ganzjaehrig": false
+   }
+  }
+ },
+ "w30201834|Gänserndorf": {
+  "name": "Fritschteich",
+  "url": "https://www.fischertraum.at/fischen/tageskartenteiche/",
+  "stand": "2026",
+  "schonzeiten": {
+   "graskarpfen": {
+    "mass": 60,
+    "ganzjaehrig": false
+   },
+   "silberkarpfen": {
+    "mass": 60,
+    "ganzjaehrig": false
+   },
+   "hecht": {
+    "von": "1.2.",
+    "bis": "30.5.",
+    "mass": 60,
+    "ganzjaehrig": false
+   },
+   "wels": {
+    "von": "1.2.",
+    "bis": "30.5.",
+    "mass": 80,
+    "ganzjaehrig": false
+   },
+   "zander": {
+    "von": "1.2.",
+    "bis": "30.5.",
+    "mass": 50,
+    "ganzjaehrig": false
+   }
+  }
+ },
+ "w26950867|Salzburg-Umgebung": {
+  "name": "Bürmooser See",
+  "url": "https://www.fischerverein-buermoos.at/bestimmungen/",
+  "stand": "2026",
+  "schonzeiten": {
+   "karpfen": {
+    "mass": 40,
+    "ganzjaehrig": false
+   },
+   "schleie": {
+    "von": "1.6.",
+    "bis": "31.7.",
+    "mass": 30,
+    "ganzjaehrig": false
+   },
+   "graskarpfen": {
+    "mass": 70,
+    "ganzjaehrig": false
+   }
+  }
+ },
+ "w143857549|Kitzbühel": {
+  "name": "Fischteich",
+  "url": "https://www.fischerverein-koessen.at/aufeldteich/",
+  "stand": "2026",
+  "schonzeiten": {
+   "zander": {
+    "mass": 50,
+    "ganzjaehrig": false
+   }
+  }
+ },
+ "w143941098|Kitzbühel": {
+  "name": "Kohlenbach",
+  "url": "https://www.fischerverein-koessen.at/kohl-und-weisenbach/",
+  "stand": "2026",
+  "schonzeiten": {
+   "aesche": {
+    "ganzjaehrig": true
+   }
+  }
+ },
+ "w119133790|Kitzbühel": {
+  "name": "Weißenbach",
+  "url": "https://www.fischerverein-koessen.at/kohl-und-weisenbach/",
+  "stand": "2026",
+  "schonzeiten": {
+   "aesche": {
+    "ganzjaehrig": true
+   }
+  }
+ },
+ "w123157776|Bregenz": {
+  "name": "Alter Rhein",
+  "url": "https://www.fischerverein-rheindelta.at/assets/Bestimmungen.pdf",
+  "stand": "2026",
+  "schonzeiten": {
+   "aesche": {
+    "von": "1.2.",
+    "bis": "30.4.",
+    "mass": 35,
+    "ganzjaehrig": false
+   },
+   "bachforelle": {
+    "von": "1.10.",
+    "bis": "1.3.",
+    "mass": 25,
+    "ganzjaehrig": false
+   },
+   "regenbogenforelle": {
+    "von": "1.10.",
+    "bis": "1.3.",
+    "mass": 25,
+    "ganzjaehrig": false
+   },
+   "seeforelle": {
+    "von": "15.7.",
+    "bis": "1.3.",
+    "mass": 60,
+    "ganzjaehrig": false
+   },
+   "flussbarsch": {
+    "von": "1.4.",
+    "bis": "31.5.",
+    "ganzjaehrig": false
+   },
+   "brachse": {
+    "von": "1.5.",
+    "bis": "31.5.",
+    "mass": 25,
+    "ganzjaehrig": false
+   },
+   "hecht": {
+    "von": "1.4.",
+    "bis": "31.5.",
+    "mass": 50,
+    "ganzjaehrig": false
+   },
+   "karpfen": {
+    "von": "1.5.",
+    "bis": "15.6.",
+    "mass": 35,
+    "ganzjaehrig": false
+   },
+   "zander": {
+    "von": "1.4.",
+    "bis": "31.5.",
+    "mass": 50,
+    "ganzjaehrig": false
+   },
+   "nase": {
+    "ganzjaehrig": true
+   },
+   "elritze": {
+    "ganzjaehrig": true
+   }
+  }
+ },
+ "w12151400|Mödling": {
+  "name": "Figurteich",
+  "url": "https://www.fischervereinguntramsdorf.at/_files/ugd/49dc6c_38fe61163efb4e6791bc36595afb9ab0.pdf",
+  "stand": "2026",
+  "schonzeiten": {
+   "hecht": {
+    "von": "1.2.",
+    "bis": "31.5.",
+    "mass": 50,
+    "ganzjaehrig": false
+   },
+   "zander": {
+    "von": "1.2.",
+    "bis": "31.5.",
+    "mass": 35,
+    "ganzjaehrig": false
+   }
+  }
+ },
+ "w13853545|Mödling": {
+  "name": "Windradlteich",
+  "url": "https://www.fischervereinguntramsdorf.at/_files/ugd/49dc6c_38fe61163efb4e6791bc36595afb9ab0.pdf",
+  "stand": "2026",
+  "schonzeiten": {
+   "hecht": {
+    "von": "1.2.",
+    "bis": "31.5.",
+    "mass": 50,
+    "ganzjaehrig": false
+   },
+   "zander": {
+    "von": "1.2.",
+    "bis": "31.5.",
+    "mass": 35,
+    "ganzjaehrig": false
+   }
+  }
+ },
+ "w88801971|Melk": {
+  "name": "Schlossteich",
+  "url": "https://www.fv-poeggstall.at/lizenzen/fischereiordnung",
+  "stand": "2026",
+  "schonzeiten": {
+   "graskarpfen": {
+    "ganzjaehrig": true
+   },
+   "silberkarpfen": {
+    "ganzjaehrig": true
+   },
+   "zander": {
+    "von": "1.4.",
+    "bis": "31.5.",
+    "mass": 40,
+    "ganzjaehrig": false
+   }
+  }
+ },
+ "w216984792|Amstetten": {
+  "name": "Unterwasserkanal",
+  "url": "https://www.fvenns.at/gewaesser-lizenzen/fangbestimmungen/",
+  "stand": "2026",
+  "schonzeiten": {
+   "aalrutte": {
+    "von": "16.11.",
+    "bis": "28.2.",
+    "mass": 40,
+    "ganzjaehrig": false
+   },
+   "hecht": {
+    "von": "1.2.",
+    "bis": "31.5.",
+    "mass": 60,
+    "ganzjaehrig": false
+   },
+   "karpfen": {
+    "von": "1.5.",
+    "bis": "31.5.",
+    "mass": 40,
+    "ganzjaehrig": false
+   },
+   "schleie": {
+    "von": "16.5.",
+    "bis": "30.6.",
+    "mass": 30,
+    "ganzjaehrig": false
+   },
+   "wolgazander": {
+    "von": "1.2.",
+    "bis": "31.5.",
+    "mass": 35,
+    "ganzjaehrig": false
+   },
+   "zander": {
+    "von": "1.2.",
+    "bis": "31.5.",
+    "mass": 50,
+    "ganzjaehrig": false
+   },
+   "aesche": {
+    "von": "1.3.",
+    "bis": "30.4.",
+    "mass": 35,
+    "ganzjaehrig": false
+   },
+   "huchen": {
+    "von": "16.2.",
+    "bis": "31.5.",
+    "mass": 100,
+    "ganzjaehrig": false
+   },
+   "regenbogenforelle": {
+    "von": "1.12.",
+    "bis": "15.3.",
+    "mass": 30,
+    "ganzjaehrig": false
+   },
+   "bachforelle": {
+    "von": "16.9.",
+    "bis": "15.3.",
+    "mass": 30,
+    "ganzjaehrig": false
+   }
+  }
+ },
+ "r12981630|Salzburg-Umgebung": {
+  "name": "Hintersee",
+  "url": "https://www.hinterseefischer.at/Unser-Hintersee/Unsere-Fischarten-im-See/",
+  "stand": "2026",
+  "schonzeiten": {
+   "bachforelle": {
+    "von": "1.10.",
+    "bis": "28.2.",
+    "mass": 30,
+    "ganzjaehrig": false
+   },
+   "regenbogenforelle": {
+    "mass": 30,
+    "ganzjaehrig": false
+   },
+   "aesche": {
+    "ganzjaehrig": true
+   },
+   "seesaibling": {
+    "von": "16.10.",
+    "bis": "31.12.",
+    "mass": 30,
+    "ganzjaehrig": false
+   },
+   "bachsaibling": {
+    "mass": 30,
+    "ganzjaehrig": false
+   },
+   "elritze": {
+    "ganzjaehrig": true
+   }
+  }
+ },
+ "w485107994|Bregenz": {
+  "name": "Stauspeicher Bolgenach",
+  "url": "https://www.hittisau.at/urlaub-freizeit/natur-erleben/sommer/fischen",
+  "stand": "2026",
+  "schonzeiten": {
+   "bachforelle": {
+    "mass": 25,
+    "ganzjaehrig": false
+   },
+   "regenbogenforelle": {
+    "mass": 25,
+    "ganzjaehrig": false
+   }
+  }
+ },
+ "w446660484|Bregenz": {
+  "name": "Bolgenach",
+  "url": "https://www.hittisau.at/urlaub-freizeit/natur-erleben/sommer/fischen",
+  "stand": "2026",
+  "schonzeiten": {
+   "bachforelle": {
+    "mass": 25,
+    "ganzjaehrig": false
+   },
+   "regenbogenforelle": {
+    "mass": 25,
+    "ganzjaehrig": false
+   }
+  }
+ },
+ "w26819187|Villach-Land": {
+  "name": "Brennsee",
+  "url": "https://www.kaerntenfisch.at/schonzeiten",
+  "stand": "2026",
+  "schonzeiten": {
+   "hecht": {
+    "von": "1.1.",
+    "bis": "30.4.",
+    "mass": 70,
+    "ganzjaehrig": false
+   },
+   "zander": {
+    "von": "1.1.",
+    "bis": "31.5.",
+    "mass": 55,
+    "ganzjaehrig": false
+   },
+   "reinanke": {
+    "von": "1.11.",
+    "bis": "28.2.",
+    "mass": 35,
+    "ganzjaehrig": false
+   },
+   "seesaibling": {
+    "von": "1.10.",
+    "bis": "28.2.",
+    "mass": 35,
+    "ganzjaehrig": false
+   },
+   "bachforelle": {
+    "von": "1.10.",
+    "bis": "31.3.",
+    "mass": 60,
+    "ganzjaehrig": false
+   },
+   "regenbogenforelle": {
+    "von": "1.1.",
+    "bis": "31.3.",
+    "mass": 30,
+    "ganzjaehrig": false
+   },
+   "flussbarsch": {
+    "von": "1.1.",
+    "bis": "31.5.",
+    "ganzjaehrig": false
+   }
+  }
+ },
+ "w26820529|Villach-Land": {
+  "name": "Afritzer See",
+  "url": "https://www.kaerntenfisch.at/schonzeiten",
+  "stand": "2026",
+  "schonzeiten": {
+   "hecht": {
+    "von": "1.1.",
+    "bis": "30.4.",
+    "mass": 70,
+    "ganzjaehrig": false
+   },
+   "zander": {
+    "von": "1.1.",
+    "bis": "31.5.",
+    "mass": 55,
+    "ganzjaehrig": false
+   },
+   "reinanke": {
+    "von": "1.11.",
+    "bis": "28.2.",
+    "mass": 35,
+    "ganzjaehrig": false
+   },
+   "seesaibling": {
+    "von": "1.10.",
+    "bis": "28.2.",
+    "mass": 35,
+    "ganzjaehrig": false
+   },
+   "bachforelle": {
+    "von": "1.10.",
+    "bis": "31.3.",
+    "mass": 60,
+    "ganzjaehrig": false
+   },
+   "regenbogenforelle": {
+    "von": "1.1.",
+    "bis": "31.3.",
+    "mass": 30,
+    "ganzjaehrig": false
+   },
+   "flussbarsch": {
+    "von": "1.1.",
+    "bis": "31.5.",
+    "ganzjaehrig": false
+   }
+  }
+ },
+ "w123593412|Klagenfurt-Land": {
+  "name": "Drau",
+  "url": "https://www.kaerntner-fischerei.at/pachtgewaesser/",
+  "stand": "2026",
+  "schonzeiten": {
+   "aalrutte": {
+    "von": "1.12.",
+    "bis": "28.2.",
+    "mass": 40,
+    "ganzjaehrig": false
+   },
+   "bachforelle": {
+    "von": "1.10.",
+    "bis": "31.3.",
+    "mass": 30,
+    "ganzjaehrig": false
+   },
+   "bachsaibling": {
+    "von": "1.10.",
+    "bis": "31.3.",
+    "mass": 30,
+    "ganzjaehrig": false
+   },
+   "flussbarsch": {
+    "von": "1.1.",
+    "bis": "31.5.",
+    "mass": 25,
+    "ganzjaehrig": false
+   },
+   "hecht": {
+    "von": "1.1.",
+    "bis": "30.4.",
+    "mass": 60,
+    "ganzjaehrig": false
+   },
+   "huchen": {
+    "ganzjaehrig": true
+   },
+   "regenbogenforelle": {
+    "von": "1.1.",
+    "bis": "31.3.",
+    "mass": 30,
+    "ganzjaehrig": false
+   },
+   "reinanke": {
+    "von": "1.11.",
+    "bis": "28.2.",
+    "mass": 30,
+    "ganzjaehrig": false
+   },
+   "schleie": {
+    "von": "1.6.",
+    "bis": "30.6.",
+    "mass": 30,
+    "ganzjaehrig": false
+   },
+   "seesaibling": {
+    "von": "1.10.",
+    "bis": "28.2.",
+    "mass": 30,
+    "ganzjaehrig": false
+   },
+   "sterlet": {
+    "von": "1.1.",
+    "bis": "30.6.",
+    "mass": 50,
+    "ganzjaehrig": false
+   },
+   "zander": {
+    "von": "1.1.",
+    "bis": "31.5.",
+    "mass": 50,
+    "ganzjaehrig": false
+   }
+  }
+ },
+ "r1734678|Klagenfurt-Land": {
+  "name": "Ressnigteich",
+  "url": "https://www.kaerntner-fischerei.at/pachtgewaesser/",
+  "stand": "2026",
+  "schonzeiten": {
+   "forellenbarsch": {
+    "ganzjaehrig": true
+   },
+   "flussbarsch": {
+    "von": "1.1.",
+    "bis": "31.5.",
+    "mass": 25,
+    "ganzjaehrig": false
+   },
+   "hecht": {
+    "von": "1.1.",
+    "bis": "30.4.",
+    "mass": 60,
+    "ganzjaehrig": false
+   },
+   "karpfen": {
+    "ganzjaehrig": true
+   },
+   "regenbogenforelle": {
+    "von": "1.1.",
+    "bis": "31.3.",
+    "mass": 30,
+    "ganzjaehrig": false
+   },
+   "schleie": {
+    "ganzjaehrig": true
+   },
+   "sterlet": {
+    "ganzjaehrig": true
+   },
+   "zander": {
+    "von": "1.1.",
+    "bis": "31.5.",
+    "mass": 50,
+    "ganzjaehrig": false
+   }
+  }
+ },
+ "w154483972|Klagenfurt-Land": {
+  "name": "Kleine Drau",
+  "url": "https://www.kaerntner-fischerei.at/pachtgewaesser/",
+  "stand": "2026",
+  "schonzeiten": {
+   "bachforelle": {
+    "ganzjaehrig": true
+   }
+  }
+ },
+ "w431879092|Klagenfurt-Land": {
+  "name": "Vorfluter Kleine Drau",
+  "url": "https://www.kaerntner-fischerei.at/pachtgewaesser/",
+  "stand": "2026",
+  "schonzeiten": {
+   "bachforelle": {
+    "ganzjaehrig": true
+   }
+  }
+ },
+ "r1105072|Villach": {
+  "name": "Silbersee",
+  "url": "https://www.sportfischerei-villach.at/schonzeiten-mindestfangmasse/",
+  "stand": "2026",
+  "schonzeiten": {
+   "bachforelle": {
+    "von": "1.10.",
+    "bis": "31.3.",
+    "mass": 28,
+    "ganzjaehrig": false
+   },
+   "bachsaibling": {
+    "von": "1.10.",
+    "bis": "31.3.",
+    "mass": 28,
+    "ganzjaehrig": false
+   },
+   "barbe": {
+    "von": "1.1.",
+    "bis": "31.7.",
+    "mass": 30,
+    "ganzjaehrig": false
+   },
+   "flussbarsch": {
+    "ganzjaehrig": true
+   },
+   "forellenbarsch": {
+    "von": "16.4.",
+    "bis": "30.6.",
+    "mass": 45,
+    "ganzjaehrig": false
+   },
+   "huchen": {
+    "von": "1.2.",
+    "bis": "31.5.",
+    "mass": 100,
+    "ganzjaehrig": false
+   },
+   "regenbogenforelle": {
+    "von": "1.1.",
+    "bis": "31.3.",
+    "mass": 28,
+    "ganzjaehrig": false
+   },
+   "reinanke": {
+    "von": "1.10.",
+    "bis": "28.2.",
+    "mass": 45,
+    "ganzjaehrig": false
+   },
+   "seesaibling": {
+    "von": "1.10.",
+    "bis": "28.2.",
+    "mass": 60,
+    "ganzjaehrig": false
+   },
+   "zander": {
+    "von": "1.1.",
+    "bis": "31.5.",
+    "mass": 60,
+    "ganzjaehrig": false
+   },
+   "seeforelle": {
+    "ganzjaehrig": true
+   },
+   "hecht": {
+    "von": "1.1.",
+    "bis": "30.4.",
+    "mass": 70,
+    "ganzjaehrig": false
+   },
+   "karpfen": {
+    "von": "16.5.",
+    "bis": "30.6.",
+    "mass": 40,
+    "ganzjaehrig": false
+   }
+  }
+ },
+ "r2940525|Klagenfurt-Land": {
+  "name": "Mitterteich",
+  "url": "https://www.sportfischerei-villach.at/schonzeiten-mindestfangmasse/",
+  "stand": "2026",
+  "schonzeiten": {
+   "bachforelle": {
+    "von": "1.10.",
+    "bis": "31.3.",
+    "mass": 28,
+    "ganzjaehrig": false
+   },
+   "bachsaibling": {
+    "von": "1.10.",
+    "bis": "31.3.",
+    "mass": 28,
+    "ganzjaehrig": false
+   },
+   "barbe": {
+    "von": "1.1.",
+    "bis": "31.7.",
+    "mass": 30,
+    "ganzjaehrig": false
+   },
+   "flussbarsch": {
+    "von": "1.1.",
+    "bis": "31.5.",
+    "mass": 25,
+    "ganzjaehrig": false
+   },
+   "forellenbarsch": {
+    "von": "16.4.",
+    "bis": "30.6.",
+    "mass": 45,
+    "ganzjaehrig": false
+   },
+   "huchen": {
+    "von": "1.2.",
+    "bis": "31.5.",
+    "mass": 100,
+    "ganzjaehrig": false
+   },
+   "regenbogenforelle": {
+    "von": "1.1.",
+    "bis": "31.3.",
+    "mass": 28,
+    "ganzjaehrig": false
+   },
+   "reinanke": {
+    "von": "1.10.",
+    "bis": "28.2.",
+    "mass": 45,
+    "ganzjaehrig": false
+   },
+   "seesaibling": {
+    "von": "1.10.",
+    "bis": "28.2.",
+    "mass": 60,
+    "ganzjaehrig": false
+   },
+   "zander": {
+    "von": "1.1.",
+    "bis": "31.5.",
+    "mass": 60,
+    "ganzjaehrig": false
+   },
+   "seeforelle": {
+    "ganzjaehrig": true
+   },
+   "hecht": {
+    "von": "1.1.",
+    "bis": "30.4.",
+    "mass": 70,
+    "ganzjaehrig": false
+   },
+   "karpfen": {
+    "von": "16.5.",
+    "bis": "30.6.",
+    "mass": 40,
+    "ganzjaehrig": false
+   }
+  }
+ },
+ "w30266668|Klagenfurt-Land": {
+  "name": "Mühlteich",
+  "url": "https://www.sportfischerei-villach.at/schonzeiten-mindestfangmasse/",
+  "stand": "2026",
+  "schonzeiten": {
+   "bachforelle": {
+    "von": "1.10.",
+    "bis": "31.3.",
+    "mass": 28,
+    "ganzjaehrig": false
+   },
+   "bachsaibling": {
+    "von": "1.10.",
+    "bis": "31.3.",
+    "mass": 28,
+    "ganzjaehrig": false
+   },
+   "barbe": {
+    "von": "1.1.",
+    "bis": "31.7.",
+    "mass": 30,
+    "ganzjaehrig": false
+   },
+   "flussbarsch": {
+    "von": "1.1.",
+    "bis": "31.5.",
+    "mass": 25,
+    "ganzjaehrig": false
+   },
+   "forellenbarsch": {
+    "von": "16.4.",
+    "bis": "30.6.",
+    "mass": 45,
+    "ganzjaehrig": false
+   },
+   "huchen": {
+    "von": "1.2.",
+    "bis": "31.5.",
+    "mass": 100,
+    "ganzjaehrig": false
+   },
+   "regenbogenforelle": {
+    "von": "1.1.",
+    "bis": "31.3.",
+    "mass": 28,
+    "ganzjaehrig": false
+   },
+   "reinanke": {
+    "von": "1.10.",
+    "bis": "28.2.",
+    "mass": 45,
+    "ganzjaehrig": false
+   },
+   "seesaibling": {
+    "von": "1.10.",
+    "bis": "28.2.",
+    "mass": 60,
+    "ganzjaehrig": false
+   },
+   "zander": {
+    "von": "1.1.",
+    "bis": "31.5.",
+    "mass": 60,
+    "ganzjaehrig": false
+   },
+   "seeforelle": {
+    "ganzjaehrig": true
+   },
+   "hecht": {
+    "von": "1.1.",
+    "bis": "30.4.",
+    "mass": 70,
+    "ganzjaehrig": false
+   },
+   "karpfen": {
+    "von": "16.5.",
+    "bis": "30.6.",
+    "mass": 40,
+    "ganzjaehrig": false
+   }
+  }
+ },
+ "w195933655|Villach": {
+  "name": "Seebach",
+  "url": "https://www.sportfischerei-villach.at/schonzeiten-mindestfangmasse/",
+  "stand": "2026",
+  "schonzeiten": {
+   "bachforelle": {
+    "von": "1.10.",
+    "bis": "31.3.",
+    "mass": 28,
+    "ganzjaehrig": false
+   },
+   "bachsaibling": {
+    "von": "1.10.",
+    "bis": "31.3.",
+    "mass": 28,
+    "ganzjaehrig": false
+   },
+   "barbe": {
+    "von": "1.1.",
+    "bis": "31.7.",
+    "mass": 30,
+    "ganzjaehrig": false
+   },
+   "flussbarsch": {
+    "von": "1.1.",
+    "bis": "31.5.",
+    "mass": 25,
+    "ganzjaehrig": false
+   },
+   "forellenbarsch": {
+    "von": "16.4.",
+    "bis": "30.6.",
+    "mass": 45,
+    "ganzjaehrig": false
+   },
+   "huchen": {
+    "von": "1.2.",
+    "bis": "31.5.",
+    "mass": 100,
+    "ganzjaehrig": false
+   },
+   "regenbogenforelle": {
+    "von": "1.1.",
+    "bis": "31.3.",
+    "mass": 28,
+    "ganzjaehrig": false
+   },
+   "reinanke": {
+    "von": "1.10.",
+    "bis": "28.2.",
+    "mass": 45,
+    "ganzjaehrig": false
+   },
+   "seesaibling": {
+    "von": "1.10.",
+    "bis": "28.2.",
+    "mass": 60,
+    "ganzjaehrig": false
+   },
+   "zander": {
+    "von": "1.1.",
+    "bis": "31.5.",
+    "mass": 60,
+    "ganzjaehrig": false
+   },
+   "seeforelle": {
+    "ganzjaehrig": true
+   },
+   "hecht": {
+    "von": "1.1.",
+    "bis": "30.4.",
+    "mass": 70,
+    "ganzjaehrig": false
+   },
+   "karpfen": {
+    "von": "16.5.",
+    "bis": "30.6.",
+    "mass": 40,
+    "ganzjaehrig": false
+   }
+  }
+ },
+ "w37245106|Villach": {
+  "name": "Drauschleife",
+  "url": "https://www.sportfischerei-villach.at/schonzeiten-mindestfangmasse/",
+  "stand": "2026",
+  "schonzeiten": {
+   "bachforelle": {
+    "von": "1.10.",
+    "bis": "31.3.",
+    "mass": 28,
+    "ganzjaehrig": false
+   },
+   "bachsaibling": {
+    "von": "1.10.",
+    "bis": "31.3.",
+    "mass": 28,
+    "ganzjaehrig": false
+   },
+   "barbe": {
+    "von": "1.1.",
+    "bis": "31.7.",
+    "mass": 30,
+    "ganzjaehrig": false
+   },
+   "flussbarsch": {
+    "ganzjaehrig": true
+   },
+   "forellenbarsch": {
+    "von": "16.4.",
+    "bis": "30.6.",
+    "mass": 45,
+    "ganzjaehrig": false
+   },
+   "huchen": {
+    "von": "1.2.",
+    "bis": "31.5.",
+    "mass": 100,
+    "ganzjaehrig": false
+   },
+   "regenbogenforelle": {
+    "von": "1.1.",
+    "bis": "31.3.",
+    "mass": 28,
+    "ganzjaehrig": false
+   },
+   "reinanke": {
+    "von": "1.10.",
+    "bis": "28.2.",
+    "mass": 45,
+    "ganzjaehrig": false
+   },
+   "seesaibling": {
+    "von": "1.10.",
+    "bis": "28.2.",
+    "mass": 60,
+    "ganzjaehrig": false
+   },
+   "zander": {
+    "von": "1.1.",
+    "bis": "31.5.",
+    "mass": 60,
+    "ganzjaehrig": false
+   },
+   "seeforelle": {
+    "ganzjaehrig": true
+   }
+  }
+ },
+ "w48135174|Villach-Land": {
+  "name": "Drau",
+  "url": "https://www.sportfischerei-villach.at/schonzeiten-mindestfangmasse/",
+  "stand": "2026",
+  "schonzeiten": {
+   "bachforelle": {
+    "von": "1.10.",
+    "bis": "31.3.",
+    "mass": 28,
+    "ganzjaehrig": false
+   },
+   "bachsaibling": {
+    "von": "1.10.",
+    "bis": "31.3.",
+    "mass": 28,
+    "ganzjaehrig": false
+   },
+   "barbe": {
+    "von": "1.1.",
+    "bis": "31.7.",
+    "mass": 30,
+    "ganzjaehrig": false
+   },
+   "flussbarsch": {
+    "von": "1.1.",
+    "bis": "31.5.",
+    "mass": 25,
+    "ganzjaehrig": false
+   },
+   "forellenbarsch": {
+    "von": "16.4.",
+    "bis": "30.6.",
+    "mass": 45,
+    "ganzjaehrig": false
+   },
+   "huchen": {
+    "von": "1.2.",
+    "bis": "31.5.",
+    "mass": 100,
+    "ganzjaehrig": false
+   },
+   "regenbogenforelle": {
+    "von": "1.1.",
+    "bis": "31.3.",
+    "mass": 28,
+    "ganzjaehrig": false
+   },
+   "reinanke": {
+    "von": "1.10.",
+    "bis": "28.2.",
+    "mass": 45,
+    "ganzjaehrig": false
+   },
+   "seesaibling": {
+    "von": "1.10.",
+    "bis": "28.2.",
+    "mass": 60,
+    "ganzjaehrig": false
+   },
+   "zander": {
+    "von": "1.1.",
+    "bis": "31.5.",
+    "mass": 60,
+    "ganzjaehrig": false
+   },
+   "seeforelle": {
+    "ganzjaehrig": true
+   }
+  }
+ },
+ "w20576571|Klagenfurt-Land": {
+  "name": "Rauschelesee",
+  "url": "https://www.keutschach.gv.at/wp-content/uploads/2026/03/Fischereiordnung_2026_BA2.pdf",
+  "stand": "2026",
+  "schonzeiten": {
+   "flussbarsch": {
+    "von": "1.1.",
+    "bis": "31.5.",
+    "mass": 35,
+    "ganzjaehrig": false
+   },
+   "forellenbarsch": {
+    "ganzjaehrig": true
+   },
+   "hecht": {
+    "von": "1.1.",
+    "bis": "30.4.",
+    "mass": 65,
+    "ganzjaehrig": false
+   },
+   "karpfen": {
+    "mass": 45,
+    "ganzjaehrig": false
+   },
+   "schleie": {
+    "von": "1.6.",
+    "bis": "30.6.",
+    "mass": 35,
+    "ganzjaehrig": false
+   },
+   "wels": {
+    "von": "1.1.",
+    "bis": "31.5.",
+    "mass": 80,
+    "ganzjaehrig": false
+   },
+   "zander": {
+    "von": "1.1.",
+    "bis": "31.5.",
+    "mass": 60,
+    "ganzjaehrig": false
+   }
+  }
+ },
+ "w22921847|Klagenfurt-Land": {
+  "name": "Oberer Spintikteich",
+  "url": "https://www.keutschach.gv.at/wp-content/uploads/2026/03/Fischereiordnung_2026_BA2.pdf",
+  "stand": "2026",
+  "schonzeiten": {
+   "flussbarsch": {
+    "von": "1.1.",
+    "bis": "31.5.",
+    "mass": 35,
+    "ganzjaehrig": false
+   },
+   "forellenbarsch": {
+    "ganzjaehrig": true
+   },
+   "hecht": {
+    "von": "1.1.",
+    "bis": "30.4.",
+    "mass": 65,
+    "ganzjaehrig": false
+   },
+   "karpfen": {
+    "mass": 45,
+    "ganzjaehrig": false
+   },
+   "schleie": {
+    "von": "1.6.",
+    "bis": "30.6.",
+    "mass": 35,
+    "ganzjaehrig": false
+   },
+   "wels": {
+    "von": "1.1.",
+    "bis": "31.5.",
+    "mass": 80,
+    "ganzjaehrig": false
+   },
+   "zander": {
+    "von": "1.1.",
+    "bis": "31.5.",
+    "mass": 60,
+    "ganzjaehrig": false
+   }
+  }
+ },
+ "w29960039|Hermagor": {
+  "name": "Gail",
+  "url": "https://www.koemau.com/de/Summer-World/Outdoor-Specials/Naturerlebnis/Fischen",
+  "stand": "2026",
+  "schonzeiten": {
+   "regenbogenforelle": {
+    "mass": 28,
+    "ganzjaehrig": false
+   },
+   "bachforelle": {
+    "mass": 28,
+    "ganzjaehrig": false
+   }
+  }
+ },
+ "w1177236935|Hermagor": {
+  "name": "Mahlbach",
+  "url": "https://www.koemau.com/de/Summer-World/Outdoor-Specials/Naturerlebnis/Fischen",
+  "stand": "2026",
+  "schonzeiten": {
+   "regenbogenforelle": {
+    "mass": 28,
+    "ganzjaehrig": false
+   },
+   "bachforelle": {
+    "mass": 28,
+    "ganzjaehrig": false
+   }
+  }
+ },
+ "w530108538|Hermagor": {
+  "name": "Müllnerbach",
+  "url": "https://www.koemau.com/de/Summer-World/Outdoor-Specials/Naturerlebnis/Fischen",
+  "stand": "2026",
+  "schonzeiten": {
+   "regenbogenforelle": {
+    "mass": 28,
+    "ganzjaehrig": false
+   },
+   "bachforelle": {
+    "mass": 28,
+    "ganzjaehrig": false
+   }
+  }
+ },
+ "w835819844|Urfahr-Umgebung": {
+  "name": "Donau",
+  "url": "https://www.landesfischereiverein.at/gewasser/donau/donau-ottensheim-ii/",
+  "stand": "2026",
+  "schonzeiten": {
+   "hecht": {
+    "von": "1.2.",
+    "bis": "31.5.",
+    "ganzjaehrig": false
+   },
+   "zander": {
+    "von": "1.2.",
+    "bis": "31.5.",
+    "ganzjaehrig": false
+   },
+   "huchen": {
+    "von": "1.2.",
+    "bis": "31.5.",
+    "ganzjaehrig": false
+   },
+   "bachforelle": {
+    "mass": 30,
+    "ganzjaehrig": false
+   },
+   "regenbogenforelle": {
+    "mass": 30,
+    "ganzjaehrig": false
+   },
+   "bachsaibling": {
+    "mass": 30,
+    "ganzjaehrig": false
+   },
+   "aesche": {
+    "mass": 36,
+    "ganzjaehrig": false
+   },
+   "brachse": {
+    "mass": 30,
+    "ganzjaehrig": false
+   },
+   "russnase": {
+    "mass": 30,
+    "ganzjaehrig": false
+   },
+   "schleie": {
+    "mass": 30,
+    "ganzjaehrig": false
+   },
+   "barbe": {
+    "mass": 40,
+    "ganzjaehrig": false
+   },
+   "rapfen": {
+    "mass": 50,
+    "ganzjaehrig": false
+   }
+  }
+ },
+ "w32807183|Kirchdorf": {
+  "name": "Krems",
+  "url": "https://www.landesfischereiverein.at/gewasser/krems/krems-bei-wartberg/",
+  "stand": "2026",
+  "schonzeiten": {
+   "bachforelle": {
+    "mass": 30,
+    "ganzjaehrig": false
+   },
+   "regenbogenforelle": {
+    "mass": 30,
+    "ganzjaehrig": false
+   },
+   "bachsaibling": {
+    "mass": 30,
+    "ganzjaehrig": false
+   },
+   "aesche": {
+    "mass": 36,
+    "ganzjaehrig": false
+   }
+  }
+ },
+ "w51841967|Steyr-Land": {
+  "name": "Steyr",
+  "url": "https://www.landesfischereiverein.at/gewasser/steyr/steyr-sierning-neuzeug/",
+  "stand": "2026",
+  "schonzeiten": {
+   "regenbogenforelle": {
+    "mass": 30,
+    "ganzjaehrig": false
+   },
+   "aesche": {
+    "ganzjaehrig": true
+   },
+   "bachforelle": {
+    "ganzjaehrig": true
+   }
+  }
+ },
+ "w294422309|Grieskirchen": {
+  "name": "Aschach",
+  "url": "https://www.landesfischereiverein.at/gewasser/aschach/aschach-schurrer-prambach/",
+  "stand": "2026",
+  "schonzeiten": {
+   "nase": {
+    "ganzjaehrig": true
+   },
+   "bachforelle": {
+    "mass": 30,
+    "ganzjaehrig": false
+   },
+   "regenbogenforelle": {
+    "mass": 30,
+    "ganzjaehrig": false
+   },
+   "schleie": {
+    "mass": 30,
+    "ganzjaehrig": false
+   },
+   "brachse": {
+    "mass": 30,
+    "ganzjaehrig": false
+   }
+  }
+ },
+ "w1065352436|Perg": {
+  "name": "Enns",
+  "url": "https://www.landesfischereiverein.at/gewasser/enns/3789-2/",
+  "stand": "2026",
+  "schonzeiten": {
+   "bachforelle": {
+    "mass": 30,
+    "ganzjaehrig": false
+   },
+   "bachsaibling": {
+    "mass": 30,
+    "ganzjaehrig": false
+   },
+   "regenbogenforelle": {
+    "mass": 30,
+    "ganzjaehrig": false
+   },
+   "brachse": {
+    "mass": 30,
+    "ganzjaehrig": false
+   },
+   "russnase": {
+    "mass": 30,
+    "ganzjaehrig": false
+   },
+   "aesche": {
+    "mass": 43,
+    "ganzjaehrig": false
+   },
+   "karpfen": {
+    "mass": 40,
+    "ganzjaehrig": false
+   },
+   "barbe": {
+    "mass": 40,
+    "ganzjaehrig": false
+   },
+   "rapfen": {
+    "mass": 50,
+    "ganzjaehrig": false
+   },
+   "huchen": {
+    "ganzjaehrig": true
+   }
+  }
+ },
+ "w27144506|Linz-Land": {
+  "name": "Kristeinbach",
+  "url": "https://www.landesfischereiverein.at/gewasser/kristeinerbach/",
+  "stand": "2026",
+  "schonzeiten": {
+   "bachforelle": {
+    "mass": 30,
+    "ganzjaehrig": false
+   },
+   "regenbogenforelle": {
+    "mass": 30,
+    "ganzjaehrig": false
+   },
+   "bachsaibling": {
+    "mass": 30,
+    "ganzjaehrig": false
+   },
+   "aesche": {
+    "mass": 36,
+    "ganzjaehrig": false
+   }
+  }
+ },
+ "w30070837|Bregenz": {
+  "name": "Lech",
+  "url": "https://www.lechfischen.com/deutsch/gew%C3%A4sser/lechbach/",
+  "stand": "2026",
+  "schonzeiten": {
+   "bachforelle": {
+    "mass": 35,
+    "ganzjaehrig": false
+   },
+   "regenbogenforelle": {
+    "mass": 35,
+    "ganzjaehrig": false
+   }
+  }
+ },
+ "w120712121|Bludenz": {
+  "name": "Zürserbach",
+  "url": "https://www.lechfischen.com/deutsch/gew%C3%A4sser/lechbach/",
+  "stand": "2026",
+  "schonzeiten": {
+   "bachforelle": {
+    "mass": 28,
+    "ganzjaehrig": false
+   },
+   "regenbogenforelle": {
+    "mass": 28,
+    "ganzjaehrig": false
+   }
+  }
+ },
+ "w165810142|Kirchdorf": {
+  "name": "Krumme Steyrling",
+  "url": "https://www.molln.at/Fischen_in_der_Krummen_Steyrling",
+  "stand": "2026",
+  "schonzeiten": {
+   "bachforelle": {
+    "mass": 30,
+    "ganzjaehrig": false
+   },
+   "regenbogenforelle": {
+    "mass": 30,
+    "ganzjaehrig": false
+   },
+   "bachsaibling": {
+    "mass": 30,
+    "ganzjaehrig": false
+   },
+   "aesche": {
+    "ganzjaehrig": true
+   }
+  }
+ },
+ "w25843636|Ried": {
+  "name": "Prameter Badesee",
+  "url": "https://www.pramet.at/system/web/getDocument.ashx?cts=1740852151&fileid=3836318",
+  "stand": "2026",
+  "schonzeiten": {
+   "hecht": {
+    "mass": 60,
+    "ganzjaehrig": false
+   },
+   "zander": {
+    "mass": 50,
+    "ganzjaehrig": false
+   }
+  }
+ },
+ "w30533246|Liezen": {
+  "name": "Ödensee",
+  "url": "https://www.steiermark.com/de/Ausseerland-Salzkammergut/Urlaub-planen/Ausflugsziele/Fischen-am-Oedensee_isd_3419881",
+  "stand": "2026",
+  "schonzeiten": {
+   "bachforelle": {
+    "mass": 30,
+    "ganzjaehrig": false
+   },
+   "regenbogenforelle": {
+    "mass": 30,
+    "ganzjaehrig": false
+   },
+   "bachsaibling": {
+    "mass": 30,
+    "ganzjaehrig": false
+   },
+   "seesaibling": {
+    "mass": 30,
+    "ganzjaehrig": false
+   },
+   "karpfen": {
+    "mass": 35,
+    "ganzjaehrig": false
+   },
+   "hecht": {
+    "mass": 60,
+    "ganzjaehrig": false
+   }
+  }
+ },
+ "r6533550|Liezen": {
+  "name": "Toplitzsee",
+  "url": "https://www.steiermark.com/de/Ausseerland-Salzkammergut/Urlaub-planen/Ausflugsziele/Fischen-am-Toplitzsee_isd_3419548",
+  "stand": "2026",
+  "schonzeiten": {
+   "bachforelle": {
+    "mass": 30,
+    "ganzjaehrig": false
+   },
+   "seesaibling": {
+    "mass": 30,
+    "ganzjaehrig": false
+   },
+   "seeforelle": {
+    "mass": 60,
+    "ganzjaehrig": false
+   }
+  }
+ },
+ "r20273416|Liezen": {
+  "name": "Altausseer See",
+  "url": "https://www.steiermark.com/de/Ausseerland-Salzkammergut/Urlaub-planen/Ausflugsziele/Fischen-im-Altausseer-See_isd_3418964",
+  "stand": "2026",
+  "schonzeiten": {
+   "seesaibling": {
+    "mass": 35,
+    "ganzjaehrig": false
+   }
+  }
+ },
+ "w30534100|Liezen": {
+  "name": "Altausseer Traun",
+  "url": "https://www.steiermark.com/de/Ausseerland-Salzkammergut/Urlaub-planen/Ausflugsziele/Fliegenfischen-Traunfluesse_isd_3417430",
+  "stand": "2026",
+  "schonzeiten": {
+   "bachforelle": {
+    "von": "16.9.",
+    "bis": "15.3.",
+    "mass": 30,
+    "ganzjaehrig": false
+   },
+   "regenbogenforelle": {
+    "von": "1.1.",
+    "bis": "15.3.",
+    "mass": 30,
+    "ganzjaehrig": false
+   }
+  }
+ },
+ "w30534078|Liezen": {
+  "name": "Grundlseer Traun",
+  "url": "https://www.steiermark.com/de/Ausseerland-Salzkammergut/Urlaub-planen/Ausflugsziele/Fliegenfischen-Traunfluesse_isd_3417430",
+  "stand": "2026",
+  "schonzeiten": {
+   "bachforelle": {
+    "von": "16.9.",
+    "bis": "15.3.",
+    "mass": 30,
+    "ganzjaehrig": false
+   },
+   "regenbogenforelle": {
+    "von": "1.1.",
+    "bis": "15.3.",
+    "mass": 30,
+    "ganzjaehrig": false
+   }
+  }
+ },
+ "w30535300|Liezen": {
+  "name": "Kainischtraun",
+  "url": "https://www.steiermark.com/de/Ausseerland-Salzkammergut/Urlaub-planen/Ausflugsziele/Fliegenfischen-Traunfluesse_isd_3417430",
+  "stand": "2026",
+  "schonzeiten": {
+   "bachforelle": {
+    "von": "16.9.",
+    "bis": "15.3.",
+    "mass": 30,
+    "ganzjaehrig": false
+   },
+   "regenbogenforelle": {
+    "von": "1.1.",
+    "bis": "15.3.",
+    "mass": 30,
+    "ganzjaehrig": false
+   }
+  }
+ },
+ "w161960658|Liezen": {
+  "name": "Koppentraun",
+  "url": "https://www.steiermark.com/de/Ausseerland-Salzkammergut/Urlaub-planen/Ausflugsziele/Fliegenfischen-Traunfluesse_isd_3417430",
+  "stand": "2026",
+  "schonzeiten": {
+   "bachforelle": {
+    "von": "16.9.",
+    "bis": "15.3.",
+    "mass": 30,
+    "ganzjaehrig": false
+   },
+   "regenbogenforelle": {
+    "von": "1.1.",
+    "bis": "15.3.",
+    "mass": 30,
+    "ganzjaehrig": false
+   }
+  }
+ },
+ "r18053627|Hartberg-Fürstenfeld": {
+  "name": "Harter Teich",
+  "url": "https://www.steiermark.com/de/Oststeiermark/Urlaub-planen/Ausflugsziele/Fischen-im-Grossharter-Naturteich_isd_318875",
+  "stand": "2026",
+  "schonzeiten": {
+   "karpfen": {
+    "mass": 40,
+    "ganzjaehrig": false
+   },
+   "graskarpfen": {
+    "mass": 60,
+    "ganzjaehrig": false
+   },
+   "hecht": {
+    "mass": 60,
+    "ganzjaehrig": false
+   },
+   "zander": {
+    "mass": 55,
+    "ganzjaehrig": false
+   },
+   "wels": {
+    "mass": 80,
+    "ganzjaehrig": false
+   },
+   "flussbarsch": {
+    "ganzjaehrig": true
+   }
+  }
+ },
+ "r12613095|Liezen": {
+  "name": "Spechtensee",
+  "url": "https://www.steiermark.com/de/Ausseerland-Salzkammergut/Urlaub-planen/Ausflugsziele/Fischen-am-Spechtensee_isd_4164420",
+  "stand": "2026",
+  "schonzeiten": {
+   "karpfen": {
+    "ganzjaehrig": true
+   },
+   "schleie": {
+    "ganzjaehrig": true
+   },
+   "zander": {
+    "ganzjaehrig": true
+   },
+   "forellenbarsch": {
+    "ganzjaehrig": true
+   }
+  }
+ },
+ "w76236265|Murau": {
+  "name": "Schattensee",
+  "url": "https://www.steiermark.com/de/Murau/Urlaub-planen/Ausflugsziele/Fischen-am-Schattensee_isd_69624489",
+  "stand": "2026",
+  "schonzeiten": {
+   "karpfen": {
+    "mass": 35,
+    "ganzjaehrig": false
+   },
+   "hecht": {
+    "mass": 60,
+    "ganzjaehrig": false
+   }
+  }
+ },
+ "r9695315|Murau": {
+  "name": "Rottenmanner Teich",
+  "url": "https://www.steiermark.com/de/Murau/Urlaub-planen/Ausflugsziele/Fischen-am-Rottenmanner-Teich_isd_296974",
+  "stand": "2026",
+  "schonzeiten": {
+   "karpfen": {
+    "mass": 35,
+    "ganzjaehrig": false
+   },
+   "hecht": {
+    "mass": 60,
+    "ganzjaehrig": false
+   },
+   "zander": {
+    "mass": 50,
+    "ganzjaehrig": false
+   }
+  }
+ },
+ "w48036665|Reutte": {
+  "name": "Plansee",
+  "url": "https://www.tiroler-fischereiverband.at/wp-content/uploads/2026/02/Info-fuer-Anlger-2026.pdf",
+  "stand": "2026",
+  "schonzeiten": {
+   "reinanke": {
+    "von": "1.11.",
+    "bis": "15.3.",
+    "mass": 35,
+    "ganzjaehrig": false
+   },
+   "seesaibling": {
+    "von": "1.10.",
+    "bis": "15.3.",
+    "mass": 25,
+    "ganzjaehrig": false
+   },
+   "seeforelle": {
+    "von": "1.10.",
+    "bis": "15.3.",
+    "mass": 50,
+    "ganzjaehrig": false
+   },
+   "bachforelle": {
+    "von": "1.10.",
+    "bis": "15.3.",
+    "mass": 30,
+    "ganzjaehrig": false
+   },
+   "aesche": {
+    "von": "1.11.",
+    "bis": "15.5.",
+    "mass": 42,
+    "ganzjaehrig": false
+   }
+  }
+ },
+ "w48036663|Reutte": {
+  "name": "Heiterwanger See",
+  "url": "https://www.tiroler-fischereiverband.at/wp-content/uploads/2026/02/Info-fuer-Anlger-2026.pdf",
+  "stand": "2026",
+  "schonzeiten": {
+   "reinanke": {
+    "von": "1.11.",
+    "bis": "15.3.",
+    "mass": 35,
+    "ganzjaehrig": false
+   },
+   "seesaibling": {
+    "von": "1.10.",
+    "bis": "15.3.",
+    "mass": 25,
+    "ganzjaehrig": false
+   },
+   "seeforelle": {
+    "von": "1.10.",
+    "bis": "15.3.",
+    "mass": 50,
+    "ganzjaehrig": false
+   },
+   "bachforelle": {
+    "von": "1.10.",
+    "bis": "15.3.",
+    "mass": 30,
+    "ganzjaehrig": false
+   },
+   "aesche": {
+    "von": "1.11.",
+    "bis": "15.5.",
+    "mass": 42,
+    "ganzjaehrig": false
+   }
+  }
+ },
+ "w80879556|Ried": {
+  "name": "Antiesen",
+  "url": "https://www.bfv-passau.de/antiesen-ooe/",
+  "stand": "2026",
+  "schonzeiten": {
+   "aesche": {
+    "ganzjaehrig": true
+   }
+  }
+ },
+ "w30515377|Baden": {
+  "name": "Warme Fischa",
+  "url": "https://www.spofi.at/leitha-a-i3.html",
+  "stand": "2026",
+  "schonzeiten": {
+   "aesche": {
+    "ganzjaehrig": true
+   },
+   "huchen": {
+    "ganzjaehrig": true
+   },
+   "nase": {
+    "ganzjaehrig": true
+   }
+  }
+ },
+ "w790690243|Lilienfeld": {
+  "name": "Halbach",
+  "url": "https://www.spofi.at/halbach-b-i10.html",
+  "stand": "2026",
+  "schonzeiten": {
+   "aesche": {
+    "ganzjaehrig": true
+   }
+  }
+ },
+ "w70214152|Wiener Neustadt": {
+  "name": "Fischa",
+  "url": "https://www.spofi.at/fischafluss-ebenfurth-b-i3.html",
+  "stand": "2026",
+  "schonzeiten": {
+   "regenbogenforelle": {
+    "mass": 30,
+    "ganzjaehrig": false
+   },
+   "bachforelle": {
+    "mass": 30,
+    "ganzjaehrig": false
+   },
+   "bachsaibling": {
+    "mass": 30,
+    "ganzjaehrig": false
+   },
+   "seesaibling": {
+    "mass": 30,
+    "ganzjaehrig": false
+   }
+  }
+ },
+ "w159194803|Murau": {
+  "name": "Mur",
+  "url": "https://www.oefg1880.at/reviere/salmoniden-reviere/mur-scheifling/",
+  "stand": "2026",
+  "schonzeiten": {
+   "huchen": {
+    "mass": 120,
+    "ganzjaehrig": false
+   }
+  }
+ },
+ "w291715897|Rohrbach": {
+  "name": "Große Mühl",
+  "url": "https://www.oberoesterreich.at/oesterreich-poi/detail/430002047/fliegenstrecke-in-der-grossen-muehl.html",
+  "stand": "2026",
+  "schonzeiten": {
+   "bachforelle": {
+    "ganzjaehrig": true
+   },
+   "aesche": {
+    "ganzjaehrig": true
+   }
+  }
+ },
+ "w29143095|Kirchdorf": {
+  "name": "Steyr",
+  "url": "https://www.oberoesterreich.at/oesterreich-poi/detail/430037524/angeln-in-der-steyr.html",
+  "stand": "2026",
+  "schonzeiten": {
+   "bachforelle": {
+    "mass": 30,
+    "ganzjaehrig": false
+   },
+   "regenbogenforelle": {
+    "mass": 30,
+    "ganzjaehrig": false
+   },
+   "bachsaibling": {
+    "mass": 30,
+    "ganzjaehrig": false
+   },
+   "seesaibling": {
+    "mass": 30,
+    "ganzjaehrig": false
+   },
+   "aesche": {
+    "ganzjaehrig": true
+   }
+  }
+ },
+ "w542728758|Linz": {
+  "name": "Traun",
+  "url": "https://www.stroblwasser.at/3634_Bestimmungen",
+  "stand": "2026",
+  "schonzeiten": {
+   "bachforelle": {
+    "mass": 35,
+    "ganzjaehrig": false
+   },
+   "aesche": {
+    "mass": 40,
+    "ganzjaehrig": false
+   },
+   "regenbogenforelle": {
+    "mass": 30,
+    "ganzjaehrig": false
+   },
+   "bachsaibling": {
+    "mass": 30,
+    "ganzjaehrig": false
+   },
+   "seesaibling": {
+    "mass": 30,
+    "ganzjaehrig": false
+   },
+   "seeforelle": {
+    "mass": 50,
+    "ganzjaehrig": false
+   }
+  }
+ },
+ "r2099978|Reutte": {
+  "name": "Vilsalpsee",
+  "url": "https://www.tannheimertal.com/pdfs/prospekte/angeln-und-fischen_25.pdf",
+  "stand": "2026",
+  "schonzeiten": {
+   "seesaibling": {
+    "mass": 28,
+    "ganzjaehrig": false
+   },
+   "bachforelle": {
+    "mass": 50,
+    "ganzjaehrig": false
+   }
+  }
+ },
+ "w132382092|Hallein": {
+  "name": "Torrenerache",
+  "url": "https://www.tennengau.com/wp-content/uploads/2026/04/0214-Petri-Heil-2026.pdf",
+  "stand": "2026",
+  "schonzeiten": {
+   "aesche": {
+    "ganzjaehrig": true
+   }
+  }
+ },
+ "w92543195|Hallein": {
+  "name": "Oberer Bluntausee",
+  "url": "https://www.tennengau.com/wp-content/uploads/2026/04/0214-Petri-Heil-2026.pdf",
+  "stand": "2026",
+  "schonzeiten": {
+   "huchen": {
+    "ganzjaehrig": true
+   }
+  }
+ },
+ "w111620904|Wels-Land": {
+  "name": "Alm",
+  "url": "https://www.stift-lambach.at/wp-content/uploads/2026/11/Ansuchen_Fischereilizenz_2027_ALM.pdf",
+  "stand": "2026",
+  "schonzeiten": {
+   "aesche": {
+    "ganzjaehrig": true
+   },
+   "bachforelle": {
+    "ganzjaehrig": true
+   },
+   "huchen": {
+    "ganzjaehrig": true
+   }
+  }
+ },
+ "w145617987|Imst": {
+  "name": "Horlachbach",
+  "url": "https://www.falknerhof.com/natur-bergerlebnis/fliegenfischen/",
+  "stand": "2026",
+  "schonzeiten": {
+   "bachforelle": {
+    "von": "1.10.",
+    "bis": "28.2.",
+    "ganzjaehrig": false
+   },
+   "bachsaibling": {
+    "von": "1.10.",
+    "bis": "31.3.",
+    "ganzjaehrig": false
+   },
+   "seesaibling": {
+    "von": "1.10.",
+    "bis": "28.2.",
+    "ganzjaehrig": false
+   }
+  }
+ },
+ "w114602060|Amstetten": {
+  "name": "Ybbs",
+  "url": "https://opponitz.gv.at/fliegenfischen",
+  "stand": "2026",
+  "schonzeiten": {
+   "aesche": {
+    "von": "1.1.",
+    "bis": "31.5.",
+    "ganzjaehrig": false
+   },
+   "bachforelle": {
+    "von": "1.9.",
+    "bis": "31.3.",
+    "ganzjaehrig": false
+   },
+   "regenbogenforelle": {
+    "von": "1.1.",
+    "bis": "31.3.",
+    "ganzjaehrig": false
+   }
+  }
+ },
+ "w280715575|Zell am See": {
+  "name": "Bürgerkanal",
+  "url": "https://hotel-braurup-cdn.b-cdn.net/wp-content/uploads/2026/09/FK-PREISLISTE27.pdf",
+  "stand": "2026",
+  "schonzeiten": {
+   "regenbogenforelle": {
+    "mass": 28,
+    "ganzjaehrig": false
+   },
+   "bachsaibling": {
+    "mass": 28,
+    "ganzjaehrig": false
+   }
+  }
+ },
+ "w699232509|Zell am See": {
+  "name": "Zierteich",
+  "url": "https://www.zillertalarena.com/fileadmin/userdaten/docs/04-wald-koenigsleiten/Preisliste-Fischen.pdf",
+  "stand": "2026",
+  "schonzeiten": {
+   "regenbogenforelle": {
+    "mass": 28,
+    "ganzjaehrig": false
+   },
+   "bachsaibling": {
+    "mass": 28,
+    "ganzjaehrig": false
+   },
+   "hecht": {
+    "mass": 80,
+    "ganzjaehrig": false
+   }
+  }
+ },
+ "w95782576|Zell am See": {
+  "name": "Badesee Uttendorf",
+  "url": "https://fischen.fischereiverband.at/node/128",
+  "stand": "2026",
+  "schonzeiten": {
+   "hecht": {
+    "mass": 65,
+    "ganzjaehrig": false
+   },
+   "zander": {
+    "mass": 60,
+    "ganzjaehrig": false
+   }
+  }
+ },
+ "w130713193|Zell am See": {
+  "name": "Leoganger Ache",
+  "url": "https://fischen.fischereiverband.at/node/131",
+  "stand": "2026",
+  "schonzeiten": {
+   "aesche": {
+    "von": "1.1.",
+    "bis": "31.5.",
+    "mass": 35,
+    "ganzjaehrig": false
+   },
+   "bachforelle": {
+    "von": "1.10.",
+    "bis": "31.3.",
+    "mass": 30,
+    "ganzjaehrig": false
+   },
+   "bachsaibling": {
+    "mass": 30,
+    "ganzjaehrig": false
+   },
+   "regenbogenforelle": {
+    "mass": 30,
+    "ganzjaehrig": false
+   }
+  }
+ },
+ "w60821284|Zell am See": {
+  "name": "Saalach",
+  "url": "https://fischen.fischereiverband.at/node/147",
+  "stand": "2026",
+  "schonzeiten": {
+   "bachforelle": {
+    "mass": 33,
+    "ganzjaehrig": false
+   },
+   "regenbogenforelle": {
+    "mass": 33,
+    "ganzjaehrig": false
+   },
+   "aesche": {
+    "mass": 36,
+    "ganzjaehrig": false
+   }
+  }
+ },
+ "w236699966|Zell am See": {
+  "name": "Moosbach",
+  "url": "https://fischen.fischereiverband.at/node/149",
+  "stand": "2026",
+  "schonzeiten": {
+   "bachforelle": {
+    "mass": 33,
+    "ganzjaehrig": false
+   },
+   "regenbogenforelle": {
+    "mass": 33,
+    "ganzjaehrig": false
+   },
+   "aesche": {
+    "mass": 36,
+    "ganzjaehrig": false
+   }
+  }
+ }
+}
