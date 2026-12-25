@@ -1,0 +1,267 @@
+[
+ {
+  "osm_id": "w89044011",
+  "name": "Kleiner Furtner",
+  "bezirk": "Murau",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 25
+   }
+  ],
+  "kartenverkauf": "Bertl's Genuss Kuchl, Neumarkt",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Die Broschüre nennt für dieses Gewässer keine Fischarten.",
+  "beschreibung": "Angelgewässer mit Tageskarten laut regionalem Folder.",
+  "url": "https://bad-gleichenberg.at/download/asset?id=2900860",
+  "quelle": "regionmurau.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Neumarkt in der Steiermark"
+ },
+ {
+  "osm_id": "w26329662",
+  "name": "Wölzerbach",
+  "bezirk": "Murau",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 21.8
+   }
+  ],
+  "kartenverkauf": "Stadtamt Oberwölz",
+  "bewirtschafter": "Stadtgemeinde Oberwölz (Ausgabe)",
+  "abschnitt": "",
+  "hinweis": "Die Broschüre nennt für dieses Gewässer keine Fischarten.",
+  "beschreibung": "Angelgewässer mit Tageskarten laut regionalem Folder.",
+  "url": "https://bad-gleichenberg.at/download/asset?id=2900860",
+  "quelle": "regionmurau.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Oberwölz"
+ },
+ {
+  "osm_id": "w148004671",
+  "name": "Hintereggerbach",
+  "bezirk": "Murau",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 21.8
+   }
+  ],
+  "kartenverkauf": "Stadtamt Oberwölz",
+  "bewirtschafter": "Stadtgemeinde Oberwölz (Ausgabe)",
+  "abschnitt": "",
+  "hinweis": "Die Broschüre nennt für dieses Gewässer keine Fischarten.",
+  "beschreibung": "Angelgewässer mit Tageskarten laut regionalem Folder.",
+  "url": "https://bad-gleichenberg.at/download/asset?id=2900860",
+  "quelle": "regionmurau.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Oberwölz"
+ },
+ {
+  "osm_id": "w189063189",
+  "name": "Stiegerteich",
+  "bezirk": "Liezen",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Tageskarte Spinnfischen",
+    "euro": 30
+   }
+  ],
+  "kartenverkauf": "Jausenstation Stieger direkt am Teich, Bad Mitterndorf",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Laut Tourismusseite Saiblinge; ob Bach- oder Seesaibling, ist nicht angegeben. Saison Mai bis September.",
+  "beschreibung": "Angelgewässer mit Tageskarten laut regionalem Folder.",
+  "url": "https://www.steiermark.com/de/Ausseerland-Salzkammergut/Urlaub-planen/Ausflugsziele/Fischen-am-Stiegerteich_isd_4165948",
+  "quelle": "steiermark.com; ausseerland.at",
+  "stand": "2026",
+  "beleg_ort": "Bad Mitterndorf"
+ },
+ {
+  "osm_id": "w30533229",
+  "name": "Großsee",
+  "bezirk": "Liezen",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Tageskarte Spinnfischen",
+    "euro": 35
+   }
+  ],
+  "kartenverkauf": "Hotel Hierzegger",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Die Broschüre nennt für dieses Gewässer keine Fischarten.",
+  "beschreibung": "Angelgewässer mit Tageskarten laut regionalem Folder.",
+  "url": "https://www.steiermark.com/download/asset?id=6333407",
+  "quelle": "ausseerland.at",
+  "stand": "2026",
+  "beleg_ort": "Tauplitzalm, Bad Mitterndorf"
+ },
+ {
+  "osm_id": "w85524579",
+  "name": "Litz",
+  "bezirk": "Bludenz",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 50
+   }
+  ],
+  "kartenverkauf": "Tourismusinformation Schruns; Bürgerservicestelle Silbertal",
+  "bewirtschafter": "Fischereiverein Montafon",
+  "abschnitt": "Von der Einmündung des Gaflunabachs bis zur Mündung in die Ill",
+  "hinweis": "Die Broschüre nennt für dieses Gewässer keine Fischarten.",
+  "beschreibung": "Angelgewässer mit Tageskarten laut regionalem Folder.",
+  "url": "https://www.montafon.at/montafon/pdfs/infoblaetter-plakate/Angeln-2026.pdf",
+  "quelle": "montafon.at",
+  "stand": "2026",
+  "beleg_ort": "Silbertal und Schruns"
+ },
+ {
+  "osm_id": "w37418731",
+  "name": "Schwarzsee am Hochjoch",
+  "bezirk": "Bludenz",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 50
+   }
+  ],
+  "kartenverkauf": "Tourismusinformation Schruns",
+  "bewirtschafter": "Fischereiverein Montafon",
+  "abschnitt": "",
+  "hinweis": "Die Broschüre nennt für dieses Gewässer keine Fischarten.",
+  "beschreibung": "Angelgewässer mit Tageskarten laut regionalem Folder.",
+  "url": "https://www.montafon.at/montafon/pdfs/infoblaetter-plakate/Angeln-2026.pdf",
+  "quelle": "montafon.at",
+  "stand": "2026",
+  "beleg_ort": "Schruns, Hochjoch"
+ },
+ {
+  "osm_id": "w146497352",
+  "name": "Roter Stein",
+  "bezirk": "Bludenz",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 30
+   }
+  ],
+  "kartenverkauf": "Fischerheim Roter Stein, Riederstr. 14, Bartholomäberg",
+  "bewirtschafter": "Sportfischereiverein Illwerke",
+  "abschnitt": "",
+  "hinweis": "Die Broschüre nennt für dieses Gewässer keine Fischarten.",
+  "beschreibung": "Angelgewässer mit Tageskarten laut regionalem Folder.",
+  "url": "https://www.montafon.at/montafon/pdfs/infoblaetter-plakate/Angeln-2026.pdf",
+  "quelle": "montafon.at",
+  "stand": "2026",
+  "beleg_ort": "Bartholomäberg/Gantschier"
+ },
+ {
+  "osm_id": "w105574081",
+  "name": "Freizeitsee Passail",
+  "bezirk": "Weiz",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "schleie",
+   "zander"
+  ],
+  "preise": [],
+  "kartenverkauf": "Direkt beim Fischteich Passail, Fischteichweg, 8162 Passail",
+  "bewirtschafter": "Fischteich Passail",
+  "abschnitt": "",
+  "hinweis": "Keine öffentlichen Preise gefunden, Auskunft beim Fischteich. Angeln je nach Eislage von April bis Oktober.",
+  "beschreibung": "Ruhig gelegener Angelteich in Passail mit Friedfischen und Zandern.",
+  "url": "https://www.steiermark.com/de/Oststeiermark/Urlaub-planen/Ausflugsziele/Angeln-am-Fischteich-Passail_isd_6076103",
+  "quelle": "steiermark.com",
+  "stand": "2026",
+  "beleg_ort": "Fischteichweg, 8162 Passail"
+ },
+ {
+  "osm_id": null,
+  "name": "Großharter Naturteich",
+  "bezirk": "Hartberg-Fürstenfeld",
+  "status": "offen",
+  "fischarten": [
+   "karpfen",
+   "schleie",
+   "graskarpfen",
+   "hecht",
+   "zander",
+   "wels"
+  ],
+  "preise": [],
+  "kartenverkauf": "Am Teich in Großhart",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Kein passender OSM-Eintrag gefunden. Preise auf der gelesenen Seite nicht genannt.",
+  "beschreibung": "Historischer Naturteich mit Tages-, Dreitages- und Wochenkarten.",
+  "url": "https://www.steiermark.com/de/Oststeiermark/Urlaub-planen/Ausflugsziele/Fischen-im-Grossharter-Naturteich_isd_318875",
+  "quelle": "steiermark.com",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "8272 Großhart"
+ },
+ {
+  "osm_id": "w319174692",
+  "name": "Blausee",
+  "bezirk": "Zell am See",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 28
+   }
+  ],
+  "kartenverkauf": "Fischereigeschäft im Hotel Bräurup, Kirchgasse 9, Mittersill",
+  "bewirtschafter": "Hotel Bräurup (Kartenausgabe)",
+  "abschnitt": "",
+  "hinweis": "Die Preisliste nennt keine Fischarten. Zusätzlich Gastfischerkarte und Fischereiumlage nötig.",
+  "beschreibung": "Pinzgauer Angelgewässer mit Gastkarten aus Mittersill.",
+  "url": "https://www.zillertalarena.com/fileadmin/userdaten/docs/04-wald-koenigsleiten/Preisliste-Fischen.pdf",
+  "quelle": "zillertalarena.com",
+  "stand": "2026",
+  "beleg_ort": "Preisliste der Kartenausgabe Mittersill, Oberpinzgau"
+ },
+ {
+  "osm_id": "w39244959",
+  "name": "Habach",
+  "bezirk": "Zell am See",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 28
+   }
+  ],
+  "kartenverkauf": "Fischereigeschäft im Hotel Bräurup, Kirchgasse 9, Mittersill",
+  "bewirtschafter": "Hotel Bräurup (Kartenausgabe)",
+  "abschnitt": "",
+  "hinweis": "Die Preisliste nennt keine Fischarten. Zusätzlich Gastfischerkarte und Fischereiumlage nötig.",
+  "beschreibung": "Pinzgauer Angelgewässer mit Gastkarten aus Mittersill.",
+  "url": "https://www.zillertalarena.com/fileadmin/userdaten/docs/04-wald-koenigsleiten/Preisliste-Fischen.pdf",
+  "quelle": "zillertalarena.com",
+  "stand": "2026",
+  "beleg_ort": "Preisliste der Kartenausgabe Mittersill, Oberpinzgau"
+ }
+]

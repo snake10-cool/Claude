@@ -331,7 +331,8 @@
   "bezirk": "Bregenz",
   "status": "geprueft",
   "fischarten": [
-   "schleie"
+   "schleie",
+   "brachse"
   ],
   "preise": [
    {
@@ -342,7 +343,7 @@
   "kartenverkauf": "Fa. Löschnigg in Hard oder online (hejfish)",
   "bewirtschafter": "Fischereiverein Hard",
   "abschnitt": "Schleienloch bis zum See",
-  "hinweis": "Keine neuen Gastkarten; Auswärtige brauchen eine Fischerprüfung. Schleie laut Wikipedia (Namensgeber des Gewässers); weitere Arten nicht belegt.",
+  "hinweis": "Keine neuen Gastkarten; Auswärtige brauchen eine Fischerprüfung. Schleie laut Wikipedia (Namensgeber des Gewässers), Brachse laut Fangbild auf https://www.fischereiverein.at/de/fischerei/.",
   "beschreibung": "Künstlich entstandene Lagune zwischen Rhein und Dornbirner Ach.",
   "url": "https://www.fischereiverein.at/de/fischerei/grenzen/",
   "quelle": "fischereiverein.at, de.wikipedia.org",

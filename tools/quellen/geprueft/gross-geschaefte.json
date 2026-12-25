@@ -1,0 +1,118 @@
+[
+ {
+  "osm_id": "w26702853",
+  "name": "Sandgrube Mäder",
+  "bezirk": "Feldkirch",
+  "status": "geprueft",
+  "fischarten": [
+   "regenbogenforelle",
+   "bachforelle",
+   "hecht",
+   "zander",
+   "schleie",
+   "flussbarsch"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 28
+   }
+  ],
+  "kartenverkauf": "PROFISCH, Neue Landstraße 3, 6841 Mäder",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Karpfenfischen ist nicht erlaubt; laut Verkaufsstelle auch ohne Angelschein möglich.",
+  "beschreibung": "Kleines Angelgewässer in Mäder, Saison ab 1. März. Die Tageskarte gibt es im Angelgeschäft im Ort.",
+  "url": "https://www.pro-fisch.at/karten-/angeln-ohne-anglerschein",
+  "quelle": "pro-fisch.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Die Seite nennt die Sandgrube in 6841 Mäder."
+ },
+ {
+  "osm_id": "w9557557",
+  "name": "Großer Viehofner See",
+  "bezirk": "St. Pölten (Stadt)",
+  "status": "geprueft",
+  "fischarten": [
+   "hecht",
+   "karpfen",
+   "wels",
+   "zander",
+   "flussbarsch",
+   "rotfeder"
+  ],
+  "preise": [
+   {
+    "art": "24-Stunden-Karte",
+    "euro": 79
+   },
+   {
+    "art": "Jahreskarte",
+    "euro": 1000
+   }
+  ],
+  "kartenverkauf": "Monster Fish Store, Kranzbichlerstraße 39-41, 3100 St. Pölten",
+  "bewirtschafter": "V.I.S.B. - Verein für innovative Sportfischerei und Bewirtschaftung",
+  "abschnitt": "",
+  "hinweis": "Keine Fischerei im Juli und August; im April kein Spinn- und Fliegenfischen. Zusätzlich ist die amtliche Fischerkarte nötig.",
+  "beschreibung": "Rund 20 ha große ehemalige Schottergrube im Norden von St. Pölten, befischbar vom Ufer und vom Boot.",
+  "url": "https://visb.at/reviere/grosser-viehofner-see",
+  "quelle": "visb.at",
+  "stand": "2027",
+  "beleg_ort": "Die Seite verortet den See in St. Pölten-Viehofen."
+ },
+ {
+  "osm_id": "w369345747",
+  "name": "Pielach",
+  "bezirk": "Melk",
+  "status": "geprueft",
+  "fischarten": [
+   "huchen",
+   "bachforelle",
+   "aesche",
+   "regenbogenforelle",
+   "hecht"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte (Huchen)",
+    "euro": 1620
+   }
+  ],
+  "kartenverkauf": "Auf Anfrage direkt beim VISB (office@visb.at)",
+  "bewirtschafter": "V.I.S.B. - Verein für innovative Sportfischerei und Bewirtschaftung",
+  "abschnitt": "Revier Pielach II/1: ab ca. 200 m unterhalb der Neuhofener Wehr oberhalb von Loosdorf bis kurz vor die Mündung des Spielberger Werksbaches",
+  "hinweis": "Keine Tageskarten; die Zahl der Jahreskarten ist stark begrenzt. Fischerei von 1. März bis 30. April gesperrt.",
+  "beschreibung": "Huchenstrecke der unteren Pielach zwischen Loosdorf und Melk samt zwei Werksbächen.",
+  "url": "https://visb.at/reviere/pielach",
+  "quelle": "visb.at",
+  "stand": "2027",
+  "beleg_ort": "Die Seite nennt die Strecke zwischen Loosdorf und Melk."
+ },
+ {
+  "osm_id": "w120213799",
+  "name": "Rettenbach",
+  "bezirk": "Gmunden",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "regenbogenforelle",
+   "aesche"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 90
+   }
+  ],
+  "kartenverkauf": "HURCH FlyFishing Salzburg; Gasthaus Steegwirt, Au 12, Bad Goisern; Jagd und Fischerei Struger, Bad Goisern",
+  "bewirtschafter": "HURCH FlyFishing (Lizenzverkauf)",
+  "abschnitt": "Rettenbach I (Traunmündung bis Grabenbachbrücke, 5,5 km) und Rettenbach II (Grabenbachbrücke bis ca. 1,5 km vor der steirischen Grenze, 5,2 km)",
+  "hinweis": "Geschlossen von 1.11. bis 15.3. Regenbogenforellen und Äschen nur im unteren Teil.",
+  "beschreibung": "Naturnaher Gebirgsbach im Salzkammergut, der bei Bad Ischl in die Traun mündet; geeignet für die Fliegenfischerei.",
+  "url": "https://www.hurch.eu/Tageskarte-Rettenbach-I",
+  "quelle": "hurch.eu",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Der Bach mündet laut Seite unterhalb von Bad Ischl in die Traun."
+ }
+]

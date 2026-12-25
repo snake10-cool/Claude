@@ -1053,7 +1053,8 @@
   "bezirk": "Liezen",
   "status": "geprueft",
   "fischarten": [
-   "hecht"
+   "hecht",
+   "regenbogenforelle"
   ],
   "preise": [
    {
@@ -1068,12 +1069,12 @@
   "kartenverkauf": "Spechtenseehütte",
   "bewirtschafter": "Spechtenseehütte",
   "abschnitt": "",
-  "hinweis": "Außer Hecht nennt die Quelle nur allgemein Forellen und Saiblinge. Kinder bis 14 gratis. Preise auch: https://www.steiermark.com/00_Regionen/03_Ausseerland-Salzkammergut/website/PDF/Fischen/Fischkarten_Preisliste.pdf",
+  "hinweis": "Die Tourismusseite nennt Forelle, Saibling und Hecht; Regenbogenforelle laut bergwelten.com (Hüttenseite). Karpfen und Zander sind ganzjährig geschont. Kinder bis 14 gratis.",
   "beschreibung": "Kleiner Moorsee bei Wörschachwald zum Spinnfischen.",
   "url": "https://www.steiermark.com/de/Ausseerland-Salzkammergut/Urlaub-planen/Ausflugsziele/Fischen-am-Spechtensee_isd_4164420",
-  "quelle": "steiermark.com",
+  "quelle": "steiermark.com, bergwelten.com",
   "stand": "2026",
-  "beleg_ort": "Wörschachwald, Stainach-Pürgg"
+  "beleg_ort": "Wörschachwald, Stainach-Pürgg; https://www.bergwelten.com/h/spechtenseehuette nennt für den Spechtensee Regenbogenforellen und Hechte."
  },
  {
   "osm_id": "w30533229",
@@ -1649,18 +1650,20 @@
   "bezirk": "Murtal",
   "status": "geprueft",
   "fischarten": [
+   "bachforelle",
+   "regenbogenforelle",
    "karpfen"
   ],
   "preise": [],
   "kartenverkauf": "Fischereiverein, Tourismusbüro Hohentauern oder petripass.at",
   "bewirtschafter": "Fischereiverein Hohentauern",
   "abschnitt": "",
-  "hinweis": "Mai bis Oktober. Auch Forellen und Saiblinge (Art nicht genannt). Tageskarten je Rute, keine Preise auf der Seite.",
+  "hinweis": "Mai bis Oktober. Auch Saiblinge (Art nicht genannt). Tageskarten je Rute; Preise hier nicht erfasst, siehe petripass.at.",
   "beschreibung": "Angelgewässer des Fischereivereins Hohentauern.",
   "url": "https://www.steiermark.com/de/Murtal/Aktivitaeten/Ausflugsziele/Fischereiverein-Hohentauern_isd_298486",
-  "quelle": "steiermark.com",
+  "quelle": "steiermark.com, petripass.at",
   "stand": "abgerufen 12/2026",
-  "beleg_ort": "Hohentauern"
+  "beleg_ort": "Hohentauern; Fischarten laut https://petripass.at/water/scheibelsee und Vereinsseite (staubhe.wixsite.com/fischereiverein)."
  },
  {
   "osm_id": "w94998217",
@@ -1668,18 +1671,20 @@
   "bezirk": "Murtal",
   "status": "geprueft",
   "fischarten": [
+   "bachforelle",
+   "regenbogenforelle",
    "karpfen"
   ],
   "preise": [],
   "kartenverkauf": "Fischereiverein, Tourismusbüro Hohentauern oder petripass.at",
   "bewirtschafter": "Fischereiverein Hohentauern",
   "abschnitt": "",
-  "hinweis": "Mai bis Oktober. Auch Forellen und Saiblinge (Art nicht genannt). Tageskarten je Rute, keine Preise auf der Seite.",
+  "hinweis": "Mai bis Oktober. Auch Saiblinge (Art nicht genannt). Tageskarten je Rute; Preise hier nicht erfasst, siehe petripass.at.",
   "beschreibung": "Angelgewässer des Fischereivereins Hohentauern.",
   "url": "https://www.steiermark.com/de/Murtal/Aktivitaeten/Ausflugsziele/Fischereiverein-Hohentauern_isd_298486",
-  "quelle": "steiermark.com",
+  "quelle": "steiermark.com, petripass.at",
   "stand": "abgerufen 12/2026",
-  "beleg_ort": "Hohentauern"
+  "beleg_ort": "Hohentauern; Fischarten laut https://petripass.at/water/weberteich und Vereinsseite (staubhe.wixsite.com/fischereiverein)."
  },
  {
   "osm_id": "w251377919",
