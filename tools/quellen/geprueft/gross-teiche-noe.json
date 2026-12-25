@@ -473,5 +473,28 @@
   "quelle": "yspertal.gv.at (Gemeindeseite)",
   "stand": "abgerufen 12/2026",
   "beleg_ort": "Gemeinde Yspertal: Naturteich Puschacherteich, ca. 3,5 ha"
+ },
+ {
+  "osm_id": "w3870552",
+  "name": "Bergteich",
+  "bezirk": "Zwettl",
+  "status": "offen",
+  "fischarten": [
+   "karpfen",
+   "schleie",
+   "hecht",
+   "zander",
+   "wels"
+  ],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Alte Quelle (ohne Datum, vermutlich um 2003–2009): keine Entnahme, nur wenige Wochen- und Jahreskarten; aktueller Bewirtschafter und Preise unbelegt. Größe laut Quelle ca. 16 ha.",
+  "beschreibung": "Von Schilf umgebener Teich westlich von Schönfeld an der Wild, früher als Catch-and-Release-Gewässer geführt.",
+  "url": "http://niederoesterreich.anglerinfo.at/Noe_Alle_Gewaesser/ZT_UEbersicht/ZT_Gewaesseruebersicht/ZT_Bergteich/body_zt_bergteich.html",
+  "quelle": "anglerinfo.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Teich ca. 1 km westlich von Schönfeld an der Wild (Gemeinde Göpfritz)"
  }
 ]

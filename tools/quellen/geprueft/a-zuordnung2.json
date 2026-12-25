@@ -1,0 +1,249 @@
+[
+ {
+  "osm_id": "w11615177",
+  "name": "Gaisbergteich",
+  "bezirk": "Wien",
+  "status": "geprueft",
+  "fischarten": [
+   "flussbarsch",
+   "hecht",
+   "karpfen",
+   "laube",
+   "rotauge",
+   "schleie",
+   "wels",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte",
+    "euro": 251
+   }
+  ],
+  "kartenverkauf": "VÖAFV-Sekretariat, Lenaugasse 14, 1080 Wien",
+  "bewirtschafter": "VÖAFV-Fischereiverein Wienerberg",
+  "abschnitt": "",
+  "hinweis": "Beim Verein als Seliger Teich geführt. Laut Revierseite begrenzte Lizenzzahl; amtliche Fischerkarte nötig.",
+  "beschreibung": "Teich in einer Parkanlage bei der Seligersiedlung in Wien-Favoriten.",
+  "url": "https://www.fischundwasser.at/reviere/seliger-teich/",
+  "quelle": "fischundwasser.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Teich bei der Seligersiedlung, Kreuzung Alaudagasse/Ada-Christen-Gasse (Wien-Favoriten). OSM führt w11615177 (Gaisbergteich) mit alt_name „Seliger-Teich“ (Quellenangabe dort: fischenamwienerberg.at/revierbeschreibung-seliger-teich)."
+ },
+ {
+  "osm_id": "r7238818",
+  "name": "Stickelberger See",
+  "bezirk": "Wiener Neustadt",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "graskarpfen",
+   "schleie",
+   "wels",
+   "hecht"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 25
+   },
+   {
+    "art": "3-Tageskarte",
+    "euro": 110
+   }
+  ],
+  "kartenverkauf": "Telefonische Buchung; Auskunft Marktgemeinde Krumbach",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Von der Gemeinde Landschaftssee genannt. Zufahrt über die Siebenlindenstraße von der B55.",
+  "beschreibung": "Landschaftssee südlich von Krumbach mit Tages- und Mehrtageskarten.",
+  "url": "https://www.krumbach-noe.at/Kultur_Freizeit/Fischen_in_Krumbach",
+  "quelle": "krumbach-noe.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Gemeindeseite: Landschaftssee in Krumbach, Zufahrt Siebenlindenstraße südlich von Krumbach, abzweigend von der LB 55. OSM r7238818 (Stickelberger See) liegt dort und trägt den Vermerk „Administrativer Name: Landschaftssee“."
+ },
+ {
+  "osm_id": "w141307758",
+  "name": "Fischteich",
+  "bezirk": "Kitzbühel",
+  "status": "geprueft",
+  "fischarten": [
+   "regenbogenforelle",
+   "bachforelle",
+   "seeforelle"
+  ],
+  "preise": [
+   {
+    "art": "Geländekarte Tageskarte, Fang wird extra nach Gewicht verrechnet",
+    "euro": 6
+   }
+  ],
+  "kartenverkauf": "Vor Ort bei den Kaiserwinkl Fischteichen, Kohlentalstraße 12, Schwendt",
+  "bewirtschafter": "Kaiserwinkl Fischteiche",
+  "abschnitt": "",
+  "hinweis": "Angelteich der Kaiserwinkl Fischteiche (Quellfisch). Außerdem Saibling, Lachs-, Gold- und Tigerforelle sowie Stör laut Preisliste. Gefangene Fische werden nach Art und Gewicht bezahlt und nicht zurückgesetzt. Winterpause, Angeln wieder ab Frühjahr 2027.",
+  "beschreibung": "Angelteich mit Bergquellwasser und Restaurant in Schwendt.",
+  "url": "https://www.kaiserwinkl-fischteiche.at/pcms/files/Angler-Preisliste26.pdf",
+  "quelle": "kaiserwinkl-fischteiche.at",
+  "stand": "2026",
+  "beleg_ort": "Kohlentalstraße 12, 6385 Schwendt; das Gebäude mit dieser Adresse liegt laut OSM/Nominatim unmittelbar am Teich w141307758."
+ },
+ {
+  "osm_id": "w143857549",
+  "name": "Fischteich",
+  "bezirk": "Kitzbühel",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "regenbogenforelle",
+   "seeforelle",
+   "karpfen",
+   "schleie",
+   "graskarpfen",
+   "flussbarsch",
+   "brachse",
+   "zander",
+   "aitel",
+   "hecht",
+   "karausche",
+   "aal",
+   "rotauge",
+   "rotfeder"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 28
+   }
+  ],
+  "kartenverkauf": "Vereinshütte am Aufeldteich oder online",
+  "bewirtschafter": "Fischerverein Kössen",
+  "abschnitt": "",
+  "hinweis": "Aufeldteich des Fischervereins Kössen. Kein Angelschein nötig; mittwochs geschlossen; Karpfen, Schleien und Brachsen dürfen nicht entnommen werden. Winterpause im Dezember.",
+  "beschreibung": "Stammteich des Fischervereins Kössen im Ortsteil Bichlach.",
+  "url": "https://www.fischerverein-koessen.at/aufeldteich/",
+  "quelle": "fischerverein-koessen.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Teich in Kössen bei Bichlach. Die auf https://www.fischerverein-koessen.at/anfahrt/ eingebettete Karte zeigt den Verein bei 47.6511/12.3737; w143857549 ist laut OSM der einzige große Teich dort, die Bichlacher Angelteiche sind eigene kleine Flächen rund 600 m südlich."
+ },
+ {
+  "osm_id": "w180210558",
+  "name": "Mittlerer Wildalmsee",
+  "bezirk": "Kitzbühel",
+  "status": "geprueft",
+  "fischarten": [
+   "seesaibling",
+   "bachforelle"
+  ],
+  "preise": [
+   {
+    "art": "Tageslizenz Wildalmseen, nur mit Hüttenaufenthalt oder Guiding",
+    "euro": 45
+   }
+  ],
+  "kartenverkauf": "Fliegenfischen mit Herz, im Zuge der Buchung der Rosswildalm",
+  "bewirtschafter": "Fliegenfischen mit Herz / Rosswildalm",
+  "abschnitt": "",
+  "hinweis": "Auch Mittersee genannt. Nur Fliegenfischen für Gäste der Rosswildalm, höchstens zwei Lizenzen pro Tag. Tiroler Fischerkarte oder Gastfischerkarte nötig.",
+  "beschreibung": "Hochgelegener Bergsee über der Kelchsau.",
+  "url": "https://www.ffmh.at/de/gebirgsseen-rosswildalm-guiding/",
+  "quelle": "ffmh.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Wildalmseen (Untersee und Mittersee) über der Kelchsau bei der Rosswildalm; Mittersee dem OSM-Eintrag Mittlerer Wildalmsee zugeordnet."
+ },
+ {
+  "osm_id": "w42158393",
+  "name": "Eichleitn-Teiche (Terler-Teiche)",
+  "bezirk": "Hartberg-Fürstenfeld",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "wels",
+   "graskarpfen",
+   "schleie",
+   "zander",
+   "hecht"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 15
+   },
+   {
+    "art": "Raubfischkarte",
+    "euro": 20
+   }
+  ],
+  "kartenverkauf": "Beim Bewirtschafter Angelzentrum Terler in Pöllau erfragen (Kartenausgabe auf der Seite nicht ausdrücklich genannt)",
+  "bewirtschafter": "Angelzentrum Terler",
+  "abschnitt": "",
+  "hinweis": "Als Winzendorfer Teiche beworben. Preise laut den Teichseiten (Wels-Teich und Höhlen-Teich); die Übersichtsseite https://www.angeln-winzendorf.at/angeln/ nennt abweichend auch 13 € bzw. 25 €. Vor Ort nachfragen. Preise laut https://www.angeln-winzendorf.at/angeln/wels-teich/",
+  "beschreibung": "Alte Teichanlage mit rund 5 ha bei Pöllau, befischbar von Ende März bis Mitte November. Am Wasser gibt es Unterkünfte und Zeltplätze.",
+  "url": "https://www.steiermark.com/de/Oststeiermark/Urlaub-planen/Ausflugsziele/Fischen-Winzendorfer-Teiche_isd_303818",
+  "quelle": "steiermark.com",
+  "stand": "2026",
+  "beleg_ort": "steiermark.com: Winzendorfer Teiche, Winzendorf, 8225 Pöllau (Angelzentrum Terler). Die auf der Quellseite genannten Koordinaten (47.274777/15.870517) liegen 32 m neben dem Listenpunkt von w42158393."
+ },
+ {
+  "osm_id": "r15066386",
+  "name": "Fischteich",
+  "bezirk": "Weiz",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "schleie",
+   "zander"
+  ],
+  "preise": [],
+  "kartenverkauf": "Beim Fischverein Passail, Fischteichweg, erfragen (Kartenausgabe auf der Seite nicht ausdrücklich genannt)",
+  "bewirtschafter": "Fischverein Passail",
+  "abschnitt": "",
+  "hinweis": "Keine Preise auf der Seite (Auskunft bei der Marktgemeinde Passail). Laut Seite ist keine BH-Fischerkarte nötig.",
+  "beschreibung": "Kleiner, ruhig gelegener Teich in Passail mit Quellwasser, befischbar etwa von April bis Oktober.",
+  "url": "https://www.steiermark.com/en/Oststeiermark/Plan-your-holiday/Excursion-destinations/Fishing-at-the-Fischteich-Passail_isd_6076103",
+  "quelle": "steiermark.com",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "steiermark.com: Fischteich in Passail (0,5 ha, Fischteichweg, 8162 Passail). Liegt laut Nominatim direkt am Fischteichweg in Passail."
+ },
+ {
+  "osm_id": "w29960039",
+  "name": "Gail",
+  "bezirk": "Villach-Land",
+  "status": "geprueft",
+  "fischarten": [
+   "aitel",
+   "aesche",
+   "bachforelle",
+   "huchen",
+   "nase",
+   "regenbogenforelle"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte Gäste",
+    "euro": 78
+   },
+   {
+    "art": "Tageskarte Mitglieder",
+    "euro": 66
+   },
+   {
+    "art": "Jahreskarte",
+    "euro": 650
+   },
+   {
+    "art": "Jahreskarte Jugend",
+    "euro": 190
+   }
+  ],
+  "kartenverkauf": "Vereinslokal Cafe am Eck, Rosentalstraße 12, 9586 Fürnitz (Montag bis Samstag 9–16 Uhr)",
+  "bewirtschafter": "VÖAFV, Verein Gail-Ost",
+  "abschnitt": "Beide Ufer von der Gemeindegrenze Arnoldstein/Finkenstein (KG Hart/Fürnitz) bis zur alten Müllnerer Straßenbrücke, etwa 3,5 km, ohne Seitengewässer",
+  "hinweis": "Revier Gail-Ost. Nur Fliegenfischen (im unteren Abschnitt mit Jahreskarte zusätzlich eingeschränkt Spinnfischen), kein Nachtfischen. Mit der Tageskarte ist das Fischen auf Huchen verboten. Tageskarten vom 15. April bis 30. November. Verkaufsstelle laut Vereinsseite auf fischundwasser.at.",
+  "beschreibung": "Salmonidenstrecke an der unteren Gail bei Fürnitz. Sie gehört dem Verband der Österreichischen Arbeiter-Fischerei-Vereine.",
+  "url": "https://www.fischundwasser.at/reviere/gail-ost-salmoniden/",
+  "quelle": "fischundwasser.at",
+  "stand": "2027",
+  "beleg_ort": "Gemeindegrenze Arnoldstein/Finkenstein, Fürnitz, Müllnern"
+ }
+]
