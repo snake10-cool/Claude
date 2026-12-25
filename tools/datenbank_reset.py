@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""Löscht ALLE Daten der App: Firestore komplett und alle Konten außer dem
-Admin. Ohne --loeschen wird nur gezählt. Es gibt kein Zurück."""
+"""Löscht alle Daten der App: Firestore und alle Konten außer dem Admin.
+Die Fern-Einstellungen (Sammlung konfig) bleiben. Ohne --loeschen wird nur gezählt. Es gibt kein Zurück."""
 import sys
 
 import firebase_admin
@@ -17,9 +17,10 @@ def main():
 
     admin = auth.get_user_by_email(ADMIN)  # bricht ab, wenn es ihn nicht gibt
     andere = [u.uid for u in auth.list_users().iterate_all() if u.uid != admin.uid]
-    sammlungen = list(db.collections())
+    # konfig = Schalter, Banner und Korrekturen aus dem Admin-Panel
+    sammlungen = [s for s in db.collections() if s.id != 'konfig']
 
-    print(f'Bleibt: {ADMIN}')
+    print(f'Bleibt: {ADMIN} und deine Schalter (konfig)')
     print(f'Konten zu löschen: {len(andere)}')
     for s in sammlungen:
         print(f'  Sammlung {s.id}: {len(list(s.list_documents()))} Einträge')
