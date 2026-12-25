@@ -1,0 +1,211 @@
+[
+ {
+  "osm_id": "w172994986",
+  "name": "Klambach",
+  "bezirk": "Perg",
+  "status": "geprueft",
+  "fischarten": [
+   "regenbogenforelle"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 35
+   }
+  ],
+  "kartenverkauf": "Fischerman's Partner Linz, Angelsport Weitgasser, Ennser Tierecke, Agrarprodukte Lang",
+  "bewirtschafter": "ASKÖ Naarn-Donau Angelsportverein",
+  "abschnitt": "Unterlauf: Brücke bei der Haberlmühle bis Einmündung in die Schwemmnaarn",
+  "hinweis": "Preis 2027 laut Preisliste des Vereins; die Tageskarte gilt wahlweise für eines von mehreren Vereinsgewässern. Art laut Besatzmeldung auf der Vereinsseite; die Bestimmungen nennen sonst nur Forellen. Zwei Fischtage pro Woche, 3 Forellen pro Tag.",
+  "beschreibung": "Forellenbach bei Klam und Saxen; für den Unterlauf gibt es eine Tageskarte des Angelsportvereins Naarn-Donau.",
+  "url": "https://naarn-donau.at/klambach-unterlauf/",
+  "quelle": "naarn-donau.at",
+  "stand": "2027",
+  "beleg_ort": "Lizenzbuch: Klambach-Unterlauf ab der Brücke bei der Haberlmühle bis zur Einmündung in die Schwemmnaarn; Kartenpin der Seite 48.2087,14.7836."
+ },
+ {
+  "osm_id": "w172994985",
+  "name": "Schwemmnaarn",
+  "bezirk": "Perg",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "hecht",
+   "aesche"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 35
+   }
+  ],
+  "kartenverkauf": "Fischerman's Partner Linz, Angelsport Weitgasser, Ennser Tierecke, Agrarprodukte Lang",
+  "bewirtschafter": "ASKÖ Naarn-Donau Angelsportverein",
+  "abschnitt": "ab 333 m oberhalb der Saxendorfer Brücke bis zur oberen Reviergrenze",
+  "hinweis": "Preis 2027 laut Preisliste des Vereins; die Tageskarte gilt wahlweise für eines von mehreren Vereinsgewässern. Die Tageskarte läuft unter Entenlacke, die Bestimmungen gelten gemeinsam für Schwemmnaarn und Entenlacke. Arten aus diesen Bestimmungen und der Fangliste.",
+  "beschreibung": "Seitenarm der Naarn im Machland, Fischwasser der Herrschaft Clam.",
+  "url": "https://naarn-donau.at/wp-content/uploads/2026/11/Lizenzbuch-2027-original.pdf",
+  "quelle": "naarn-donau.at",
+  "stand": "2027",
+  "beleg_ort": "Lizenzbuch: 'Schwemmnaarn und Entenlacke', Beginn 333 m oberhalb der Saxendorfer Brücke (Saxen, Perg)."
+ },
+ {
+  "osm_id": "w177674936",
+  "name": "Eizendorfer See (Starzerteich)",
+  "bezirk": "Perg",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "schleie",
+   "graskarpfen"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 35
+   }
+  ],
+  "kartenverkauf": "Fischerman's Partner Linz, Angelsport Weitgasser, Ennser Tierecke, Agrarprodukte Lang",
+  "bewirtschafter": "ASKÖ Naarn-Donau Angelsportverein",
+  "abschnitt": "",
+  "hinweis": "Preis 2027 laut Preisliste des Vereins; die Tageskarte gilt wahlweise für eines von mehreren Vereinsgewässern. Der Verein nennt das Gewässer Starzerteich bzw. Starzer Schottergrube; Zuordnung über den Kartenpin der Vereinsseite. Raubfische laut Bestimmungen ohne Artnennung.",
+  "beschreibung": "Schottergrube bei Saxen, vom Angelsportverein Naarn-Donau als Starzerteich befischt.",
+  "url": "https://naarn-donau.at/starzerteich/",
+  "quelle": "naarn-donau.at",
+  "stand": "2027",
+  "beleg_ort": "Kartenpin der Vereinsseite 48.1851,14.7710 liegt auf dem OSM-Gewässer; Arten laut Lizenzbuch, Abschnitt Starzerteich."
+ },
+ {
+  "osm_id": null,
+  "name": "Steinbruchteich Dornach",
+  "bezirk": "Perg",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "schleie",
+   "graskarpfen"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 35
+   }
+  ],
+  "kartenverkauf": "Fischerman's Partner Linz, Angelsport Weitgasser, Ennser Tierecke, Agrarprodukte Lang",
+  "bewirtschafter": "ASKÖ Naarn-Donau Angelsportverein",
+  "abschnitt": "",
+  "hinweis": "Preis 2027 laut Preisliste des Vereins; die Tageskarte gilt wahlweise für eines von mehreren Vereinsgewässern. Im Mai nur Raubfische; drei Fischtage pro Woche.",
+  "beschreibung": "Steinbruchteich bei Dornach im Bezirk Perg.",
+  "url": "https://naarn-donau.at/dornach/",
+  "quelle": "naarn-donau.at",
+  "stand": "2027",
+  "beleg_ort": "Koordinaten aus dem Kartenlink der Vereinsseite (48.1933,14.8197).",
+  "lat": 48.1933,
+  "lon": 14.8197
+ },
+ {
+  "osm_id": null,
+  "name": "Dannerbauer Teiche",
+  "bezirk": "Eferding",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "schleie",
+   "graskarpfen",
+   "hecht",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte Forellenteich (Erwachsene, je Rute, zzgl. 16 Euro je kg Fang)",
+    "euro": 10
+   },
+   {
+    "art": "Tageskarte Forellenteich (Kinder bis 12, zzgl. Fang)",
+    "euro": 5
+   }
+  ],
+  "kartenverkauf": "Vor Ort an den Teichen oder online",
+  "bewirtschafter": "ASKÖ Naarn-Donau Angelsportverein",
+  "abschnitt": "",
+  "hinweis": "Die Tageskarte für Nichtmitglieder gilt nur für Teich 4 beim Forellenfischen (2027: 20.3. bis 9.5., Samstag und Sonntag); die Forellenart ist nicht genannt. Die übrigen Arten stammen aus den Teichbestimmungen für Mitglieder.",
+  "beschreibung": "Teichanlage in Hinzenbach bei Eferding mit saisonalem Forellenfischen für alle.",
+  "url": "https://naarn-donau.at/forellenfischen/",
+  "quelle": "naarn-donau.at",
+  "stand": "2027",
+  "beleg_ort": "Vereinsseite: Hinzenbach/Eferding; Kartenlink 48.3201,14.0059.",
+  "lat": 48.3201,
+  "lon": 14.0059
+ },
+ {
+  "osm_id": null,
+  "name": "Lettnerteich",
+  "bezirk": "Perg",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "schleie",
+   "hecht",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Gast-Tageskarte Teich (nur in Begleitung eines Mitglieds)",
+    "euro": 40
+   }
+  ],
+  "kartenverkauf": "Angelsportverein Naarn-Donau bzw. dessen Ausgabestellen",
+  "bewirtschafter": "ASKÖ Naarn-Donau Angelsportverein",
+  "abschnitt": "",
+  "hinweis": "Gäste dürfen nur gemeinsam mit einem Mitglied fischen. Nicht mit dem gleichnamigen Teich bei Weißkirchen an der Traun verwechseln.",
+  "beschreibung": "Vereinsteich des Angelsportvereins Naarn-Donau im Bezirk Perg.",
+  "url": "https://naarn-donau.at/lettnerteich/",
+  "quelle": "naarn-donau.at",
+  "stand": "2027",
+  "beleg_ort": "Koordinaten aus dem Kartenlink der Vereinsseite (48.2042,14.6452); Arten laut Lizenzbuch.",
+  "lat": 48.2042,
+  "lon": 14.6452
+ },
+ {
+  "osm_id": "w261682989",
+  "name": "Laming",
+  "bezirk": "Bruck-Mürzzuschlag",
+  "status": "geprueft",
+  "fischarten": [
+   "bachforelle",
+   "regenbogenforelle"
+  ],
+  "preise": [],
+  "kartenverkauf": "Arbeiter-Fischereiverein Kapfenberg (nur Jahreslizenzen)",
+  "bewirtschafter": "Arbeiter-Fischereiverein Kapfenberg",
+  "abschnitt": "Rund 800 m in Arndorf, vom Wehr flussauf bis zur ersten Brücke",
+  "hinweis": "Keine Gastkarten; laut Verein nur wenige Jahreslizenzen für Mitglieder. Außerdem werden Saiblinge ohne genaue Art genannt.",
+  "beschreibung": "Kurze vereinseigene Forellenstrecke der Laming bei Kapfenberg.",
+  "url": "https://www.arbeiter-fischereiverein-kapfenberg.at/reviere/free-theme/",
+  "quelle": "arbeiter-fischereiverein-kapfenberg.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Vereinsseite: Laming-Abschnitt in Arndorf an der Straße Richtung Tragöß"
+ },
+ {
+  "osm_id": "w30367082",
+  "name": "Blickner Teich",
+  "bezirk": "Murtal",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 30
+   }
+  ],
+  "kartenverkauf": "Ausgabe über den Arbeiter-Fischereiverein Knittelfeld",
+  "bewirtschafter": "Arbeiter-Fischereiverein Knittelfeld",
+  "abschnitt": "",
+  "hinweis": "Fischarten für den Teich nicht belegt.",
+  "beschreibung": "Kleiner Teich in Großlobming mit Tageskarte des Arbeiter-Fischereivereins Knittelfeld.",
+  "url": "https://afv-knittelfeld.at/teichanlagen",
+  "quelle": "afv-knittelfeld.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Vereinsseite nennt den Blicknerteich; steiermark.com verortet ihn in Großlobming"
+ }
+]
