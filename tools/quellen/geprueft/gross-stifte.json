@@ -1,0 +1,71 @@
+[
+ {
+  "osm_id": "w146177252",
+  "name": "Moorsee",
+  "bezirk": "Kufstein",
+  "status": "geprueft",
+  "fischarten": [
+   "regenbogenforelle"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte Erwachsene",
+    "euro": 30
+   },
+   {
+    "art": "Tageskarte Kinder bis 18",
+    "euro": 15
+   }
+  ],
+  "kartenverkauf": "Direkt beim Angelteich Moorsee, Pölven 4, 6306 Söll",
+  "bewirtschafter": "Angelteich Moorsee",
+  "abschnitt": "",
+  "hinweis": "Laut Quelle sind beim Erwachsenenpreis 2 Lachsforellen oder 4 kleinere Forellen inbegriffen; Jahr der Preise nicht angegeben.",
+  "beschreibung": "Angelteich in Söll mit Forellen, im Sommer täglich von 8 bis 20 Uhr geöffnet.",
+  "url": "https://www.tyrol.com/infrastructure/angelteich-moorsee",
+  "quelle": "tyrol.com",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Seite nennt Pölven 4, 6306 Söll"
+ },
+ {
+  "osm_id": null,
+  "lat": 47.656693,
+  "lon": 15.602532,
+  "name": "Teichanlage Urani (Fischteich)",
+  "bezirk": "Bruck-Mürzzuschlag",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "zander"
+  ],
+  "preise": [],
+  "kartenverkauf": "Teichanlage Urani, Neuberg an der Mürz",
+  "bewirtschafter": "Teichanlage Urani",
+  "abschnitt": "",
+  "hinweis": "Keine öffentlichen Preise gefunden. Laut Quelle gibt es auch Forellen (Art nicht genannt); Fischen mit Schonhaken, Fang kann nach Gewicht abgerechnet werden.",
+  "beschreibung": "Fischteich bei der Teichanlage Urani in Neuberg an der Mürz mit Tageskarten.",
+  "url": "https://www.steiermark.com/de/Hochsteiermark/Urlaub-planen/Ausflugsziele/Teichanlage-Urani_isd_68527425",
+  "quelle": "steiermark.com",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Seite führt die Anlage in Neuberg an der Mürz; Koordinaten aus den Seitendaten"
+ },
+ {
+  "osm_id": "w84073340",
+  "name": "Fischteich Lech",
+  "bezirk": "Bludenz",
+  "status": "geprueft",
+  "fischarten": [
+   "regenbogenforelle"
+  ],
+  "preise": [],
+  "kartenverkauf": "Fischteich Lech, Zug 435, 6764 Lech am Arlberg",
+  "bewirtschafter": "Fischteich Lech",
+  "abschnitt": "",
+  "hinweis": "Kein Eintritt, der Fang wird nach Kilo verrechnet; Kilopreis nicht veröffentlicht. Laut Quelle auch Saiblinge (Art nicht genannt) und Stör. Saison 2026: 12.6. bis 13.9.",
+  "beschreibung": "Angelteich im Lecher Ortsteil Zug mit Rutenverleih, nur im Sommer geöffnet.",
+  "url": "https://www.fischteich-lech.at/",
+  "quelle": "fischteich-lech.at",
+  "stand": "2026",
+  "beleg_ort": "Seite nennt Zug 435, 6764 Lech am Arlberg"
+ }
+]
