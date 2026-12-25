@@ -39,7 +39,7 @@ class HeuteScreen extends StatelessWidget {
         child: ListView(
           padding: const EdgeInsets.fromLTRB(16, 4, 16, 24),
           children: [
-            const _DemoBanner(),
+            if (!d.online) const _DemoBanner(),
             const NutzungsHinweis(),
             if (gesperrt)
               Card(

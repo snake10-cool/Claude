@@ -470,17 +470,18 @@ class ProScreen extends StatelessWidget {
             style: TextStyle(color: Theme.of(context).colorScheme.outline),
           ),
           const SizedBox(height: 12),
-          OutlinedButton(
-            onPressed: () {
-              d.ich.pro = !d.ich.pro;
-              d.speichern();
-            },
-            child: Text(
-              d.ich.pro
-                  ? tr('Demo: Pro ausschalten')
-                  : tr('Demo: Pro einschalten'),
+          if (!d.online)
+            OutlinedButton(
+              onPressed: () {
+                d.ich.pro = !d.ich.pro;
+                d.speichern();
+              },
+              child: Text(
+                d.ich.pro
+                    ? tr('Demo: Pro ausschalten')
+                    : tr('Demo: Pro einschalten'),
+              ),
             ),
-          ),
         ],
       ),
     );
@@ -630,19 +631,44 @@ class EinstellungenScreen extends StatelessWidget {
             ),
           const Divider(),
           ListTile(
-            leading: const Icon(Icons.restart_alt),
-            title: Text(tr('Demo neu starten')),
-            subtitle: Text(tr('Setzt alle Testdaten zurück.')),
+            leading: Icon(
+              Icons.delete_forever_outlined,
+              color: Theme.of(context).colorScheme.error,
+            ),
+            title: Text(
+              tr('Konto löschen'),
+              style: TextStyle(color: Theme.of(context).colorScheme.error),
+            ),
+            subtitle: Text(
+              tr('Profil, Apps, Punkte und Tests werden endgültig gelöscht.'),
+            ),
             onTap: () async {
               if (await bestaetigen(
                 context,
-                tr('Demo neu starten?'),
-                tr('Alle Punkte, Apps und Schwärme werden zurückgesetzt.'),
+                tr('Konto wirklich löschen?'),
+                tr(
+                  'Das kann man nicht rückgängig machen. Ein Pro-Abo kündigst du in Google Play.',
+                ),
               )) {
-                await d.zuruecksetzen();
+                await d.kontoLoeschen();
               }
             },
           ),
+          if (!d.online)
+            ListTile(
+              leading: const Icon(Icons.restart_alt),
+              title: Text(tr('Demo neu starten')),
+              subtitle: Text(tr('Setzt alle Testdaten zurück.')),
+              onTap: () async {
+                if (await bestaetigen(
+                  context,
+                  tr('Demo neu starten?'),
+                  tr('Alle Punkte, Apps und Schwärme werden zurückgesetzt.'),
+                )) {
+                  await d.zuruecksetzen();
+                }
+              },
+            ),
         ],
       ),
     );

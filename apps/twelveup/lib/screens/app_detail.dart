@@ -195,19 +195,20 @@ class AppDetailScreen extends StatelessWidget {
                             ),
                     ),
                   ),
-                Card(
-                  color: Theme.of(context).colorScheme.surfaceContainerHigh,
-                  child: ListTile(
-                    leading: const Icon(Icons.science_outlined),
-                    title: Text(tr('Demo: als getestet markieren')),
-                    subtitle: Text(
-                      tr(
-                        'Ersetzt den echten Nutzungszugriff, solange die Apps erfunden sind.',
+                if (!d.online)
+                  Card(
+                    color: Theme.of(context).colorScheme.surfaceContainerHigh,
+                    child: ListTile(
+                      leading: const Icon(Icons.science_outlined),
+                      title: Text(tr('Demo: als getestet markieren')),
+                      subtitle: Text(
+                        tr(
+                          'Ersetzt den echten Nutzungszugriff, solange die Apps erfunden sind.',
+                        ),
                       ),
+                      onTap: () => d.demoGetestet(a.id),
                     ),
-                    onTap: () => d.demoGetestet(a.id),
                   ),
-                ),
                 BetaBereich(a: a),
                 MithelfenBereich(a: a),
                 Titel(tr('Feedback und Austausch')),

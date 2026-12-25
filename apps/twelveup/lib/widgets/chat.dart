@@ -24,11 +24,8 @@ class _ChatScreenState extends State<ChatScreen> {
   @override
   Widget build(BuildContext context) {
     final d = DatenScope.of(context);
-    final liste = widget.nachrichten
-        .where(d.nachrichtSichtbar)
-        .toList()
-        .reversed
-        .toList();
+    final liste = widget.nachrichten.where(d.nachrichtSichtbar).toList()
+      ..sort((a, b) => b.zeit.compareTo(a.zeit));
     return Scaffold(
       appBar: AppBar(title: Text(widget.titel)),
       body: Column(

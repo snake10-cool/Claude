@@ -555,4 +555,11 @@ const englisch = <String, String>{
   'Übersetzungen': 'Translations',
   '„{t}“ kostet {p} Punkte.': '“{t}” costs {p} points.',
   'Code eingelöst!': 'Code redeemed!',
+  'Konto löschen': 'Delete account',
+  'Profil, Apps, Punkte und Tests werden endgültig gelöscht.':
+      'Profile, apps, points and tests will be permanently deleted.',
+  'Konto wirklich löschen?': 'Really delete account?',
+  'Das kann man nicht rückgängig machen. Ein Pro-Abo kündigst du in Google Play.':
+      'This can\'t be undone. Cancel a Pro subscription in Google Play.',
+  'Gelöschter Nutzer': 'Deleted user',
 };

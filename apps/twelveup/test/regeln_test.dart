@@ -5,6 +5,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:twelveup/dienste/daten.dart';
 import 'package:twelveup/dienste/filter.dart';
+import 'package:twelveup/dienste/online.dart';
 import 'package:twelveup/i18n/en.dart';
 import 'package:twelveup/konfig/werte.dart';
 import 'package:twelveup/logik/punkte.dart';
@@ -83,6 +84,53 @@ void main() {
         isFalse,
       );
     });
+  });
+
+  test('Drei-Wege-Abgleich: zwei treten gleichzeitig bei', () {
+    final basis = {
+      'name': 'Night Owls I',
+      'mitglieder': [
+        {'profilId': 'a'},
+      ],
+    };
+    final lokal = {
+      'name': 'Night Owls I',
+      'mitglieder': [
+        {'profilId': 'a'},
+        {'profilId': 'b'},
+      ],
+    };
+    final remote = {
+      'name': 'Night Owls I',
+      'mitglieder': [
+        {'profilId': 'a'},
+        {'profilId': 'c'},
+      ],
+    };
+    final m = dreiWege(basis, lokal, remote);
+    expect(
+      (m['mitglieder'] as List).map((x) => (x as Map)['profilId']).toSet(),
+      {'a', 'b', 'c'},
+    );
+  });
+
+  test('Drei-Wege-Abgleich: Felder und Mengen', () {
+    final m = dreiWege(
+      {
+        'a': 1,
+        'b': 1,
+        'tester': ['x'],
+      },
+      {
+        'a': 2,
+        'b': 1,
+        'tester': ['x', 'y'],
+      },
+      {'a': 1, 'b': 3, 'tester': []},
+    );
+    expect(m['a'], 2);
+    expect(m['b'], 3);
+    expect(m['tester'], ['y']);
   });
 
   test('Römische Zahlen', () {

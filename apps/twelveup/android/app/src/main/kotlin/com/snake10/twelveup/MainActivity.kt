@@ -1,4 +1,4 @@
-package com.kaiserschmarrn.twelveup
+package com.snake10.twelveup
 
 import android.app.AppOpsManager
 import android.app.usage.UsageEvents

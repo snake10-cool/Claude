@@ -317,8 +317,9 @@ class Leer extends StatelessWidget {
   );
 }
 
-String profilName(Daten d, String id) =>
-    id == Daten.ichId ? tr('Du') : (d.profile[id]?.name ?? '?');
+String profilName(Daten d, String id) => id == Daten.ichId
+    ? tr('Du')
+    : (d.profile[id]?.name ?? tr('Gelöschter Nutzer'));
 
 /// Profilbild oben rechts: öffnet „Ich“.
 class IchKnopf extends StatelessWidget {

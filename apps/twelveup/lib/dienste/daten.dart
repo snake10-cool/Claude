@@ -12,6 +12,8 @@ import 'demo.dart';
 import 'erinnerung.dart';
 import 'filter.dart';
 import 'nutzung.dart';
+import 'online.dart';
+import '../konfig/firebase_konfig.dart';
 
 /// Alle Daten von TwelveUp.
 ///
@@ -67,8 +69,20 @@ class Daten extends ChangeNotifier {
         d._leeren();
       }
     }
+    final online = FirebaseKonfig.eingerichtet;
+    // Wechsel vom Demo- in den Online-Modus: Testdaten verwerfen.
+    if (online && d.profile.containsKey('p0')) d._leeren();
     if (d.profile[ichId] == null) {
-      Demo.anlegen(d, d.heute);
+      if (online) {
+        d.profile[ichId] = Profil(
+          id: ichId,
+          name: 'Bee',
+          punkte: Werte.startPunkte,
+          vertrauen: Werte.vertrauenStart,
+        );
+      } else {
+        Demo.anlegen(d, d.heute);
+      }
       d.letzterTag = d.heute;
     }
     d.geraeteId = await Nutzung.instanz.geraeteId();
@@ -76,6 +90,10 @@ class Daten extends ChangeNotifier {
     if (info != null) {
       d.ich.geraet = info.$1;
       d.ich.android = info.$2;
+    }
+    if (online) {
+      await Online.starten(d);
+      d.offeneGruppenSicherstellen();
     }
     d.tageNachholen();
     return d;
@@ -121,6 +139,22 @@ class Daten extends ChangeNotifier {
   void speichern() {
     _prefs.setString(_schluessel, jsonEncode(_zuJson()));
     notifyListeners();
+    Online.aktiv?.geaendert();
+  }
+
+  /// Online: Andere haben etwas geändert (kommt über die Listener).
+  void vonAussenGeaendert() {
+    _prefs.setString(_schluessel, jsonEncode(_zuJson()));
+    notifyListeners();
+  }
+
+  /// true, wenn Firebase verbunden ist (kein Demo-Modus).
+  bool get online => Online.aktiv != null;
+
+  /// Konto löschen: online beim Server, danach lokal alles neu.
+  Future<void> kontoLoeschen() async {
+    await Online.aktiv?.kontoLoeschen();
+    await zuruecksetzen();
   }
 
   Future<void> zuruecksetzen() async {
@@ -214,6 +248,12 @@ class Daten extends ChangeNotifier {
   /// Bucht Punkte und prüft dabei auf Schummeln (Anti-Cheat).
   void buchen(Profil p, int betrag, String grund, {int? tag}) {
     if (betrag == 0) return;
+    // Online schreibt jeder nur sein eigenes Profil. Punkte für andere
+    // gehen als Gutschrift raus und werden dort gebucht.
+    if (online && p.id != ichId) {
+      Online.aktiv?.gutschrift(p.id, betrag, grund);
+      return;
+    }
     final t = tag ?? heute;
     p.punkte += betrag;
     if (betrag > 0) {
@@ -795,6 +835,8 @@ class Daten extends ChangeNotifier {
       final aktive = g.aktive.toList();
       for (final m in aktive) {
         if (m.fertig) continue;
+        // Online wertet jedes Handy nur sich selbst aus.
+        if (online && m.profilId != ichId) continue;
         final p = profile[m.profilId];
         if (p == null) continue;
         final andere = aktive.where((x) => x != m).toList();
@@ -826,6 +868,7 @@ class Daten extends ChangeNotifier {
           gruppeOeffnen(reihe);
         }
         for (final m in g.aktive) {
+          if (online && m.profilId != ichId) continue;
           final p = profile[m.profilId];
           if (p == null) continue;
           m.fertig = true;
@@ -851,6 +894,7 @@ class Daten extends ChangeNotifier {
     // 16-Tage-Liste
     for (final t in sechzehn) {
       if (t.raus || t.fertig || tag < t.startTag) continue;
+      if (online && t.profilId != ichId) continue;
       final p = profile[t.profilId];
       final a = apps[t.appId];
       if (p == null || a == null) continue;
@@ -881,8 +925,10 @@ class Daten extends ChangeNotifier {
     }
     sechzehn.removeWhere((t) => (t.raus || t.fertig) && tag - t.startTag > 40);
 
-    // Listen-Gebühren
-    for (final a in apps.values) {
+    // Listen-Gebühren (online nur für die eigenen Apps)
+    for (final a in apps.values.where(
+      (a) => !online || a.besitzerId == ichId,
+    )) {
       if (a.inSchnell) {
         if (a.schnellGuthaben >= Werte.schnelltestKostenProTag) {
           a.schnellGuthaben -= Werte.schnelltestKostenProTag;
@@ -917,7 +963,7 @@ class Daten extends ChangeNotifier {
 
     // Simulierte Nutzer im Demo-Modus.
     tagExtra(tag);
-    Demo.tagSimulieren(this, _zufall, tag);
+    if (!online) Demo.tagSimulieren(this, _zufall, tag);
     for (final g in gruppen.values) {
       _gruppeVollPruefen(g);
     }
