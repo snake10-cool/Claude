@@ -1,0 +1,516 @@
+[
+ {
+  "osm_id": "w30515370",
+  "name": "Achtersee",
+  "bezirk": "Wiener Neustadt (Stadt)",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "hecht"
+  ],
+  "preise": [],
+  "kartenverkauf": "Mitgliedsantrag beim 1. Wiener Neustädter Sportfischereiverein (Formular auf dessen Website)",
+  "bewirtschafter": "1. Wiener Neustädter Sportfischereiverein",
+  "abschnitt": "",
+  "hinweis": "Nur Catch and Release. Keine öffentlichen Preise und keine Gastkarten auf der Vereinsseite; Fischen über Mitgliedschaft.",
+  "beschreibung": "Teich in einem Erholungsgebiet von Wiener Neustadt, auch zum Baden genutzt. Geangelt wird ausschließlich mit Zurücksetzen.",
+  "url": "https://www.fischereiverein-wienerneustadt.at/",
+  "quelle": "fischereiverein-wienerneustadt.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Die Vereinsseite führt den Achtersee als Gewässer in Wiener Neustadt."
+ },
+ {
+  "osm_id": "w23852741",
+  "name": "Landschaftsteich Katzelsdorf",
+  "bezirk": "Mistelbach",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [
+   {
+    "art": "Jahreskarte",
+    "euro": 300
+   }
+  ],
+  "kartenverkauf": "Gemeindeamt Bernhardsthal (nur Jahreskarten)",
+  "bewirtschafter": "Marktgemeinde Bernhardsthal",
+  "abschnitt": "",
+  "hinweis": "Keine aktuelle Angabe zu den Fischarten gefunden.",
+  "beschreibung": "Großer Landschaftsteich bei Bernhardsthal.",
+  "url": "https://www.bernhardsthal.gv.at/Fischerkarte_2021",
+  "quelle": "bernhardsthal.gv.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Gemeinde Bernhardsthal, Landschaftsteich Bernhardsthal."
+ },
+ {
+  "osm_id": "w30511229",
+  "name": "Zillingdorfer See, Bruch 1",
+  "bezirk": "Wiener Neustadt",
+  "status": "offen",
+  "fischarten": [
+   "karpfen"
+  ],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "Fischereiverein Zillingdorf",
+  "abschnitt": "",
+  "hinweis": "Gemeindeseite zum Verein nicht abrufbar (404); Kartenverkauf nicht an gelesener Seite belegt.",
+  "beschreibung": "Ehemaliger Bergbausee in Zillingdorf.",
+  "url": "https://www.meinbezirk.at/wiener-neustadt/c-regionauten-community/kinderfischen-am-zillingdorfer-see-2024_a6674874",
+  "quelle": "meinbezirk.at",
+  "stand": "2024",
+  "beleg_ort": "Zillingdorfer See, Gemeinde Zillingdorf (Kinderfischen mit Karpfen)."
+ },
+ {
+  "osm_id": "w207633203",
+  "name": "Weite Lacke",
+  "bezirk": "Amstetten",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "Jahres-, Wochen-, 3-Tages- und Tageskarten beim Forstbetrieb SILVANA, Stein 7, 4303 St. Pantaleon/Erla",
+  "bewirtschafter": "SILVANA Forst- und Agrar-GmbH",
+  "abschnitt": "",
+  "hinweis": "Fischarten (Zander, Hecht, Wels, Barsch, Huchen) nennt die Quelle nur für das gesamte Revier, nicht für diese Lacke. Sonst vollständig belegt.",
+  "beschreibung": "Lacke in den Donauauen bei St. Pantaleon-Erla.",
+  "url": "https://www.aujagd.at/fischerei/",
+  "quelle": "aujagd.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Revierplan der SILVANA (Tafel 07/24) zeigt das Gewässer im Fischereirevier St. Pantaleon/Erla."
+ },
+ {
+  "osm_id": "w207633722",
+  "name": "Sailerlacke",
+  "bezirk": "Amstetten",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "Jahres-, Wochen-, 3-Tages- und Tageskarten beim Forstbetrieb SILVANA, Stein 7, 4303 St. Pantaleon/Erla",
+  "bewirtschafter": "SILVANA Forst- und Agrar-GmbH",
+  "abschnitt": "",
+  "hinweis": "Fischarten (Zander, Hecht, Wels, Barsch, Huchen) nennt die Quelle nur für das gesamte Revier, nicht für diese Lacke. Sonst vollständig belegt.",
+  "beschreibung": "Lacke in den Donauauen bei St. Pantaleon-Erla.",
+  "url": "https://www.aujagd.at/fischerei/",
+  "quelle": "aujagd.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Revierplan der SILVANA (Tafel 07/24) zeigt das Gewässer im Fischereirevier St. Pantaleon/Erla."
+ },
+ {
+  "osm_id": "w206566470",
+  "name": "Biberlacke",
+  "bezirk": "Amstetten",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "Jahres-, Wochen-, 3-Tages- und Tageskarten beim Forstbetrieb SILVANA, Stein 7, 4303 St. Pantaleon/Erla",
+  "bewirtschafter": "SILVANA Forst- und Agrar-GmbH",
+  "abschnitt": "",
+  "hinweis": "Fischarten (Zander, Hecht, Wels, Barsch, Huchen) nennt die Quelle nur für das gesamte Revier, nicht für diese Lacke. Sonst vollständig belegt.",
+  "beschreibung": "Lacke in den Donauauen bei St. Pantaleon-Erla.",
+  "url": "https://www.aujagd.at/fischerei/",
+  "quelle": "aujagd.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Revierplan der SILVANA (Tafel 07/24) zeigt das Gewässer im Fischereirevier St. Pantaleon/Erla."
+ },
+ {
+  "osm_id": "w207639929",
+  "name": "Hausbauernlacke",
+  "bezirk": "Amstetten",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "Jahres-, Wochen-, 3-Tages- und Tageskarten beim Forstbetrieb SILVANA, Stein 7, 4303 St. Pantaleon/Erla",
+  "bewirtschafter": "SILVANA Forst- und Agrar-GmbH",
+  "abschnitt": "",
+  "hinweis": "Fischarten (Zander, Hecht, Wels, Barsch, Huchen) nennt die Quelle nur für das gesamte Revier, nicht für diese Lacke. Sonst vollständig belegt.",
+  "beschreibung": "Lacke in den Donauauen bei St. Pantaleon-Erla.",
+  "url": "https://www.aujagd.at/fischerei/",
+  "quelle": "aujagd.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Revierplan der SILVANA (Tafel 07/24) zeigt das Gewässer im Fischereirevier St. Pantaleon/Erla."
+ },
+ {
+  "osm_id": "w207640166",
+  "name": "Entenlacke",
+  "bezirk": "Amstetten",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "Jahres-, Wochen-, 3-Tages- und Tageskarten beim Forstbetrieb SILVANA, Stein 7, 4303 St. Pantaleon/Erla",
+  "bewirtschafter": "SILVANA Forst- und Agrar-GmbH",
+  "abschnitt": "",
+  "hinweis": "Fischarten (Zander, Hecht, Wels, Barsch, Huchen) nennt die Quelle nur für das gesamte Revier, nicht für diese Lacke. Sonst vollständig belegt.",
+  "beschreibung": "Lacke in den Donauauen bei St. Pantaleon-Erla.",
+  "url": "https://www.aujagd.at/fischerei/",
+  "quelle": "aujagd.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Revierplan der SILVANA (Tafel 07/24) zeigt das Gewässer im Fischereirevier St. Pantaleon/Erla."
+ },
+ {
+  "osm_id": "w207635196",
+  "name": "Hans Wahl-Lacke",
+  "bezirk": "Amstetten",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "Jahres-, Wochen-, 3-Tages- und Tageskarten beim Forstbetrieb SILVANA, Stein 7, 4303 St. Pantaleon/Erla",
+  "bewirtschafter": "SILVANA Forst- und Agrar-GmbH",
+  "abschnitt": "",
+  "hinweis": "Fischarten (Zander, Hecht, Wels, Barsch, Huchen) nennt die Quelle nur für das gesamte Revier, nicht für diese Lacke. Sonst vollständig belegt.",
+  "beschreibung": "Lacke in den Donauauen bei St. Pantaleon-Erla.",
+  "url": "https://www.aujagd.at/fischerei/",
+  "quelle": "aujagd.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Revierplan der SILVANA (Tafel 07/24) zeigt das Gewässer im Fischereirevier St. Pantaleon/Erla."
+ },
+ {
+  "osm_id": "w207635133",
+  "name": "Hechtenlacke",
+  "bezirk": "Amstetten",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "Jahres-, Wochen-, 3-Tages- und Tageskarten beim Forstbetrieb SILVANA, Stein 7, 4303 St. Pantaleon/Erla",
+  "bewirtschafter": "SILVANA Forst- und Agrar-GmbH",
+  "abschnitt": "",
+  "hinweis": "Fischarten (Zander, Hecht, Wels, Barsch, Huchen) nennt die Quelle nur für das gesamte Revier, nicht für diese Lacke. Sonst vollständig belegt.",
+  "beschreibung": "Lacke in den Donauauen bei St. Pantaleon-Erla.",
+  "url": "https://www.aujagd.at/fischerei/",
+  "quelle": "aujagd.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Revierplan der SILVANA (Tafel 07/24) zeigt das Gewässer im Fischereirevier St. Pantaleon/Erla."
+ },
+ {
+  "osm_id": "w31136472",
+  "name": "Glatzauersee",
+  "bezirk": "Südoststeiermark",
+  "status": "geprueft",
+  "fischarten": [
+   "graskarpfen",
+   "karpfen",
+   "wels",
+   "hecht",
+   "zander"
+  ],
+  "preise": [],
+  "kartenverkauf": "Befischung als Mitglied beim Fischzuchtverein Fisch Freunde Glatzau, Glatzau (Pölling Weg), 8082 Kirchbach in Steiermark; Mitgliedsanfrage über www.glatzauersee.at",
+  "bewirtschafter": "Fischzuchtverein Fisch Freunde Glatzau",
+  "abschnitt": "",
+  "hinweis": "Zugang über Vereinsmitgliedschaft; Betreten sonst nicht erlaubt (Infotafel). Keine Preise auf der Vereinsseite. Der Verein nennt 3 Gästeplätze ohne Angaben zu Gästekarten. Saison 1.4. bis 30.10., Freitag bis Sonntag und Feiertage.",
+  "beschreibung": "Vereinssee bei Kirchbach in der Steiermark mit 18 Angelplätzen und Schilfgürtel.",
+  "url": "https://www.glatzauersee.at/",
+  "quelle": "glatzauersee.at",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Vereinsseite nennt den Glatzauersee (3,4 ha) in 8082 Kirchbach-Glatzau."
+ },
+ {
+  "osm_id": "r2926413",
+  "name": "Alter Schlossteich",
+  "bezirk": "Graz-Umgebung",
+  "status": "offen",
+  "fischarten": [
+   "karpfen",
+   "graskarpfen",
+   "hecht",
+   "wels"
+  ],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Kartenverkauf auf keiner gelesenen Seite belegt (Betreiberseite angeln-steiermark.at nicht erreichbar). Fischartenangabe stammt aus 2015.",
+  "beschreibung": "Angelteich mit Blockhaus in Plankenwarth.",
+  "url": "https://de.wikipedia.org/wiki/Alter_Schlossteich_(Sankt_Oswald_bei_Plankenwarth)",
+  "quelle": "de.wikipedia.org (Fischarten); meinbezirk.at 2019 (Betreiberfamilie, Angelteich)",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Artikel nennt den Alten Schlossteich (Plankenwarther Schlossteich) in Sankt Oswald bei Plankenwarth."
+ },
+ {
+  "osm_id": "w33868874",
+  "name": "Badesee Mühlheim",
+  "bezirk": "Ried",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "Jahreskarten nur für Mitglieder der Sportfischerrunde Mühlheim am Inn",
+  "bewirtschafter": "Sportfischerrunde Mühlheim am Inn",
+  "abschnitt": "",
+  "hinweis": "Keine Quelle für die Fischarten gefunden.",
+  "beschreibung": "Badesee in Mühlheim am Inn.",
+  "url": "https://www.muehlheim.at/Freizeit_und_Tourismus/Fischen",
+  "quelle": "Gemeinde Mühlheim am Inn",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Gemeindeseite nennt den Badesee Mühlheim am Inn."
+ },
+ {
+  "osm_id": "r18275262",
+  "name": "Fuchsschweifteich",
+  "bezirk": "Hartberg-Fürstenfeld",
+  "status": "offen",
+  "fischarten": [
+   "karpfen",
+   "hecht",
+   "schleie",
+   "graskarpfen"
+  ],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "",
+  "abschnitt": "",
+  "hinweis": "Kein Angel- oder Kartenangebot belegt.",
+  "beschreibung": "Wirtschaftsteich bei Neudau, gemeinsam mit dem Großen Neudauer Teich bewirtschaftet.",
+  "url": "https://www.teichwirteverband-noe.at/fileadmin/user_upload/Teichwirte/Teichinfotafeln/Steiermark/Neudauer_Teiche.pdf",
+  "quelle": "Teichinfotafel des Teichwirteverbands",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Infotafel Neudauer Teiche nennt den Fuchsschweifteich."
+ },
+ {
+  "osm_id": "r2896535",
+  "name": "Gaberlingteich",
+  "bezirk": "Oberpullendorf",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "graskarpfen"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte Erwachsene (2 Ruten)",
+    "euro": 20
+   },
+   {
+    "art": "Tageskarte Kinder bis 15 Jahre (1 Rute)",
+    "euro": 15
+   }
+  ],
+  "kartenverkauf": "Tageskarten direkt am Teich oder telefonisch beim Gaberlingteich (gaberlingteich.at)",
+  "bewirtschafter": "Sport-Fischer Gaberlingteich",
+  "abschnitt": "",
+  "hinweis": "Raubfischangeln verboten, nur Schonhaken, gefangene Fische zurücksetzen, gültige Fischereilizenz nötig. Außerdem laut Betreiber Störe (Art nicht genannt).",
+  "beschreibung": "Angelteich in Oberpullendorf mit Tageskarten.",
+  "url": "https://gaberlingteich.at/fischen.html",
+  "quelle": "gaberlingteich.at (Betreiberseite)",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Betreiberseite nennt den Gaberlingteich in 7350 Oberpullendorf."
+ },
+ {
+  "osm_id": "w37932047",
+  "name": "Fischteich",
+  "bezirk": "Mistelbach",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "wels"
+  ],
+  "preise": [],
+  "kartenverkauf": "Tages- und Jahreskarten beim Fischerparadies Niederkreuzstetten (Teichwart)",
+  "bewirtschafter": "Fischerparadies Niederkreuzstetten",
+  "abschnitt": "",
+  "hinweis": "Catch and Release, 2 Ruten mit Einfachhaken, 7 bis 19 Uhr, mittwochs keine Tageskarten. Außerdem Koi und Stör. Fischarten laut fischahoi.at (2018); aktuelle Preise nennt die Betreiberseite nicht.",
+  "beschreibung": "Angelteich bei Niederkreuzstetten im Weinviertel.",
+  "url": "https://fischerparadies-niederkreuzstetten.cc/2023/08/03/fischereiordnung/",
+  "quelle": "fischerparadies-niederkreuzstetten.cc (Betreiber); fischahoi.at (Fischarten)",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Betreiber: Fischerparadies Niederkreuzstetten, Zufahrt kurz vor Niederkreuzstetten; fischahoi.at nennt den 1,4 ha großen Angelteich."
+ },
+ {
+  "osm_id": "r1744898",
+  "name": "Brandstätter See",
+  "bezirk": "Eferding",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen"
+  ],
+  "preise": [
+   {
+    "art": "3-Tageskarte Erwachsene, 2 Ruten (2027)",
+    "euro": 265
+   },
+   {
+    "art": "5-Tageskarte Erwachsene, 2 Ruten (2027)",
+    "euro": 315
+   },
+   {
+    "art": "Wochenkarte Erwachsene, 2 Ruten (2027)",
+    "euro": 350
+   },
+   {
+    "art": "Saisonlizenz Tag Erwachsene, 2 Ruten (2027)",
+    "euro": 560
+   }
+  ],
+  "kartenverkauf": "Nach telefonischer Vereinbarung beim Betreiber (Kontakt auf brandstaettersee.com)",
+  "bewirtschafter": "Brandstättersee-Betreiber (brandstaettersee.com)",
+  "abschnitt": "",
+  "hinweis": "Lizenzumlage vorab nachzuweisen. Saison 2027 vom 18. Februar bis 21. November. Wiegeschlinge und Micro-Widerhaken vorgeschrieben.",
+  "beschreibung": "Baggersee in Hartkirchen für das Karpfenfischen.",
+  "url": "https://www.brandstaettersee.com/lizenzverkauf/",
+  "quelle": "brandstaettersee.com (Betreiberseite, Preisliste und Fischereibestimmungen 2027)",
+  "stand": "2027",
+  "beleg_ort": "Seite nennt den Brandstättersee in Hartkirchen (11,5 ha Baggersee)."
+ },
+ {
+  "osm_id": "r2928025",
+  "name": "Steirerteich",
+  "bezirk": "Hartberg-Fürstenfeld",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen"
+  ],
+  "preise": [
+   {
+    "art": "Angelplatz Daily pro Nacht ab (mind. 2 Nächte)",
+    "euro": 41.5
+   }
+  ],
+  "kartenverkauf": "Online-Buchung der Angelplätze auf www.steirerteich.at",
+  "bewirtschafter": "Steirerteich Kaindorf",
+  "abschnitt": "",
+  "hinweis": "Ab 48 Stunden online buchbar, kürzere Zeiten auf Anfrage. Preise je Platz verschieden, Plätze mit Hütte oder Doppelplatz teurer (bis 115 Euro pro Nacht, Platz S2 bis 140 Euro). Besatz auch Koi.",
+  "beschreibung": "Karpfenteich in Kaindorf mit Angelplätzen und Hütten.",
+  "url": "https://www.steirerteich.at/",
+  "quelle": "steirerteich.at (Betreiberseite, Buchungsseite)",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Betreiber: Steirerteich, Kaindorf 231, 8224 Kaindorf; Teich S1 mit 2 ha."
+ },
+ {
+  "osm_id": "w103779332",
+  "name": "Bergwerksteich Riegersburg",
+  "bezirk": "Hollabrunn",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "hecht",
+   "wels",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Jahreskarte Catch and Release (2025)",
+    "euro": 590
+   }
+  ],
+  "kartenverkauf": "Lizenzen auf Anfrage beim Betreiber (Kontakt auf www.fish-hunting.at)",
+  "bewirtschafter": "Revier Kleinfinnland",
+  "abschnitt": "",
+  "hinweis": "Privatrevier, Catch and Release. Tageskarten nur für Gäste von Jahreskartenfischern (30 Euro).",
+  "beschreibung": "Waldteich bei Riegersburg im Waldviertel (Betreibername Kleinfinnland, ca. 2 ha).",
+  "url": "https://www.fish-hunting.at/besatz/",
+  "quelle": "fish-hunting.at (Betreiberseite Kleinfinnland: Besatz, Anreise mit GPS, Preise 2025)",
+  "stand": "2025",
+  "beleg_ort": "Revier Kleinfinnland in 2092 Riegersburg, Gemeinde Hardegg; GPS der Seite entspricht dem OSM-Teich."
+ },
+ {
+  "osm_id": "w23786465",
+  "name": "Holzteich",
+  "bezirk": "Waidhofen an der Thaya",
+  "status": "offen",
+  "fischarten": [
+   "karpfen",
+   "graskarpfen",
+   "wels"
+  ],
+  "preise": [],
+  "kartenverkauf": "Buchung der Angelplätze beim Betreiber (carpstonelake.at)",
+  "bewirtschafter": "Carp Stone Lake, Pfaffenschlag",
+  "abschnitt": "",
+  "hinweis": "Zuordnung zum Holzteich nicht gesichert (Seite nennt den Teichnamen nicht; Lacuna 2 liegt unterhalb, möglicherweise der Mühlteich). Von Hand prüfen. Außerdem Störe.",
+  "beschreibung": "Karpfengewässer im nördlichen Waldviertel.",
+  "url": "https://carpstonelake.at/",
+  "quelle": "carpstonelake.at (Betreiberseite)",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Betreiberseite: Carp Stone Lake nahe Heidenreichstein, ca. 7,5 ha; Kartenmarke rund 500 m neben dem OSM-Holzteich (Pfaffenschlag)."
+ },
+ {
+  "osm_id": "w13501889",
+  "name": "Weyerteich",
+  "bezirk": "Zwettl",
+  "status": "geprueft",
+  "fischarten": [
+   "karpfen",
+   "hecht",
+   "zander",
+   "wels",
+   "schleie"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte Erwachsene (2027)",
+    "euro": 40
+   },
+   {
+    "art": "2 Tageskarte Erwachsene (2027)",
+    "euro": 80
+   },
+   {
+    "art": "Wochenkarte Erwachsene (2027)",
+    "euro": 180
+   },
+   {
+    "art": "Jahreskarte Erwachsene (2027)",
+    "euro": 550
+   }
+  ],
+  "kartenverkauf": "Tageskarten telefonisch und bei den Ausgabestellen am Teich (siehe weyrerteich.at, Angellizenzen)",
+  "bewirtschafter": "Pächterrunde Weyrerteich",
+  "abschnitt": "",
+  "hinweis": "Tageskarten vom 20. März (falls eisfrei) bis 1. November 2027. Besatz außerdem mit Forellen und Saiblingen. Stör, Amur und Tolstolob ganzjährig geschont.",
+  "beschreibung": "Alter Waldteich bei Ottenschlag im Waldviertel.",
+  "url": "https://www.weyrerteich.at/angellizenzen.html",
+  "quelle": "weyrerteich.at (Pächterseite: Preisliste 2027, Besatz 2019 bis 2026); ottenschlag.com (Fischerhaus Weyrerteich, 3631)",
+  "stand": "2027",
+  "beleg_ort": "Gemeindeseite Ottenschlag führt das Fischerhaus Weyrerteich (3631) mit weyrerteich.at; die Pächterseite nennt ca. 12 ha."
+ },
+ {
+  "osm_id": "w10595715",
+  "name": "Silbersee",
+  "bezirk": "Tulln",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "",
+  "bewirtschafter": "Fischerei-Verein Klosterneuburg",
+  "abschnitt": "",
+  "hinweis": "Silbersee steht nur in den Lizenzbestimmungen von 2017; die aktuelle Lizenzseite bietet nur Untere Donau I/4b rechts und Teich 34 an. Arten nur für das ganze Revier genannt.",
+  "beschreibung": "Teich in Kritzendorf an der Donau.",
+  "url": "https://www.fisch-klbg.at/revier/",
+  "quelle": "fisch-klbg.at (Revierseite; Lizenzbestimmungen 2017)",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Lizenzbestimmungen nennen als Revierteil 1 den Silbersee in Kritzendorf."
+ },
+ {
+  "osm_id": "w178582963",
+  "name": "Göpelteich",
+  "bezirk": "Mödling",
+  "status": "offen",
+  "fischarten": [
+   "karpfen"
+  ],
+  "preise": [],
+  "kartenverkauf": "Vereinsmitgliedschaft, Vereinshütte Werkstraße 22, 2332 Hennersdorf",
+  "bewirtschafter": "Sportfischerverein Vösendorf-Wienerberger",
+  "abschnitt": "",
+  "hinweis": "Zuordnung prüfen: Der Verein nennt keinen Göpelteich; nur Ort und Größe des 1-6er Teichs passen.",
+  "beschreibung": "Vereinsteich in Hennersdorf.",
+  "url": "http://www.sportfischerverein-voesendorf-wienerberger.com/wasser.php",
+  "quelle": "Sportfischerverein Vösendorf-Wienerberger (wasser.php, Startseite)",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Verein nennt den 1-6er Teich im Gebiet Hennersdorf (28.000 m²)."
+ },
+ {
+  "osm_id": "w13504241",
+  "name": "See Vösendorf",
+  "bezirk": "Mödling",
+  "status": "offen",
+  "fischarten": [],
+  "preise": [],
+  "kartenverkauf": "Jahreskarten beim Sportfischereiverein Alt-Vösendorf (altvoesendorfer.at)",
+  "bewirtschafter": "Sportfischereiverein Alt-Vösendorf",
+  "abschnitt": "",
+  "hinweis": "Zuordnung prüfen: Die Vereinsseite spricht nur von unserem Teich. Genannt werden Karpfen, Zander, Forellen und Welse.",
+  "beschreibung": "Teich in Vösendorf.",
+  "url": "https://www.altvoesendorfer.at/",
+  "quelle": "altvoesendorfer.at (Vereinsseite)",
+  "stand": "abgerufen 12/2026",
+  "beleg_ort": "Sportfischereiverein Alt-Vösendorf mit Sitz in Vösendorf."
+ }
+]
