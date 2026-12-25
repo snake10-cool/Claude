@@ -1,6 +1,6 @@
 // Übersetzungen Deutsch → sl. Fehlt ein Eintrag, kommt Englisch.
 const slTexte = <String, String>{
-  '2,99 € im Monat oder 19,99 € im Jahr – vorher 7 Tage gratis testen. Das Abo kommt mit dem Start im Google Play Store. Bis dahin sind alle ⭐-Funktionen für alle freigeschaltet.': '2,99 € na mesec ali 19,99 € na leto – prej 7 dni brezplačnega preizkusa. Naročnina pride z izidom v trgovini Google Play. Do takrat so vse funkcije ⭐ odklenjene za vse.',
+  '3,49 € im Monat oder 23,99 € im Jahr – vorher 7 Tage gratis testen. Das Abo kommt mit dem Start im Google Play Store. Bis dahin sind alle ⭐-Funktionen für alle freigeschaltet.': '3,49 € na mesec ali 23,99 € na leto – prej 7 dni brezplačnega preizkusa. Naročnina pride z izidom v trgovini Google Play. Do takrat so vse funkcije ⭐ odklenjene za vse.',
   'ART': 'VRSTA',
   'Aal': 'Jegulja',
   'Aale': 'Jegulje',
@@ -97,7 +97,7 @@ const slTexte = <String, String>{
   'Bezirk': 'Okraj',
   'Bild teilen': 'Deli sliko',
   'Bin dabei! 🙋': 'Grem zraven! 🙋',
-  'Bis zum Start im Google Play Store sind alle ⭐-Funktionen für alle gratis. Danach: 2,99 € im Monat oder 19,99 € im Jahr, vorher 7 Tage gratis testen.': 'Do izida v trgovini Google Play so vse funkcije ⭐ brezplačne za vse. Nato: 2,99 € na mesec ali 19,99 € na leto, prej 7 dni brezplačnega preizkusa.',
+  'Bis zum Start im Google Play Store sind alle ⭐-Funktionen für alle gratis. Danach: 3,49 € im Monat oder 23,99 € im Jahr, vorher 7 Tage gratis testen.': 'Do izida v trgovini Google Play so vse funkcije ⭐ brezplačne za vse. Nato: 3,49 € na mesec ali 23,99 € na leto, prej 7 dni brezplačnega preizkusa.',
   'Biss': 'Prijem',
   'Bitte anmelden.': 'Prosim, prijavi se.',
   'Bitte bestätige deine E-Mail': 'Potrdi svoj e-naslov',

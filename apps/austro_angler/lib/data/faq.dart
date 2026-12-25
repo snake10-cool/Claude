@@ -105,7 +105,7 @@ const faqStandard = <String, List<FaqEintrag>>{
             'unbegrenzte Fotos, Prüfungsmodus und besondere Abzeichen. '
             'Premium-Funktionen sind mit ⭐ markiert.'),
     FaqEintrag('Was kostet Premium?',
-        '2,99 € im Monat oder 19,99 € im Jahr – vorher 7 Tage gratis testen. '
+        '3,49 € im Monat oder 23,99 € im Jahr – vorher 7 Tage gratis testen. '
             'Das Abo kommt mit dem Start im Google Play Store. Bis dahin sind '
             'alle ⭐-Funktionen für alle freigeschaltet.'),
     FaqEintrag('Warum gibt es überhaupt ein Abo?',

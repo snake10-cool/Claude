@@ -1,6 +1,6 @@
 // Übersetzungen Deutsch → pl. Fehlt ein Eintrag, kommt Englisch.
 const plTexte = <String, String>{
-  '2,99 € im Monat oder 19,99 € im Jahr – vorher 7 Tage gratis testen. Das Abo kommt mit dem Start im Google Play Store. Bis dahin sind alle ⭐-Funktionen für alle freigeschaltet.': '2,99 € miesięcznie lub 19,99 € rocznie – wcześniej 7 dni za darmo na próbę. Subskrypcja pojawi się wraz ze startem w Sklepie Google Play. Do tego czasu wszystkie funkcje ⭐ są odblokowane dla wszystkich.',
+  '3,49 € im Monat oder 23,99 € im Jahr – vorher 7 Tage gratis testen. Das Abo kommt mit dem Start im Google Play Store. Bis dahin sind alle ⭐-Funktionen für alle freigeschaltet.': '3,49 € miesięcznie lub 23,99 € rocznie – wcześniej 7 dni za darmo na próbę. Subskrypcja pojawi się wraz ze startem w Sklepie Google Play. Do tego czasu wszystkie funkcje ⭐ są odblokowane dla wszystkich.',
   'ART': 'GATUNEK',
   'Aal': 'Węgorz',
   'Aale': 'Węgorze',
@@ -96,7 +96,7 @@ const plTexte = <String, String>{
   'Bezirk': 'Powiat',
   'Bild teilen': 'Udostępnij obraz',
   'Bin dabei! 🙋': 'Jestem! 🙋',
-  'Bis zum Start im Google Play Store sind alle ⭐-Funktionen für alle gratis. Danach: 2,99 € im Monat oder 19,99 € im Jahr, vorher 7 Tage gratis testen.': 'Do startu w Sklepie Google Play wszystkie funkcje ⭐ są darmowe dla wszystkich. Potem: 2,99 € miesięcznie lub 19,99 € rocznie, wcześniej 7 dni za darmo na próbę.',
+  'Bis zum Start im Google Play Store sind alle ⭐-Funktionen für alle gratis. Danach: 3,49 € im Monat oder 23,99 € im Jahr, vorher 7 Tage gratis testen.': 'Do startu w Sklepie Google Play wszystkie funkcje ⭐ są darmowe dla wszystkich. Potem: 3,49 € miesięcznie lub 23,99 € rocznie, wcześniej 7 dni za darmo na próbę.',
   'Biss': 'Branie',
   'Bitte anmelden.': 'Zaloguj się, proszę.',
   'Bitte bestätige deine E-Mail': 'Potwierdź swój e-mail',

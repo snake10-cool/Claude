@@ -1,6 +1,6 @@
 // Übersetzungen Deutsch → nl. Fehlt ein Eintrag, kommt Englisch.
 const nlTexte = <String, String>{
-  '2,99 € im Monat oder 19,99 € im Jahr – vorher 7 Tage gratis testen. Das Abo kommt mit dem Start im Google Play Store. Bis dahin sind alle ⭐-Funktionen für alle freigeschaltet.': '€ 2,99 per maand of € 19,99 per jaar – eerst 7 dagen gratis proberen. Het abonnement komt met de lancering in de Google Play Store. Tot dan zijn alle ⭐-functies voor iedereen ontgrendeld.',
+  '3,49 € im Monat oder 23,99 € im Jahr – vorher 7 Tage gratis testen. Das Abo kommt mit dem Start im Google Play Store. Bis dahin sind alle ⭐-Funktionen für alle freigeschaltet.': '€ 3,49 per maand of € 23,99 per jaar – eerst 7 dagen gratis proberen. Het abonnement komt met de lancering in de Google Play Store. Tot dan zijn alle ⭐-functies voor iedereen ontgrendeld.',
   'ART': 'SOORT',
   'Aal': 'Paling',
   'Aale': 'Palingen',
@@ -97,7 +97,7 @@ const nlTexte = <String, String>{
   'Bezirk': 'District',
   'Bild teilen': 'Afbeelding delen',
   'Bin dabei! 🙋': 'Ik doe mee! 🙋',
-  'Bis zum Start im Google Play Store sind alle ⭐-Funktionen für alle gratis. Danach: 2,99 € im Monat oder 19,99 € im Jahr, vorher 7 Tage gratis testen.': 'Tot de lancering in de Google Play Store zijn alle ⭐-functies gratis voor iedereen. Daarna: € 2,99 per maand of € 19,99 per jaar, eerst 7 dagen gratis proberen.',
+  'Bis zum Start im Google Play Store sind alle ⭐-Funktionen für alle gratis. Danach: 3,49 € im Monat oder 23,99 € im Jahr, vorher 7 Tage gratis testen.': 'Tot de lancering in de Google Play Store zijn alle ⭐-functies gratis voor iedereen. Daarna: € 3,49 per maand of € 23,99 per jaar, eerst 7 dagen gratis proberen.',
   'Biss': 'Aanbeet',
   'Bitte anmelden.': 'Meld je aan.',
   'Bitte bestätige deine E-Mail': 'Bevestig je e-mailadres',

@@ -1,6 +1,6 @@
 // Übersetzungen Deutsch → cs. Fehlt ein Eintrag, kommt Englisch.
 const csTexte = <String, String>{
-  '2,99 € im Monat oder 19,99 € im Jahr – vorher 7 Tage gratis testen. Das Abo kommt mit dem Start im Google Play Store. Bis dahin sind alle ⭐-Funktionen für alle freigeschaltet.': '2,99 € měsíčně nebo 19,99 € ročně – předtím 7 dní zdarma na zkoušku. Předplatné přijde s vydáním v Obchodě Google Play. Do té doby jsou všechny funkce ⭐ odemčené pro všechny.',
+  '3,49 € im Monat oder 23,99 € im Jahr – vorher 7 Tage gratis testen. Das Abo kommt mit dem Start im Google Play Store. Bis dahin sind alle ⭐-Funktionen für alle freigeschaltet.': '3,49 € měsíčně nebo 23,99 € ročně – předtím 7 dní zdarma na zkoušku. Předplatné přijde s vydáním v Obchodě Google Play. Do té doby jsou všechny funkce ⭐ odemčené pro všechny.',
   'ART': 'DRUH',
   'Aal': 'Úhoř',
   'Aale': 'Úhoři',
@@ -97,7 +97,7 @@ const csTexte = <String, String>{
   'Bezirk': 'Okres',
   'Bild teilen': 'Sdílet obrázek',
   'Bin dabei! 🙋': 'Jdu taky! 🙋',
-  'Bis zum Start im Google Play Store sind alle ⭐-Funktionen für alle gratis. Danach: 2,99 € im Monat oder 19,99 € im Jahr, vorher 7 Tage gratis testen.': 'Do vydání v Obchodě Google Play jsou všechny funkce ⭐ zdarma pro všechny. Potom: 2,99 € měsíčně nebo 19,99 € ročně, předtím 7 dní zdarma na zkoušku.',
+  'Bis zum Start im Google Play Store sind alle ⭐-Funktionen für alle gratis. Danach: 3,49 € im Monat oder 23,99 € im Jahr, vorher 7 Tage gratis testen.': 'Do vydání v Obchodě Google Play jsou všechny funkce ⭐ zdarma pro všechny. Potom: 3,49 € měsíčně nebo 23,99 € ročně, předtím 7 dní zdarma na zkoušku.',
   'Biss': 'Záběr',
   'Bitte anmelden.': 'Přihlas se, prosím.',
   'Bitte bestätige deine E-Mail': 'Potvrď prosím svůj e-mail',

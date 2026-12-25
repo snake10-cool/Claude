@@ -13,7 +13,7 @@ const fernTexteStandard = <String, ({String wo, String text})>{
   'premium.hinweis': (
     wo: 'Premium – Hinweis zu Preis und Gratis-Zeit',
     text: 'Bis zum Start im Google Play Store sind alle ⭐-Funktionen für '
-        'alle gratis. Danach: 2,99 € im Monat oder 19,99 € im Jahr, vorher '
+        'alle gratis. Danach: 3,49 € im Monat oder 23,99 € im Jahr, vorher '
         '7 Tage gratis testen.',
   ),
   'wuensche.hinweis': (

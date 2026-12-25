@@ -1,6 +1,6 @@
 // Übersetzungen Deutsch → pt. Fehlt ein Eintrag, kommt Englisch.
 const ptTexte = <String, String>{
-  '2,99 € im Monat oder 19,99 € im Jahr – vorher 7 Tage gratis testen. Das Abo kommt mit dem Start im Google Play Store. Bis dahin sind alle ⭐-Funktionen für alle freigeschaltet.': '2,99 € por mês ou 19,99 € por ano – experimenta grátis durante 7 dias. A assinatura chega com o lançamento na Google Play Store. Até lá, todas as funções ⭐ estão desbloqueadas para todos.',
+  '3,49 € im Monat oder 23,99 € im Jahr – vorher 7 Tage gratis testen. Das Abo kommt mit dem Start im Google Play Store. Bis dahin sind alle ⭐-Funktionen für alle freigeschaltet.': '3,49 € por mês ou 23,99 € por ano – experimenta grátis durante 7 dias. A assinatura chega com o lançamento na Google Play Store. Até lá, todas as funções ⭐ estão desbloqueadas para todos.',
   'ART': 'ESPÉCIE',
   'Aal': 'Enguia',
   'Aale': 'Enguias',
@@ -97,7 +97,7 @@ const ptTexte = <String, String>{
   'Bezirk': 'Distrito',
   'Bild teilen': 'Partilhar imagem',
   'Bin dabei! 🙋': 'Eu vou! 🙋',
-  'Bis zum Start im Google Play Store sind alle ⭐-Funktionen für alle gratis. Danach: 2,99 € im Monat oder 19,99 € im Jahr, vorher 7 Tage gratis testen.': 'Até ao lançamento na Google Play Store, todas as funções ⭐ são grátis para todos. Depois: 2,99 € por mês ou 19,99 € por ano, com 7 dias de teste grátis.',
+  'Bis zum Start im Google Play Store sind alle ⭐-Funktionen für alle gratis. Danach: 3,49 € im Monat oder 23,99 € im Jahr, vorher 7 Tage gratis testen.': 'Até ao lançamento na Google Play Store, todas as funções ⭐ são grátis para todos. Depois: 3,49 € por mês ou 23,99 € por ano, com 7 dias de teste grátis.',
   'Biss': 'Picada',
   'Bitte anmelden.': 'Por favor, inicia sessão.',
   'Bitte bestätige deine E-Mail': 'Confirma o teu e-mail',

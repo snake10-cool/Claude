@@ -1,6 +1,6 @@
 // Übersetzungen Deutsch → bg. Fehlt ein Eintrag, kommt Englisch.
 const bgTexte = <String, String>{
-  '2,99 € im Monat oder 19,99 € im Jahr – vorher 7 Tage gratis testen. Das Abo kommt mit dem Start im Google Play Store. Bis dahin sind alle ⭐-Funktionen für alle freigeschaltet.': '2,99 € на месец или 19,99 € на година – първо 7 дни безплатно. Абонаментът идва с пускането в Google Play Store. Дотогава всички ⭐ функции са отключени за всички.',
+  '3,49 € im Monat oder 23,99 € im Jahr – vorher 7 Tage gratis testen. Das Abo kommt mit dem Start im Google Play Store. Bis dahin sind alle ⭐-Funktionen für alle freigeschaltet.': '3,49 € на месец или 23,99 € на година – първо 7 дни безплатно. Абонаментът идва с пускането в Google Play Store. Дотогава всички ⭐ функции са отключени за всички.',
   'ART': 'ВИД',
   'Aal': 'Змиорка',
   'Aale': 'Змиорки',
@@ -97,7 +97,7 @@ const bgTexte = <String, String>{
   'Bezirk': 'Окръг',
   'Bild teilen': 'Сподели изображение',
   'Bin dabei! 🙋': 'Идвам! 🙋',
-  'Bis zum Start im Google Play Store sind alle ⭐-Funktionen für alle gratis. Danach: 2,99 € im Monat oder 19,99 € im Jahr, vorher 7 Tage gratis testen.': 'До пускането в Google Play Store всички ⭐ функции са безплатни за всички. След това: 2,99 € на месец или 19,99 € на година, първо 7 дни безплатно.',
+  'Bis zum Start im Google Play Store sind alle ⭐-Funktionen für alle gratis. Danach: 3,49 € im Monat oder 23,99 € im Jahr, vorher 7 Tage gratis testen.': 'До пускането в Google Play Store всички ⭐ функции са безплатни за всички. След това: 3,49 € на месец или 23,99 € на година, първо 7 дни безплатно.',
   'Biss': 'Кълване',
   'Bitte anmelden.': 'Моля, влез.',
   'Bitte bestätige deine E-Mail': 'Моля, потвърди имейла си',

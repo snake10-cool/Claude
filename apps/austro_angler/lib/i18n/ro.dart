@@ -1,6 +1,6 @@
 // Übersetzungen Deutsch → ro. Fehlt ein Eintrag, kommt Englisch.
 const roTexte = <String, String>{
-  '2,99 € im Monat oder 19,99 € im Jahr – vorher 7 Tage gratis testen. Das Abo kommt mit dem Start im Google Play Store. Bis dahin sind alle ⭐-Funktionen für alle freigeschaltet.': '2,99 € pe lună sau 19,99 € pe an – înainte 7 zile de probă gratuită. Abonamentul vine odată cu lansarea în Google Play Store. Până atunci toate funcțiile ⭐ sunt deblocate pentru toți.',
+  '3,49 € im Monat oder 23,99 € im Jahr – vorher 7 Tage gratis testen. Das Abo kommt mit dem Start im Google Play Store. Bis dahin sind alle ⭐-Funktionen für alle freigeschaltet.': '3,49 € pe lună sau 23,99 € pe an – înainte 7 zile de probă gratuită. Abonamentul vine odată cu lansarea în Google Play Store. Până atunci toate funcțiile ⭐ sunt deblocate pentru toți.',
   'ART': 'SPECIE',
   'Aal': 'Anghilă',
   'Aale': 'Anghile',
@@ -96,7 +96,7 @@ const roTexte = <String, String>{
   'Bezirk': 'District',
   'Bild teilen': 'Distribuie imaginea',
   'Bin dabei! 🙋': 'Sunt și eu! 🙋',
-  'Bis zum Start im Google Play Store sind alle ⭐-Funktionen für alle gratis. Danach: 2,99 € im Monat oder 19,99 € im Jahr, vorher 7 Tage gratis testen.': 'Până la lansarea în Google Play Store toate funcțiile ⭐ sunt gratuite pentru toți. Apoi: 2,99 € pe lună sau 19,99 € pe an, înainte 7 zile de probă gratuită.',
+  'Bis zum Start im Google Play Store sind alle ⭐-Funktionen für alle gratis. Danach: 3,49 € im Monat oder 23,99 € im Jahr, vorher 7 Tage gratis testen.': 'Până la lansarea în Google Play Store toate funcțiile ⭐ sunt gratuite pentru toți. Apoi: 3,49 € pe lună sau 23,99 € pe an, înainte 7 zile de probă gratuită.',
   'Biss': 'Trăsătură',
   'Bitte anmelden.': 'Te rugăm să te autentifici.',
   'Bitte bestätige deine E-Mail': 'Te rugăm să-ți confirmi e-mailul',

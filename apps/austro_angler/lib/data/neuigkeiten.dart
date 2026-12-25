@@ -87,8 +87,8 @@ const neuigkeiten = <String, List<Neuigkeit>>{
         'Wer hat den längsten Hecht, Zander, Karpfen …?',
         funktion: 'cm_tab'),
     Neuigkeit('⭐', 'Premium',
-        'Darf-ich-Check, Statistik und PDF, unbegrenzt Fotos – 2,99 € im '
-            'Monat oder 19,99 € im Jahr, mit öffentlichem ⭐-Abzeichen.',
+        'Darf-ich-Check, Statistik und PDF, unbegrenzt Fotos – 3,49 € im '
+            'Monat oder 23,99 € im Jahr, mit öffentlichem ⭐-Abzeichen.',
         funktion: 'premium', ziel: 'premium'),
   ],
   '1.2': [

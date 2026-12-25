@@ -1,6 +1,6 @@
 // Übersetzungen Deutsch → sr. Fehlt ein Eintrag, kommt Englisch.
 const srTexte = <String, String>{
-  '2,99 € im Monat oder 19,99 € im Jahr – vorher 7 Tage gratis testen. Das Abo kommt mit dem Start im Google Play Store. Bis dahin sind alle ⭐-Funktionen für alle freigeschaltet.': '2,99 € mesečno ili 19,99 € godišnje – prvo 7 dana besplatno. Pretplata stiže sa pokretanjem u Google Play Store-u. Do tada su sve ⭐ funkcije otključane za sve.',
+  '3,49 € im Monat oder 23,99 € im Jahr – vorher 7 Tage gratis testen. Das Abo kommt mit dem Start im Google Play Store. Bis dahin sind alle ⭐-Funktionen für alle freigeschaltet.': '3,49 € mesečno ili 23,99 € godišnje – prvo 7 dana besplatno. Pretplata stiže sa pokretanjem u Google Play Store-u. Do tada su sve ⭐ funkcije otključane za sve.',
   'ART': 'VRSTA',
   'Aal': 'Jegulja',
   'Aale': 'Jegulje',
@@ -96,7 +96,7 @@ const srTexte = <String, String>{
   'Bezirk': 'Okrug',
   'Bild teilen': 'Podeli sliku',
   'Bin dabei! 🙋': 'Idem i ja! 🙋',
-  'Bis zum Start im Google Play Store sind alle ⭐-Funktionen für alle gratis. Danach: 2,99 € im Monat oder 19,99 € im Jahr, vorher 7 Tage gratis testen.': 'Do pokretanja u Google Play Store-u sve ⭐ funkcije su besplatne za sve. Nakon toga: 2,99 € mesečno ili 19,99 € godišnje, prvo 7 dana besplatno.',
+  'Bis zum Start im Google Play Store sind alle ⭐-Funktionen für alle gratis. Danach: 3,49 € im Monat oder 23,99 € im Jahr, vorher 7 Tage gratis testen.': 'Do pokretanja u Google Play Store-u sve ⭐ funkcije su besplatne za sve. Nakon toga: 3,49 € mesečno ili 23,99 € godišnje, prvo 7 dana besplatno.',
   'Biss': 'Griz',
   'Bitte anmelden.': 'Molimo prijavi se.',
   'Bitte bestätige deine E-Mail': 'Potvrdi svoj e-mail',

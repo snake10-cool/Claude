@@ -1,6 +1,6 @@
 // Übersetzungen Deutsch → it. Fehlt ein Eintrag, kommt Englisch.
 const itTexte = <String, String>{
-  '2,99 € im Monat oder 19,99 € im Jahr – vorher 7 Tage gratis testen. Das Abo kommt mit dem Start im Google Play Store. Bis dahin sind alle ⭐-Funktionen für alle freigeschaltet.': '2,99 € al mese o 19,99 € all\'anno – prima 7 giorni di prova gratuita. L\'abbonamento arriva con il lancio su Google Play Store. Fino ad allora tutte le funzioni ⭐ sono sbloccate per tutti.',
+  '3,49 € im Monat oder 23,99 € im Jahr – vorher 7 Tage gratis testen. Das Abo kommt mit dem Start im Google Play Store. Bis dahin sind alle ⭐-Funktionen für alle freigeschaltet.': '3,49 € al mese o 23,99 € all\'anno – prima 7 giorni di prova gratuita. L\'abbonamento arriva con il lancio su Google Play Store. Fino ad allora tutte le funzioni ⭐ sono sbloccate per tutti.',
   'ART': 'SPECIE',
   'Aal': 'Anguilla',
   'Aale': 'Anguille',
@@ -97,7 +97,7 @@ const itTexte = <String, String>{
   'Bezirk': 'Distretto',
   'Bild teilen': 'Condividi immagine',
   'Bin dabei! 🙋': 'Ci sono! 🙋',
-  'Bis zum Start im Google Play Store sind alle ⭐-Funktionen für alle gratis. Danach: 2,99 € im Monat oder 19,99 € im Jahr, vorher 7 Tage gratis testen.': 'Fino al lancio su Google Play Store tutte le funzioni ⭐ sono gratuite per tutti. Poi: 2,99 € al mese o 19,99 € all\'anno, prima 7 giorni di prova gratuita.',
+  'Bis zum Start im Google Play Store sind alle ⭐-Funktionen für alle gratis. Danach: 3,49 € im Monat oder 23,99 € im Jahr, vorher 7 Tage gratis testen.': 'Fino al lancio su Google Play Store tutte le funzioni ⭐ sono gratuite per tutti. Poi: 3,49 € al mese o 23,99 € all\'anno, prima 7 giorni di prova gratuita.',
   'Biss': 'Abboccata',
   'Bitte anmelden.': 'Effettua l\'accesso.',
   'Bitte bestätige deine E-Mail': 'Conferma la tua e-mail',

@@ -1,6 +1,6 @@
 // Übersetzungen Deutsch → hu. Fehlt ein Eintrag, kommt Englisch.
 const huTexte = <String, String>{
-  '2,99 € im Monat oder 19,99 € im Jahr – vorher 7 Tage gratis testen. Das Abo kommt mit dem Start im Google Play Store. Bis dahin sind alle ⭐-Funktionen für alle freigeschaltet.': 'Havi 2,99 € vagy évi 19,99 € – előtte 7 nap ingyenes próba. Az előfizetés a Google Play Áruházban való megjelenéssel érkezik. Addig minden ⭐ funkció mindenki számára elérhető.',
+  '3,49 € im Monat oder 23,99 € im Jahr – vorher 7 Tage gratis testen. Das Abo kommt mit dem Start im Google Play Store. Bis dahin sind alle ⭐-Funktionen für alle freigeschaltet.': 'Havi 3,49 € vagy évi 23,99 € – előtte 7 nap ingyenes próba. Az előfizetés a Google Play Áruházban való megjelenéssel érkezik. Addig minden ⭐ funkció mindenki számára elérhető.',
   'ART': 'FAJ',
   'Aal': 'Angolna',
   'Aale': 'Angolnák',
@@ -97,7 +97,7 @@ const huTexte = <String, String>{
   'Bezirk': 'Járás',
   'Bild teilen': 'Kép megosztása',
   'Bin dabei! 🙋': 'Ott leszek! 🙋',
-  'Bis zum Start im Google Play Store sind alle ⭐-Funktionen für alle gratis. Danach: 2,99 € im Monat oder 19,99 € im Jahr, vorher 7 Tage gratis testen.': 'A Google Play Áruházban való megjelenésig minden ⭐ funkció ingyenes mindenkinek. Utána: havi 2,99 € vagy évi 19,99 €, előtte 7 nap ingyenes próba.',
+  'Bis zum Start im Google Play Store sind alle ⭐-Funktionen für alle gratis. Danach: 3,49 € im Monat oder 23,99 € im Jahr, vorher 7 Tage gratis testen.': 'A Google Play Áruházban való megjelenésig minden ⭐ funkció ingyenes mindenkinek. Utána: havi 3,49 € vagy évi 23,99 €, előtte 7 nap ingyenes próba.',
   'Biss': 'Kapás',
   'Bitte anmelden.': 'Kérjük, jelentkezz be.',
   'Bitte bestätige deine E-Mail': 'Kérjük, erősítsd meg az e-mail-címed',

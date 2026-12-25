@@ -1,6 +1,6 @@
 // Übersetzungen Deutsch → tr. Fehlt ein Eintrag, kommt Englisch.
 const trTexte = <String, String>{
-  '2,99 € im Monat oder 19,99 € im Jahr – vorher 7 Tage gratis testen. Das Abo kommt mit dem Start im Google Play Store. Bis dahin sind alle ⭐-Funktionen für alle freigeschaltet.': 'Aylık 2,99 € veya yıllık 19,99 € – önce 7 gün ücretsiz deneme. Abonelik Google Play Store\'daki çıkışla birlikte gelir. O zamana kadar tüm ⭐ özellikleri herkese açık.',
+  '3,49 € im Monat oder 23,99 € im Jahr – vorher 7 Tage gratis testen. Das Abo kommt mit dem Start im Google Play Store. Bis dahin sind alle ⭐-Funktionen für alle freigeschaltet.': 'Aylık 3,49 € veya yıllık 23,99 € – önce 7 gün ücretsiz deneme. Abonelik Google Play Store\'daki çıkışla birlikte gelir. O zamana kadar tüm ⭐ özellikleri herkese açık.',
   'ART': 'TÜR',
   'Aal': 'Yılan balığı',
   'Aale': 'Yılan balıkları',
@@ -97,7 +97,7 @@ const trTexte = <String, String>{
   'Bezirk': 'İlçe',
   'Bild teilen': 'Resmi paylaş',
   'Bin dabei! 🙋': 'Ben de varım! 🙋',
-  'Bis zum Start im Google Play Store sind alle ⭐-Funktionen für alle gratis. Danach: 2,99 € im Monat oder 19,99 € im Jahr, vorher 7 Tage gratis testen.': 'Google Play Store\'daki çıkışa kadar tüm ⭐ özellikleri herkese ücretsiz. Sonra: aylık 2,99 € veya yıllık 19,99 €, önce 7 gün ücretsiz deneme.',
+  'Bis zum Start im Google Play Store sind alle ⭐-Funktionen für alle gratis. Danach: 3,49 € im Monat oder 23,99 € im Jahr, vorher 7 Tage gratis testen.': 'Google Play Store\'daki çıkışa kadar tüm ⭐ özellikleri herkese ücretsiz. Sonra: aylık 3,49 € veya yıllık 23,99 €, önce 7 gün ücretsiz deneme.',
   'Biss': 'Vuruş',
   'Bitte anmelden.': 'Lütfen giriş yap.',
   'Bitte bestätige deine E-Mail': 'Lütfen e-postanı onayla',
