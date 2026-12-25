@@ -263,5 +263,48 @@
   "quelle": "zillertalarena.com",
   "stand": "2026",
   "beleg_ort": "Preisliste der Kartenausgabe Mittersill, Oberpinzgau"
+ },
+ {
+  "fischarten": [],
+  "preise": [],
+  "abschnitt": "",
+  "stand": "2022",
+  "status": "offen",
+  "osm_id": "w700106070",
+  "name": "Schwarzenbach",
+  "bezirk": "Schwaz",
+  "kartenverkauf": "Online-Angelportal (laut Folder)",
+  "bewirtschafter": "",
+  "hinweis": "Folder von März 2022 ohne Preise; Fischarten sind nicht eindeutig dem Schwarzenbach zugeordnet.",
+  "beschreibung": "Bach im Raum Achenkirch und Steinberg am Rofan, der im Angelfolder von Achensee Tourismus genannt wird.",
+  "url": "https://www.achensee.com/uploads/tx_webxbookingemo/ImageStorage/Angeln-und_7cf8aa717f3febe96bcebb46e4c753df.pdf",
+  "quelle": "achensee.com",
+  "beleg_ort": "Folder nennt Fliegenfischen am Steinberg am Rofan"
+ },
+ {
+  "fischarten": [
+   "karpfen",
+   "schleie",
+   "zander"
+  ],
+  "preise": [
+   {
+    "art": "Tageskarte",
+    "euro": 13
+   }
+  ],
+  "abschnitt": "",
+  "stand": "abgerufen 12/2026",
+  "status": "offen",
+  "osm_id": null,
+  "name": "Fischteich Sicheldorf",
+  "bezirk": "Südoststeiermark",
+  "kartenverkauf": "Ausgabe beim Teich in Sicheldorf, Bad Radkersburg",
+  "bewirtschafter": "",
+  "hinweis": "Kein passender OSM-Eintrag und keine Koordinaten in der Quelle. Raubfischfischen ist nicht erlaubt.",
+  "beschreibung": "Kleiner Dorfteich bei Bad Radkersburg mit Tageskarten.",
+  "url": "https://www.steiermark.com/de/Thermen-Vulkanland/Urlaub-planen/Ausflugsziele/Fischteich-Sicheldorf_isd_10706329",
+  "quelle": "steiermark.com",
+  "beleg_ort": "Sicheldorf, Bad Radkersburg"
  }
 ]
