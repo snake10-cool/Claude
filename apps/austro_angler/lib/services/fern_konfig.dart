@@ -86,6 +86,7 @@ const fernFunktionen = <String, String>{
   'revier_regeln': 'Schonzeiten je Gewässer/Revier',
   'foto_erkennen': 'Fisch per Foto erkennen (am Gewässer)',
   'gewaesser_seite': 'Gewässerseite: Fänge, Parkplatz, Zustieg',
+  'live_pegel': 'Live-Pegel und Wassertemperatur',
 };
 
 /// Ab welcher Version eine Funktion für alle sichtbar ist (aus dem
@@ -159,6 +160,7 @@ const fernFunktionVersion = <String, String>{
   'revier_regeln': '1.7',
   'foto_erkennen': '1.7',
   'gewaesser_seite': '1.7',
+  'live_pegel': '1.7',
 };
 
 /// Version dieses App-Builds. Bei jedem Release mit pubspec.yaml erhöhen –

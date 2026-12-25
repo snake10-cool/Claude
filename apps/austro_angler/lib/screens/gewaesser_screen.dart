@@ -618,6 +618,7 @@ class GewaesserDetail extends StatelessWidget {
               label: const T('Austro AI zu diesem Gewässer fragen'),
             ),
           ],
+          Fern('live_pegel', child: LivePegelKarte(g)),
           Fern('revier_regeln', child: RevierRegelnKarte(g)),
           if (funktionAn('ki') && funktionAn('foto_erkennen'))
             Padding(

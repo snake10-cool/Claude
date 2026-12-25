@@ -10,6 +10,7 @@ import '../services/alle_gewaesser.dart';
 import '../services/fang_dienst.dart';
 import '../services/fern_konfig.dart';
 import '../services/ki.dart';
+import '../services/live_pegel.dart';
 import 'fangbuch_screen.dart';
 import 'petri_screen.dart';
 import 'premium_screen.dart';
@@ -153,4 +154,56 @@ class _FaengeHierKarteState extends State<FaengeHierKarte> {
       },
     );
   }
+}
+
+/// Wasserstand, Temperatur und Beißprognose live (ab 1.7).
+class LivePegelKarte extends StatefulWidget {
+  const LivePegelKarte(this.g, {super.key});
+
+  final Gewaesser g;
+
+  @override
+  State<LivePegelKarte> createState() => _LivePegelKarteState();
+}
+
+class _LivePegelKarteState extends State<LivePegelKarte> {
+  late final Future<List<PegelMessung>> _werte = livePegel.laden().then(
+      (alle) => passendeMessungen(alle, widget.g.name, widget.g.position));
+
+  String _zwei(int n) => n.toString().padLeft(2, '0');
+
+  @override
+  Widget build(BuildContext context) => FutureBuilder<List<PegelMessung>>(
+        future: _werte,
+        builder: (context, snap) {
+          final werte = snap.data ?? const <PegelMessung>[];
+          if (werte.isEmpty) return const SizedBox.shrink();
+          final temperatur =
+              werte.where((m) => m.art == PegelArt.temperatur).firstOrNull;
+          return Card(
+            child: Padding(
+              padding: const EdgeInsets.all(12),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  const Titel('🌊 Wasser live'),
+                  for (final m in werte)
+                    ListTile(
+                      dense: true,
+                      contentPadding: EdgeInsets.zero,
+                      title: Text('${tr(m.art.titel)}: '
+                          '${m.wert.toString().replaceAll('.', ',')} '
+                          '${m.art.einheit}'),
+                      subtitle: Text('${m.station} · '
+                          '${_zwei(m.zeit.toLocal().hour)}:'
+                          '${_zwei(m.zeit.toLocal().minute)} · ${m.quelle}'),
+                    ),
+                  if (temperatur != null) T(beissText(temperatur.wert)),
+                  const T('Ungeprüfte Rohdaten, CC BY 4.0.'),
+                ],
+              ),
+            ),
+          );
+        },
+      );
 }
