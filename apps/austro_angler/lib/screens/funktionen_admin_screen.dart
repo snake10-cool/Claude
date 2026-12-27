@@ -51,7 +51,7 @@ class _FunktionenAdminScreenState extends State<FunktionenAdminScreen> {
         : d.ein.contains(key)
             ? 'von dir AN'
             : fernOptIn.contains(key)
-                ? 'erst einschalten (Server)'
+                ? 'erst einschalten'
                 : 'nach Version';
     return ListTile(
       dense: true,

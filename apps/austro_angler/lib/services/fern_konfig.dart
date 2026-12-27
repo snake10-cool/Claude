@@ -16,7 +16,7 @@ import 'saison_events.dart';
 
 /// Funktionen, die erst eingeschaltet werden müssen (Standard: aus) –
 /// z. B. weil sie erst am Server eingerichtet werden.
-const fernOptIn = {'ki'};
+const fernOptIn = {'ki', 'premium'};
 
 /// Alle Schalter (Schlüssel → Name). Reihenfolge = Anzeige im Admin-Panel.
 const fernFunktionen = <String, String>{
@@ -617,6 +617,8 @@ Map<String, List<FaqEintrag>> aktuelleFaq([List<FernFaq>? korrekturen]) {
   };
   final ergebnis = <String, List<FaqEintrag>>{};
   for (final t in faqStandard.entries) {
+    // Ohne Abo keine Fragen zu Premium und Preisen zeigen.
+    if (t.key == '⭐ Premium' && !funktionAn('premium')) continue;
     for (final f in t.value) {
       final x = ersetzen.remove(f.frage);
       if (x == null) {
