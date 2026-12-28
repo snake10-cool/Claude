@@ -5,46 +5,31 @@ KURZBESCHREIBUNG (max. 80)
 24.000 Gewässer, Fangbuch & Schonzeiten aller 9 Bundesländer – fürs Angeln in AT
 
 VOLLSTÄNDIGE BESCHREIBUNG (max. 4000)
-Austro Angler ist die Angel-App für ganz Österreich – mit Schwerpunkt Bezirk Braunau, Innviertel und Salzburger Flachgau. Ohne Werbung, ohne Standortverfolgung.
+Austro Angler ist die Angel-App für ganz Österreich. Ohne Werbung, ohne GPS-Verfolgung – zum Start ist alles gratis.
 
 🎣 GEWÄSSER
-• Über 24.000 Flüsse, Bäche, Seen und Teiche in ganz Österreich – filtern nach Bundesland, Bezirk und Ort
-• Geprüfte Gewässer rund um Braunau mit Lizenz, Kartenverkauf und Preisen
-• Wetter, Beißzeit-Prognose, Sonnenauf- und -untergang, Abfluss und Wassertemperatur
+• Über 24.000 Flüsse, Bäche, Seen und Teiche – nach Bundesland, Bezirk und Ort filtern
+• Über 600 Gewässer mit grünem Häkchen (geprüfte Angaben)
+• Wetter, Beißzeit, Sonnenauf- und -untergang
 • Angelgeschäfte mit Adresse und Öffnungszeiten
-• Bewertungen, Preise und Infos aus der Community (vom Admin geprüft)
-• Heimatort selbst wählen und nach Entfernung sortieren – ohne GPS
+• Bewertungen, Preise und Infos aus der Community
 
 📖 FANGBUCH
-• Fänge mit Foto, kurzem Video, Länge, Gewicht, Köder, Ausrüstung, Datum und Uhrzeit
-• Länge per Foto messen, Wetter zur Fangzeit automatisch
-• Statistik, Rekorde, Abzeichen, Wochen-Challenges und PDF-Export
-• Fangstatistik fürs Revier als PDF zum Abgeben
-• „Dein Angeljahr“ – Jahresrückblick zum Teilen
+• Fänge mit Foto, kurzem Video, Länge, Gewicht, Köder und Datum
+• Wetter zur Fangzeit automatisch
+• Statistik, Rekorde, Abzeichen und PDF-Export
 
-🐟 FISCHLEXIKON
-• 83 Fischarten Österreichs mit Bild und Merkmalen – suchen und filtern
+🐟 FISCHE
+• Fischlexikon mit Bildern und Merkmalen
 • Bestimmungshilfe: „Welcher Fisch ist das?“
-• Bei jedem Fisch: alle Gewässer, wo es ihn gibt – sicher oder nur typisch
-• Schonzeiten und Brittelmaße aller 9 Bundesländer – direkt aus den Landesgesetzen, mit Quelle
-• Schonzeit-Countdown, Kalender und Erinnerung
-• Jungangler-Modus mit Angel-Wörterbuch
-
-🎓 FISCHERPRÜFUNG
-• Übungsfragen und Prüfungsmodus mit Zeitlimit
+• Schonzeiten und Brittelmaße aller 9 Bundesländer mit Quelle
 • Die wichtigsten Angelknoten mit Bildern
 
 👥 COMMUNITY
-• Feed mit „Petri Heil“, Kommentaren und Fang-Geschichten
-• Profile mit Statistik und Abzeichen, Freundschaftsanfragen
-• Gemeinsame Angeltage mit Fahrgemeinschaften und Unwetter-Warnung
-• Monats-Challenge, Rangliste und Vereins-Rangliste
+• Feed mit „Petri Heil“ und Kommentaren
+• Profile und Freundschaftsanfragen
+• Gemeinsame Angeltage
+• Monats-Challenge und Ranglisten
 • Melden und Blockieren für eine faire Community
-
-📱 WIDGET
-• Beißzeit und Wetter an deinem Heimatort direkt am Startbildschirm
-
-⭐ PREMIUM
-Die Grundfunktionen sind gratis. Mit Premium (3,49 € im Monat oder 23,99 € im Jahr, 7 Tage gratis testen) bekommst du Extras wie die Beißzeit für die nächsten Tage, Statistik mit Wetter-Auswertung, Wasserführungs-Verlauf, PDF-Export und den Prüfungsmodus.
 
 Alle Angaben ohne Gewähr – es gelten immer das Landesfischereigesetz und die Lizenzbedingungen des Reviers.
