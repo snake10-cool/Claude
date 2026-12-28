@@ -486,7 +486,7 @@ service cloud.firestore {
     // sind nur freigegebene. Eigene sieht man immer (mit Status).
     match /gewaesser_tipps/{id} {
       function gewaesserSchluessel(name) {
-        return name.lower().split(' [(]')[0].trim();
+        return name.lower().split(' \\(')[0].trim();
       }
       // Schreiben darf nur, wer an diesem Gewässer schon gefangen hat: Der
       // Tipp nennt einen eigenen Fang (öffentlich oder privat) am Gewässer.
