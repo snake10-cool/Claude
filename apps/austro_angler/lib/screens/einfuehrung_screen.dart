@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 
 import '../main.dart';
+import '../services/fern_konfig.dart';
 import 'heimat_screen.dart';
 import 'widgets.dart';
 import '../i18n/sprache.dart';
@@ -26,10 +27,10 @@ const _seiten = [
           'ohne Werbung und ohne dass dein Standort verfolgt wird.'),
   _Seite('🌊', 'Gewässer finden',
       'Über 24.000 Flüsse, Bäche und Seen. Filtere nach Bundesland, Bezirk '
-          'und Ort und sieh Wetter, Beißzeit, Wasserstand und Lizenz-Infos.'),
+          'und Ort und sieh Wetter, Beißzeit und Lizenz-Infos.'),
   _Seite('📖', 'Dein Fangbuch',
-      'Fänge mit Foto, Länge, Köder und Wetter speichern. Die Länge kannst '
-          'du sogar per Foto messen. Deine Angelplätze bleiben immer privat.'),
+      'Fänge mit Foto, Länge, Köder und Wetter speichern. Andere Angler '
+          'sehen deine Angelplätze nie.'),
   _Seite('🐟', 'Schonzeiten immer dabei',
       'Schonzeiten und Brittelmaße für 83 Fischarten in allen 9 Bundesländern '
           '– direkt aus den Landesgesetzen. Dazu Lexikon und Bestimmungshilfe.'),
@@ -46,8 +47,14 @@ class _EinfuehrungScreenState extends State<EinfuehrungScreen> {
   final _blaettern = PageController();
   int _seite = 0;
 
+  // Die Karriere-Seite erst zeigen, wenn es die Karriere gibt.
+  List<_Seite> get _sichtbar => [
+        for (final s in _seiten)
+          if (s.symbol != '🏆' || funktionAn('karriere')) s,
+      ];
+
   // Die letzte Seite ist die Einrichtung (Bundesland und Heimatort).
-  int get _anzahl => _seiten.length + 1;
+  int get _anzahl => _sichtbar.length + 1;
   bool get _letzte => _seite == _anzahl - 1;
 
   @override
@@ -84,7 +91,7 @@ class _EinfuehrungScreenState extends State<EinfuehrungScreen> {
                 controller: _blaettern,
                 onPageChanged: (i) => setState(() => _seite = i),
                 children: [
-                  for (final s in _seiten)
+                  for (final s in _sichtbar)
                     ListView(
                       padding: const EdgeInsets.fromLTRB(28, 32, 28, 16),
                       children: [
