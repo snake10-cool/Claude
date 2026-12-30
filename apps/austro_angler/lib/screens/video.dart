@@ -19,7 +19,7 @@ bool get videoMoeglich =>
 
 /// Höchstens so lang und so groß (nach dem Komprimieren).
 int get videoMaxSekunden => zahl('videoSekunden');
-const videoMaxBytes = 3 * 1024 * 1024;
+int get videoMaxBytes => zahl('videoMB') * 1024 * 1024;
 
 /// Nimmt ein Video auf oder wählt eines aus und komprimiert es.
 /// Gibt die Bytes zurück oder wirft eine verständliche Fehlermeldung.

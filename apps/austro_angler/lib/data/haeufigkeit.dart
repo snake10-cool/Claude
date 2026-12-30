@@ -1,3 +1,4 @@
+import '../services/zahlen.dart';
 import 'dart:math';
 
 import '../models/bundesland.dart';
@@ -347,7 +348,7 @@ double anteilGeschaetzt(String fischId, Map<String, int> arten, Bundesland? land
 
 /// Wie stark echte Fänge die Schätzung verschieben: Ab etwa 25 Fängen an
 /// einem Gewässer zählt die Community gleich viel wie die Fachquelle.
-const communityGewicht = 25;
+int get communityGewicht => zahl('communityGewicht');
 
 /// Anteil mit Community-Fängen ([nArt] dieser Art von [nGesamt] Fängen am
 /// Gewässer) – Bayes-Mischung mit der Schätzung.

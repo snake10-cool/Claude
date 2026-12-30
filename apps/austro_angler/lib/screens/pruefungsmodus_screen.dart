@@ -1,3 +1,4 @@
+import '../services/zahlen.dart';
 import 'dart:async';
 import 'dart:math';
 
@@ -12,8 +13,8 @@ import 'widgets.dart';
 import '../services/fern_konfig.dart';
 import '../i18n/sprache.dart';
 
-const _anzahl = 25;
-const _zeit = Duration(minutes: 15);
+int get _anzahl => zahl('pruefungAnzahl');
+Duration get _zeit => Duration(minutes: zahl('pruefungMinuten'));
 
 /// Wie eine echte Prüfung: 25 Fragen, 15 Minuten, Auswertung erst am Ende.
 /// Mit [land] (Prüfungstrainer): Fragen, Zeit und Bestehensgrenze des Landes.

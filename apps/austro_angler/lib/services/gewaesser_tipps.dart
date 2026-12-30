@@ -1,3 +1,4 @@
+import 'zahlen.dart';
 import 'package:cloud_firestore/cloud_firestore.dart';
 
 import '../models/fang.dart';
@@ -17,7 +18,7 @@ enum TippStatus {
       values.firstWhere((t) => t.name == s, orElse: () => offen);
 }
 
-const tippMaxLaenge = 300;
+int get tippMaxLaenge => zahl('tippZeichen');
 
 /// Gewässername ohne Zusatz in Klammern, klein und ohne Leerzeichen am Rand –
 /// so vergleichen auch die Firestore-Regeln (`split(' [(]')[0]`).

@@ -1,3 +1,4 @@
+import 'zahlen.dart';
 import 'dart:io';
 import 'dart:math';
 import 'dart:ui' as ui;
@@ -157,7 +158,7 @@ class _KachelBild extends ImageProvider<_KachelBild> {
   final Map<String, String> headers;
 
   /// Nach 30 Tagen wird eine Kachel neu geladen, wenn Netz da ist.
-  static const _alter = Duration(days: 30);
+  static Duration get _alter => Duration(days: zahl('kartenTage'));
 
   @override
   Future<_KachelBild> obtainKey(ImageConfiguration configuration) =>

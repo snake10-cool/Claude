@@ -1,3 +1,4 @@
+import 'zahlen.dart';
 import 'dart:convert';
 
 import 'package:cloud_firestore/cloud_firestore.dart';
@@ -19,7 +20,7 @@ class Seltenheit {
   Seltenheit._();
   static final instanz = Seltenheit._();
 
-  static const _gueltig = Duration(days: 7);
+  static Duration get _gueltig => Duration(days: zahl('seltenheitTage'));
   final _db = FirebaseFirestore.instance;
   Map<String, dynamic>? _cache;
 

@@ -1,3 +1,4 @@
+import '../services/zahlen.dart';
 import '../services/fern_konfig.dart';
 import 'dart:convert';
 
@@ -139,7 +140,7 @@ class _KoederScreenState extends State<KoederScreen> {
           return ListView(
             padding: const EdgeInsets.fromLTRB(12, 12, 12, 88),
             children: [
-              if (liste.length > 10 && funktionAn('premium'))
+              if (liste.length > zahl('gratisKoeder') && funktionAn('premium'))
                 const HinweisKarte('Mehr als 10 Köder ist eine ⭐ Premium-'
                     'Funktion – zurzeit für alle gratis.'),
               if (liste.isEmpty)

@@ -1,3 +1,4 @@
+import 'zahlen.dart';
 import '../data/fische.dart';
 import '../models/fang.dart';
 import '../screens/album_screen.dart' show Seltenheit, seltenheit;
@@ -21,15 +22,15 @@ const raenge = <Rang>[
 
 /// Punkte pro Aktion.
 abstract final class Xp {
-  static const fang = 10;
-  static const laenge = 5;
-  static const zurueckgesetzt = 5;
-  static const neueArt = 30;
-  static const challenge = 25;
-  static const abzeichen = 50;
-  static const liveTag = 20;
-  static const pruefung = 100;
-  static const quizPunkt = 5;
+  static int get fang => zahl('karriere_fang');
+  static int get laenge => zahl('karriere_laenge');
+  static int get zurueckgesetzt => zahl('karriere_zurueckgesetzt');
+  static int get neueArt => zahl('karriere_neueArt');
+  static int get challenge => zahl('karriere_challenge');
+  static int get abzeichen => zahl('karriere_abzeichen');
+  static int get liveTag => zahl('karriere_liveTag');
+  static int get pruefung => zahl('karriere_pruefung');
+  static int get quizPunkt => zahl('karriere_quizPunkt');
 
   /// Bonus für den Erstfang einer Art nach Seltenheit.
   static int selten(Seltenheit s) => switch (s) {

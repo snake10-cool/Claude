@@ -1,3 +1,4 @@
+import '../services/zahlen.dart';
 import 'dart:math';
 
 import 'package:flutter/material.dart';
@@ -8,7 +9,7 @@ import '../data/fische.dart';
 import '../models/fisch.dart';
 import '../i18n/sprache.dart';
 
-const _runden = 10;
+int get _runden => zahl('quizRunden');
 
 /// Fische anhand von Bildern erkennen – für Anfänger und Kinder.
 class FischQuizScreen extends StatefulWidget {

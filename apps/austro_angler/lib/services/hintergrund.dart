@@ -1,3 +1,4 @@
+import 'zahlen.dart';
 import 'package:flutter/foundation.dart';
 import 'package:home_widget/home_widget.dart';
 import 'package:latlong2/latlong.dart';
@@ -44,7 +45,7 @@ Future<void> angeltageWarnen(Konto? konto) async {
 }
 
 /// Ab diesem Beißindex für morgen kommt der Beißindex-Push.
-const beissPushSchwelle = 80;
+int get beissPushSchwelle => zahl('beissPushAb');
 
 /// Text des Beißindex-Push, z. B. „Morgen top Beißzeit am Attersee“.
 String beissPushText(String gewaesser) => gewaesser.isEmpty

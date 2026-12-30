@@ -104,7 +104,7 @@ int fangPunkte(Fang f, {double? seltenheit, DateTime? jetzt}) {
   // Geschont / untermaßig / geschützt zählt nur, wenn zurückgesetzt.
   if (!f.zurueckgesetzt && !_entnahmeErlaubt(f)) return 0;
 
-  const basis = 20.0;
+  final basis = zahl('punkteBasis').toDouble();
   final l = f.laengeCm;
   final groesse = l == null
       ? 0.5

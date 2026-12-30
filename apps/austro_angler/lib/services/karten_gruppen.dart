@@ -1,3 +1,4 @@
+import 'zahlen.dart';
 import 'dart:math';
 
 /// Fasst nahe Punkte der Karte zu Gruppen zusammen, damit beim Herauszoomen
@@ -21,7 +22,7 @@ class KartenGruppe<T> {
 const _kachel = 80.0;
 
 /// Ab diesem Zoom wird nichts mehr zusammengefasst.
-const zoomOhneGruppen = 14;
+int get zoomOhneGruppen => zahl('kartenZoom');
 
 double _x(double lon, double welt) => (lon + 180) / 360 * welt;
 

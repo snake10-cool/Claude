@@ -76,21 +76,21 @@ class _AdminAnsicht extends StatelessWidget {
             isScrollable: true,
             tabAlignment: TabAlignment.center,
             tabs: [
+              Tab(icon: Icon(Icons.tune), text: 'Steuerung'),
               Tab(icon: Icon(Icons.lightbulb), text: 'Wünsche'),
               Tab(icon: Icon(Icons.euro), text: 'Preise'),
               Tab(icon: Icon(Icons.water), text: 'Infos'),
               Tab(icon: Icon(Icons.flag), text: 'Meldungen'),
-              Tab(icon: Icon(Icons.tune), text: 'Steuerung'),
             ],
           ),
         ),
         body: TabBarView(
           children: [
+            const _Steuerung(),
             _WunschListe(konto, admin: true),
             const _PreisPruefung(),
             const _InfoPruefung(),
             const _MeldungenListe(),
-            const _Steuerung(),
           ],
         ),
       ),
