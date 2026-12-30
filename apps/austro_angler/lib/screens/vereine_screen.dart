@@ -98,7 +98,7 @@ class VereineScreen extends StatelessWidget {
           const HinweisKarte(
             'Infos aus öffentlichen Quellen – keine offiziellen Vereinsseiten. '
             'Bist du im Vorstand eines Vereins und willst eure Seite selbst '
-            'pflegen? Schreib uns im Tab "Wünsche"!',
+            'pflegen? Schreib uns unter "Mehr" → "Wünsche & Ideen"!',
           ),
         ],
       ),

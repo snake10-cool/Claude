@@ -1,3 +1,4 @@
+import 'zahlen.dart';
 import 'dart:math';
 
 import '../data/fische.dart';
@@ -142,7 +143,7 @@ bool _entnahmeErlaubt(Fang f) {
 }
 
 /// Höchstens so viele Fänge pro Tag zählen (gegen Massen-Einträge).
-const maxFaengeProTag = 10;
+int get maxFaengeProTag => zahl('faengeProTag');
 
 /// Summe der Punkte eines Anglers: doppelte Einträge (gleiche Art, Länge,
 /// Tag) zählen einmal, pro Tag nur die besten [maxFaengeProTag].

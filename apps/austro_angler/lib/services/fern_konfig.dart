@@ -9,6 +9,8 @@ import '../data/koeder.dart';
 import '../data/texte.dart';
 import '../models/bundesland.dart';
 import '../models/fisch.dart';
+import '../i18n/sprache.dart';
+import 'zahlen.dart';
 import 'alle_gewaesser.dart';
 import 'gewaesser_korrektur.dart';
 export 'gewaesser_korrektur.dart';
@@ -521,6 +523,18 @@ class FernKonfig extends ChangeNotifier {
 
   void uebernehmen(FernDaten neu) {
     daten = neu;
+    textAenderungen
+      ..clear()
+      ..addAll(FernDaten._texte(neu.roh['bildtexte']));
+    textStand.value++;
+    zahlenAenderungen
+      ..clear()
+      ..addAll({
+        if (neu.roh['zahlen'] case final Map z)
+          for (final e in z.entries)
+            if (e.key is String && e.value is num)
+              e.key as String: (e.value as num).toInt(),
+      });
     regelKorrekturen
       ..clear()
       ..addAll(neu.schonzeiten);
@@ -539,6 +553,12 @@ class FernKonfig extends ChangeNotifier {
   }
 
   // ── Nur Admin (siehe Regeln) ──
+
+  /// Die ganze Konfiguration (für den Experten-Editor).
+  Map<String, dynamic> get rohdaten => daten.roh;
+
+  /// Ersetzt die ganze Konfiguration.
+  Future<void> allesSetzen(Map<String, dynamic> neu) => _doc.set(neu);
 
   /// Schaltet eine Funktion ausdrücklich ein oder aus (gilt vor der Version).
   Future<void> funktionSetzen(String funktion, {required bool an}) => _doc.set({
@@ -620,6 +640,11 @@ Map<String, List<FaqEintrag>> aktuelleFaq([List<FernFaq>? korrekturen]) {
     // Ohne Abo keine Fragen zu Premium und Preisen zeigen.
     if (t.key == '⭐ Premium' && !funktionAn('premium')) continue;
     for (final f in t.value) {
+      // Die Challenge gibt es erst mit den Monatsgewinnen.
+      if (f.frage == 'Was ist die Monats-Challenge?' &&
+          !funktionAn('monatsgewinne')) {
+        continue;
+      }
       final x = ersetzen.remove(f.frage);
       if (x == null) {
         (ergebnis[t.key] ??= []).add(f);

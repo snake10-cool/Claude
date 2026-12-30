@@ -54,8 +54,17 @@ String sprachCode = 'de';
 
 bool get englisch => sprachCode == 'en';
 
+/// Aus der Ferne geänderte Texte: „Sprache|deutscher Originaltext“ → neuer
+/// Text. Wird von der Fern-Konfig gesetzt.
+final textAenderungen = <String, String>{};
+
+/// Zählt jede Änderung, damit sich sichtbare Texte neu bauen.
+final textStand = ValueNotifier<int>(0);
+
 /// Übersetzt einen deutschen Text in die aktuelle Sprache.
 String tr(String deutsch) {
+  final eigen = textAenderungen['$sprachCode|$deutsch'];
+  if (eigen != null) return eigen;
   if (sprachCode == 'de') return deutsch;
   String? suche(Map<String, String>? m) => m?[deutsch] ?? m?[deutsch.trim()];
   return suche(uebersetzungen[sprachCode]) ?? suche(en) ?? deutsch;
@@ -94,13 +103,16 @@ class T extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     Localizations.maybeLocaleOf(context); // bei Sprachwechsel neu bauen
-    return Text(
-      tr(data),
-      style: style,
-      textAlign: textAlign,
-      maxLines: maxLines,
-      overflow: overflow,
-      softWrap: softWrap,
+    return ValueListenableBuilder<int>(
+      valueListenable: textStand,
+      builder: (context, _, _) => Text(
+        tr(data),
+        style: style,
+        textAlign: textAlign,
+        maxLines: maxLines,
+        overflow: overflow,
+        softWrap: softWrap,
+      ),
     );
   }
 }

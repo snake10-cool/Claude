@@ -360,6 +360,7 @@ class PremiumMarke extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    if (!funktionAn('premium')) return const SizedBox.shrink();
     return Tooltip(
       message: tr(premiumPflicht
           ? 'Premium-Funktion'

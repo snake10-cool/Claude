@@ -114,10 +114,12 @@ class MehrScreen extends StatelessWidget {
                   const WuenscheScreen())),
           if (funktionAn('was_ist_neu'))
           _Eintrag(Icons.new_releases_outlined, 'Was ist neu?',
-              'Alle Neuerungen von Update 1.3', () => _oeffnen(context,
+              tr('Alle Neuerungen von Update 1.3')
+                  .replaceFirst('1.3', fernKonfig.daten.freigegebenBis), () => _oeffnen(context,
                   const NeuScreen())),
           _Eintrag(Icons.waving_hand_outlined, 'Einführung ansehen',
-              'Die App in 7 Schritten erklärt', () => _oeffnen(context,
+              tr('Die App in 7 Schritten erklärt')
+                  .replaceFirst('7', funktionAn('karriere') ? '7' : '6'), () => _oeffnen(context,
                   const EinfuehrungScreen())),
           _Eintrag(Icons.help_outline, 'FAQ – Fragen & Antworten',
               'Alles erklärt: wieso, weshalb, warum', () => _oeffnen(context,

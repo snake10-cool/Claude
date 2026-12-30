@@ -420,10 +420,9 @@ class _AnmeldenState extends State<AnmeldeFormular> {
             child: const T('Passwort vergessen?'),
           ),
         const SizedBox(height: 16),
-        const HinweisKarte(
-          'Deine Fänge sind standardmäßig öffentlich – mit Nutzername, '
-          'Fischart, Größe und Gewässer. Fangorte sind immer privat – nur '
-          'du siehst sie. Auch der Betreiber kann darauf zugreifen.',
+        HinweisKarte(
+          '${tr('Deine Fänge sind standardmäßig öffentlich – mit Nutzername, Fischart, Größe und Gewässer.')} '
+          '${tr('Andere Angler sehen deine Fangorte nie. Der Betreiber kann darauf zugreifen.')}',
         ),
       ],
     );

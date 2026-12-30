@@ -18,6 +18,7 @@ import 'screens/aktivitaeten_screen.dart';
 import 'screens/heute_screen.dart';
 import 'screens/karte_screen.dart';
 import 'screens/neu_screen.dart';
+import 'screens/wuensche_screen.dart';
 import 'screens/kinder_screen.dart';
 import 'screens/offline_screen.dart';
 import 'screens/konto_screen.dart';
@@ -259,6 +260,15 @@ class _StartseiteState extends State<Startseite> {
         if (const {'gewaesser', 'fangbuch', 'mehr'}.contains(t.$1) ||
             funktionAn('tab_${t.$1}'))
           t,
+      if (KontoScope.of(context)?.istAdmin ?? false)
+        (
+          'panel',
+          const WuenscheScreen(),
+          () => const NavigationDestination(
+              icon: Icon(Icons.admin_panel_settings_outlined),
+              selectedIcon: Icon(Icons.admin_panel_settings),
+              label: 'Panel'),
+        ),
     ];
     var index = tabs.indexWhere((t) => t.$1 == _tab);
     if (index < 0) index = 0;

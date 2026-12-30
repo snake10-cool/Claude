@@ -121,8 +121,23 @@ class _OfflineScreenState extends State<OfflineScreen> {
                       '(Offline-Speicher)'),
                   const SizedBox(height: 8),
                   const Titel('📶 Nur mit Netz'),
-                  const _Zeile('Wetter, Beißindex, Angelplaner', an: false),
-                  const _Zeile('Google-Karte, neue Feed-Beiträge, Austro AI',
+                  // Nur nennen, was es in der App gibt.
+                  _Zeile(
+                      [
+                        for (final (i, teil) in tr(
+                                'Wetter, Beißindex, Angelplaner')
+                            .split(', ')
+                            .indexed)
+                          if (i == 0 ||
+                              funktionAn(i == 1 ? 'beissindex' : 'planer'))
+                            teil,
+                      ].join(', '),
+                      an: false),
+                  _Zeile(
+                      funktionAn('ki')
+                          ? 'Google-Karte, neue Feed-Beiträge, Austro AI'
+                          : tr('Google-Karte, neue Feed-Beiträge, Austro AI')
+                              .replaceFirst(', Austro AI', ''),
                       an: false),
                 ],
               ),

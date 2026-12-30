@@ -18,7 +18,7 @@ const faqStandard = <String, List<FaqEintrag>>{
             'Freunden teilen.'),
     FaqEintrag('Sind wirklich alle Gewässer drin?',
         'Alle Bäche, Flüsse, Kanäle, Seen und Teiche, die in OpenStreetMap '
-            'einen Namen haben – über 22.000 in ganz Österreich. Mit Bezirk '
+            'einen Namen haben – über 24.000 in ganz Österreich. Mit Bezirk '
             'und Ort kannst du filtern. Rund um Braunau gibt es zusätzlich '
             'geprüfte Gewässer (✅) mit Lizenzinfos und Preisen. Bei allen '
             'anderen fehlen Lizenz und Preis noch: Hilf mit und ergänze sie!'),
@@ -49,11 +49,9 @@ const faqStandard = <String, List<FaqEintrag>>{
     FaqEintrag('Wer sieht meine Fänge?',
         'Fänge sind standardmäßig öffentlich: @Name, Fischart, Größe, Gewässer, '
             'Datum und Foto. Pro Fang kannst du "Öffentlich teilen" '
-            'ausschalten – dann siehst nur du ihn. Auch der Betreiber kann darauf zugreifen.'),
+            'ausschalten – dann sehen ihn andere Angler nicht. Der Betreiber kann darauf zugreifen.'),
     FaqEintrag('Wer sieht meine Fangorte?',
-        'Niemand außer dir. Fangorte werden privat in deinem Konto '
-            'gespeichert. '
-            'Die App verfolgt deinen Standort nie – du wählst Orte selbst aus. Auch der Betreiber kann darauf zugreifen.'),
+        'Andere Angler sehen deine Fangorte nie. Der Betreiber kann darauf zugreifen.'),
     FaqEintrag('Wie lösche ich mein Konto?',
         'Unter "Mehr" → Konto → "Konto und alle Daten löschen". Dann werden '
             'alle Fänge, Fotos, Kommentare-Benachrichtigungen, Fangorte und '
@@ -118,8 +116,7 @@ const faqStandard = <String, List<FaqEintrag>>{
         'Beim Gewässer auf "Preis ergänzen" tippen. Ein Admin prüft den '
             'Vorschlag, danach sehen ihn alle sofort.'),
     FaqEintrag('Wie schicke ich einen Wunsch?',
-        'Im Tab "Wünsche". Du siehst dort, ob dein Wunsch geplant oder '
-            'erledigt ist, und die Antwort des Teams.'),
+        'Unter "Mehr" → "Wünsche & Ideen". Du siehst dort, ob dein Wunsch geplant oder erledigt ist, und die Antwort des Teams.'),
     FaqEintrag('Was mache ich bei unpassenden Inhalten?',
         'Beim Fang auf die Fahne 🚩 tippen und melden. Bitte nur eigene Fotos '
             'posten, freundlich bleiben und keine geschonten oder untermaßigen '

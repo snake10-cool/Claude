@@ -1,3 +1,4 @@
+import '../services/fern_konfig.dart';
 import 'dart:convert';
 
 import 'package:flutter/material.dart';
@@ -138,7 +139,7 @@ class _KoederScreenState extends State<KoederScreen> {
           return ListView(
             padding: const EdgeInsets.fromLTRB(12, 12, 12, 88),
             children: [
-              if (liste.length > 10)
+              if (liste.length > 10 && funktionAn('premium'))
                 const HinweisKarte('Mehr als 10 Köder ist eine ⭐ Premium-'
                     'Funktion – zurzeit für alle gratis.'),
               if (liste.isEmpty)

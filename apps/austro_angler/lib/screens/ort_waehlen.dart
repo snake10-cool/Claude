@@ -72,16 +72,16 @@ class _OrtWaehlenState extends State<OrtWaehlen> {
               ),
             ],
           ),
-          const Positioned(
+          Positioned(
             left: 12,
             right: 12,
             top: 12,
             child: Card(
               child: Padding(
-                padding: EdgeInsets.all(10),
-                child: T(
-                  'Tippe auf die Stelle, wo du gefangen hast. Der '
-                  'Ort bleibt privat – nur du siehst ihn. Auch der Betreiber kann darauf zugreifen.',
+                padding: const EdgeInsets.all(10),
+                child: Text(
+                  '${tr('Tippe auf die Stelle, wo du gefangen hast.')} '
+                  '${tr('Andere Angler sehen deine Fangorte nie. Der Betreiber kann darauf zugreifen.')}',
                 ),
               ),
             ),

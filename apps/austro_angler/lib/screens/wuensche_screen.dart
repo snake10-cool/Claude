@@ -1,3 +1,4 @@
+import 'alles_admin_screen.dart';
 import 'alle_faenge_admin_screen.dart';
 import 'package:flutter/material.dart';
 
@@ -675,6 +676,24 @@ class _SteuerungState extends State<_Steuerung> {
                     builder: (_) => const KontenAdminScreen())),
               ),
             ),
+            for (final (symbol, titel, info, seite) in const [
+              (Icons.translate, 'Alle Texte', 'Jeden Text der App ändern',
+                  TexteAdminScreen()),
+              (Icons.pin_outlined, 'Zahlen', 'Limits und Werte',
+                  ZahlenAdminScreen()),
+              (Icons.data_object, 'Experte: ganze Konfiguration',
+                  'Alles direkt bearbeiten', KonfigAdminScreen()),
+            ])
+              Card(
+                child: ListTile(
+                  leading: Icon(symbol),
+                  title: Text(titel),
+                  subtitle: Text(info),
+                  trailing: const Icon(Icons.chevron_right),
+                  onTap: () => Navigator.of(context).push(
+                      MaterialPageRoute<void>(builder: (_) => seite)),
+                ),
+              ),
             Card(
               child: ListTile(
                 leading: const Icon(Icons.set_meal_outlined),

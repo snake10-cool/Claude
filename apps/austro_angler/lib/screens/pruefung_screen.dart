@@ -1,3 +1,4 @@
+import '../services/zahlen.dart';
 import 'dart:math';
 
 import 'package:flutter/material.dart';
@@ -11,7 +12,7 @@ import 'widgets.dart';
 import '../services/fern_konfig.dart';
 import '../i18n/sprache.dart';
 
-const _fragenProRunde = 10;
+int get _fragenProRunde => zahl('pruefungsFragen');
 
 class PruefungScreen extends StatefulWidget {
   const PruefungScreen({super.key});

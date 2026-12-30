@@ -50,7 +50,11 @@ class _EinfuehrungScreenState extends State<EinfuehrungScreen> {
   // Die Karriere-Seite erst zeigen, wenn es die Karriere gibt.
   List<_Seite> get _sichtbar => [
         for (final s in _seiten)
-          if (s.symbol != '🏆' || funktionAn('karriere')) s,
+          if (s.symbol == '👥' && !funktionAn('angeltage'))
+            const _Seite('👥', 'Gemeinsam fischen',
+                'Fänge teilen, Petri Heil geben, Freunde finden und in der Rangliste mitmischen.')
+          else if (s.symbol != '🏆' || funktionAn('karriere'))
+            s,
       ];
 
   // Die letzte Seite ist die Einrichtung (Bundesland und Heimatort).

@@ -1,3 +1,4 @@
+import 'zahlen.dart';
 import '../models/bundesland.dart';
 import '../models/fang.dart';
 
@@ -5,7 +6,7 @@ import '../models/fang.dart';
 /// den eigenen Fängen. Hier nur die Zahlen – ohne Flutter, für Tests.
 
 /// Ab so vielen Fängen im Jahr gibt es einen Rückblick.
-const wrappedMindestFaenge = 3;
+int get wrappedMindestFaenge => zahl('rueckblickAbFaenge');
 
 /// Die Karte auf „Heute“ erscheint vom 1. Dezember bis 31. Jänner.
 bool wrappedSaison(DateTime jetzt) => jetzt.month == 12 || jetzt.month == 1;

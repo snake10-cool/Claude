@@ -1,8 +1,13 @@
 /// Gratis-Grenzen (nur mit Schalter `premium`, wie die Foto-Grenze in
 /// `foto_limit.dart`): ohne Premium Zielfisch 3× pro Woche (ab 1.2) und
 /// CSV-Export 3× pro Monat (ab 1.3). Premium: unbegrenzt.
-const gratisZielfischProWoche = 3;
-const gratisCsvProMonat = 3;
+
+library;
+
+import 'zahlen.dart';
+
+int get gratisZielfischProWoche => zahl('zielfischProWoche');
+int get gratisCsvProMonat => zahl('csvProMonat');
 
 /// Montag 0:00 der Woche von [tag].
 DateTime wochenBeginn(DateTime tag) =>
@@ -43,8 +48,8 @@ bool csvErlaubt({
     nutzungenImMonat(nutzungen, jetzt) < gratisCsvProMonat;
 
 /// KI-Fotoerkennung gratis 5× pro Monat, KI-Gewässerberater 3× pro Woche.
-const gratisKiFotoProMonat = 5;
-const gratisKiBeraterProWoche = 3;
+int get gratisKiFotoProMonat => zahl('kiFotoProMonat');
+int get gratisKiBeraterProWoche => zahl('kiBeraterProWoche');
 
 /// Darf die KI noch einmal eine Fischart auf einem Foto bestimmen?
 bool kiFotoErlaubt({

@@ -1,3 +1,4 @@
+import '../services/zahlen.dart';
 import 'dart:io';
 
 import 'package:flutter/foundation.dart';
@@ -17,7 +18,7 @@ bool get videoMoeglich =>
         defaultTargetPlatform == TargetPlatform.iOS);
 
 /// Höchstens so lang und so groß (nach dem Komprimieren).
-const videoMaxSekunden = 10;
+int get videoMaxSekunden => zahl('videoSekunden');
 const videoMaxBytes = 3 * 1024 * 1024;
 
 /// Nimmt ein Video auf oder wählt eines aus und komprimiert es.
@@ -25,7 +26,7 @@ const videoMaxBytes = 3 * 1024 * 1024;
 Future<Uint8List?> videoWaehlen(ImageSource quelle) async {
   final datei = await ImagePicker().pickVideo(
     source: quelle,
-    maxDuration: const Duration(seconds: videoMaxSekunden),
+    maxDuration: Duration(seconds: videoMaxSekunden),
   );
   if (datei == null) return null;
   final info = await VideoCompress.compressVideo(

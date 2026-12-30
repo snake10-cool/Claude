@@ -1,9 +1,10 @@
+import 'zahlen.dart';
 import '../models/fang.dart';
 
 /// Gratis-Grenze für Fotos (ab 1.1, nur mit Schalter `premium`): Ohne
 /// Premium höchstens [gratisFotosProMonat] Fänge mit Foto pro Kalendermonat
 /// (Monat des Fangdatums). Premium: unbegrenzt.
-const gratisFotosProMonat = 10;
+int get gratisFotosProMonat => zahl('fotosProMonat');
 
 /// Fänge mit Foto im Kalendermonat von [monat]; [ohneId] zählt nicht mit
 /// (der Fang, der gerade bearbeitet wird).
