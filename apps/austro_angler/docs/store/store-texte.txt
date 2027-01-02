@@ -7,6 +7,8 @@ KURZBESCHREIBUNG (max. 80)
 VOLLSTÄNDIGE BESCHREIBUNG (max. 4000)
 Austro Angler ist die Angel-App für ganz Österreich. Ohne Werbung, ohne GPS-Verfolgung – zum Start ist alles gratis.
 
+ℹ️ Austro Angler ist eine private App. Sie vertritt keine Behörde und keine staatliche Stelle und bietet keine Amtsdienste an. Die Quellen zu allen gesetzlichen Angaben stehen am Ende dieser Beschreibung.
+
 🎣 GEWÄSSER
 • Über 24.000 Flüsse, Bäche, Seen und Teiche – nach Bundesland, Bezirk und Ort filtern
 • Über 600 Gewässer mit grünem Häkchen (geprüfte Angaben)
@@ -29,7 +31,19 @@ Austro Angler ist die Angel-App für ganz Österreich. Ohne Werbung, ohne GPS-Ve
 • Feed mit „Petri Heil“ und Kommentaren
 • Profile und Freundschaftsanfragen
 • Gemeinsame Angeltage
-• Monats-Challenge und Ranglisten
+• Ranglisten
 • Melden und Blockieren für eine faire Community
+
+📜 QUELLEN (Schonzeiten und Brittelmaße, Rechtsinformationssystem des Bundes – RIS)
+Oberösterreich: https://ogd.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrOO&Gesetzesnummer=20001102
+Niederösterreich: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrNO&Gesetzesnummer=20000592
+Wien: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrW&Gesetzesnummer=20000386
+Burgenland: https://ogd.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrBgld&Gesetzesnummer=20001353
+Steiermark: https://ogd.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrStmk&Gesetzesnummer=20000321
+Kärnten: https://ogd.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrK&Gesetzesnummer=20000952
+Tirol: https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrT&Gesetzesnummer=20000862
+Vorarlberg: https://ogd.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrVbg&Gesetzesnummer=20000572
+Salzburg (Verordnung des Landesfischereiverbandes): https://www.fischereiverband.at/node/147
+Pegel und Abfluss (Hydrografischer Dienst): https://ehyd.gv.at
 
 Alle Angaben ohne Gewähr – es gelten immer das Landesfischereigesetz und die Lizenzbedingungen des Reviers.
